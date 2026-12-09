@@ -24,6 +24,7 @@ for p in P:
     p["cat_slug"] = slugify(p["leaf"]); p["url_slug"] = URL[p["sku"]]
     p["ship"] = SHIP[p["sku"]]
     p["online"] = p["ship"]["mode"] == "order"
+    d = p["ship"]; p["small"] = (d["desi"] is not None and d["desi"] <= 100) or d["src"] == "estimate-small"
 BYCAT = {}
 for p in P: BYCAT.setdefault(p["leaf"], []).append(p)
 def has(p, l): return l == "en" or p["sku"] in TR[l]
@@ -232,7 +233,7 @@ def cat_page(leaf, l):
 
 def list_page(kind, l):
     U = UI[l]
-    items = [q for q in P if has(q, l) and (q["online"] if kind == "shop" else not q["online"])]
+    items = [q for q in P if has(q, l) and (q["small"] if kind == "shop" else not q["small"])]
     items.sort(key=lambda q: (q["top"] != "Nut Processing", q["top"] != "Harvest", q["price_usd"] is None, q["price_usd"] or 0))
     t, d = (U["shop_t"], U["shop_d"]) if kind == "shop" else (U["pro_t"], U["pro_d"])
     canon = f"{BASE}{pre(l)}{kind}/"

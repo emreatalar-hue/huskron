@@ -36,3 +36,29 @@ X = {
   c_steps=["Kompakt makineleri siparişe, büyük makineleri talep listesine ekleyin.", "Formu ülkeniz ve teslimat adresinizle gönderin.", "Stok, kargo ve nakliyeyi bir iş günü içinde onaylıyoruz.", "Kartla veya havaleyle ödersiniz, fabrikamızdan sevk ederiz."],
   cart_send="Siparişi ve teklif talebini gönder"),
 }
+
+# Dec 9 2026: everything in the cart, freight quoted separately after the order.
+_X2 = {
+"en": dict(cart_ship="Shipping is not included; we send the freight quote after your order.", c_shipp="Quoted separately after your order",
+  c_steps=["Add the machines you need to your cart.", "Send the order with your country and delivery address.", "We confirm stock and send a separate freight quote for your country.", "You approve, pay by card or bank transfer, and we dispatch from our plant."],
+  cart_order_p="We confirm availability and send a separate freight quote for your country. Nothing is charged before you approve the total.", cart_send="Send order"),
+"es": dict(cart_ship="El envío no está incluido; le enviamos el presupuesto de flete tras su pedido.", c_shipp="Se cotiza aparte tras su pedido",
+  c_steps=["Añada las máquinas que necesita al carrito.", "Envíe el pedido con su país y dirección de entrega.", "Confirmamos stock y le enviamos un presupuesto de flete aparte para su país.", "Usted aprueba, paga con tarjeta o transferencia y despachamos desde nuestra planta."],
+  cart_order_p="Confirmamos la disponibilidad y le enviamos un presupuesto de flete aparte para su país. No se cobra nada antes de que apruebe el total.", cart_send="Enviar pedido"),
+"fr": dict(cart_ship="La livraison n’est pas comprise ; nous envoyons le devis de fret après votre commande.", c_shipp="Chiffrée séparément après votre commande",
+  c_steps=["Ajoutez les machines souhaitées au panier.", "Envoyez la commande avec votre pays et votre adresse de livraison.", "Nous confirmons le stock et envoyons un devis de fret séparé pour votre pays.", "Vous validez, payez par carte ou virement et nous expédions depuis notre usine."],
+  cart_order_p="Nous confirmons la disponibilité et envoyons un devis de fret séparé pour votre pays. Rien n’est débité avant que vous validiez le total.", cart_send="Envoyer la commande"),
+"ar": dict(cart_ship="الشحن غير مشمول، ونرسل عرض الشحن بعد طلبكم.", c_shipp="يُسعَّر بشكل منفصل بعد طلبكم",
+  c_steps=["أضيفوا الآلات التي تحتاجونها إلى السلة.", "أرسلوا الطلب مع بلدكم وعنوان التسليم.", "نؤكد التوفر ونرسل عرض شحن منفصلًا لبلدكم.", "توافقون وتدفعون بالبطاقة أو بالتحويل البنكي ونشحن من مصنعنا."],
+  cart_order_p="نؤكد التوفر ونرسل لكم عرض شحن منفصلًا لبلدكم. لا يُخصم أي مبلغ قبل موافقتكم على الإجمالي.", cart_send="أرسلوا الطلب"),
+"ru": dict(cart_ship="Доставка не включена; расчёт доставки пришлём после заказа.", c_shipp="Рассчитывается отдельно после заказа",
+  c_steps=["Добавьте нужные машины в корзину.", "Отправьте заказ, указав страну и адрес доставки.", "Мы подтвердим наличие и отдельно пришлём расчёт доставки в вашу страну.", "Вы подтверждаете, оплачиваете картой или переводом, и мы отгружаем с завода."],
+  cart_order_p="Мы подтвердим наличие и отдельно пришлём расчёт доставки в вашу страну. Оплата не списывается до вашего согласия с итоговой суммой.", cart_send="Отправить заказ"),
+"it": dict(cart_ship="La spedizione non è inclusa; vi inviamo il preventivo di trasporto dopo l’ordine.", c_shipp="Quotata a parte dopo l’ordine",
+  c_steps=["Aggiungete al carrello le macchine che vi servono.", "Inviate l’ordine con paese e indirizzo di consegna.", "Confermiamo la disponibilità e vi inviamo un preventivo di trasporto separato.", "Approvate, pagate con carta o bonifico e spediamo dal nostro stabilimento."],
+  cart_order_p="Confermiamo la disponibilità e vi inviamo un preventivo di trasporto separato per il vostro paese. Nulla viene addebitato prima della vostra approvazione del totale.", cart_send="Invia ordine"),
+"tr": dict(cart_ship="Kargo ücreti dahil değildir; nakliye teklifini siparişinizden sonra gönderiyoruz.", c_shipp="Siparişten sonra ayrıca fiyatlanır",
+  c_steps=["İhtiyacınız olan makineleri sepete ekleyin.", "Siparişi ülkeniz ve teslimat adresinizle gönderin.", "Stoku onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Onaylarsınız, kartla veya havaleyle ödersiniz, fabrikamızdan sevk ederiz."],
+  cart_order_p="Stok durumunu onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz. Toplamı onaylamadan hiçbir ücret alınmaz.", cart_send="Siparişi gönder"),
+}
+for _l in X: X[_l].update(_X2[_l])

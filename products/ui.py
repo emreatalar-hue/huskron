@@ -74,3 +74,7 @@ UI = {
 
 from ui_ship import PATCH as _P
 for _l in UI: UI[_l].update(_P[_l])
+
+from ui_ship2 import P2 as _P2
+for _l in UI:
+    UI[_l].update(_P2[_l]); UI[_l]["add_q"] = UI[_l]["add"]

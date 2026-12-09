@@ -36,8 +36,7 @@ for p in P:
         small = leaf in SMALL_CATS or s in SMALL_SKUS or (leaf == "Spare Parts & Accessories" and s not in {"KA1300", "PL1900", "KSP1"})
         mode = "order" if small else "quote"
         src = "estimate-small" if small else "estimate-large"
-    if p["price_usd"] is None or p["price_usd"] > 3000:
-        mode = "quote"           # price on request or above the online limit stays a quote item
+    mode = "order"               # Dec 9 2026: every product goes to the cart; shipping is quoted separately after the order
     out[s] = dict(desi=desi, mode=mode, src=src, **info)
 
 json.dump(out, open(os.path.join(ROOT, "products/ship.json"), "w"), ensure_ascii=False, indent=0)

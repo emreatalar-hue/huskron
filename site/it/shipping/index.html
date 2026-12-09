@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Spedizione e pagamento | Huskron</title>
-<meta name="description" content="Le macchine compatte viaggiano con trasporto calcolato per il vostro paese; quelle grandi sono quotate con imballo e trasporto. Pagamento con carta o bonifico.">
+<meta name="description" content="Prezzi senza spedizione. Dopo l’ordine vi inviamo un preventivo di trasporto separato per il vostro paese. Pagamento con carta o bonifico.">
 <link rel="canonical" href="https://huskron.com/it/shipping/">
 <link rel="alternate" hreflang="en" href="https://huskron.com/shipping/">
 <link rel="alternate" hreflang="es" href="https://huskron.com/es/shipping/">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="it" href="https://huskron.com/it/shipping/">
 <link rel="alternate" hreflang="tr" href="https://huskron.com/tr/shipping/">
 <link rel="alternate" hreflang="x-default" href="https://huskron.com/shipping/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="Spedizione e pagamento | Huskron"><meta property="og:description" content="Le macchine compatte viaggiano con trasporto calcolato per il vostro paese; quelle grandi sono quotate con imballo e trasporto. Pagamento con carta o bonifico."><meta property="og:url" content="https://huskron.com/it/shipping/"><meta property="og:locale" content="it_IT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="Spedizione e pagamento | Huskron"><meta property="og:description" content="Prezzi senza spedizione. Dopo l’ordine vi inviamo un preventivo di trasporto separato per il vostro paese. Pagamento con carta o bonifico."><meta property="og:url" content="https://huskron.com/it/shipping/"><meta property="og:locale" content="it_IT">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Spedizione e pagamento","url":"https://huskron.com/it/shipping/","inLanguage":"it","isPartOf":{"@id":"https://huskron.com/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huskron.com/it/"},{"@type":"ListItem","position":2,"name":"Spedizione e pagamento","item":"https://huskron.com/it/shipping/"}]}]}</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -269,7 +269,7 @@ nav.crumbs{grid-area:auto;border-top:0;margin-top:0}
 </header>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/it/">Home</a></li><li aria-current="page">Spedizione e pagamento</li></ol></nav>
 <main id="main">
-<section class="band ph1" style="padding-top:24px" aria-labelledby="h1"><div class="wrap"><p class="kicker">Spedizione e pagamento</p><h1 id="h1">Spedizione e pagamento</h1><p class="lead">Condizioni chiare prima dell’ordine.</p><div class="doc"><h2>Spedizione</h2><p>Le macchine compatte e i ricambi (fino a 100 desi, il peso volumetrico del collo) si ordinano online. La spedizione è calcolata per il vostro paese e mostrata prima del pagamento.</p><p>Le macchine grandi e le linee complete vanno nella lista preventivo. I loro prezzi sono franco fabbrica, spedizione esclusa; vi inviamo un’offerta definitiva con imballo e trasporto fino alla vostra sede o al porto.</p><p>Quando l’ordine lascia il nostro stabilimento, vi inviamo via e-mail il tracciamento o i dati di spedizione.</p><h2>Pagamento</h2><p>Potete pagare con carta o con bonifico bancario. Dopo la richiesta d’ordine confermiamo la disponibilità e vi inviamo un link di pagamento sicuro o le nostre coordinate bancarie.</p><p>I prezzi sono in dollari USA. Gli importi in euro sul sito sono una conversione indicativa a cambio fisso; l’importo della conferma è quello che pagate.</p><h2>Dazi e imposte</h2><p>Nel vostro paese possono essere dovuti dazi o imposte d’importazione. Vi comunichiamo gli importi a noi noti prima del pagamento.</p></div></div></section>
+<section class="band ph1" style="padding-top:24px" aria-labelledby="h1"><div class="wrap"><p class="kicker">Spedizione e pagamento</p><h1 id="h1">Spedizione e pagamento</h1><p class="lead">Condizioni chiare prima dell’ordine.</p><div class="doc"><h2>Spedizione</h2><p>Tutte le macchine e i ricambi del sito si possono aggiungere al carrello. I prezzi sono franco fabbrica, spedizione esclusa.</p><p>Ricevuto l’ordine, confermiamo la disponibilità e vi inviamo via e-mail un preventivo di trasporto separato, imballo compreso. Pagate solo dopo aver approvato il totale.</p><p>Quando l’ordine lascia il nostro stabilimento, vi inviamo via e-mail il tracciamento o i dati di spedizione.</p><h2>Pagamento</h2><p>Potete pagare con carta o con bonifico bancario. Dopo la richiesta d’ordine confermiamo la disponibilità e vi inviamo un link di pagamento sicuro o le nostre coordinate bancarie.</p><p>I prezzi sono in dollari USA. Gli importi in euro sul sito sono una conversione indicativa a cambio fisso; l’importo della conferma è quello che pagate.</p><h2>Dazi e imposte</h2><p>Nel vostro paese possono essere dovuti dazi o imposte d’importazione. Vi comunichiamo gli importi a noi noti prima del pagamento.</p></div></div></section>
 </main>
 <footer class="band">
  <div class="wrap">
@@ -328,14 +328,14 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
    document.getElementById('oform').hidden=false;
    const row=(i,k,q)=>'<tr><td><a href="'+esc(i.url)+'">'+esc(i.name)+'</a><br><small>'+esc(i.sku)+'</small></td><td><span class="qty"><button type="button" data-d="-1" data-k="'+k+'" aria-label="-">−</button><span>'+i.qty+'</span><button type="button" data-d="1" data-k="'+k+'" aria-label="+">+</button></span> <button type="button" class="rm" data-r="'+k+'">'+esc(T.remove)+'</button></td><td class="num">'+(i.usd>0?fmt(i.usd*i.qty):'—')+'</td></tr>';
    const head='<thead><tr><th>'+esc(T.item)+'</th><th>'+esc(T.qty)+'</th><th class="num">'+esc(T.price)+'</th></tr></thead>';
-   let ot=0,qt=0,orows='',qrows='';it.forEach((i,k)=>{if(i.mode==='quote'){qt+=i.usd*i.qty;qrows+=row(i,k)}else{ot+=i.usd*i.qty;orows+=row(i,k)}});
-   const c=(document.querySelector('#oform select[name=country]')||{}).value||'';const sh=shipCost(c,it.filter(i=>i.mode!=='quote'));
+   let ot=0,qt=0,orows='',qrows='';it.forEach((i,k)=>{if(false){qt+=i.usd*i.qty;qrows+=row(i,k)}else{ot+=i.usd*i.qty;orows+=row(i,k)}});
+   const c=(document.querySelector('#oform select[name=country]')||{}).value||'';const sh=shipCost(c,it.filter(i=>true));
    let h='';
    if(orows)h+='<h2 class="ch">'+esc(T.order)+'</h2><table class="ctab">'+head+'<tbody>'+orows+'</tbody></table><p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(ot)+'</p><p class="ctot cship"><small>'+esc(T.ship_h)+'</small>'+(sh!=null?fmt(sh):'<span>'+esc(T.shipp)+'</span>')+'</p>'+(sh!=null?'<p class="ctot"><small>'+esc(T.total)+'</small>'+fmt(ot+sh)+'</p>':'');
    if(qrows)h+='<h2 class="ch">'+esc(T.quote)+'</h2><table class="ctab">'+head+'<tbody>'+qrows+'</tbody></table>'+(qt?'<p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(qt)+'</p>':'')+'<p class="shipnote">'+esc(T.qnote)+'</p>';
    cart.innerHTML=h;
    const ln=i=>i.qty+' × '+i.sku+' ('+i.name+') '+(i.usd>0?fmt(i.usd*i.qty):'');
-   document.getElementById('oitems').value=(orows?'['+T.order+']\n'+it.filter(i=>i.mode!=='quote').map(ln).join('\n')+'\n= '+fmt(ot)+(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')+'\n':'')+(qrows?'['+T.quote+']\n'+it.filter(i=>i.mode==='quote').map(ln).join('\n'):'');count()};
+   document.getElementById('oitems').value=(orows?'['+T.order+']\n'+it.filter(i=>true).map(ln).join('\n')+'\n= '+fmt(ot)+(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')+'\n':'')+(qrows?'['+T.quote+']\n'+it.filter(i=>false).map(ln).join('\n'):'');count()};
   const RATES={};
   // carrier table pending: RATES = {zones:{ISO:'zone'}, zone:{kg/desi bands}}; null means "calculated with confirmation"
   const shipCost=(c,o)=>{if(!o.length)return 0;if(!c||!RATES.zones||!RATES.zones[c])return null;const z=RATES.rates[RATES.zones[c]];const d=o.reduce((a,i)=>a+(+i.desi||0)*i.qty,0);const b=z.find(x=>d<=x.max);return b?b.usd:null};

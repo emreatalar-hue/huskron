@@ -271,7 +271,7 @@ nav.crumbs{grid-area:auto;border-top:0;margin-top:0}
 <main id="main">
 <section class="band ph1" style="padding-top:24px;padding-bottom:0" aria-labelledby="h1"><div class="wrap"><p class="kicker">İletişim</p><h1 id="h1">Huskron satış ekibiyle görüşün</h1><p class="lead">Bir makine, ülkenize nakliye veya komple işleme hattı hakkında sorunuz mu var? Bize yazın, bir uzmanımız yanıtlasın.</p><div class="cgrid"><div class="cbox"><h2>E-posta</h2><a class="big" href="mailto:sales@huskron.com">sales@huskron.com</a><p>Yedi dilimizden herhangi birinde yazabilirsiniz. Bir iş günü içinde yanıt veriyoruz.</p></div><div class="cbox" id="whatsapp"><h2>WhatsApp</h2><p>Ürününüzün veya tesisinizin fotoğraflarını gönderin, satış ekibimizden hızlı yanıt alın.</p><p>WhatsApp hattımız yakında açılıyor. Bu süre içinde lütfen sales@huskron.com adresine yazın.</p></div><div class="cbox"><h2>Diller</h2><p>İngilizce, İspanyolca, Fransızca, Arapça, Rusça, İtalyanca ve Türkçe.</p></div></div></div></section><section class="band" id="quote" aria-labelledby="h-quote">
  <div class="wrap qf">
-  <aside><p class="kicker">Teklif</p><h2 id="h-quote">Neye ihtiyacınız olduğunu yazın</h2><p>Büyük makineler, komple hatlar ve bayilik talepleri için. İngilizce, İspanyolca, Fransızca, Arapça, Rusça, İtalyanca veya Türkçe yanıt veriyoruz.</p>
+  <aside><p class="kicker">Teklif</p><h2 id="h-quote">Neye ihtiyacınız olduğunu yazın</h2><p>Komple hatlar, özel projeler ve bayilik talepleri için. İngilizce, İspanyolca, Fransızca, Arapça, Rusça, İtalyanca veya Türkçe yanıt veriyoruz.</p>
    <ul><li>Limanınıza kadar navlunlu fiyat</li><li>Ülkenize uygun voltaj ve frekans</li><li>Teslim süresi ve ödeme koşulları</li></ul></aside>
   <form id="qform" novalidate>
    <label>Ad soyad<input name="name" autocomplete="name" required></label>
@@ -345,14 +345,14 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
    document.getElementById('oform').hidden=false;
    const row=(i,k,q)=>'<tr><td><a href="'+esc(i.url)+'">'+esc(i.name)+'</a><br><small>'+esc(i.sku)+'</small></td><td><span class="qty"><button type="button" data-d="-1" data-k="'+k+'" aria-label="-">−</button><span>'+i.qty+'</span><button type="button" data-d="1" data-k="'+k+'" aria-label="+">+</button></span> <button type="button" class="rm" data-r="'+k+'">'+esc(T.remove)+'</button></td><td class="num">'+(i.usd>0?fmt(i.usd*i.qty):'—')+'</td></tr>';
    const head='<thead><tr><th>'+esc(T.item)+'</th><th>'+esc(T.qty)+'</th><th class="num">'+esc(T.price)+'</th></tr></thead>';
-   let ot=0,qt=0,orows='',qrows='';it.forEach((i,k)=>{if(i.mode==='quote'){qt+=i.usd*i.qty;qrows+=row(i,k)}else{ot+=i.usd*i.qty;orows+=row(i,k)}});
-   const c=(document.querySelector('#oform select[name=country]')||{}).value||'';const sh=shipCost(c,it.filter(i=>i.mode!=='quote'));
+   let ot=0,qt=0,orows='',qrows='';it.forEach((i,k)=>{if(false){qt+=i.usd*i.qty;qrows+=row(i,k)}else{ot+=i.usd*i.qty;orows+=row(i,k)}});
+   const c=(document.querySelector('#oform select[name=country]')||{}).value||'';const sh=shipCost(c,it.filter(i=>true));
    let h='';
    if(orows)h+='<h2 class="ch">'+esc(T.order)+'</h2><table class="ctab">'+head+'<tbody>'+orows+'</tbody></table><p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(ot)+'</p><p class="ctot cship"><small>'+esc(T.ship_h)+'</small>'+(sh!=null?fmt(sh):'<span>'+esc(T.shipp)+'</span>')+'</p>'+(sh!=null?'<p class="ctot"><small>'+esc(T.total)+'</small>'+fmt(ot+sh)+'</p>':'');
    if(qrows)h+='<h2 class="ch">'+esc(T.quote)+'</h2><table class="ctab">'+head+'<tbody>'+qrows+'</tbody></table>'+(qt?'<p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(qt)+'</p>':'')+'<p class="shipnote">'+esc(T.qnote)+'</p>';
    cart.innerHTML=h;
    const ln=i=>i.qty+' × '+i.sku+' ('+i.name+') '+(i.usd>0?fmt(i.usd*i.qty):'');
-   document.getElementById('oitems').value=(orows?'['+T.order+']\n'+it.filter(i=>i.mode!=='quote').map(ln).join('\n')+'\n= '+fmt(ot)+(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')+'\n':'')+(qrows?'['+T.quote+']\n'+it.filter(i=>i.mode==='quote').map(ln).join('\n'):'');count()};
+   document.getElementById('oitems').value=(orows?'['+T.order+']\n'+it.filter(i=>true).map(ln).join('\n')+'\n= '+fmt(ot)+(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')+'\n':'')+(qrows?'['+T.quote+']\n'+it.filter(i=>false).map(ln).join('\n'):'');count()};
   const RATES={};
   // carrier table pending: RATES = {zones:{ISO:'zone'}, zone:{kg/desi bands}}; null means "calculated with confirmation"
   const shipCost=(c,o)=>{if(!o.length)return 0;if(!c||!RATES.zones||!RATES.zones[c])return null;const z=RATES.rates[RATES.zones[c]];const d=o.reduce((a,i)=>a+(+i.desi||0)*i.qty,0);const b=z.find(x=>d<=x.max);return b?b.usd:null};
