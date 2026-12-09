@@ -1,0 +1,2411 @@
+{
+"HM600MS": {
+"desi": 116.7,
+"mode": "quote",
+"src": "sheet",
+"L": 100,
+"W": 50,
+"H": 70,
+"kg": 70,
+"pkg": "Karton koli",
+"status": "Tahmini",
+"show": false
+},
+"MX20P": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KH100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KH101": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MX15E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MX15EKO": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"XN1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KB250": {
+"desi": 2090.0,
+"mode": "quote",
+"src": "sheet",
+"L": 220,
+"W": 150,
+"H": 190,
+"kg": 110,
+"pkg": "Ambalajsız",
+"status": "Az net",
+"show": false
+},
+"FAN80": {
+"desi": 202.5,
+"mode": "quote",
+"src": "sheet",
+"L": 75,
+"W": 60,
+"H": 135,
+"kg": 50,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"YC300HER412": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"S90": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BFK200": {
+"desi": 1620.7,
+"mode": "quote",
+"src": "sheet",
+"L": 170,
+"W": 130,
+"H": 220,
+"kg": 410,
+"pkg": "Ambalajsız",
+"status": "Az net",
+"show": false
+},
+"KDM103": {
+"desi": 826.7,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"BKS3000": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM2014": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM505P": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDR100": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KCP80F": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KRDK2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KRD5": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KRD3": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KRD2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM104U6": {
+"desi": 826.7,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"KDM207": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"NANOM2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"YC300H": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"BG300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"EM50P": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EM25P": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"DFC9": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KH100D": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC301A": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"NANO2": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"NANO1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"NANO3": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC300EKOH": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KTE1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"BOOST500Z": {
+"desi": 125.0,
+"mode": "quote",
+"src": "sheet",
+"L": 60,
+"W": 50,
+"H": 125,
+"kg": 100,
+"pkg": "Palet",
+"status": "Az net",
+"show": false
+},
+"C3A": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HMA100K": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"PRE3": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KHMY6HSV": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHMY6HMSA": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"TY190": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KM52": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"Vip1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MT50": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"C3": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"C10": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHMY6HX": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHMY6HS": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHMY6HMS": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHMY6HM": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHMY6H": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKK300": {
+"desi": 604.8,
+"mode": "quote",
+"src": "sheet",
+"L": 153,
+"W": 67,
+"H": 177,
+"kg": 235,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS40RN": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKS130RN": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKS80RN": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKS130180EKODF": {
+"desi": 255.6,
+"mode": "quote",
+"src": "sheet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"PF650F": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"63840Y": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"63286Y": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"63273Y": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"63230Y": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"PRO2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MLT50": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CKAPRO2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"B130F": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"B130E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CFSET": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"K500M": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"K500": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"B130": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"S632": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"S4532": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"S8425": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"N3040": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"N2530": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EU PROFI": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"C50": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"6500G": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"PRO8000": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"LM50CAV": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KVS23": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"2600EMF": {
+"desi": 2560.8,
+"mode": "quote",
+"src": "sheet",
+"L": 187,
+"W": 167,
+"H": 246,
+"kg": 390,
+"pkg": "Ambalajsız",
+"status": "Tahmini",
+"show": false
+},
+"PL1900": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"SET1900Z": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDA1500-1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDA1500": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BOOST5100Z": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDRS4": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CKA300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MSK110": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"OHFP150": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"UFO4USY": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"UFO4USS": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"UFO4U": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"GMG1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CGT17": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"GM200": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"GM100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HW40INOX": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"HA80INOX": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CR18W": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SH50": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"FB18W": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"FP45B": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"LM50SS1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"LM40W": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"LM50SS": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"LM30W": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"GCS": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CBFSET1": {
+"desi": 416.0,
+"mode": "quote",
+"src": "sheet",
+"L": 130,
+"W": 80,
+"H": 120,
+"kg": 80,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"TE1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDM300EKO": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDT100SEKO": {
+"desi": 516.0,
+"mode": "quote",
+"src": "sheet",
+"L": 147,
+"W": 90,
+"H": 117,
+"kg": 145,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"C25P": {
+"desi": 11,
+"mode": "order",
+"src": "sheet",
+"L": 34,
+"W": 22,
+"H": 20,
+"kg": 11,
+"pkg": "Karton koli",
+"status": "Net",
+"show": true
+},
+"KS70F": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KS45F": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KS45": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"5200E-SET": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BOOST1900E": {
+"desi": 1788.4,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 102,
+"H": 263,
+"kg": 205,
+"pkg": "Ambalajsız",
+"status": "Tahmini",
+"show": false
+},
+"SM1700": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"C10P": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SET002": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"SET003": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"HM600Z": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"HMXS2": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HMXS1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"ON1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HM600V": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CKK45": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SPDK1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKS100": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"VB180": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"USTA1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MX20E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BSP36S": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"SSP-18S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"DM1509": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KF85B": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KF93": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KF90": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KF100B": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KF01": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KM12S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KF77": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MGF1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MG05L": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MG03-S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MG3L": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"NG7": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EU10": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"TY190B": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"TOB205": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"TOB201": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"TOB404": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"2600E-SET": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KBB124": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CKS90D": {
+"desi": 234.7,
+"mode": "quote",
+"src": "sheet",
+"L": 80,
+"W": 80,
+"H": 110,
+"kg": 130,
+"pkg": "Diğer",
+"status": "Net",
+"show": true
+},
+"YC301AUC4": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKAPRO1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"TAKS011": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"TAKS0001": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDM100": {
+"desi": 826.7,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"KDM105U6": {
+"desi": 826.7,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"NANOKB2": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDR101S": {
+"desi": 833.3,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 125,
+"kg": 290,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"KDT100M": {
+"desi": 514.6,
+"mode": "quote",
+"src": "sheet",
+"L": 147,
+"W": 89,
+"H": 118,
+"kg": 165,
+"pkg": "Tahta sandık",
+"status": "Tahmini",
+"show": false
+},
+"X500": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SAMURAI.Y9": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.MSK.006P": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"ON1PRO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"NANO600": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"EM13": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EM10": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"C200EXL": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"YC301AUC2": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"APT1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"BA.033S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"BA.033": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"2600E": {
+"desi": 2560.8,
+"mode": "quote",
+"src": "sheet",
+"L": 187,
+"W": 167,
+"H": 246,
+"kg": 390,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"6500E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"6500M": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"6500P": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"5200P": {
+"desi": 4085.6,
+"mode": "quote",
+"src": "sheet",
+"L": 226,
+"W": 207,
+"H": 262,
+"kg": 515,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"5200M": {
+"desi": 4085.6,
+"mode": "quote",
+"src": "sheet",
+"L": 226,
+"W": 207,
+"H": 262,
+"kg": 515,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"5200E": {
+"desi": 4085.6,
+"mode": "quote",
+"src": "sheet",
+"L": 226,
+"W": 207,
+"H": 262,
+"kg": 515,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"Nutmec280": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"Nutmec180": {
+"desi": 665.0,
+"mode": "quote",
+"src": "sheet",
+"L": 131,
+"W": 108,
+"H": 141,
+"kg": 290,
+"pkg": "Tahta sandık",
+"status": "Az net",
+"show": false
+},
+"Master350": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"Master350S": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"CKS40": {
+"desi": 120.0,
+"mode": "quote",
+"src": "sheet",
+"L": 60,
+"W": 60,
+"H": 100,
+"kg": 80,
+"pkg": "Diğer",
+"status": "Net",
+"show": true
+},
+"CKS80D": {
+"desi": 195.2,
+"mode": "quote",
+"src": "sheet",
+"L": 84,
+"W": 84,
+"H": 83,
+"kg": 70,
+"pkg": "Diğer",
+"status": "Net",
+"show": true
+},
+"CKS80": {
+"desi": 197.5,
+"mode": "quote",
+"src": "sheet",
+"L": 85,
+"W": 84,
+"H": 83,
+"kg": 65,
+"pkg": "Tahta sandık",
+"status": "Net",
+"show": true
+},
+"Nutmec280ED3": {
+"desi": 825.4,
+"mode": "quote",
+"src": "sheet",
+"L": 132,
+"W": 111,
+"H": 169,
+"kg": 345,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"Nutmec280ED2": {
+"desi": 825.4,
+"mode": "quote",
+"src": "sheet",
+"L": 132,
+"W": 111,
+"H": 169,
+"kg": 345,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"Nutmec180ED": {
+"desi": 663.9,
+"mode": "quote",
+"src": "sheet",
+"L": 125,
+"W": 113,
+"H": 141,
+"kg": 295,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS130180D": {
+"desi": 255.6,
+"mode": "quote",
+"src": "sheet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS130180EKOD": {
+"desi": 255.6,
+"mode": "quote",
+"src": "sheet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"CKS130180": {
+"desi": 255.6,
+"mode": "quote",
+"src": "sheet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS130180EKO": {
+"desi": 255.6,
+"mode": "quote",
+"src": "sheet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS90161": {
+"desi": 234.7,
+"mode": "quote",
+"src": "sheet",
+"L": 80,
+"W": 80,
+"H": 110,
+"kg": 140,
+"pkg": "Diğer",
+"status": "Az net",
+"show": false
+},
+"CKS90160": {
+"desi": 234.7,
+"mode": "quote",
+"src": "sheet",
+"L": 80,
+"W": 80,
+"H": 110,
+"kg": 140,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS90161D": {
+"desi": 271.9,
+"mode": "quote",
+"src": "sheet",
+"L": 87,
+"W": 75,
+"H": 125,
+"kg": 160,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CKS90160D": {
+"desi": 230.4,
+"mode": "quote",
+"src": "sheet",
+"L": 81,
+"W": 79,
+"H": 108,
+"kg": 135,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"KE20": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"PT650E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"PT650": {
+"desi": 874.9,
+"mode": "quote",
+"src": "sheet",
+"L": 126,
+"W": 124,
+"H": 168,
+"kg": 215,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"C2": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KE1002": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KE202": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KE201": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KE1001": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KE100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"FSP12W": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SSP-14S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SP18W": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SP30S": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"TSP45F": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"MT100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CTA1500": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EM25WL": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EM50": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EM60": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EM25": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"UT05": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KSP1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"EFC1500": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"T.DB.108": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.107": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.106": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.105": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.914": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.913": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.912": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.911": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.910": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.905": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.904": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.903": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.902": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.901": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.705": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.704": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.703": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.702": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.OB.701": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KB800": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MX25K": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MX25KEKO": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KP3000": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"NUTMEC1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"NUTMEC2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"SBK2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"ROCKET1B": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"ROCKET1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"EKO15": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KPM55": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KA001": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KHM10": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"DP220X": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"DP220": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"TR100X": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"X75L": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"X75S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SMARTHOLDER": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KS9000": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"E5500": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"DT230": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"EMC": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HMA100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HM110AS": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HM110AO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HM110A": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HM115BG": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"HM130P": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDM500": {
+"desi": 826.7,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"CS050": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CS070": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDT112": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDT110": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDT100S": {
+"desi": 516.0,
+"mode": "quote",
+"src": "sheet",
+"L": 147,
+"W": 90,
+"H": 117,
+"kg": 145,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"KCP80": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM505T": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDM505": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDMSETYAP2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDT300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDT100": {
+"desi": 514.6,
+"mode": "quote",
+"src": "sheet",
+"L": 147,
+"W": 89,
+"H": 118,
+"kg": 165,
+"pkg": "Tahta sandık",
+"status": "Net",
+"show": true
+},
+"ROTOSETYAP": {
+"desi": 833.3,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 125,
+"kg": 290,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"KS101": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDR20140": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDR20150": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDR203": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDR202": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDR101": {
+"desi": 833.3,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 125,
+"kg": 290,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"SPDEKO": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"SPD1": {
+"desi": 306.7,
+"mode": "quote",
+"src": "sheet",
+"L": 100,
+"W": 80,
+"H": 115,
+"kg": 135,
+"pkg": "Palet",
+"status": "Az net",
+"show": false
+},
+"SPD2": {
+"desi": 385.1,
+"mode": "quote",
+"src": "sheet",
+"L": 110,
+"W": 89,
+"H": 118,
+"kg": 165,
+"pkg": "Tahta sandık",
+"status": "Az net",
+"show": false
+},
+"KDMSETYAP": {
+"desi": 826.7,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"pkg": "Palet",
+"status": "Tahmini",
+"show": false
+},
+"KDM2013": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM201": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM204": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM202": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM206": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM203": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM205": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDM205U": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KDM1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"ECR250": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KDM600": {
+"desi": 186.7,
+"mode": "quote",
+"src": "sheet",
+"L": 100,
+"W": 80,
+"H": 70,
+"kg": 120,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"KS100": {
+"desi": 765.0,
+"mode": "quote",
+"src": "sheet",
+"L": 163,
+"W": 110,
+"H": 128,
+"kg": 285,
+"pkg": "Palet",
+"status": "Az net",
+"show": false
+},
+"KBB24": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KBB2": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KBB14": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KBB1": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"ZY100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"SE2": {
+"desi": 310.3,
+"mode": "quote",
+"src": "sheet",
+"L": 107,
+"W": 100,
+"H": 87,
+"kg": 100,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"HM600X": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"HM600EKO": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"HM600": {
+"desi": 102.4,
+"mode": "quote",
+"src": "sheet",
+"L": 100,
+"W": 48,
+"H": 64,
+"kg": 65,
+"pkg": "Karton koli",
+"status": "Az net",
+"show": false
+},
+"HM600M": {
+"desi": 116.7,
+"mode": "quote",
+"src": "sheet",
+"L": 100,
+"W": 50,
+"H": 70,
+"kg": 70,
+"pkg": "Karton koli",
+"status": "Az net",
+"show": false
+},
+"BURSA2851": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BURSA2446": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BURSA2046": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BURSA2451": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"BURSA2051": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"6JETDNS": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC102LITE": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC101EKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC102": {
+"desi": 41.7,
+"mode": "order",
+"src": "sheet",
+"L": 50,
+"W": 50,
+"H": 50,
+"kg": 10,
+"pkg": "Diğer",
+"status": "Az net",
+"show": false
+},
+"YC401": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC401EKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"4JETDANSEKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"6JETDANSEKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC6JETEKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC102EKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC300B": {
+"desi": 9.7,
+"mode": "order",
+"src": "sheet",
+"L": 70,
+"W": 13,
+"H": 32,
+"kg": 5,
+"pkg": "Diğer",
+"status": "Az net",
+"show": false
+},
+"YC300BEKO": {
+"desi": 9.7,
+"mode": "order",
+"src": "sheet",
+"L": 70,
+"W": 13,
+"H": 32,
+"kg": 5,
+"pkg": "Diğer",
+"status": "Tahmini",
+"show": false
+},
+"YC300EKO": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"YC300": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"TBK300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"NutmecS54": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"NutmecS24": {
+"desi": 1799.1,
+"mode": "quote",
+"src": "sheet",
+"L": 167,
+"W": 133,
+"H": 243,
+"kg": 210,
+"pkg": "Ambalajsız",
+"status": "Az net",
+"show": false
+},
+"MAGNUM3": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MAGNUM2": {
+"desi": 2529.8,
+"mode": "quote",
+"src": "sheet",
+"L": 278,
+"W": 150,
+"H": 182,
+"kg": 750,
+"pkg": "Diğer",
+"status": "Net",
+"show": true
+},
+"KB300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"NUTMEC5": {
+"desi": 4871.1,
+"mode": "quote",
+"src": "sheet",
+"L": 414,
+"W": 159,
+"H": 222,
+"kg": 295,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"NUTMEC7K": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"FKS100": {
+"desi": 195.0,
+"mode": "quote",
+"src": "sheet",
+"L": 87,
+"W": 83,
+"H": 81,
+"kg": 80,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"FAM350": {
+"desi": 373.2,
+"mode": "quote",
+"src": "sheet",
+"L": 96,
+"W": 81,
+"H": 144,
+"kg": 160,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"BKS130T": {
+"desi": 676.0,
+"mode": "quote",
+"src": "sheet",
+"L": 130,
+"W": 120,
+"H": 130,
+"kg": 120,
+"pkg": "Palet",
+"status": "Az net",
+"show": false
+},
+"BKS130E": {
+"desi": 685.3,
+"mode": "quote",
+"src": "sheet",
+"L": 133,
+"W": 118,
+"H": 131,
+"kg": 125,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"cikcik": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"C1E": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"C1": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKK100": {
+"desi": 269.2,
+"mode": "quote",
+"src": "sheet",
+"L": 89,
+"W": 75,
+"H": 121,
+"kg": 95,
+"pkg": "Tahta sandık",
+"status": "Net",
+"show": true
+},
+"CKK200": {
+"desi": 718.1,
+"mode": "quote",
+"src": "sheet",
+"L": 192,
+"W": 60,
+"H": 187,
+"kg": 300,
+"pkg": "Tahta sandık",
+"status": "Net",
+"show": true
+},
+"CKK50": {
+"desi": 48,
+"mode": "order",
+"src": "sheet",
+"L": 36,
+"W": 36,
+"H": 77,
+"kg": 48,
+"pkg": "Palet",
+"status": "Net",
+"show": true
+},
+"BOOST3200Z": {
+"desi": 2816.7,
+"mode": "quote",
+"src": "sheet",
+"L": 250,
+"W": 130,
+"H": 260,
+"kg": 230,
+"pkg": "Ambalajsız",
+"status": "Az net",
+"show": false
+},
+"BOOST1900Z": {
+"desi": 1788.4,
+"mode": "quote",
+"src": "sheet",
+"L": 200,
+"W": 102,
+"H": 263,
+"kg": 205,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"C200E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"C300E": {
+"desi": 2541.0,
+"mode": "quote",
+"src": "sheet",
+"L": 350,
+"W": 110,
+"H": 198,
+"kg": 425,
+"pkg": "Ambalajsız",
+"status": "Az net",
+"show": false
+},
+"CKS90160S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"CKS130S": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"KA1300": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"1300KE": {
+"desi": 728.5,
+"mode": "quote",
+"src": "sheet",
+"L": 126,
+"W": 118,
+"H": 147,
+"kg": 300,
+"pkg": "Ambalajsız",
+"status": "Net",
+"show": true
+},
+"1300EG": {
+"desi": 728.5,
+"mode": "quote",
+"src": "sheet",
+"L": 126,
+"W": 118,
+"H": 147,
+"kg": 300,
+"pkg": "Ambalajsız",
+"status": "Tahmini",
+"show": false
+},
+"1300E": {
+"desi": 728.5,
+"mode": "quote",
+"src": "sheet",
+"L": 126,
+"W": 118,
+"H": 147,
+"kg": 300,
+"pkg": "Karton koli",
+"status": "Net",
+"show": true
+},
+"MX25E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"MX25P": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"5600M": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"5600P": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"5600E": {
+"desi": null,
+"mode": "quote",
+"src": "estimate-large"
+},
+"KB150": {
+"desi": 714.0,
+"mode": "quote",
+"src": "sheet",
+"L": 170,
+"W": 90,
+"H": 140,
+"kg": 80,
+"pkg": "Ambalajsız",
+"status": "Az net",
+"show": false
+},
+"T.OBY.071": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.100": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.104": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.103": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+},
+"T.DB.101": {
+"desi": null,
+"mode": "order",
+"src": "estimate-small"
+}
+}

@@ -1,0 +1,30 @@
+{
+ "en": {
+  "bp_btn": 1338,
+  "bp_wrap": 1161
+ },
+ "es": {
+  "bp_btn": 1498,
+  "bp_wrap": 1280
+ },
+ "fr": {
+  "bp_btn": 1459,
+  "bp_wrap": 1256
+ },
+ "ar": {
+  "bp_btn": 1263,
+  "bp_wrap": 1098
+ },
+ "ru": {
+  "bp_btn": 1442,
+  "bp_wrap": 1262
+ },
+ "it": {
+  "bp_btn": 1566,
+  "bp_wrap": 1341
+ },
+ "tr": {
+  "bp_btn": 1255,
+  "bp_wrap": 1131
+ }
+}

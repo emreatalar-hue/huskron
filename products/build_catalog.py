@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""Build product and category pages in every language that has translated content.
+English comes from dist/huskron-products-en.json; other languages from desc_i18n/<lang>/*.json
+({sku: {name, short, body, features, specs}}). A category page is built in a language only when all
+of its products are translated there. Run after i18n/build.py site (reuses each language's header,
+footer, cookie banner and quote form)."""
+import csv, html, json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "products")); sys.path.insert(0, os.path.join(ROOT, "i18n"))
+from ui import UI
+from cats_i18n import cat as catname, intro as catintro
+from avail import LANGS, load_tr, slugify
+import importlib
+
+SITE = os.path.join(ROOT, "site"); BASE = "https://huskron.com"; E = html.escape
+P = json.load(open(os.path.join(ROOT, "dist/huskron-products-en.json"), encoding="utf-8"))
+URL = json.load(open(os.path.join(ROOT, "products/url_map.json")))
+SRC = {r["SKU"]: r["Images"].split(",")[0].strip() for r in csv.DictReader(open(os.path.join(ROOT, "data/huskron-products-en.csv"), encoding="utf-8"))}
+EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"]
+TR = {l: ({} if l == "en" else load_tr(l)) for l in LANGS}
+SHIP = json.load(open(os.path.join(ROOT, "products/ship.json"), encoding="utf-8"))
+for p in P:
+    p["leaf"] = p["category"].split(" > ")[-1]; p["top"] = p["category"].split(" > ")[0]
+    p["cat_slug"] = slugify(p["leaf"]); p["url_slug"] = URL[p["sku"]]
+    p["ship"] = SHIP[p["sku"]]
+    p["online"] = p["ship"]["mode"] == "order"
+BYCAT = {}
+for p in P: BYCAT.setdefault(p["leaf"], []).append(p)
+def has(p, l): return l == "en" or p["sku"] in TR[l]
+def cat_has(leaf, l): return all(has(q, l) for q in BYCAT[leaf])
+def pre(l): return "/" if l == "en" else f"/{l}/"
+def purl(p, l): return f"{pre(l)}products/{p['url_slug']}/"
+def curl(leaf, l): return f"{pre(l)}{BYCAT[leaf][0]['cat_slug']}/"
+
+def content(p, l):
+    if l == "en": return dict(name=p["name"], short=p["short"], body=p["body"], features=p["features"], specs=p["specs"])
+    c = dict(TR[l][p["sku"]]); c["specs"] = [[a, b[:1].upper() + b[1:]] for a, b in c["specs"]]
+    return c
+
+def cut(t, n):
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(" ,;:–-(")
+def meta_desc(s):
+    if len(s) <= 156: return s
+    a = s[:156].rsplit(". ", 1)[0] + "."
+    return a if len(a) >= 90 else cut(s, 150) + "…"
+
+PCSS = open(os.path.join(ROOT, "products/pcss.css")).read()
+CHECK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+TRUCK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>'
+LOC = {"en": "en_US"}
+
+def strip_head(h):
+    for pat in [r"<title>.*?</title>\n?", r'<meta name="description"[^>]*>\n?', r'<link rel="canonical"[^>]*>\n?', r'<link rel="alternate"[^>]*>\n?',
+                r'<meta property="og:[^>]*>', r'<meta name="twitter:[^>]*>\n?', r'<script type="application/ld\+json">.*?</script>\n?', r'<meta name="robots"[^>]*>\n?']:
+        h = re.sub(pat, "", h, flags=re.S)
+    return h
+def block(s, start, end):
+    i = s.index(start); return s[i:s.index(end, i) + len(end)]
+
+SHELL = {}
+for l in LANGS:
+    home = open(os.path.join(SITE, "" if l == "en" else l, "index.html"), encoding="utf-8").read()
+    trm = importlib.import_module("tr_" + l) if l != "en" else None
+    if trm: LOC[l] = trm.META["locale"]
+    SHELL[l] = dict(
+        html=re.search(r"<html[^>]*>", home).group(0),
+        head=strip_head(home[:home.index("</head>")]).replace("</style>", PCSS + "</style>", 1),
+        skip=block(home, '<a class="skip"', "</a>"),
+        header=block(home, "<header>", "</header>"), footer=block(home, '<footer class="band">', "</footer>"),
+        ck=home[home.index('<div class="ck"'): home.index('<div class="mbar">')], mbar=block(home, '<div class="mbar">', "</div>"),
+        quote=block(home, '<section class="band" id="quote"', "</section>"),
+        curnote=re.search(r'<p class="curnote" hidden>.*?</p>', home).group(0),
+        added=(trm.JS["added"] if trm else "Added"), preview=(trm.JS["preview"] if trm else "Preview only: on huskron.com this form will send your request to the sales team."))
+
+def lang_links(sh, l, target):
+    """target(lang) -> url of this page in that lang (or that lang's homepage)."""
+    hd = re.sub(r'<option value="/(?:([a-z]{2})/)?"', lambda m: f'<option value="{target(m.group(1) or "en")}"', sh["header"])
+    ft = re.sub(r'href="/(?:([a-z]{2})/)?" hreflang=', lambda m: f'href="{target(m.group(1) or "en")}" hreflang=', sh["footer"])
+    return hd, ft
+
+JS = open(os.path.join(ROOT, "products/page.js")).read()
+
+def page(l, title, desc, canon, alts, ld, body, og_img=None, target=None):
+    sh = SHELL[l]
+    hd, ft = lang_links(sh, l, target)
+    al = "".join(f'<link rel="alternate" hreflang="{x}" href="{BASE}{u}">\n' for x, u in alts.items())
+    if "en" in alts: al += f'<link rel="alternate" hreflang="x-default" href="{BASE}{alts["en"]}">\n'
+    meta = (f"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(desc)}\">\n<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n"
+            f"<link rel=\"canonical\" href=\"{canon}\">\n{al}"
+            f'<meta property="og:type" content="{"product" if og_img else "website"}"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(title)}">'
+            f'<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">' + (f'<meta property="og:image" content="{og_img}">' if og_img else "")
+            + f'<meta property="og:locale" content="{LOC[l]}">\n<meta name="twitter:card" content="summary_large_image">\n'
+            f'<script>function hkImg(i){{var f=i.getAttribute("data-fb");if(f&&i.src!==f){{i.removeAttribute("data-fb");i.src=f}}else{{i.remove()}}}}</script>\n'
+            f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n')
+    head = sh["head"].replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + meta, 1)
+    js = JS.replace("__ADDED__", json.dumps(sh["added"], ensure_ascii=False)).replace("__PREVIEW__", json.dumps(sh["preview"], ensure_ascii=False))
+    return (head.replace(re.search(r"<html[^>]*>", head).group(0), sh["html"]) + "</head>\n<body>\n" + sh["skip"] + "\n" + hd + "\n" + body
+            + "\n</main>\n" + ft + "\n" + sh["ck"] + sh["mbar"] + "\n" + js + "\n</body>\n</html>\n")
+
+def price_txt(u): return "${:,.0f}".format(u)
+def imgtag(src, fb, alt, w, h, lazy):
+    return (f'<img src="{E(src)}"' + (f' data-fb="{E(fb)}"' if fb else "") + f' alt="{E(alt)}" width="{w}" height="{h}"'
+            + (' loading="lazy"' if lazy else ' fetchpriority="high"') + ' onerror="hkImg(this)">')
+def addattrs(p, l):
+    c = content(p, l)
+    usd = f'{p["price_usd"]:.0f}' if p["price_usd"] is not None else "0"
+    desi = p["ship"]["desi"] if p["ship"]["desi"] is not None else ""
+    return f' data-sku="{E(p["sku"])}" data-name="{E(c["name"])}" data-usd="{usd}" data-url="{purl(p, l)}" data-mode="{p["ship"]["mode"]}" data-desi="{desi}"'
+
+def card(p, l):
+    U = UI[l]; c = content(p, l); u = purl(p, l)
+    spec = c["specs"][0][1] if c["specs"] else ""
+    if p["price_usd"] is None:
+        buy = f'<p class="price">{E(U["onreq_card"])}</p><button class="btn btn-line btn-sm add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button>'
+    elif p["online"]:
+        buy = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["incl"])}</small></p><button class="btn btn-acc btn-sm add" type="button"{addattrs(p, l)}>{E(U["add"])}</button>'
+    else:
+        buy = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["onquote"])}</small></p><button class="btn btn-line btn-sm add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button>'
+    return (f'<li class="card"><figure class="ph" data-sku="{E(p["sku"])}">{imgtag(p["images"][0]["file"], SRC.get(p["sku"]), c["name"], 400, 300, True)}'
+            f'<span class="tag">{E(catname(p["leaf"], l))}</span></figure><div class="cb"><h3><a href="{u}">{E(c["name"])}</a></h3>'
+            f'<p class="spec">{E(spec)}</p><div class="buy">{buy}</div></div></li>')
+
+def pack_block(p, l):
+    d = p["ship"]
+    if not d.get("show"): return ""
+    U = UI[l]
+    num = (lambda x: f"{x:,.2f}".replace(",", "\x00").replace(".", ",").replace("\x00", ".")) if l in ("es", "it", "tr", "fr", "ru") else (lambda x: f"{x:,.2f}")
+    vol = d["L"] * d["W"] * d["H"] / 1e6
+    rows = [(U["pack_t"], U["pkg"].get(d["pkg"], d["pkg"])), (U["pack_s"], f'{d["L"]} × {d["W"]} × {d["H"]} cm'),
+            (U["pack_w"], f'{d["kg"]} kg'), (U["pack_v"], f'{num(vol)} m³')]
+    return ('<div class="sheet" id="packaging"><table><caption>' + E(U["pack_h"]) + f' <span>{E(p["sku"])}</span></caption><tbody>'
+            + "".join(f'<tr><th scope="row">{E(a)}</th><td>{E(b)}</td></tr>' for a, b in rows) + "</tbody></table></div>")
+
+def product_page(p, l):
+    U = UI[l]; c = content(p, l); sh = SHELL[l]
+    canon = BASE + purl(p, l)
+    alts = {x: purl(p, x) for x in LANGS if has(p, x)}
+    imgs = p["images"]; alt = lambda i: c["name"] if i == 0 else f'{c["name"]} – {i + 1}'
+    main = imgtag(imgs[0]["file"], SRC.get(p["sku"]), alt(0), 800, 600, False)
+    thumbs = ""
+    if len(imgs) > 1:
+        thumbs = '<ul class="thumbs">' + "".join(
+            f'<li><button type="button" aria-current="{str(i == 0).lower()}" aria-label="{i + 1}">{i + 1}<img src="{E(im["file"])}" alt="{E(alt(i))}" width="152" height="116" loading="lazy" onerror="this.remove()"></button></li>'
+            for i, im in enumerate(imgs[:8])) + "</ul>"
+    facts = "".join(f"<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>" for a, b in c["specs"][:4])
+    if p["price_usd"] is None:
+        pr = f'<p class="price">{E(U["onreq"])}</p>'
+        acts = f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button><a class="btn btn-line" href="#quote">{E(U["rq"])}</a>'
+    elif p["online"]:
+        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["incl"])}</small></p>'
+        acts = f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add"])}</button><a class="btn btn-line" href="#quote">{E(U["rq"])}</a>'
+    else:
+        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["exw"])}</small></p>'
+        acts = f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button><a class="btn btn-line" href="{pre(l)}contact/#whatsapp">{E(U["wa"])}</a>'
+    ship = f'<p class="ship">{TRUCK}<span>{E(U["ship_on"] if p["online"] else U["ship_q"])}</span></p>'
+    rows = "".join(f'<tr><th scope="row">{E(a)}</th><td>{E(b)}</td></tr>' for a, b in c["specs"])
+    rel = sorted([q for q in BYCAT[p["leaf"]] if q is not p and has(q, l)], key=lambda q: abs((q["price_usd"] or 99999) - (p["price_usd"] or 99999)))[:4]
+    related = ""
+    if rel:
+        see = f'<a class="btn btn-line btn-sm" href="{curl(p["leaf"], l)}">{E(U["all"].format(n=len(BYCAT[p["leaf"]])))}</a>' if cat_has(p["leaf"], l) else ""
+        related = (f'<section class="band" aria-labelledby="hr" style="padding-top:0"><div class="wrap"><div class="head"><h2 id="hr">{E(U["more"].format(cat=(catname(p["leaf"], l) if l == "en" else catname(p["leaf"], l).lower())))}</h2>{see}</div>'
+                   f'<ul class="grid catgrid">{"".join(card(q, l) for q in rel)}</ul></div></section>')
+    quote = sh["quote"].replace('id="qp"', f'id="qp" value="{E(c["name"])} ({E(p["sku"])})"', 1)
+    offer = {"@type": "Offer", "url": canon, "priceCurrency": "USD", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"}
+    if p["price_usd"] is not None: offer["price"] = f'{p["price_usd"]:.0f}'
+    crumb_cat = [{"@type": "ListItem", "position": 2, "name": catname(p["leaf"], l), "item": BASE + curl(p["leaf"], l)}] if cat_has(p["leaf"], l) else []
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Product", "@id": canon + "#product", "name": c["name"], "sku": p["sku"], "mpn": p["sku"], "description": c["short"],
+         "category": catname(p["leaf"], l), "brand": {"@type": "Brand", "name": "Huskron"}, "image": [BASE + im["file"] for im in imgs[:8]], "url": canon,
+         "additionalProperty": [{"@type": "PropertyValue", "name": a, "value": b} for a, b in c["specs"]], **({"offers": offer} if p["price_usd"] is not None else {})},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)}] + crumb_cat +
+            [{"@type": "ListItem", "position": 2 + len(crumb_cat), "name": c["name"], "item": canon}]}]}
+    crumbs = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(l)}">{E(U["home"])}</a></li>'
+              + (f'<li><a href="{curl(p["leaf"], l)}">{E(catname(p["leaf"], l))}</a></li>' if cat_has(p["leaf"], l) else "")
+              + f'<li aria-current="page">{E(p["sku"])}</li></ol></nav>')
+    body = f"""{crumbs}
+<main id="main">
+<section class="band" style="padding-top:24px" aria-labelledby="h1"><div class="wrap pd">
+ <div class="gal"><figure class="ph" id="gm" data-sku="{E(p['sku'])}">{main}</figure>{thumbs}</div>
+ <div class="bb">
+  <p class="kicker">{E(catname(p['leaf'], l))}</p>
+  <h1 id="h1">{E(c['name'])}</h1>
+  <div class="model"><span>{E(U['model'])} {E(p['sku'])}</span><span class="stock">{E(U['stock'])}</span><span>{E(U['made'])}</span></div>
+  <p class="sd">{E(c['short'])}</p>
+  {'<dl class="facts">' + facts + '</dl>' if facts else ''}
+  <div class="pbox">{pr}</div>
+  {sh['curnote']}
+  <div class="acts">{acts}</div>
+  {ship}
+  <ul class="trust">{''.join(f'<li>{E(t)}</li>' for t in U['trust'])}</ul>
+ </div>
+</div></section>
+<section class="band drafting" style="background-color:var(--soft)" aria-labelledby="ho"><div class="wrap">
+ <div class="ov"><div class="txt"><p class="kicker">{E(U['ov'])}</p><h2 id="ho">{E(U['ovh'].format(sku=p['sku']))}</h2>{''.join(f'<p>{E(x)}</p>' for x in c['body'])}</div>
+ <div><p class="kicker">{E(U['kf'])}</p><ul class="feat">{''.join(f'<li>{CHECK}<span>{E(x)}</span></li>' for x in c['features'])}</ul></div></div>
+ <div class="sheet"><table><caption>{E(U['sheet'])} <span>{E(p['sku'])}</span></caption><tbody>{rows}</tbody></table></div>
+ {pack_block(p, l)}
+</div></section>
+{quote}
+{related}"""
+    title = (p["meta_title"] if l == "en" else cut(c["name"], 52) + " | Huskron")
+    desc = p["meta_description"] if l == "en" else meta_desc(c["short"])
+    target = lambda x: purl(p, x) if has(p, x) else pre(x)
+    return page(l, title, desc, canon, alts, ld, body, BASE + imgs[0]["file"], target)
+
+def cat_page(leaf, l):
+    U = UI[l]; items = sorted(BYCAT[leaf], key=lambda q: (q["price_usd"] is None, q["price_usd"] or 0))
+    canon = BASE + curl(leaf, l); top = items[0]["top"]
+    alts = {x: curl(leaf, x) for x in LANGS if cat_has(leaf, x)}
+    sibs = sorted({q["leaf"] for q in P if q["top"] == top and cat_has(q["leaf"], l)}, key=lambda s: catname(s, l))
+    sub = ""
+    if len(sibs) > 1:
+        sub = '<nav class="subnav" aria-label="' + E(catname(top, l)) + '">' + "".join(
+            f'<a href="{curl(s, l)}"' + (' aria-current="page"' if s == leaf else "") + f'>{E(catname(s, l))}</a>' for s in sibs) + "</nav>"
+    prices = [q["price_usd"] for q in items if q["price_usd"]]
+    it = catintro(leaf, l) or U["cgeneric"].format(cat=catname(leaf, l))
+    frm = U["cfrm"].format(p=price_txt(min(prices))) if prices else ""
+    title = U["ctitle"].format(cat=catname(leaf, l)); desc = U["cdesc"].format(intro=it, n=len(items), frm=frm)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": catname(leaf, l), "url": canon, "description": it, "inLanguage": l,
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "url": BASE + purl(q, l), "name": content(q, l)["name"]} for i, q in enumerate(items)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)},
+                                                       {"@type": "ListItem", "position": 2, "name": catname(leaf, l), "item": canon}]}]}
+    count = U["models"].format(n=len(items)) + (" · " + U["frm"].format(p=price_txt(min(prices))) if prices else "")
+    body = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(l)}">{E(U["home"])}</a></li><li aria-current="page">{E(catname(leaf, l))}</li></ol></nav>\n'
+            f'<main id="main"><section class="band" style="padding-top:24px" aria-labelledby="h1"><div class="wrap">'
+            f'<div class="head"><div><p class="kicker">{E(catname(top, l))}</p><h1 id="h1">{E(catname(leaf, l))}</h1><p>{E(it)}</p><p class="count">{E(count)}</p></div></div>'
+            f'{sub}<ul class="grid catgrid">{"".join(card(q, l) for q in items)}</ul><p class="shipnote">{E(U["cat_note"])}</p></div></section>')
+    target = lambda x: curl(leaf, x) if cat_has(leaf, x) else pre(x)
+    return page(l, title, desc, canon, alts, ld, body, None, target)
+
+def list_page(kind, l):
+    U = UI[l]
+    items = [q for q in P if has(q, l) and (q["online"] if kind == "shop" else not q["online"])]
+    items.sort(key=lambda q: (q["top"] != "Nut Processing", q["top"] != "Harvest", q["price_usd"] is None, q["price_usd"] or 0))
+    t, d = (U["shop_t"], U["shop_d"]) if kind == "shop" else (U["pro_t"], U["pro_d"])
+    canon = f"{BASE}{pre(l)}{kind}/"
+    alts = {x: f"{pre(x)}{kind}/" for x in LANGS}
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t, "url": canon, "inLanguage": l,
+          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items)}}
+    body = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(l)}">{E(U["home"])}</a></li><li aria-current="page">{E(t)}</li></ol></nav>\n'
+            f'<main id="main"><section class="band" style="padding-top:24px" aria-labelledby="h1"><div class="wrap">'
+            f'<div class="head"><div><h1 id="h1">{E(t)}</h1><p>{E(d)}</p><p class="count">{E(U["models"].format(n=len(items)))}</p></div></div>'
+            f'<ul class="grid catgrid">{"".join(card(q, l) for q in items)}</ul><p class="shipnote">{E(U["cat_note"])}</p></div></section>')
+    return page(l, t + " | Huskron", d, canon, alts, ld, body, None, lambda x: f"{pre(x)}{kind}/")
+
+def write(path, s):
+    os.makedirs(os.path.dirname(path), exist_ok=True); open(path, "w", encoding="utf-8").write(s)
+
+n = 0
+for l in LANGS:
+    base = SITE if l == "en" else os.path.join(SITE, l)
+    for p in P:
+        if has(p, l): write(os.path.join(base, "products", p["url_slug"], "index.html"), product_page(p, l)); n += 1
+    for leaf in BYCAT:
+        if cat_has(leaf, l): write(os.path.join(base, BYCAT[leaf][0]["cat_slug"], "index.html"), cat_page(leaf, l)); n += 1
+for l in LANGS:
+    for kind in ("shop", "professional"):
+        write(os.path.join(SITE if l == "en" else os.path.join(SITE, l), kind, "index.html"), list_page(kind, l)); n += 1
+json.dump(sorted({p["cat_slug"] for p in P}), open(os.path.join(ROOT, "products/cats.json"), "w"))
+print("catalog pages:", n, {l: sum(has(p, l) for p in P) for l in LANGS})

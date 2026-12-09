@@ -1,0 +1,478 @@
+{
+"2600E": {
+"short": "2,800 L programmable walnut, hazelnut and almond dryer with electric heating. Dries about 1.5–2 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 2600E is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 2,800 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"Electric heaters give clean, flame-free heat and are the simplest to install wherever three-phase power is available. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"2,800 L silo, about 1.5–2 t per load",
+"Electric heaters",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"2,800 L (about 1.5–2 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Electric heaters"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Energy use",
+"Average 6 kWh, max 11.5 kWh"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"5200E": {
+"short": "5,200 L programmable walnut, hazelnut and almond dryer with electric heating. Dries about 2–3 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 5200E is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 5,200 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"Electric heaters give clean, flame-free heat and are the simplest to install wherever three-phase power is available. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"5,200 L silo, about 2–3 t per load",
+"Electric heaters",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"5,200 L (about 2–3 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Electric heaters"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Energy use",
+"Average 9.5 kWh, max 18.5 kWh"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"5200M": {
+"short": "5,200 L programmable walnut, hazelnut and almond dryer with diesel heating. Dries about 2–3 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 5200M is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 5,200 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"A diesel burner supplies the heat, which suits farms where electricity is limited or expensive; the fans and controls still run on 380 V. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"5,200 L silo, about 2–3 t per load",
+"Diesel burner",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"5,200 L (about 2–3 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Diesel burner"
+],
+[
+"Fuel",
+"Diesel"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"5200P": {
+"short": "5,200 L programmable walnut, hazelnut and almond dryer with pellet heating. Dries about 2–3 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 5200P is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 5,200 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"The pellet burner also accepts dried walnut and hazelnut shells, so part of your own harvest waste becomes free drying fuel. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"5,200 L silo, about 2–3 t per load",
+"Pellet burner (pellets, walnut or hazelnut shells)",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"5,200 L (about 2–3 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Pellet burner (pellets, walnut or hazelnut shells)"
+],
+[
+"Fuel",
+"Pellets, walnut shells, hazelnut shells"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"5600E": {
+"short": "5,600 L programmable walnut, hazelnut and almond dryer with electric heating. Dries about 2–3 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 5600E is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 5,600 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"Electric heaters give clean, flame-free heat and are the simplest to install wherever three-phase power is available. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"5,600 L silo, about 2–3 t per load",
+"Electric heaters",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"5,600 L (about 2–3 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Electric heaters"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"5600M": {
+"short": "5,600 L programmable walnut, hazelnut and almond dryer with diesel heating. Dries about 2–3 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 5600M is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 5,600 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"A diesel burner supplies the heat, which suits farms where electricity is limited or expensive; the fans and controls still run on 380 V. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"5,600 L silo, about 2–3 t per load",
+"Diesel burner",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"5,600 L (about 2–3 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Diesel burner"
+],
+[
+"Fuel",
+"Diesel"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"5600P": {
+"short": "5,600 L programmable walnut, hazelnut and almond dryer with pellet heating. Dries about 2–3 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 5600P is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 5,600 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"The pellet burner also accepts dried walnut and hazelnut shells, so part of your own harvest waste becomes free drying fuel. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"5,600 L silo, about 2–3 t per load",
+"Pellet burner (pellets, walnut or hazelnut shells)",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"5,600 L (about 2–3 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Pellet burner (pellets, walnut or hazelnut shells)"
+],
+[
+"Fuel",
+"Pellets, walnut shells, hazelnut shells"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"6500E": {
+"short": "6,500 L programmable walnut, hazelnut and almond dryer with electric heating. Dries about 3–3.5 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 6500E is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 6,500 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"Electric heaters give clean, flame-free heat and are the simplest to install wherever three-phase power is available. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"6,500 L silo, about 3–3.5 t per load",
+"Electric heaters",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"6,500 L (about 3–3.5 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Electric heaters"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Energy use",
+"Average 9.5 kWh, max 18.5 kWh"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"6500M": {
+"short": "6,500 L programmable walnut, hazelnut and almond dryer with diesel heating. Dries about 3–3.5 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 6500M is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 6,500 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"A diesel burner supplies the heat, which suits farms where electricity is limited or expensive; the fans and controls still run on 380 V. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"6,500 L silo, about 3–3.5 t per load",
+"Diesel burner",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"6,500 L (about 3–3.5 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Diesel burner"
+],
+[
+"Fuel",
+"Diesel"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"6500P": {
+"short": "6,500 L programmable walnut, hazelnut and almond dryer with pellet heating. Dries about 3–3.5 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 6500P is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 6,500 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"The pellet burner also accepts dried walnut and hazelnut shells, so part of your own harvest waste becomes free drying fuel. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"6,500 L silo, about 3–3.5 t per load",
+"Pellet burner (pellets, walnut or hazelnut shells)",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"6,500 L (about 3–3.5 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Pellet burner (pellets, walnut or hazelnut shells)"
+],
+[
+"Fuel",
+"Pellets, walnut shells, hazelnut shells"
+],
+[
+"Power supply",
+"380 V three-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"6500G": {
+"short": "6,500 L programmable walnut, hazelnut and almond dryer with gas heating. Dries about 3–3.5 t of nuts per load with independent fan, temperature and auger control.",
+"body": [
+"The 6500G is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 6,500 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"A gas burner running on LPG, natural gas or propane gives fast, steady heat; the electrics can be 380 V or 220 V. You set the target temperature and how many minutes the auger should run in every two-hour cycle; precise sensors hold the temperature where you set it. A drawbar and adjustable height make it easy to move the dryer and to fill sacks or a conveyor straight from the outlet."
+],
+"features": [
+"6,500 L silo, about 3–3.5 t per load",
+"Gas burner (LPG, natural gas or propane)",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"6,500 L (about 3–3.5 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Gas burner (LPG, natural gas or propane)"
+],
+[
+"Fuel",
+"LPG, natural gas or propane"
+],
+[
+"Power supply",
+"380 V three-phase or 220 V single-phase"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+},
+"2600EMF": {
+"short": "2,800 L programmable nut dryer that runs on 220 V household power. Dries 1.5–2 t of walnuts, hazelnuts or almonds per load, no three-phase needed.",
+"body": [
+"The 2600E is a mobile silo dryer for walnuts, hazelnuts and almonds. Warm air is pushed up through a 2,800 L silo while a vertical auger lifts and turns the nuts, so the whole load dries evenly instead of over-drying at the bottom and staying damp at the top.",
+"Unlike the standard 2600E, this version is built for single-phase 220 V supply, so it can work on farms without industrial power. You set the target temperature and the auger run time in each two-hour cycle; precise sensors keep the temperature steady. A drawbar and adjustable outlet height make moving and unloading easy."
+],
+"features": [
+"2,800 L silo, about 1.5–2 t per load",
+"Electric heaters on 220 V single-phase",
+"Programmable auger run time per 2-hour cycle",
+"Independent fan, temperature and auger control",
+"Drawbar and height adjustment for easy unloading"
+],
+"specs": [
+[
+"Silo volume",
+"2,800 L (about 1.5–2 t depending on crop and moisture)"
+],
+[
+"Heating",
+"Electric heaters"
+],
+[
+"Power supply",
+"220 V single-phase"
+],
+[
+"Energy use",
+"Average 6 kWh, max 11.5 kWh"
+],
+[
+"Controls",
+"Programmable mixer time, independent fan / temperature / auger control, precision sensors"
+],
+[
+"Crops",
+"Walnut, hazelnut, almond"
+]
+]
+}
+}

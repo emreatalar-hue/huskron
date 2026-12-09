@@ -1,0 +1,43 @@
+# Homepage text overrides for the desi shipping rule (2 Dec 2026). Line numbers refer to strings.txt.
+EN = {39: "Compact machines: order online. Large machines: add to your quote list.",
+      40: "Shipping calculated for your country",
+      99: "Order online",
+      101: "Shipping is calculated for your country.",
+      102: "For large machines and complete lines, please",
+      182: "For large machines, complete lines and dealer enquiries. We reply in English, Spanish, French, Arabic, Russian, Italian or Turkish.",
+      239: "Compact machines and parts can be ordered online, and shipping is calculated for your country before you pay. Large machines go on your quote list; we send a firm price with packing and freight to your country."}
+OV = {
+"es": {39: "Máquinas compactas: pedido online. Máquinas grandes: a su lista de presupuesto.", 40: "Envío calculado para su país", 99: "Pedido online",
+       101: "El envío se calcula para su país.", 102: "Para máquinas grandes y líneas completas,",
+       182: "Para máquinas grandes, líneas completas y consultas de distribuidores. Respondemos en inglés, español, francés, árabe, ruso, italiano o turco.",
+       239: "Las máquinas compactas y los repuestos se piden online, y el envío se calcula para su país antes del pago. Las máquinas grandes van a su lista de presupuesto; le enviamos un precio firme con embalaje y flete a su país."},
+"fr": {39: "Machines compactes : commande en ligne. Grandes machines : liste de devis.", 40: "Livraison calculée pour votre pays", 99: "Commander en ligne",
+       101: "La livraison est calculée pour votre pays.", 102: "Pour les grandes machines et les lignes complètes,",
+       182: "Pour les grandes machines, les lignes complètes et les demandes de revendeurs. Nous répondons en anglais, espagnol, français, arabe, russe, italien ou turc.",
+       239: "Les machines compactes et les pièces se commandent en ligne, et la livraison est calculée pour votre pays avant le paiement. Les grandes machines vont dans votre liste de devis ; nous envoyons un prix ferme avec emballage et fret jusqu’à votre pays."},
+"it": {39: "Macchine compatte: ordine online. Macchine grandi: lista preventivo.", 40: "Spedizione calcolata per il vostro paese", 99: "Ordina online",
+       101: "La spedizione è calcolata per il vostro paese.", 102: "Per macchine grandi e linee complete,",
+       182: "Per macchine grandi, linee complete e richieste dei rivenditori. Rispondiamo in inglese, spagnolo, francese, arabo, russo, italiano o turco.",
+       239: "Le macchine compatte e i ricambi si ordinano online e la spedizione è calcolata per il vostro paese prima del pagamento. Le macchine grandi vanno nella lista preventivo; vi inviamo un prezzo definitivo con imballo e trasporto verso il vostro paese."},
+"tr": {39: "Kompakt makineler: online sipariş. Büyük makineler: talep listenize.", 40: "Kargo ülkenize göre hesaplanır", 99: "Online sipariş",
+       101: "Kargo ücreti ülkenize göre hesaplanır.", 102: "Büyük makineler ve komple hatlar için lütfen",
+       182: "Büyük makineler, komple hatlar ve bayilik talepleri için. İngilizce, İspanyolca, Fransızca, Arapça, Rusça, İtalyanca veya Türkçe yanıt veriyoruz.",
+       239: "Kompakt makineler ve yedek parçalar online sipariş edilir; kargo ücreti ödemeden önce ülkenize göre hesaplanır. Büyük makineler talep listenize eklenir; ambalaj ve ülkenize nakliye dahil kesin fiyat göndeririz."},
+"ru": {39: "Компактные машины: заказ онлайн. Крупные: в список запроса.", 40: "Доставка рассчитывается для вашей страны", 99: "Заказать онлайн",
+       101: "Доставка рассчитывается для вашей страны.", 102: "По крупным машинам и полным линиям, пожалуйста,",
+       182: "Для крупных машин, полных линий и запросов дилеров. Отвечаем на английском, испанском, французском, арабском, русском, итальянском или турецком.",
+       239: "Компактные машины и запчасти заказываются онлайн, доставка рассчитывается для вашей страны до оплаты. Крупные машины добавляются в список запроса; мы пришлём твёрдую цену с упаковкой и доставкой в вашу страну."},
+"ar": {39: "الآلات الصغيرة: اطلبوها عبر الإنترنت. الآلات الكبيرة: أضيفوها إلى قائمة عروض الأسعار.", 40: "الشحن يُحسب حسب بلدكم", 99: "اطلبوا عبر الإنترنت",
+       101: "تُحسب تكلفة الشحن حسب بلدكم.", 102: "للآلات الكبيرة والخطوط الكاملة، يُرجى",
+       182: "للآلات الكبيرة والخطوط الكاملة وطلبات الموزعين. نرد بالإنجليزية والإسبانية والفرنسية والعربية والروسية والإيطالية والتركية.",
+       239: "تُطلب الآلات الصغيرة وقطع الغيار عبر الإنترنت وتُحسب تكلفة الشحن لبلدكم قبل الدفع. أما الآلات الكبيرة فتُضاف إلى قائمة عروض الأسعار ونرسل لكم سعرًا نهائيًا شاملًا التغليف والشحن إلى بلدكم."},
+}
+DESC = {
+"es": "Peladoras de nueces, secadoras, cascadoras y calibradoras desde $177. Máquinas compactas online con envío calculado para su país; máquinas grandes con presupuesto. Líneas llave en mano.",
+"fr": "Écaleuses de noix, séchoirs, casse-noix et calibreuses dès 177 $. Machines compactes en ligne, livraison calculée pour votre pays ; grandes machines sur devis. Lignes clés en main.",
+"it": "Smallatrici, essiccatoi, schiaccianoci e calibratrici da $177. Macchine compatte online con spedizione calcolata per il vostro paese; macchine grandi su preventivo. Linee chiavi in mano.",
+"tr": "Ceviz soyma, kurutma, kırma ve boylama makineleri 177 $'dan başlayan fiyatlarla. Kompakt makineler online, kargo ülkenize göre; büyük makineler teklifle. Anahtar teslim hatlar.",
+"ru": "Машины для очистки, сушки, колки и калибровки орехов от $177. Компактные машины онлайн с доставкой по вашей стране; крупные — по запросу цены. Линии под ключ.",
+"ar": "آلات تقشير الجوز وتجفيفه وكسره وفرزه بدءًا من 177 دولارًا. الآلات الصغيرة عبر الإنترنت مع شحن محسوب لبلدكم، والكبيرة بعرض سعر. خطوط تسليم مفتاح.",
+}
+EN_DESC = "Walnut huller machines, nut dryers, walnut crackers, almond hullers and graders from $177. Compact machines online with shipping calculated for your country; large machines quoted. Turnkey walnut processing lines."

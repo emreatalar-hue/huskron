@@ -1,0 +1,782 @@
+{
+"1300E": {
+"status": "Net",
+"pkg": "Karton koli",
+"L": 126,
+"W": 118,
+"H": 147,
+"kg": 300,
+"assembled": null,
+"onsite": "Evet"
+},
+"1300KE": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 126,
+"W": 118,
+"H": 147,
+"kg": 300,
+"assembled": null,
+"onsite": "Evet"
+},
+"2600E": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 187,
+"W": 167,
+"H": 246,
+"kg": 390,
+"assembled": null,
+"onsite": "Evet"
+},
+"5200E": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 226,
+"W": 207,
+"H": 262,
+"kg": 515,
+"assembled": "245 × 220 × 310 cm",
+"onsite": "Evet"
+},
+"5200M": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 226,
+"W": 207,
+"H": 262,
+"kg": 515,
+"assembled": "245 × 220 × 310 cm",
+"onsite": "Evet"
+},
+"5200P": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 226,
+"W": 207,
+"H": 262,
+"kg": 515,
+"assembled": "245 × 220 × 310 cm",
+"onsite": "Evet"
+},
+"BKS130E": {
+"status": "Net",
+"pkg": "Palet",
+"L": 133,
+"W": 118,
+"H": 131,
+"kg": 125,
+"assembled": null,
+"onsite": "Evet"
+},
+"BOOST1900Z": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 200,
+"W": 102,
+"H": 263,
+"kg": 205,
+"assembled": "200 × 105 × 230 cm",
+"onsite": "Evet"
+},
+"C25P": {
+"status": "Net",
+"pkg": "Karton koli",
+"L": 34,
+"W": 22,
+"H": 20,
+"kg": 11,
+"assembled": null,
+"onsite": "Evet"
+},
+"CBFSET1": {
+"status": "Net",
+"pkg": "Palet",
+"L": 130,
+"W": 80,
+"H": 120,
+"kg": 80,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKK100": {
+"status": "Net",
+"pkg": "Tahta sandık",
+"L": 89,
+"W": 75,
+"H": 121,
+"kg": 95,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKK200": {
+"status": "Net",
+"pkg": "Tahta sandık",
+"L": 192,
+"W": 60,
+"H": 187,
+"kg": 300,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKK300": {
+"status": "Net",
+"pkg": "Palet",
+"L": 153,
+"W": 67,
+"H": 177,
+"kg": 235,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKK50": {
+"status": "Net",
+"pkg": "Palet",
+"L": 36,
+"W": 36,
+"H": 77,
+"kg": 48,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS130180": {
+"status": "Net",
+"pkg": "Palet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS130180D": {
+"status": "Net",
+"pkg": "Palet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS130180EKO": {
+"status": "Net",
+"pkg": "Palet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS40": {
+"status": "Net",
+"pkg": "Diğer",
+"L": 60,
+"W": 60,
+"H": 100,
+"kg": 80,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS80": {
+"status": "Net",
+"pkg": "Tahta sandık",
+"L": 85,
+"W": 84,
+"H": 83,
+"kg": 65,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS80D": {
+"status": "Net",
+"pkg": "Diğer",
+"L": 84,
+"W": 84,
+"H": 83,
+"kg": 70,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS90160": {
+"status": "Net",
+"pkg": "Palet",
+"L": 80,
+"W": 80,
+"H": 110,
+"kg": 140,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS90160D": {
+"status": "Net",
+"pkg": "Palet",
+"L": 81,
+"W": 79,
+"H": 108,
+"kg": 135,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS90161D": {
+"status": "Net",
+"pkg": "Palet",
+"L": 87,
+"W": 75,
+"H": 125,
+"kg": 160,
+"assembled": null,
+"onsite": "Evet"
+},
+"CKS90D": {
+"status": "Net",
+"pkg": "Diğer",
+"L": 80,
+"W": 80,
+"H": 110,
+"kg": 130,
+"assembled": null,
+"onsite": "Evet"
+},
+"FAM350": {
+"status": "Net",
+"pkg": "Palet",
+"L": 96,
+"W": 81,
+"H": 144,
+"kg": 160,
+"assembled": null,
+"onsite": "Evet"
+},
+"FAN80": {
+"status": "Net",
+"pkg": "Palet",
+"L": 75,
+"W": 60,
+"H": 135,
+"kg": 50,
+"assembled": null,
+"onsite": "Evet"
+},
+"FKS100": {
+"status": "Net",
+"pkg": "Palet",
+"L": 87,
+"W": 83,
+"H": 81,
+"kg": 80,
+"assembled": null,
+"onsite": "Evet"
+},
+"KDM500": {
+"status": "Net",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"assembled": null,
+"onsite": "Evet"
+},
+"KDM600": {
+"status": "Net",
+"pkg": "Palet",
+"L": 100,
+"W": 80,
+"H": 70,
+"kg": 120,
+"assembled": null,
+"onsite": "Evet"
+},
+"KDR101": {
+"status": "Net",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 125,
+"kg": 290,
+"assembled": null,
+"onsite": "Evet"
+},
+"KDT100": {
+"status": "Net",
+"pkg": "Tahta sandık",
+"L": 147,
+"W": 89,
+"H": 118,
+"kg": 165,
+"assembled": null,
+"onsite": "Evet"
+},
+"KDT100S": {
+"status": "Net",
+"pkg": "Palet",
+"L": 147,
+"W": 90,
+"H": 117,
+"kg": 145,
+"assembled": null,
+"onsite": "Evet"
+},
+"KOMA100": {
+"status": "Net",
+"pkg": "Palet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"assembled": null,
+"onsite": "Evet"
+},
+"MAGNUM2": {
+"status": "Net",
+"pkg": "Diğer",
+"L": 278,
+"W": 150,
+"H": 182,
+"kg": 750,
+"assembled": null,
+"onsite": "Evet"
+},
+"NUTMEC5": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 414,
+"W": 159,
+"H": 222,
+"kg": 295,
+"assembled": null,
+"onsite": "Evet"
+},
+"Nutmec180ED": {
+"status": "Net",
+"pkg": "Palet",
+"L": 125,
+"W": 113,
+"H": 141,
+"kg": 295,
+"assembled": null,
+"onsite": "Evet"
+},
+"Nutmec280ED2": {
+"status": "Net",
+"pkg": "Palet",
+"L": 132,
+"W": 111,
+"H": 169,
+"kg": 345,
+"assembled": null,
+"onsite": "Evet"
+},
+"Nutmec280ED3": {
+"status": "Net",
+"pkg": "Palet",
+"L": 132,
+"W": 111,
+"H": 169,
+"kg": 345,
+"assembled": null,
+"onsite": "Evet"
+},
+"PT650": {
+"status": "Net",
+"pkg": "Palet",
+"L": 126,
+"W": 124,
+"H": 168,
+"kg": 215,
+"assembled": null,
+"onsite": "Evet"
+},
+"ROTOSETYAP": {
+"status": "Net",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 125,
+"kg": 290,
+"assembled": null,
+"onsite": "Evet"
+},
+"SE2": {
+"status": "Net",
+"pkg": "Ambalajsız",
+"L": 107,
+"W": 100,
+"H": 87,
+"kg": 100,
+"assembled": null,
+"onsite": "Evet"
+},
+"BFK200": {
+"status": "Az net",
+"pkg": "Ambalajsız",
+"L": 170,
+"W": 130,
+"H": 220,
+"kg": 410,
+"assembled": null,
+"onsite": "Hayır"
+},
+"BKS130T": {
+"status": "Az net",
+"pkg": "Palet",
+"L": 130,
+"W": 120,
+"H": 130,
+"kg": 120,
+"assembled": null,
+"onsite": "Hayır"
+},
+"BOOST3200Z": {
+"status": "Az net",
+"pkg": "Ambalajsız",
+"L": 250,
+"W": 130,
+"H": 260,
+"kg": 230,
+"assembled": null,
+"onsite": "Hayır"
+},
+"BOOST500Z": {
+"status": "Az net",
+"pkg": "Palet",
+"L": 60,
+"W": 50,
+"H": 125,
+"kg": 100,
+"assembled": null,
+"onsite": "Hayır"
+},
+"C300E": {
+"status": "Az net",
+"pkg": "Ambalajsız",
+"L": 350,
+"W": 110,
+"H": 198,
+"kg": 425,
+"assembled": "350 × 100 × 200 cm",
+"onsite": "Hayır"
+},
+"CKK40": {
+"status": "Az net",
+"pkg": "Karton koli",
+"L": 40,
+"W": 22,
+"H": 16,
+"kg": 15,
+"assembled": null,
+"onsite": "Hayır"
+},
+"CKS90161": {
+"status": "Az net",
+"pkg": "Diğer",
+"L": 80,
+"W": 80,
+"H": 110,
+"kg": 140,
+"assembled": null,
+"onsite": "Hayır"
+},
+"HM600": {
+"status": "Az net",
+"pkg": "Karton koli",
+"L": 100,
+"W": 48,
+"H": 64,
+"kg": 65,
+"assembled": null,
+"onsite": "Hayır"
+},
+"HM600M": {
+"status": "Az net",
+"pkg": "Karton koli",
+"L": 100,
+"W": 50,
+"H": 70,
+"kg": 70,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KB150": {
+"status": "Az net",
+"pkg": "Ambalajsız",
+"L": 170,
+"W": 90,
+"H": 140,
+"kg": 80,
+"assembled": "200 × 30 cm",
+"onsite": "Hayır"
+},
+"KB250": {
+"status": "Az net",
+"pkg": "Ambalajsız",
+"L": 220,
+"W": 150,
+"H": 190,
+"kg": 110,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KS100": {
+"status": "Az net",
+"pkg": "Palet",
+"L": 163,
+"W": 110,
+"H": 128,
+"kg": 285,
+"assembled": null,
+"onsite": "Hayır"
+},
+"Nutmec180": {
+"status": "Az net",
+"pkg": "Tahta sandık",
+"L": 131,
+"W": 108,
+"H": 141,
+"kg": 290,
+"assembled": null,
+"onsite": "Hayır"
+},
+"NutmecS24": {
+"status": "Az net",
+"pkg": "Ambalajsız",
+"L": 167,
+"W": 133,
+"H": 243,
+"kg": 210,
+"assembled": null,
+"onsite": "Hayır"
+},
+"SPD1": {
+"status": "Az net",
+"pkg": "Palet",
+"L": 100,
+"W": 80,
+"H": 115,
+"kg": 135,
+"assembled": null,
+"onsite": "Hayır"
+},
+"SPD2": {
+"status": "Az net",
+"pkg": "Tahta sandık",
+"L": 110,
+"W": 89,
+"H": 118,
+"kg": 165,
+"assembled": null,
+"onsite": "Hayır"
+},
+"YC102": {
+"status": "Az net",
+"pkg": "Diğer",
+"L": 50,
+"W": 50,
+"H": 50,
+"kg": 10,
+"assembled": null,
+"onsite": "Hayır"
+},
+"YC300B": {
+"status": "Az net",
+"pkg": "Diğer",
+"L": 70,
+"W": 13,
+"H": 32,
+"kg": 5,
+"assembled": null,
+"onsite": "Hayır"
+},
+"1300EG": {
+"status": "Tahmini",
+"pkg": "Ambalajsız",
+"L": 126,
+"W": 118,
+"H": 147,
+"kg": 300,
+"assembled": null,
+"onsite": "Hayır"
+},
+"2600EMF": {
+"status": "Tahmini",
+"pkg": "Ambalajsız",
+"L": 187,
+"W": 167,
+"H": 246,
+"kg": 390,
+"assembled": null,
+"onsite": "Hayır"
+},
+"BOOST1900E": {
+"status": "Tahmini",
+"pkg": "Ambalajsız",
+"L": 200,
+"W": 102,
+"H": 263,
+"kg": 205,
+"assembled": null,
+"onsite": "Hayır"
+},
+"CKS130180EKOD": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"assembled": null,
+"onsite": "Hayır"
+},
+"CKS130180EKODF": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 90,
+"W": 71,
+"H": 120,
+"kg": 140,
+"assembled": null,
+"onsite": "Hayır"
+},
+"HM600MS": {
+"status": "Tahmini",
+"pkg": "Karton koli",
+"L": 100,
+"W": 50,
+"H": 70,
+"kg": 70,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KB300": {
+"status": "Tahmini",
+"pkg": "—",
+"L": null,
+"W": null,
+"H": null,
+"kg": null,
+"assembled": "305 × 71 × 110 cm",
+"onsite": "Hayır"
+},
+"KDM100": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDM103": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDM104U6": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDM105U6": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDMSETYAP": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 124,
+"kg": 365,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDR101S": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 200,
+"W": 100,
+"H": 125,
+"kg": 290,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDT100M": {
+"status": "Tahmini",
+"pkg": "Tahta sandık",
+"L": 147,
+"W": 89,
+"H": 118,
+"kg": 165,
+"assembled": null,
+"onsite": "Hayır"
+},
+"KDT100SEKO": {
+"status": "Tahmini",
+"pkg": "Palet",
+"L": 147,
+"W": 90,
+"H": 117,
+"kg": 145,
+"assembled": null,
+"onsite": "Hayır"
+},
+"MAGNUM3": {
+"status": "Tahmini",
+"pkg": "—",
+"L": null,
+"W": null,
+"H": null,
+"kg": null,
+"assembled": "335 × 135 × 210 cm",
+"onsite": "Hayır"
+},
+"NUTMEC1": {
+"status": "Tahmini",
+"pkg": "—",
+"L": null,
+"W": null,
+"H": null,
+"kg": null,
+"assembled": "650 × 40 cm",
+"onsite": "Hayır"
+},
+"TBK300": {
+"status": "Tahmini",
+"pkg": "—",
+"L": null,
+"W": null,
+"H": null,
+"kg": null,
+"assembled": "400 × 200 × 175 cm",
+"onsite": "Hayır"
+},
+"YC300BEKO": {
+"status": "Tahmini",
+"pkg": "Diğer",
+"L": 70,
+"W": 13,
+"H": 32,
+"kg": 5,
+"assembled": null,
+"onsite": "Hayır"
+}
+}

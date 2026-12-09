@@ -1,0 +1,1083 @@
+{
+"CKS40": {
+"name": "Écaleuse à noix à râpes CKS40, 40 L (Pratiko 40)",
+"short": "Écaleuse à noix de 40 litres pour amateurs et petits vergers familiaux. Elle prend 20 à 25 kg de noix fraîches par cycle et fonctionne sur une prise domestique 220 V.",
+"body": [
+"La CKS40 est la porte d’entrée de l’écalage mécanique. Son tambour est garni de râpes en acier ST37 de 1,2 mm qui retirent le brou vert sans rayer la coque : la noix garde une teinte claire et propre qui se vend mieux.",
+"Branchée sur une prise 220 V ordinaire et assez compacte pour passer une porte standard, elle convient aux quelques arbres du jardin, aux petits vergers et aux boutiques à la ferme qui écalent quelques centaines de kilos par saison."
+],
+"features": [
+"Tambour de 40 L, 20–25 kg de noix par cycle",
+"Râpes en acier pour une coque nette",
+"220 V monophasé, sur prise domestique",
+"Protection du moteur contre les surcharges"
+],
+"specs": [
+[
+"Volume du tambour",
+"40 L (env. 20–25 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"CKS80": {
+"name": "Écaleuse à noix à râpes CKS80, 80 L",
+"short": "Écaleuse à noix de 80 litres à râpes qui traite 50 à 60 kg de noix vertes par cycle sur le 220 V domestique. Un choix très répandu dans les vergers familiaux.",
+"body": [
+"La CKS80 double la capacité d’une écaleuse d’amateur tout en restant simple à brancher. Les noix fraîches entrent dans le tambour, les râpes décollent le brou et les noix ressortent propres, prêtes pour le lavage et le séchage.",
+"C’est l’une des écaleuses les plus utilisées en Turquie, adaptée aux variétés locales comme importées. Elle convient aux vergers d’environ 50 à 150 noyers."
+],
+"features": [
+"Tambour de 80 L, 50–60 kg par cycle",
+"Râpes en acier ST37 de 1,2 mm",
+"Fonctionne sur le 220 V domestique",
+"Protection du moteur"
+],
+"specs": [
+[
+"Volume du tambour",
+"80 L (env. 50–60 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"CKS80D": {
+"name": "Écaleuse à noix à râpes à vitesse variable CKS80D, 80 L",
+"short": "Écaleuse à noix de 80 litres à variateur électronique. Réglez la vitesse du tambour selon le brou, écalez 50 à 60 kg par cycle et ménagez les variétés à coque fine.",
+"body": [
+"Toutes les récoltes ne se ressemblent pas : le brou précoce adhère, le brou tardif est mou et les variétés à coque fine se marquent facilement. La CKS80D permet de régler la vitesse du tambour avec un variateur électronique, rapide sur les brous durs et douce sur les coques fragiles.",
+"Le contrôle du couple protège le moteur tambour plein. Un cycle dure en général de 5 à 13 minutes selon la maturité du brou."
+],
+"features": [
+"Variateur électronique de vitesse",
+"Tambour de 80 L, 50–60 kg par cycle",
+"Contrôle du couple et protection du moteur",
+"Douce avec les noix à coque fine",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"80 L (env. 50–60 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Réglage de vitesse",
+"Variateur électronique de vitesse"
+],
+[
+"Durée du cycle",
+"5–13 min par cycle selon le brou"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"CKS90D": {
+"name": "Écaleuse à noix à râpes à vitesse variable CKS90D, 90 L",
+"short": "Écaleuse à noix de 90 litres à vitesse variable, moteur de 0,75 kW. Vitesse de tambour réglable pour un écalage net de toutes les variétés sur le courant domestique.",
+"body": [
+"La CKS90D se place entre les modèles de 80 et de 100 litres et ajoute un variateur électronique. Réduisez la vitesse pour les noix précoces ou à coque fine, augmentez-la pour les brous épais de fin de saison et limitez les dégâts sur la coque.",
+"Un moteur de 0,75 kW entraîne le tambour à râpes sur le 220 V, avec contrôle du couple pour le protéger à pleine charge."
+],
+"features": [
+"Vitesse variable électronique",
+"Moteur de 0,75 kW",
+"Tambour à râpes en acier",
+"Contrôle du couple et protection du moteur"
+],
+"specs": [
+[
+"Volume du tambour",
+"90 L"
+],
+[
+"Puissance moteur",
+"0,75 kW"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Réglage de vitesse",
+"Variateur électronique de vitesse"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"CKS100": {
+"name": "Écaleuse à noix à râpes avec mélangeur CKS100, 100 L",
+"short": "Écaleuse à noix de 100 litres avec mélangeur intégré. Elle écale 70 à 75 kg de noix fraîches par cycle et brasse le lot pour un résultat régulier et propre.",
+"body": [
+"Un mélangeur placé dans le tambour de 100 litres fait circuler les noix sur les râpes : chaque noix reçoit le même traitement et les noix à moitié écalées sont plus rares. Moins de reprises à la main après chaque cycle.",
+"La CKS100 fonctionne sur le 220 V domestique ; elle s’adresse à ceux qui ont dépassé la machine de 80 litres sans avoir besoin d’un modèle sur tracteur."
+],
+"features": [
+"Tambour de 100 L, 70–75 kg par cycle",
+"Mélangeur intégré pour un écalage régulier",
+"Garniture de râpes en acier",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"100 L (env. 70–75 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm avec mélangeur, acier ST37"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"CKS130180EKO": {
+"name": "Écaleuse à noix à râpes CKS130180EKO, 180 L",
+"short": "Écaleuse à noix économique de 180 litres. Elle traite 100 à 120 kg de noix vertes par cycle en 220 V, idéale pour les vergers moyens.",
+"body": [
+"La CKS130180EKO offre un grand tambour de 180 litres au prix le plus bas de la série. Elle est pensée pour les producteurs qui veulent une forte capacité par cycle avec des commandes simples et robustes.",
+"Les râpes en acier retirent le brou sans marquer la coque, et la machine se branche sur une prise ordinaire : elle peut travailler dans une grange, une cour ou au bord du verger."
+],
+"features": [
+"Tambour de 180 L, 100–120 kg par cycle",
+"Le modèle 180 L le plus économique",
+"Garniture de râpes en acier",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"CKS130180": {
+"name": "Écaleuse à noix à râpes avec support CKS130180, 180 L",
+"short": "Écaleuse à noix de 180 litres sur support à crible. Elle écale 100 à 120 kg par cycle et sépare les débris de brou à la sortie du tambour.",
+"body": [
+"Cette version de l’écaleuse de 180 litres est livrée sur un support à crible : les noix écalées tombent sur la grille, le brou détaché et les petits débris passent au travers. Des noix plus propres et moins de manipulations entre écalage et lavage.",
+"Elle fonctionne en 220 V et utilise le même tambour à râpes robuste que le reste de la série CKS130."
+],
+"features": [
+"Tambour de 180 L, 100–120 kg par cycle",
+"Support à crible intégré",
+"Garniture de râpes en acier",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Support",
+"Support avec crible inclus"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"CKS130180EKOD": {
+"name": "Écaleuse à noix à râpes à vitesse variable CKS130180EKOD, 180 L",
+"short": "Écaleuse à noix de 180 litres avec vitesse électronique et minuterie. Écalez 100 à 120 kg par cycle à la vitesse qu’exige votre variété.",
+"body": [
+"Le modèle EKOD ajoute un variateur électronique et une minuterie à l’écaleuse économique de 180 litres. Réglez la vitesse selon la récolte, fixez la durée et la machine s’arrête seule pendant que vous préparez la caisse suivante.",
+"Le contrôle du couple protège le moteur tambour plein, et les râpes laissent une coque nette même sur les variétés fines."
+],
+"features": [
+"Vitesse variable électronique",
+"Minuterie de cycle",
+"Tambour de 180 L, 100–120 kg par cycle",
+"Contrôle du couple et protection du moteur"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Commandes",
+"Vitesse variable électronique, minuterie"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"CKS130180EKODF": {
+"name": "Écaleuse à noix à râpes à variateur Fuji CKS130180EKODF, 180 L",
+"short": "Écaleuse à noix de 180 litres à variateur électronique Fuji, vitesse variable et minuterie. Un écalage précis et reproductible de 100 à 120 kg par cycle.",
+"body": [
+"Ce modèle utilise un variateur Fuji Electric pour un réglage de vitesse souple et un fonctionnement fiable dans la durée. Choisissez la vitesse du tambour, réglez la minuterie et obtenez le même résultat cycle après cycle.",
+"Le tambour à râpes de 180 litres reçoit 100 à 120 kg de noix fraîches et fonctionne sur un courant 220 V ordinaire."
+],
+"features": [
+"Variateur électronique Fuji",
+"Vitesse variable et minuterie",
+"Tambour de 180 L, 100–120 kg par cycle",
+"Contrôle du couple et protection du moteur"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Commandes",
+"Variateur électronique Fuji, vitesse variable, minuterie"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"CKS130180D": {
+"name": "Écaleuse à noix à râpes à vitesse variable avec support CKS130180D, 180 L",
+"short": "Écaleuse à noix de 180 litres à vitesse variable, minuterie et support à crible. Écalez, chronométrez et pré-triez 100 à 120 kg par cycle.",
+"body": [
+"La CKS130180D réunit tout ce que propose la gamme à râpes de 180 litres : réglage électronique de la vitesse, minuterie et support à crible qui sépare le brou détaché à la sortie du tambour.",
+"Un poste d’écalage complet pour les petites exploitations, qui fonctionne sur le 220 V domestique."
+],
+"features": [
+"Vitesse variable électronique et minuterie",
+"Support à crible inclus",
+"Tambour de 180 L, 100–120 kg par cycle",
+"Contrôle du couple et protection du moteur"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm, acier ST37"
+],
+[
+"Commandes",
+"Vitesse variable électronique, minuterie"
+],
+[
+"Support",
+"Support avec crible inclus"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"CKS90160": {
+"name": "Écaleuse à noix à lames en acier CKS90160, 180 L",
+"short": "Écaleuse à noix de 180 litres à lames en acier. L’écalage à lames est rapide sur les brous fermes et accepte 100 à 120 kg de noix par cycle.",
+"body": [
+"Au lieu de râpes, la CKS90160 utilise des lames en acier trempé qui tranchent rapidement le brou ferme du début de saison. Les producteurs qui récoltent avant le ramollissement du brou apprécient la rapidité du système à lames.",
+"Un cycle dure en général de 6 à 15 minutes selon le brou. La machine fonctionne en 220 V."
+],
+"features": [
+"Système d’écalage à lames en acier",
+"Tambour de 180 L, 100–120 kg par cycle",
+"Rapide sur les brous fermes et précoces",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier"
+],
+[
+"Durée du cycle",
+"6–15 min par cycle selon le brou"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"CKS90161": {
+"name": "Écaleuse à noix à lames en acier avec support CKS90161, 180 L",
+"short": "Écaleuse à noix de 180 litres à lames en acier sur support à crible. Écalage rapide et pré-tri des débris, 100 à 120 kg par cycle.",
+"body": [
+"La CKS90161 associe le tambour rapide à lames et un support à crible. Les noix écalées tombent sur la grille, le brou détaché s’en va et l’on peut écarter les noix qui demandent un second passage.",
+"Un cycle dure en général de 6 à 15 minutes. Fonctionne sur le 220 V domestique."
+],
+"features": [
+"Écalage à lames en acier",
+"Support à crible inclus",
+"Tambour de 180 L, 100–120 kg par cycle",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier"
+],
+[
+"Support",
+"Support avec crible inclus"
+],
+[
+"Durée du cycle",
+"6–15 min par cycle"
+],
+[
+"Alimentation",
+"220 V monophasé"
+]
+]
+},
+"CKS90160D": {
+"name": "Écaleuse à noix à lames à vitesse variable CKS90160D, 180 L",
+"short": "Écaleuse à noix de 180 litres à lames en acier, variateur Fuji et minuterie. Un écalage rapide et maîtrisé de 100 à 120 kg par cycle.",
+"body": [
+"L’écalage à lames est rapide ; avec le variateur électronique Fuji, il devient aussi réglable. Ralentissez le tambour pour les noix délicates, accélérez-le pour les brous durs et laissez la minuterie terminer chaque cycle.",
+"Pour les petits et moyens producteurs qui veulent un contrôle professionnel sur le 220 V domestique."
+],
+"features": [
+"Variateur électronique Fuji",
+"Minuterie de cycle",
+"Écalage à lames en acier",
+"Contrôle du couple et protection du moteur"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier"
+],
+[
+"Commandes",
+"Variateur électronique Fuji, vitesse variable, minuterie"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"CKS90161D": {
+"name": "Écaleuse à noix à lames à vitesse variable avec support CKS90161D, 180 L",
+"short": "L’écaleuse à lames de 180 L la plus complète : variateur Fuji, minuterie et support à crible. Écalez et pré-triez 100 à 120 kg de noix par cycle.",
+"body": [
+"La CKS90161D est le modèle de 180 litres le plus équipé. Elle réunit le tambour à lames en acier, un variateur électronique Fuji, une minuterie et un support à crible dans une seule machine.",
+"Sur le 220 V domestique, elle offre aux petits et moyens producteurs les commandes d’une ligne professionnelle sans courant triphasé."
+],
+"features": [
+"Variateur électronique Fuji",
+"Minuterie",
+"Support à crible inclus",
+"Écalage à lames, 100–120 kg par cycle"
+],
+"specs": [
+[
+"Volume du tambour",
+"180 L (env. 100–120 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier"
+],
+[
+"Commandes",
+"Variateur électronique Fuji, vitesse variable, minuterie"
+],
+[
+"Support",
+"Support avec crible inclus"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"Master350": {
+"name": "Écaleuse à noix professionnelle à râpes avec mélangeur Master350, 350 L",
+"short": "Écaleuse à noix professionnelle de 350 litres avec mélangeur. Elle écale 200 à 250 kg de noix vertes par cycle en triphasé, pour les exploitations moyennes.",
+"body": [
+"La Master350 est conçue pour les exploitations qui écalent plusieurs tonnes par saison. Un tambour à râpes de 350 litres avec mélangeur intérieur reçoit 200 à 250 kg de noix fraîches d’un coup et les brasse pour un résultat régulier.",
+"Elle fonctionne en 380 V triphasé, avec protection du moteur pour les longues journées de récolte."
+],
+"features": [
+"Tambour de 350 L, 200–250 kg par cycle",
+"Mélangeur intérieur pour un écalage régulier",
+"Garniture de râpes en acier",
+"380 V triphasé"
+],
+"specs": [
+[
+"Volume du tambour",
+"350 L (env. 200–250 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm avec mélangeur, acier ST37"
+],
+[
+"Alimentation",
+"380 V triphasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"Master350S": {
+"name": "Écaleuse à noix professionnelle avec mélangeur et support Master350S, 350 L",
+"short": "Écaleuse à noix professionnelle de 350 litres avec mélangeur et support à crible. Écalez et pré-triez 200 à 250 kg de noix par cycle.",
+"body": [
+"La Master350S ajoute un support à crible à la Master de 350 litres. Les noix sortent du tambour sur une grille, le brou détaché tombe et les opérateurs peuvent reprendre les noix inachevées pour un second passage.",
+"Le triphasé 380 V et le tambour à râpes avec mélangeur en font un excellent choix pour les vergers professionnels et les petites unités de transformation."
+],
+"features": [
+"Tambour de 350 L, 200–250 kg par cycle",
+"Mélangeur et support à crible",
+"Garniture de râpes en acier",
+"380 V triphasé"
+],
+"specs": [
+[
+"Volume du tambour",
+"350 L (env. 200–250 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"râpes en acier de 1,2 mm avec mélangeur, acier ST37"
+],
+[
+"Support",
+"Support avec crible inclus"
+],
+[
+"Alimentation",
+"380 V triphasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+},
+"Nutmec180": {
+"name": "Écaleuse à noix professionnelle sur tracteur Nutmec180, 190 L",
+"short": "Écaleuse à noix de 190 litres entraînée par tracteur. Sur la prise de force, elle écale 110 à 130 kg par cycle directement au verger, sans électricité.",
+"body": [
+"La Nutmec180 tire sa puissance de la prise de force du tracteur : vous écalez là où vous récoltez, même dans les vergers sans réseau électrique. Les lames en acier retirent rapidement le brou ; un cycle dure en général de 3 à 10 minutes.",
+"Écaler au champ évite de transporter le brou humide et lourd jusqu’à la ferme et amène plus vite les noix au séchoir."
+],
+"features": [
+"Prise de force du tracteur, sans électricité",
+"Tambour de 190 L, 110–130 kg par cycle",
+"Écalage à lames en acier",
+"3–10 min par cycle"
+],
+"specs": [
+[
+"Volume du tambour",
+"190 L (env. 110–130 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier"
+],
+[
+"Entraînement",
+"Prise de force du tracteur"
+],
+[
+"Durée du cycle",
+"3–10 min par cycle"
+]
+]
+},
+"Nutmec180ED": {
+"name": "Écaleuse à noix double vitesse Nutmec180ED, 190 L",
+"short": "Écaleuse à noix de 190 litres à double vitesse. Entraînement électrique à vitesse variable et minuterie, 110 à 130 kg par cycle, 220 V ou 380 V en option.",
+"body": [
+"La Nutmec180ED est la version électrique et rapide de la Nutmec180. Son entraînement fait tourner le tambour à lames jusqu’à deux fois plus vite que les modèles standard et raccourcit les cycles sur les grosses récoltes.",
+"Vitesse variable, minuterie et contrôle du couple vous donnent la pleine maîtrise du processus, et un support à crible aide à trier les noix à la sortie. Fonctionne en 220 V, 380 V sur demande."
+],
+"features": [
+"Jusqu’à 2× la vitesse d’écalage",
+"Vitesse variable et minuterie",
+"Tambour de 190 L, 110–130 kg par cycle",
+"220 V de série, 380 V en option"
+],
+"specs": [
+[
+"Volume du tambour",
+"190 L (env. 110–130 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier"
+],
+[
+"Commandes",
+"Vitesse variable électronique, minuterie"
+],
+[
+"Alimentation",
+"220 V monophasé, 380 V en option"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"Nutmec280": {
+"name": "Écaleuse à noix professionnelle sur tracteur avec mélangeur Nutmec280, 280 L",
+"short": "Écaleuse à noix de 280 litres sur tracteur avec mélangeur. Entraînée par la prise de force, elle écale 110 à 130 kg par cycle en 3 à 10 minutes.",
+"body": [
+"Pour les grands vergers sans courant au champ, la Nutmec280 met un tambour à lames de 280 litres avec mélangeur intérieur sur la prise de force du tracteur. Le mélangeur brasse la charge pour un écalage homogène de tout le lot.",
+"Écalez en bordure de verger et envoyez directement les noix propres au lavage et au séchage."
+],
+"features": [
+"Prise de force du tracteur",
+"Tambour de 280 L avec mélangeur",
+"Écalage à lames en acier",
+"3–10 min par cycle"
+],
+"specs": [
+[
+"Volume du tambour",
+"280 L (env. 110–130 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier avec mélangeur"
+],
+[
+"Entraînement",
+"Prise de force du tracteur"
+],
+[
+"Durée du cycle",
+"3–10 min par cycle"
+]
+]
+},
+"Nutmec280ED2": {
+"name": "Écaleuse à noix à lames avec mélangeur, vitesse 2× Nutmec280ED2, 280 L",
+"short": "Écaleuse à noix professionnelle de 280 litres, double vitesse, variateur Fuji. Elle écale 160 à 200 kg par cycle en 220 V pour les gros volumes.",
+"body": [
+"La Nutmec280ED2 est conçue pour les producteurs qui écalent de gros volumes chaque jour de la saison. Son tambour à lames avec mélangeur prend 160 à 200 kg par cycle et tourne jusqu’à deux fois plus vite qu’une écaleuse standard.",
+"Un variateur Fuji gère la vitesse, une minuterie termine chaque cycle et le contrôle du couple protège le moteur. Le tout sur le 220 V domestique."
+],
+"features": [
+"160–200 kg par cycle",
+"Jusqu’à 2× la vitesse d’écalage",
+"Variateur Fuji, vitesse variable, minuterie",
+"Fonctionne en 220 V"
+],
+"specs": [
+[
+"Volume du tambour",
+"280 L (env. 160–200 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier avec mélangeur"
+],
+[
+"Commandes",
+"Variateur électronique Fuji, vitesse variable, minuterie"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"Nutmec280ED3": {
+"name": "Écaleuse à noix à lames avec mélangeur, vitesse 2× Nutmec280ED3, 280 L (380 V)",
+"short": "Écaleuse à noix de 280 litres double vitesse pour sites triphasés. Variateur Fuji, minuterie et 160 à 200 kg par cycle en 380 V.",
+"body": [
+"L’ED3 est la version triphasée de la Nutmec280ED2, pour les exploitations et usines alimentées en 380 V. Même tambour à lames de 280 litres avec mélangeur, même double vitesse, même commande électronique Fuji.",
+"Un support à crible aide les opérateurs à repérer et repasser les noix qui le nécessitent."
+],
+"features": [
+"160–200 kg par cycle",
+"Jusqu’à 2× la vitesse d’écalage",
+"Variateur Fuji, vitesse variable, minuterie",
+"380 V triphasé"
+],
+"specs": [
+[
+"Volume du tambour",
+"280 L (env. 160–200 kg de noix par cycle)"
+],
+[
+"Système d’écalage",
+"Lames en acier avec mélangeur"
+],
+[
+"Commandes",
+"Variateur électronique Fuji, vitesse variable, minuterie"
+],
+[
+"Alimentation",
+"380 V triphasé"
+],
+[
+"Protection",
+"Contrôle du couple et protection du moteur"
+]
+]
+},
+"MAGNUM2": {
+"name": "Écaleuse à noix horizontale MAGNUM 2",
+"short": "Écaleuse à noix horizontale en continu à double tambour, tambour extérieur de 950 L. Table de tri intégrée et variateur Fuji pour les usines.",
+"body": [
+"La Magnum 2 abandonne l’écalage par cycles. Les noix avancent en continu dans un tambour extérieur horizontal tandis qu’un second tambour intérieur tourne en sens inverse et frotte le brou des deux côtés à la fois.",
+"Elle travaille seule ou comme poste d’écalage d’une ligne de transformation. Table de tri intégrée, réglage de vitesse Fuji et protection du couple la préparent aux longues journées de production. Fonctionne en 220 V."
+],
+"features": [
+"Flux continu, pas de cycles",
+"Double tambour contrarotatif",
+"Table de tri intégrée",
+"Variateur électronique Fuji"
+],
+"specs": [
+[
+"Volume du tambour extérieur",
+"950 L"
+],
+[
+"Système d’écalage",
+"Double tambour horizontal, en continu"
+],
+[
+"Commandes",
+"Variateur électronique Fuji, vitesse variable"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur et du couple"
+]
+]
+},
+"MAGNUM3": {
+"name": "Écaleuse à noix horizontale MAGNUM 3",
+"short": "Écaleuse à noix industrielle horizontale à double tambour de 1 350 L. Elle contient 600 à 700 kg de noix et écale en continu pour les usines.",
+"body": [
+"La Magnum 3 est la plus grande écaleuse à noix de la gamme. Son tambour extérieur de 1 350 litres contient environ 600 à 700 kg de noix fraîches tandis qu’un tambour intérieur travaille le brou de l’intérieur.",
+"Cœur d’une usine de noix clés en main, elle est généralement alimentée par un convoyeur de réception et une prélaveuse, et suivie du tri des noix vides et du séchage. 380 V triphasé."
+],
+"features": [
+"Tambour extérieur de 1 350 L, 600–700 kg",
+"Écalage continu à double tambour",
+"Vitesse variable",
+"Usage industriel, 380 V triphasé"
+],
+"specs": [
+[
+"Volume du tambour extérieur",
+"1 350 L (env. 600–700 kg de noix)"
+],
+[
+"Système d’écalage",
+"Double tambour horizontal, en continu"
+],
+[
+"Commandes",
+"Vitesse variable"
+],
+[
+"Alimentation",
+"380 V triphasé"
+],
+[
+"Protection",
+"Protection du moteur et du couple"
+]
+]
+},
+"PRE3": {
+"name": "Pré-écaleuse à noix PRE 3 (laveuse à noix)",
+"short": "Prélaveuse horizontale pour lignes de transformation des noix. Elle ramollit le brou et élimine feuilles, pierres et brindilles avant l’écaleuse.",
+"body": [
+"Les noix fraîches arrivent avec des feuilles, de petites pierres et des brindilles. La PRE 3 les élimine au lavage tout en trempant le brou : l’écaleuse qui suit travaille plus vite et s’use moins.",
+"Son tambour horizontal de 1 350 litres est conçu pour alimenter les écaleuses Magnum 2 ou Magnum 3 dans une ligne continue. 380 V triphasé."
+],
+"features": [
+"Élimine feuilles, pierres et brindilles",
+"Ramollit le brou avant l’écalage",
+"Tambour horizontal de 1 350 L",
+"Alimente Magnum 2 et Magnum 3"
+],
+"specs": [
+[
+"Volume du tambour",
+"1 350 L"
+],
+[
+"Fonction",
+"Prélavage et ramollissement du brou"
+],
+[
+"Compatible avec",
+"Magnum 2, Magnum 3"
+],
+[
+"Alimentation",
+"380 V triphasé"
+],
+[
+"Protection",
+"Protection du moteur et du couple"
+]
+]
+},
+"VB180": {
+"name": "Ensemble écaleuse à noix CKS130180EKO 180 L et secoueur Vibrope",
+"short": "Ensemble récolte et écalage : secoueur à câble Vibrope et écaleuse CKS130180EKO de 180 litres. Secouez les arbres et écalez 100 à 120 kg par cycle.",
+"body": [
+"Cet ensemble couvre les deux premières étapes de la saison. Le secoueur à câble Vibrope fonctionne sur la prise de force du tracteur et fait tomber la récolte en quelques secondes par arbre ; l’écaleuse à râpes de 180 litres retire ensuite le brou en 220 V.",
+"Acheter les deux ensemble coûte moins cher que chaque machine séparément."
+],
+"features": [
+"Secoueur à câble, prise de force du tracteur",
+"Écaleuse à râpes de 180 L, 100–120 kg par cycle",
+"Prix d’ensemble inférieur aux prix unitaires",
+"220 V pour l’écaleuse"
+],
+"specs": [
+[
+"Écaleuse",
+"CKS130180EKO, 180 L, râpes en acier de 1,2 mm"
+],
+[
+"Alimentation de l’écaleuse",
+"220 V monophasé"
+],
+[
+"Secoueur",
+"Secoueur à câble Vibrope"
+],
+[
+"Entraînement du secoueur",
+"Prise de force du tracteur"
+],
+[
+"Course de secouage",
+"10 cm"
+]
+]
+},
+"USTA1": {
+"name": "Ensemble écaleuse à noix Nutmec280ED2 et secoueur Master",
+"short": "Ensemble professionnel pour la noix : secoueur réglable Vibrope Master et écaleuse double vitesse Nutmec280ED2 (160 à 200 kg par cycle).",
+"body": [
+"L’ensemble professionnel réunit le robuste Vibrope Master, avec trois courses pour différentes tailles d’arbres, et la Nutmec280ED2, écaleuse de 280 litres double vitesse à variateur Fuji et minuterie.",
+"Ensemble, ils permettent à une seule équipe de secouer, ramasser et écaler un grand verger rapidement pendant la courte fenêtre de récolte."
+],
+"features": [
+"Vibrope Master, course de 6–8–12 cm",
+"Écaleuse Nutmec280ED2, 160–200 kg par cycle",
+"Variateur Fuji, vitesse variable, minuterie",
+"Prix d’ensemble inférieur aux prix unitaires"
+],
+"specs": [
+[
+"Écaleuse",
+"Nutmec280ED2, 280 L, lames en acier, vitesse 2×"
+],
+[
+"Alimentation de l’écaleuse",
+"220 V monophasé"
+],
+[
+"Secoueur",
+"Vibrope Master HM600M"
+],
+[
+"Entraînement du secoueur",
+"Prise de force du tracteur"
+],
+[
+"Course de secouage",
+"6 / 8 / 12 cm réglable"
+],
+[
+"Poids du secoueur",
+"76 kg"
+]
+]
+},
+"BKS130E": {
+"name": "Écaleuse à amandes BKS130E",
+"short": "Écaleuse à amandes électrique de 400 à 800 kg par heure. Des racleurs en caoutchouc et en acier retirent le brou vert des variétés locales et importées.",
+"body": [
+"La BKS130E sépare le brou vert des amandes fraîches grâce à une combinaison de racleurs en caoutchouc et en métal. Le mélange de contacts souples et durs retire le brou proprement tout en protégeant la coque.",
+"Avec 400 à 800 kg par heure en 220 V, elle convient aux exploitations d’amandiers petites et moyennes, avec les variétés locales comme importées."
+],
+"features": [
+"400–800 kg/h",
+"Racleurs en caoutchouc et en métal",
+"Pour les variétés d’amandes courantes",
+"220 V domestique"
+],
+"specs": [
+[
+"Capacité",
+"400–800 kg/h"
+],
+[
+"Système d’écalage",
+"Racleurs en caoutchouc et en métal"
+],
+[
+"Variétés",
+"Amandes locales et importées"
+],
+[
+"Alimentation",
+"220 V monophasé"
+]
+]
+},
+"BKS130T": {
+"name": "Écaleuse à amandes sur tracteur BKS130T",
+"short": "Écaleuse à amandes entraînée par tracteur, 600 à 900 kg par heure. Compacte, facile à entretenir et alimentée par la prise de force au verger.",
+"body": [
+"La BKS130T tire sa puissance de la prise de force du tracteur : vous écalez les amandes au verger juste après la récolte. Elle retire le brou vert de 600 à 900 kg d’amandes par heure.",
+"Son châssis compact et sa mécanique simple facilitent l’entretien en pleine saison."
+],
+"features": [
+"600–900 kg/h",
+"Prise de force du tracteur",
+"Compacte et facile à entretenir",
+"Sans électricité"
+],
+"specs": [
+[
+"Capacité",
+"600–900 kg/h (selon la récolte)"
+],
+[
+"Entraînement",
+"Prise de force du tracteur"
+]
+]
+},
+"BKS3000": {
+"name": "Écaleuse à amandes double tambour BKS3000",
+"short": "Écaleuse à amandes à double tambour pour 2 500 à 3 500 kg par heure. 5,5 kW, triphasée, conçue pour les usines de transformation d’amandes.",
+"body": [
+"Dans la BKS3000, deux tambours d’écalage travaillent en parallèle, ce qui lui donne la capacité d’une usine : 2 500 à 3 500 kg d’amandes vertes par heure.",
+"Elle traite une large gamme de variétés et est entraînée par un moteur de 5,5 kW en 380 V triphasé."
+],
+"features": [
+"2 500–3 500 kg/h",
+"Double tambour d’écalage",
+"Moteur de 5,5 kW",
+"380 V triphasé"
+],
+"specs": [
+[
+"Capacité",
+"2 500–3 500 kg/h (selon la récolte)"
+],
+[
+"Système d’écalage",
+"Double tambour"
+],
+[
+"Puissance moteur",
+"5,5 kW"
+],
+[
+"Alimentation",
+"380 V triphasé"
+]
+]
+},
+"FAM350": {
+"name": "Batteuse électrique à noisettes FAM350 (nettoyeuse à noisettes)",
+"short": "Batteuse et nettoyeuse électrique à noisettes, 150 à 350 kg par heure. Elle sépare les noisettes des involucres, pierres et poussières et élimine les noisettes vides.",
+"body": [
+"Après la récolte, les noisettes arrivent mêlées d’involucres, de petites pierres et de poussière. La FAM350 en sépare les noisettes propres et souffle aussi les noisettes vides.",
+"Elle traite 150 à 350 kg par heure en 220 V. Elle mesure 140 cm de haut, 93 cm de large et 80 cm de long pour 140 kg."
+],
+"features": [
+"150–350 kg/h",
+"Retire involucres, pierres et poussière",
+"Sépare les noisettes vides",
+"220 V domestique"
+],
+"specs": [
+[
+"Capacité",
+"150–350 kg/h"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Dimensions (H × l × L)",
+"140 × 93 × 80 cm"
+],
+[
+"Poids",
+"140 kg"
+]
+]
+},
+"FKS100": {
+"name": "Écaleuse à pistaches FKS100 (pistache d’Antep, de Siirt, etc.)",
+"short": "Écaleuse à pistaches compacte avec tambour de 80 litres à râpes en acier. Elle retire la peau rouge des pistaches fraîches d’Antep et de Siirt.",
+"body": [
+"La FKS100 retire la peau extérieure rouge et tendre des pistaches fraîches, y compris en grappes et vertes. Son châssis compact trouve sa place dans les petites exploitations et les ateliers.",
+"Un tambour de 80 litres garni de râpes en acier fait le travail sur le 220 V domestique."
+],
+"features": [
+"Tambour de 80 L à râpes en acier",
+"Pour pistaches rouges, en grappes et vertes",
+"Conception compacte",
+"220 V domestique"
+],
+"specs": [
+[
+"Volume du tambour",
+"80 L"
+],
+[
+"Système d’écalage",
+"Râpes en acier"
+],
+[
+"Alimentation",
+"220 V monophasé"
+],
+[
+"Protection",
+"Protection du moteur contre les surcharges"
+]
+]
+}
+}

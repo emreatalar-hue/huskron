@@ -1,0 +1,49 @@
+import json
+D={}
+def P(s,short,body,f,sp): D[s]={"short":short,"body":body,"features":f,"specs":sp}
+for s,f in [("TY190","164 A"),("TY190B","164 B")]:
+    P(s,f"190 L stainless steel poultry plucker, 1,500 W, 60 cm drum with EU-standard {f}-type rubber fingers. Plucks chickens, ducks and turkeys in seconds.",
+      ["Scalded birds go into the spinning drum, where rubber fingers rub the feathers off in seconds while water rinses them away. The stainless body cleans easily, and wheels make it easy to move.",
+       f"Equipped with {f}-type rubber fingers to EU standards and a waterproof on/off switch."],
+      ["190 L drum, 60 cm","1,500 W",f"{f}-type rubber fingers","Stainless steel, on wheels"],[["Power","1,500 W"],["Drum","60 cm diameter, 190 L"],["Fingers",f"EU-standard {f} rubber"],["Material","Stainless steel"],["Switch","Waterproof"]])
+P("EU10","Drill-powered poultry plucker with EU A-type rubber fingers. Fit it to your drill to pluck chickens, ducks, geese and turkeys.",["A finger drum that chucks into an ordinary electric drill (drill not included). An affordable way for backyard keepers to pluck birds quickly."],["Runs on your drill","A-type rubber fingers","For all poultry"],[["Power","Electric drill (not included)"],["Fingers","EU-standard A rubber"]])
+for s,n,x in [("KM12S",12,"Automatic turning with countdown, automatic humidity control, large LCD and smart species modes, with battery back-up."),("KM52",52,"Built-in hygrometer and thermometer for close monitoring.")]:
+    P(s,f"{n}-egg incubator for chicken and quail eggs on 220 V. {x.split(',')[0]}.",[f"A compact incubator for {n} chicken or quail eggs. {x}"],[f"{n} eggs","Chicken or quail","220 V"],[["Capacity",f"{n} chicken or {n} quail eggs"],["Power supply","220 V"]])
+for s,sz,w,adj in [("N2530","25 × 30 cm",20,0),("N3040","30 × 40 cm",30,0),("EU PROFI","30 × 40 × 3 cm",None,1)]:
+    P(s,f"Chick brooder heating plate, {sz}{', '+str(w)+' W' if w else ''}{', adjustable temperature' if adj else ''}. Safe radiant warmth for growing chicks.",
+      ["Chicks shelter under the plate just as they would under a hen, which is safer and more natural than a heat lamp and uses far less energy."+(" Temperature is adjustable, and it can be used flat, on legs or wall-mounted." if adj else " It runs at a fixed, safe temperature.")],
+      [sz]+([f"{w} W"] if w else [])+(["Adjustable temperature"] if adj else ["Fixed temperature"]),[["Size",sz]]+([["Power",f"{w} W"]] if w else [])+[["Temperature","Adjustable" if adj else "Fixed"]])
+doors={"Vip1":("aluminium automatic coop door with light sensor, on AA batteries","24 × 35 cm",None),
+ "KF77":("automatic coop door with light sensor and timer, 3.3 W solar panel and 2,000 mAh battery","28 × 37.9 cm","Anti-pinch auto-reverse"),
+ "KF93":("automatic coop door with light sensor and timer, solar-charged 2,000 mAh battery","36.3 × 27.4 cm","Anti-pinch auto-reverse"),
+ "KF85B":("centre-opening automatic coop door with light sensor, timer and manual modes, solar-charged","28 × 37.9 cm","Anti-pinch auto-reverse"),
+ "KF01":("side-opening automatic coop door with light sensor, timer, manual and app control, 7 W solar panel, 5,000 mAh battery","34 × 31 cm","Anti-pinch auto-reverse")}
+for s,(d,sz,safe) in doors.items():
+    P(s,f"{d[0].upper()+d[1:]}. Opens at dawn, closes at dusk.",["The door lets hens out in the morning and shuts them safely in at night, so you do not have to be there and predators stay out."+(" If something blocks it, the door stops and reopens." if safe else "")],["Automatic open/close","Weatherproof"]+([safe] if safe else []),[["Size",sz]]+([["Safety",safe]] if safe else []))
+P("KF90","Automatic ventilation fan with infrared animal sensor, 12 × 12 cm, 12 V with 2,500 mAh battery. For coops, kennels and caravans.",["The fan switches on when it senses animals inside, refreshing the air in coops and small shelters."],["IR animal sensor","12 V / battery","12 × 12 cm"],[["Power","12 V adapter, 2,500 mAh battery"],["Size","12 × 12 × 2.5 cm"],["Sensor","Infrared"]])
+P("KF100B","Solar automatic ventilation system for coops, kennels and caravans. Continuous, timer or sensor modes.",["Solar panel and 2,500 mAh battery keep the air moving without wiring. In sensor mode it runs for 10 minutes after detecting an animal."],["Solar powered","3 operating modes","IR sensor"],[["Power","Solar + 2,500 mAh battery + 12 V adapter"],["Size","24 × 35 cm"],["Modes","Continuous, timer, sensor"]])
+for s,n,ext in [("MG3L",3,0),("MG03-S",3,1),("MG05L",5,0)]:
+    P(s,f"{n}-compartment roll-away nest box in galvanized steel and PP{', mounted outside the coop' if ext else ''}. Eggs roll into a collection tray, clean and unpecked.",
+      ["Eggs roll gently out of the nest into a covered tray, so they stay clean and hens cannot peck or brood them."+(" It mounts on the outside wall, so you collect eggs without entering the coop." if ext else "")],
+      [f"{n} compartments","Roll-away tray","Galvanized steel + PP","Metal legs" if not ext else "External mount"],[["Compartments",str(n)],["Material","Galvanized steel, PP"],["Ventilation","Yes"]])
+P("NG7","Hanging plastic nest box with roll-away egg collection.",["A light ABS and PP nest that hangs on the coop wall; eggs roll into a separate compartment."],["Hanging","Roll-away"],[["Material","ABS, PP"]])
+P("MGF1","Replacement nest insert for MG series nest boxes.",["Roll-away nest pan for MG series boxes."],["Fits MG series"],[["Material","ABS, PP"]])
+P("CGT17","Ready-to-assemble chicken coop, 2 × 1 m, 1–1.7 m high. Protects hens and other poultry.",["A quick-to-build coop for a small flock."],["2 × 1 m footprint","Easy assembly"],[["Size","2 × 1 × 1/1.7 m"]])
+for s,l,w,h,a in [("S4532",4.5,3,2,13.5),("S632",6,3,2,18),("S8425",8,4,2.5,32)]:
+    P(s,f"{l} × {w} m ready-to-assemble tunnel greenhouse, {a} m². Galvanized steel frame, UV4 140 g/m² reinforced film, insect-screened windows.",
+      [f"Grow vegetables, seedlings and flowers longer each season. The {a} m² tunnel uses 25 mm galvanized tubes and a reinforced UV-stabilised polyethylene cover; large insect-screened windows control ventilation."],
+      [f"{a} m²",f"{h} m high","Galvanized steel frame","UV4 reinforced film"],[["Size",f"{l} × {w} × {h} m"],["Area",f"{a} m²"],["Frame","Galvanized steel, 25 × 0.7 mm"],["Cover","Reinforced PE, 140 g/m², UV4"],["Ventilation","Insect-screened windows"]])
+P("GMG1","Briefcase camping grill with lid, 1.5 mm galvanized steel. Folds into a 45 × 28.5 × 18.5 cm case.",["Folds shut like a briefcase for carrying, opens into a lidded charcoal grill. Grill cleaning tool included."],["Folds into case","Lid","Galvanized steel"],[["Folded size","45 × 28.5 × 18.5 cm"],["Material","1.5 mm galvanized steel"]])
+for s,x,kg in [("KS45","with grill function",16.5),("KS45F","with oven and water heating",17)]:
+    P(s,f"Portable wood stove for tents, camping and caravans, {x}. 42 × 29 × 45 cm, {kg} kg, flue pipe and cap included.",[f"Heat your tent and cook at the same time. Compact enough to carry, {x}. Comes with four flue sections and a rain cap (8 cm flue)."],["Heating and cooking",x.capitalize(),f"{kg} kg","Flue kit included"],[["Size","42 × 29 × 45 cm"],["Weight",f"{kg} kg"],["Flue","8 cm"]])
+P("KS70F","Cast-top wood cooking stove, 67 × 37 × 47 cm, 27 kg. Heats the room and cooks on the hob.",["A compact, efficient kitchen range for cabins and workshops."],["Cast-iron top","Heating and cooking","13 cm flue"],[["Size","67 × 37 × 47 cm"],["Weight","27 kg"],["Flue","13 cm"]])
+P("KTE1","Caravan carrier for e-bikes and light motorcycles, for Fiat Ducato, Citroën Jumper and Peugeot Boxer 2007–2024. Easy fitting.",["Carry an e-bike or a light motorcycle on the back of your motorhome. Designed for the 2007–2024 PSA-platform vans."],["For Ducato, Jumper, Boxer","E-bike or light motorcycle"],[["Fits","Fiat Ducato, Citroën Jumper, Peugeot Boxer 2007–2024"]])
+P("KHM10","Hitchmax trailer hitch for the tractor three-point linkage. Tow trailers from the lift arms.",["Turns the three-point linkage into a solid trailer coupling."],["3-point mounted","Robust steel"],[["Mounting","Tractor 3-point linkage"]])
+P("EKO15","PTO-driven tractor log splitter. Splits firewood fast using the tractor's power.",["Mount it on the tractor and split logs with PTO power."],["Tractor PTO","Fast splitting"],[["Drive","Tractor PTO"]])
+P("SMARTHOLDER","Smartholder log holder for safe chainsaw cutting.",["Holds logs firmly at a comfortable height while you cut them to length."],["Holds logs securely"],[["Use","Firewood cutting"]])
+for s,w,e,wat,snd in [("CS050",50,16,"65 ± 8","95 ± 15"),("CS070",70,20,"90 ± 8","125 ± 15")]:
+    P(s,f"{w} cm lawn and soil roller, {e} kg empty, up to about {snd.split()[0]} kg filled with sand. Firms seedbeds for even lawns.",["Fill the drum with water or sand to set the weight, then roll after sowing to press seed into the soil."],[f"{w} cm width","Water or sand ballast"],[["Width",f"{w} cm"],["Empty weight",f"{e} kg"],["Filled",f"Water {wat} kg, sand {snd} kg"]])
+P("X500","X500 lawn aerator roller, 50 cm, 45 steel spikes of 7.5 cm. 40 kg empty, up to 100 kg with sand.",["Spikes punch holes into compacted soil, letting air, water and nutrients reach grass roots. Add sand to sink the spikes deeper."],["45 spikes, 7.5 cm","40–100 kg","50 cm width"],[["Weight","40 kg empty, up to 100 kg with sand"],["Spikes","45 × 7.5 cm steel"],["Drum","35 cm (50 cm with spikes)"]])
+P("BA.033S","Lawn and leaf rakes with handles, pack of 3.",["Light, wide rakes for leaves and grass clippings."],["3 rakes","Handles included"],[["Contents","3 rakes with handles"]])
+P("BA.033","Lawn and leaf rake heads without handles, pack of 3.",["Replacement rake heads."],["3 heads"],[["Contents","3 rake heads"]])
+json.dump(D,open("desc/09_misc.json","w"),ensure_ascii=False,indent=0);print(len(D))

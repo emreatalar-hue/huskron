@@ -1,0 +1,1912 @@
+{
+"T.OB.905": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.904": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.903": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.902": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.901": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.705": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.704": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.703": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.702": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.701": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"KB800": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V-380V Opsiyonel; Uzunluk=8 metre; Doğrudan Uyumlu Makineler=MX25E, MX25P Katlı Ceviz Kurutma Makineleri; +=PVC Bant; +=Pnomatik Piston İle Açılır/Kapanır Kapak",
+"facts": "Kadıoğlu KB800, Kadıoğlu MX25 modeli olan kurutmaların birden fazla kullanımı durumunda kurutmaları beslemede kullanılır.  KB800 modeli olan konveyörün tasarımında PVC bant ve yüksek kaliteli endüstriyel malzemeler kullanılmıştır.  Konveyör, birden fazla MX25 modeli olan kurutmaların üzerine monte edilir.  KB800 modeli"
+},
+"MX25K": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V-380V Opsiyonel; Uzunluk=6,5 metre; Doğrudan Uyumlu Makineler=Kadıoğlu MX25E, MX25P Katlı Ceviz Kurutma Makineleri; +=PVC Bant; +=Hız Ayarı",
+"facts": "Kadıoğlu MX25K-Katlı Kurutma Besleme Konveyörü, Kadıoğlu MX25 modeli olan kurutma makinelerini beslemede kullanılır."
+},
+"MX25KEKO": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V-380V Opsiyonel; Uzunluk=6,5 metre; Doğrudan Uyumlu Makineler=Kadıoğlu MX25E, MX25P Katlı Ceviz Kurutma Makineleri; +=PVC Bant",
+"facts": "Kadıoğlu MX25K-Katlı Kurutma Besleme Konveyörü, Kadıoğlu MX25 modeli olan kurutma makinelerini beslemede kullanılır."
+},
+"KP3000": {
+"imgs": 5,
+"attrs": "Sepet Hacmi=50 Litre; Enerji Kaynağı=Kompresör; Pres Gücü=3 Ton",
+"facts": "Bu yöntem zahmetsizce 3 tonluk bir basınç ile sıkım yapmayı sağlamaktadır."
+},
+"NUTMEC1": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=220V-380V Opsiyonel; Uzunluk=6,5 metre; Doğrudan Uyumlu Makineler=Kadıoğlu 5200 ve 6500 Serisi Kurutma Makineleri; +=Modüler Bant; +=Tekerlekli (Frenlenebilir); +=Sabit Hız, Hız Ayarlı Opsiyonel",
+"facts": "Kadıoğlu NUTMEC1 Silo Altı Boşaltım Konveyörü, Kadıoğlu CKM5200 ve CKM6500 serisi kurutma makinelerinin ürün tahliyesinde kullanılmaktadır.  Konveyör; iki adet makinenin boşaltılmasına göre ve boşaltılan ürün, Kadıoğlu BOOST1900Z kodlu Boş Çürük Ceviz Ayırma Makinesi ’ne doğrudan yükleme yapabilecek şekilde dizayn edil"
+},
+"NUTMEC2": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V-380V Opsiyonel; Uzunluk=2,5 metre; Doğrudan Uyumlu Makineler=Kadıoğlu 5200 ve 6500 Serisi Kurutma Makineleri; +=Modüler Bant; +=Tekerlekli (Frenlenebilir); +=Sabit Hız, Hız Ayarlı Opsiyonel",
+"facts": "Kadıoğlu NUTMEC2 Silo Altı Boşaltım Konveyörü, Kadıoğlu CKM5200 ve CKM6500 serisi kurutma makinelerinin ürün tahliyesinde kullanılmaktadır.  Konveyör; bir adet makinenin boşaltılmasına göre ve boşaltılan ürün, Kadıoğlu BOOST1900Z kodlu Boş Çürük Ceviz Ayırma Makinesi’ne doğrudan yükleme yapabilecek şekilde dizayn edilm"
+},
+"SBK2": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V - 380V Opsiyonel; Uzunluk=5 metre; Doğrudan Uyumlu Makineler=Kadıoğlu CKM5200E, Kadıoğlu CKM5200M, Kadıoğlu CKM5200P, Kadıoğlu CKM2600E, Kadıoğlu CKM6500E, Kadıoğlu CKM6500M, Kadıoğlu CKM6500P Ceviz, Badem, Fındık Kurutma Makineleri; +=Kapaklar, Elektrik Piston İle Açılır/Kapanır; +=PVC Bant",
+"facts": "Kadıoğlu SBK2- İkili Silo Tip Kurutma Dağıtma Konveyörü, birden fazla kurutma makinesini ve/veya birden fazla bekletme kasasını yüklemesinde kullanılmak üzere dizayn edilmiştir."
+},
+"ROCKET1B": {
+"imgs": 3,
+"attrs": "Yükseklik=48 cm; Çap=14 cm; Akış=Dakikada 150/400 kg (malzeme yoğunluğuna bağlı olarak)",
+"facts": ""
+},
+"ROCKET1": {
+"imgs": 3,
+"attrs": "Yükseklik=45 cm; Çap=14 cm; Akış=Dakikada 150/400 kg (malzeme yoğunluğuna bağlı olarak)",
+"facts": ""
+},
+"EKO15": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=Traktör Kuyruk Mili",
+"facts": ""
+},
+"KPM55": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=380V Sanayi Elektriği; Motor Gücü=5,5 kw; Ölçüler=85 x 70 x 112 cm; Kapasite=70 - 80 kg/saat",
+"facts": ""
+},
+"KA001": {
+"imgs": 3,
+"attrs": "Ölçüler=8,2 cm x 31 cm",
+"facts": ""
+},
+"KHM10": {
+"imgs": 1,
+"attrs": "",
+"facts": "Kadıoğlu Hitchmax Traktör 3 askı kolunu römork bağlantısı olarak kullanmak isteyenler için özel olarak tasarlanmış sağlam bir ekipmandır."
+},
+"DP220X": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=Traktör Kuyruk Mili ve 2 adet hidrolik çıkışı; Genişlik=229 cm; Yükseklik=108 cm; Uzunluk=141 cm; Çalışma Genişliği=217 cm + 60 cm; Bıçak Tipi=Çekiç; Toplam Ağırlık=820 kg",
+"facts": "Kadıoğlu DP220X Modeli çok amaçlı bir makinedir.  15 cm kalınlığa kadar ağaç dallarını öğütmenin yanında ot biçme makinesi olarak kullanılmaktadır.  Tek seferde 220 cm + 80 cm genişlikte ot biçen makine, kaydırmalı pistonu ve hidrolik ot biçme ataşmanı sayesinde ağaçların ağaç gövdesi diplerinde çıkan yabani otları ber"
+},
+"DP220": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör Kuyruk Mili; Genişlik=229 cm; Yükseklik=108 cm; Uzunluk=141 cm; Çalışma Genişliği=217 cm; Bıçak Tipi=Çekiç; Toplam Ağırlık=740 kg",
+"facts": "Kadıoğlu DP220 çok amaçlı, kuvvetli bir dal, ot ve sap parçalayıcı makinadır.  Makina gücünü traktörün kuyruk milinden alır, Traktöre 3 nokta askı sistemiyle bağlanır.  Emsallerine göre %30 daha hızlı çalışma sağlayan bu yeni tasarımı Avrupa’nın önde gelen imalatçıları da tercih etmektedir."
+},
+"TR100X": {
+"imgs": 1,
+"attrs": "Güç Kaynağı=İnsan gücü; Yükseklik=130 cm; Özellik=3 Farklı Açı Ayarı",
+"facts": "Söküm aleti ile 1 – 5 cm arasındaki tüm fidan, çalı, kazık vb."
+},
+"X75L": {
+"imgs": 2,
+"attrs": "Güç Kaynağı=Matkap (14V üzeri matkaplar tavsiye edilir); Genişlik=7,5 cm; Uzunluk=45 cm",
+"facts": "%100 Türk Malı olan matkap burgusu fideler, çeşitli sebzeler, çiçek vb tüm bitkileri daha kısa sürede, daha az zahmetle daha çok dikim yapmayı sağlar.  (İdeal çalışma için 14 V ve üzeri güçte şarjlı matkaplar tavsiye edilir."
+},
+"X75S": {
+"imgs": 4,
+"attrs": "Güç Kaynağı=Matkap (14V üzeri matkaplar tavsiye edilir); Genişlik=7,5 cm; Uzunluk=25 cm",
+"facts": "%100 Türk Malı olan matkap burgusu fideler, çeşitli sebzeler, çiçek vb tüm bitkileri daha kısa sürede, daha az zahmetle daha çok dikim yapmayı sağlar.  (İdeal çalışma için 14 V ve üzeri güçte şarjlı matkaplar tavsiye edilir."
+},
+"SMARTHOLDER": {
+"imgs": 3,
+"attrs": "",
+"facts": ""
+},
+"KS9000": {
+"imgs": 1,
+"attrs": "Güç Kaynağı=Traktör",
+"facts": ""
+},
+"E5500": {
+"imgs": 5,
+"attrs": "Motor Gücü=6.5 HP; Çapa Genişliği=90 cm; Ağırlık=62 kg; Vites=1 ileri - 1 geri",
+"facts": "4’lü dişli sistemi + kayışlı aktarma güçlü çapalama, eğimli ve işlenmesi zor alanlarda etkili performans sağlar.  Emsallerinde bu aktarma sadece 2 dişli ve kayıştır.  Öne Çıkan 6 Özellik: 1) Olası Çarpmalar Anında Ağaca, Fidana Zarar Vermeyen Yanaklar Küçük çapa makineleri özellikle işlenmesi zor alanlarda kullanılmak"
+},
+"DT230": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör 3 askı kolu ve traktör hidroliği; İş Genişliği=135 - 230 cm ayarlanabilir",
+"facts": "Kadıoğlu dal toplama makinesi traktörün 3 askı koluna bağlanır ve hidrolik hortum girişleri takılır.  Rahatlıkla sökülüp takılabilir yanaklar sayesinde 135 cm ve 230 cm iş genişliğinde çalışmak mümkündür."
+},
+"EMC": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.0 kW; Motor Devri=19000 Devir/Dakika; Kapasite=300 kg/saat (Kaba Öğütme) - 100 kg/saat (İnce Öğütme); Giriş Ağzı=3 cm",
+"facts": "2 ayrı elek sayesinde 2 ayrı kalınlıkta öğütme yapılabilir Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme Kırmızı biber çekme (Biberler uygun ebatta olmalıdır."
+},
+"HMA100": {
+"imgs": 4,
+"attrs": "Uyumluluk=Metal Sırtlıklı HMX Zeytin Hasat Makineleri; Özellik=Taşıma gücü ayarı",
+"facts": "EĞER ÇANTA İSKELETİNİN YAN KISMI KAVİSLİ İSE DİĞER HMA100K MODELİNİ TERCİH EDİNİZ."
+},
+"HM110AS": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=2 Zamanlı Benzinli Motor; Kol Uzunluğu=220 cm; Uyumluluk=Stihl FR450 Motorlu Tırpan İle Uyumlu; Belgeler=Ce Belgesi, TSE Belgesi, Uludağ Üniversitesi Deney Raporu; Özellik=Yüksek devirli şanzıman",
+"facts": "Motoru sırtta taşınan çoğu motorlu tırpana uyumlu olan Kadıoğlu HMX4 Yüksek Devirli Dal Silkeleme Aparatı sınıfının en yüksek devirli şanzımanına sahiptir.  SİPARİŞ NOTUNDA HANGİ MARKA / MODEL MOTORLU TIRPANA UYGUN HMX4 TALEP ETTİĞİNİZİ LÜTFEN BİLDİRİNİZ Kadıoğlu HMX4 Zeytin Hasat Makinesi ile, Ağacınıza ve sofralık ze"
+},
+"HM110AO": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=2 Zamanlı Benzinli Motor; Kol Uzunluğu=220 cm; Uyumluluk=Oleo-Mac 453BP Ergo Motorlu Tırpanlar; Belgeler=Ce Belgesi, TSE Belgesi, Uludağ Üniversitesi Deney Raporu; Özellik=Yüksek devirli şanzıman",
+"facts": "Motoru sırtta taşınan çoğu motorlu tırpana uyumlu olan Kadıoğlu HMX4 Yüksek Devirli Dal Silkeleme Aparatı sınıfının en yüksek devirli şanzımanına sahiptir.  SİPARİŞ NOTUNDA HANGİ MARKA / MODEL MOTORLU TIRPANA UYGUN HMX4 TALEP ETTİĞİNİZİ LÜTFEN BİLDİRİNİZ Kadıoğlu HMX4 Zeytin Hasat Makinesi ile, Ağacınıza ve sofralık ze"
+},
+"HM110A": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=2 Zamanlı Benzinli Motor; Kol Uzunluğu=220 cm; Uyumluluk=Secho, Hyundai, Datsu, Palmera vb Markaların BG520 benzeri motorlu tırpanları; Belgeler=Ce Belgesi, TSE Belgesi, Uludağ Üniversitesi Deney Raporu; Özellik=Yüksek devirli şanzıman",
+"facts": "Motoru sırtta taşınan çoğu motorlu tırpana uyumlu olan Kadıoğlu HMX4 Yüksek Devirli Dal Silkeleme Aparatı sınıfının en yüksek devirli şanzımanına sahiptir.  SİPARİŞ NOTUNDA HANGİ MARKA / MODEL MOTORLU TIRPANA UYGUN HMX4 TALEP ETTİĞİNİZİ LÜTFEN BİLDİRİNİZ Kadıoğlu HMX4 Zeytin Hasat Makinesi ile, Ağacınıza ve sofralık ze"
+},
+"HM115BG": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=2 Zamanlı Benzinli Motor; Motor Markası=BG630; Hasat Kolu Markası=Kadıoğlu HMX4; Şanzuman Ağırlığı (Uç)=1,56 kg; Kol Uzunluğu=220 cm; Toplam Ağırlık=13,5 kg; Belgeler=Ce Belgesi, TSE Belgesi, Uludağ Üniversitesi Deney Raporu; +=Yüksek devirli şanzıman; +=3,1 hp, 63 cc kapasiteli yüksek güçlü motor",
+"facts": "Kadıoğlu HMX4 63 cc (3,1 hp) Motorlu Zeytin Hasat Makinesi: Dakikada 3500 vuruş yapan yüksek devirli sistemi ile zeytinleri dala ve ürüne zarar vermeden hızlı ve etkili şekilde döker.  Sırtta taşınan güçlü 63 cc (3,1 hp) motoru ve ergonomik askı yapısı sayesinde motor yükü kolları etkilemez, sadece dal titreşimi hissed"
+},
+"HM130P": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=2 Zamanlı Benzinli Motor; Motor Markası=Kawasaki TJ53E; Hasat Kolu Markası=Kadıoğlu HMX4; Şanzuman Ağırlığı (Uç)=1,56 kg; Kol Uzunluğu=220 cm; Toplam Ağırlık=13 kg; Belgeler=Ce Belgesi, TSE Belgesi, Uludağ Üniversitesi Deney Raporu; Özellik=Yüksek devirli şanzıman",
+"facts": "YENİ NESİL KAWASAKİ TJ53 MOTORLU KADIOĞLU HMX4 YÜKSEK DEVİRLİ ZEYTİN HASAT MAKİNASI Motoru sırtta taşınan, dallarda dolaşması rahat, pratik, dakikada dalı 3500 kez silkeleyen bir makine Kadıoğlu HMX4 Zeytin Hasat Makinesi ile, Ağacınıza ve sofralık zeytinlerinize zarar vermeden zeytin hasatı yapabilir, kullanımınıza ve"
+},
+"CKA300": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=380 V Sanayi Elektriği (Trifaze); Uyumluluk (Tavsiye)=Kadıoğlu CKK300 Ceviz Kırma Makinesi, Kadıoğlu C25PRO Ceviz Kırma Makinesi",
+"facts": "Kadıoğlu CKA300 Ceviz İçi ve Ceviz Kabuğu Ayırma Makinesi , sert kabuğu kırılmış cevizlerin içini kabuk ve tozdan ayırmak için geliştirilmiş profesyonel bir kabuk – ceviz içi ayırma ve boyutlandırma makinesidir.  Makine, kırılmış ceviz karışımını titreşimli elek sistemi sayesinde 3 farklı boyuta ayırır .  İç cevizler 1"
+},
+"MSK110": {
+"imgs": 4,
+"attrs": "Ürün Ölçüsü=Görsellerde Mevcuttur; Uyumluluk:=375 ml, 750 ml ve 1,5 litre şişeler ile uyumlu",
+"facts": "Kadmec MSK110 Şişe Mantarı Takma Tıpalama Aleti , mantar tapaların şişeye düzgün ve güvenli şekilde yerleştirilmesi için tasarlanmış sağlam bir tapalama makinesidir."
+},
+"OHFP150": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=380 V Trifaze; Motor Gücü=4,5 kW",
+"facts": "KADMEC OH-FP150 Yem Peleti Yapma Makinesi , küçük ve orta ölçekli işletmeler için tasarlanmış kompakt ve verimli bir yem peleti üretim makinesidir.  Teknik Özellikler Motor: 4,0 kW / 380V Kapasite: Maks.  150 kg/saat Aktarma: Şanzıman sistemi Standart Donanım Start / Stop butonlu kontrol Kalıp (150 mm – 3,8 mm delik) K"
+},
+"UFO4USY": {
+"imgs": 3,
+"attrs": "Paket İçeriği=Kadmec UFO 4 Motorlu Tırpan Başlığı - Stihl Yan Tipi Motorlu Tırpanlara Uyumludur (Stihl FS 460, Stihl FS 450)",
+"facts": "Motorlu tırpan misinalarının parçalar halinde kolayca takılıp çıkarılmasını sağlayan özel mekanizması sayesinde Kadmec UFO 4 Motorlu Tırpan Başlığı, uzun ömürlü ve sağlam yapısıyla profesyonel kullanıma uygundur.  Stihl Yan Tipi Motorlu Tırpanlara (Stihl FS 460, Stihl FS 450) uyumludur.  1,8 HP ve üzeri tüm marka ve mo"
+},
+"UFO4USS": {
+"imgs": 3,
+"attrs": "Paket İçeriği=Kadmec UFO 4 Motorlu Tırpan Başlığı - Stihl Sırt Tipi Motorlu Tırpanlara Uyumludur (Stihl FR 460, Stihl FR 480, Stihl FR 410 C, Stihl FR 450 vb)",
+"facts": "Motorlu tırpan misinalarının parçalar halinde kolayca takılıp çıkarılmasını sağlayan özel mekanizması sayesinde Kadmec UFO 4 Motorlu Tırpan Başlığı, uzun ömürlü ve sağlam yapısıyla profesyonel kullanıma uygundur.  Stihl Sırt Tipi Motorlu Tırpanlara Uyumludur (Stihl FR 460, Stihl FR 480, Stihl FR 410 C, Stihl FR 450 vb"
+},
+"UFO4U": {
+"imgs": 3,
+"attrs": "Paket İçeriği=Kadmec UFO 4 Motorlu Tırpan Başlığı (Çin Menşeili Tüm Motorlu Tırpanların yanında Kawasaki, Mitsubishi, Oleo-Mac vb Motorlu Tırpanlara Uyumludur)",
+"facts": "Motorlu tırpan misinalarının parçalar halinde kolayca takılıp çıkarılmasını sağlayan özel mekanizması sayesinde Kadmec UFO 4 Motorlu Tırpan Başlığı, uzun ömürlü ve sağlam yapısıyla profesyonel kullanıma uygundur.  1,8 HP ve üzeri tüm marka ve model motorlu tırpanlarla uyumludur."
+},
+"GMG1": {
+"imgs": 6,
+"attrs": "Paket İçeriği=Kadıoğlu GMG1 Çanta Olabilen Kapaklı Kamp Mangalı + Mangal Teli Temizleme Aparatı; Ölçüler (Çanta Hali)=En: 28,5 Boy: 45 cm Yükseklik: 18,5 cm",
+"facts": "Kadıoğlu GMG1 Çanta Olabilen Kapaklı Kamp Mangalı, Pratik ve sağlam yapısıyla kamp ve piknikler için ideal bir mangaldır.  1,5 mm dayanıklı galvaniz sacdan üretilmiştir.  Ölçüler: En: 28,5 Boy: 45 cm Yükseklik: 18,5 cm ⚠ Uyarı: Ürün galvaniz kaplamalı sacdan üretilmiştir."
+},
+"CGT17": {
+"imgs": 4,
+"attrs": "Ölçüler=2 x 1 x 1/1.7 m",
+"facts": "Kadmec CGT17 Kuruluma Hazır Kümes , tavuklar ve diğer kümes hayvanları için mükemmel bir koruma sağlar."
+},
+"GM200": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=550 w; Motor Devri=1400; Kapasite=Dakikada 150-180 Gram un (Saatte 9-10 kg); Üst Hazne=1000 gram; Ölçü=26 x 20 x 42 cm",
+"facts": "Kadmec GM200 Ev Tipi Un Değirmeni , farklı tahılları ve kuru gıdaları ihtiyacınız kadar ve taze şekilde öğütebilmenizi sağlayan güçlü ve kullanışlı bir ev tipi değirmendir.  Günlük kullanım için ideal olan bu model, GM100’e göre daha yüksek motor gücüyle daha rahat ve stabil bir öğütme performansı sunar.  550 Watt gücü"
+},
+"GM100": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=370 w; Motor Devri=1400; Kapasite=Dakikada 100 Gram un (Saatte 5-6 kg); Üst Hazne=1000 gram; Ölçü=26 x 20 x 42 cm",
+"facts": "Kadmec GM100 Ev Tipi Un Değirmeni , farklı tahılları ve kuru gıdaları ihtiyacınız kadar ve taze şekilde öğütebilmenizi sağlayan pratik ve kullanışlı bir ev tipi değirmendir.  370 Watt gücündeki elektrik motoru ve 1400 rpm dönüş hızı ile buğday, mısır, pirinç, çavdar gibi pek çok ürünü istenilen incelikte öğütebilir.  Ø"
+},
+"HW40INOX": {
+"imgs": 2,
+"attrs": "İş Hacmi=40 Litre; Enerji Kaynağı=Maksimum 3 bar şebeke suyu basıncı",
+"facts": "Kadmec HW40INOX 40 Litre Balonlu Pres , meyve ve üzümden yüksek aromalı, berrak ve kaliteli meyve suyu elde etmek için balonlu (hidrolik) presleme teknolojisini kullanan modern ve verimli bir makinedir.  Makinenin gıda ile temas eden tüm bölümleri SS304 kalite paslanmaz çelikten üretilmiştir.  Standart ekipman olarak 1"
+},
+"HA80INOX": {
+"imgs": 1,
+"attrs": "İş Hacmi=90 Litre; Enerji Kaynağı=Maksimum 3 bar şebeke suyu basıncı",
+"facts": "Kadmec HA80INOX 90 Litre Balonlu Pres – Devirmeli Hidropres , meyve ve üzümden yüksek aromalı, berrak ve kaliteli meyve suyu elde etmek için geliştirilmiş modern balonlu presleme teknolojisini kullanan profesyonel bir makinedir.  Makinenin taban plakası, kafesi, presleme plakası ve devirmeli şasesi SS304 kalite paslanm"
+},
+"CR18W": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun boya; Sepet Hacmi=18 Litre",
+"facts": "Kadmec CR18W 18 Litre Manuel Meyve, Üzüm, Sebze Sıkım Presi , meyve ve sebzelerin suyunu pratik şekilde elde etmeye yönelik, klasik presleme mantığıyla çalışan dayanıklı bir makinedir.  1: Parçalanmış meyve, sebze veya taneleri patlatılmış üzüm paslanmaz çelik sepetin içerisine yerleştirilir. ) 2: Pres kolu saat yönünd"
+},
+"SH50": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan Gücü (Kriko); Malzeme=Gıdaya temas eden tüm parçalar paslanmaz çelik; Sepet Hacmi=50 Litre",
+"facts": "Kadmec SH50 50 Litre Kriko ile Sıkım Yapılan Üzüm – Meyve Pres Makinesi , yüksek basınçlı presleme gerektiren meyve ve üzüm sıkım işlemleri için tasarlanmış, hidrolik kriko destekli profesyonel bir pres makinesidir.  Standart ekipman olarak 1 adet ahşap blok ve 1 adet filtre torbası ile birlikte gelir.  Eğer üzüm tane"
+},
+"FB18W": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun boya; Sepet Hacmi=18 Litre",
+"facts": "Kadmec FB18W 18 Litre Manuel Meyve, Üzüm, Sebze Sıkma Presi , meyve ve sebzelerin suyunu elde etmek için uzun yıllardır kullanılan geleneksel presleme yöntemine dayalı, sağlam ve pratik bir makinedir.  1: Parçalanmış meyve, sebze veya taneleri patlatılmış üzüm paslanmaz çelik sepetin içerisine doldurulur. ) 2: Presin ü"
+},
+"FP45B": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun metal; Ölçüler=Sepet Hacmi 4,5 Litre (5 Litrelik Su Şişeleriyle Kıyas Ediniz); Kapasite=Tek seferde ortalama 1 - 2 kg Sıkım",
+"facts": "Kadmec FP45B 4,5 Litrelik Mini Mutfak Presi , çeşitli meyve ve sebzelerin suyunu pratik ve verimli şekilde elde etmek için tasarlanmış kompakt ve dayanıklı bir pres makinesidir.  1: Parçalanmış veya dilimlenmiş meyve/sebzeler paslanmaz çelik haznenin içine yerleştirilir. ) 2: Pres kolu saat yönünde çevrildikçe baskı ta"
+},
+"LM50SS1": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=220 V Hane Elektriği; Malzeme=Paslanmaz Çelik; Saatlik Kapasite=Ortalama 2000 kg Yaş Üzüm",
+"facts": "Kadmec LM50SS1 Üzüm Sapı Ayırma ve Dane Patlatma Makinesi, gövdesi ve gıdaya temas eden tüm parçaları paslanmaz çelikten üretilmiş , yüksek hijyen ve uzun ömür sunan profesyonel bir modeldir.  750W gücünde, 1400 dev/dak hızında motoru sayesinde mekanizmasındaki tüm parçaları zorlanmadan ve stabil şekilde çalıştırır."
+},
+"LM40W": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=220 V Ev Elektriği; Malzeme=Gıdaya Uygun Boyalı; Saatlik Kapasite=Ortalama 1500 - 2000 kg Yaş Üzüm",
+"facts": "Kadmec LM40W Üzüm Sapı Ayırma ve Tane Patlatma Makinesi, küçük ve orta ölçekli işletmelerin üretim ihtiyaçlarını karşılamak üzere tasarlanmış, verimli ve dayanıklı bir makinedir.  750W gücünde, 1400 dev/dak hızında motoru sayesinde stabil ve güçlü bir çalışma performansı sağlar."
+},
+"LM50SS": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=220 V Hane Elektriği; Malzeme=Paslanmaz Çelik ve Gıdaya Uygun Plastik Boya; Saatlik Kapasite=Ortalama 2000 kg Yaş Üzüm",
+"facts": "Kadmec LM50SS Üzüm Sapı Ayırma ve Dane Patlatma Makinesi, gıdaya temas eden birçok parçası paslanmaz çelikten üretilmiş, yarı paslanmaz gövde yapısına sahip dayanıklı bir modeldir.  750W gücünde, 1400 dev/dak hızında motoru sayesinde mekanizmasındaki tüm parçaları zorlanmadan ve stabil şekilde çalıştırır."
+},
+"LM30W": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan Gücü; Saatlik Kapasite=Saatlik Ortalama 600 - 1300 kg Yaş Üzüm; Malzeme=Gıdaya uygun boyalı, alüminyum üzüm kırma silindiri",
+"facts": "Kadmec LM30W Üzüm Dane Patlatma Makinesi, küçük ve orta ölçekli işletmeler ile hobi amaçlı kullanıcılar için tasarlanmış kompakt ve dayanıklı bir üzüm işleme ekipmanıdır."
+},
+"GCS": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan Gücü; Saatlik Kapasite=Saatlik Ortalama 500 - 1000 kg Yaş Üzüm; Malzeme=Gıdaya uygun boyalı, alüminyum üzüm kırma silindiri",
+"facts": ""
+},
+"CBFSET1": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği (380V Opsiyonel); SET İÇERİĞİ=Kadıoğlu C25 PRO DİSK SİSTEM Elektrikli Ceviz, Badem ve Fındık Kırma Makinesi, Kadıoğlu TE1 Titreşimli Kabuk Ayırma Yolu, Kadıoğlu Boost500z Ceviz – Badem – Fındık Kabuk Ayırma Makinesi; Ölçüler=66 X 214 X 172 cm",
+"facts": "Ceviz, badem, fındık ve benzeri sert kabuklu yemişlerin kırma ve ayırma işlerini yapan 3’lü makine seti , küçük ve orta ölçekli işletmeler ile evsel kullanım için ideal bir çözümdür.  KADIOĞLU CBFSET1 CEVİZ – BADEM – FINDIK KIRMA VE KABUK AYIRMA SETİ Makine 1: Kadıoğlu C25 PRO DİSK SİSTEM Elektrikli Ceviz, Badem ve Fın"
+},
+"TE1": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Uyumluluk=Kadıoğlu CKK45, Kadıoğlu Boost500Z, Kadıoğlu CKK300, Kadıoğlu CKK50, Kadıoğlu C10",
+"facts": "Kadıoğlu TE1; ceviz, badem, fındık gibi sert kabuklu yemişlerin kırma işlemi sonrasında iç ve dış kabuğun birbirinden ayrılmasına yardımcı olan bir ayırma makinesidir.  Tek yollu titreşimli elek yapısına sahip olan makine, 12V titreşim motoru ile çalışır.  Ayırma başarısı kırılan yemişin çeşidine göre değişmekle berabe"
+},
+"KDM300EKO": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör hidroliği ya da hidrolik dağıtıcılı Kadıoğlu Makine Ataşman Taşıyıcı şaseleri",
+"facts": ""
+},
+"KDT100SEKO": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Hidrolik İhtiyaç=Min. 2 hidrolik çıkışlı traktör (Tavsiye edilen 4) ve dakikada 15 litre hidrolik yağ akışı; Uzunluk=160-260 cm Teleskopik; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 200 cm",
+"facts": ""
+},
+"C25P": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220 V Hane Elektriği; Motor Gücü=0,25 kW; Uzunluk=30 cm; Genişlik=45 cm; Yükseklik=60 cm; Ağırlık=20 kg; Kapasite=Saatlik Ortalama 40-70 kg (Mahsüle göre değişkenlik gösterir)",
+"facts": "Ceviz, badem ve fındık için tasarlanmış Kadıoğlu C25 PRO Disk Sistem kırma aleti küçük üreticiler ya da evsel kullanım için tasarlanmıştır.  C10 Pro Modeli’nin güçlü motorlu versiyonudur.  250w gücünde sessiz çalışan motoru sayesinde ev içinde kullanıma uygundur.  BAŞARI ORANLARI: Ceviz: Chandler ve Fernor gibi, boyutl"
+},
+"KS70F": {
+"imgs": 9,
+"attrs": "Ölçüler=67 x 37 x 47 cm; Ağırlık=27 kg; Baca Çapı=13 cm; Paket İçeriği=Kadıoğlu KS70F Maşınga Kuzine Soba",
+"facts": "Kadıoğlu KS70F Maşınga Kuzine Soba, kompakt ölçülerine rağmen yüksek verim sunan, ısınma ve pişirme ihtiyaçlarını birlikte karşılayan fonksiyonel bir soba modelidir.  Çeşitli Kullanım Alanları Kadıoğlu KS70F; köy ve yayla evleri, bağ-bahçe yapıları, müstakil konutlar, atölyeler ve doğalgaz erişiminin olmadığı alanlar i"
+},
+"KS45F": {
+"imgs": 10,
+"attrs": "Ölçüler=42 x 29 x 45 cm; Ağırlık=17 kg; Baca Çapı=8 cm; Paket İçeriği=Kadıoğlu KS45F Fırın Özellikli Kamp Sobası + 4 parça soba baca borusu + baca şapkası",
+"facts": "Kadıoğlu KS45F, kamp ve açık alan kullanımları için tasarlanmış fırın ve su ısıtma özelliğine sahip, kompakt ve çok amaçlı bir kamp, çadır sobasıdır.  42 x 29 x 45 cm ölçüleri sayesinde taşınması ve konumlandırılması pratiktir.  Kadıoğlu Kuzine Kamp Sobası dayanıklı metal gövdesi ve verimli yanma yapısı ile güvenilir b"
+},
+"KS45": {
+"imgs": 13,
+"attrs": "Ölçüler=42 x 29 x 45 cm; Ağırlık=16,5 kg; Baca Çapı=8 cm; Paket İçeriği=Kadıoğlu KS45 Mangal Özellikli Kamp Sobası + 4 parça soba baca borusu + baca şapkası",
+"facts": "Kadıoğlu KS45, kamp ve açık alan kullanımları için tasarlanmış, kompakt ve çok amaçlı bir çadır sobasıdır.  42 x 29 x 45 cm ölçüleri sayesinde taşınması ve konumlandırılması pratiktir.  Dayanıklı metal gövdesi ve verimli yanma yapısı ile güvenilir bir kullanım sunan Kadıoğlu KS45, ısıtma, pişirme ve mangal ihtiyaçların"
+},
+"5200E-SET": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=5200E Kurutma Makinesi: 380V Trifaze - Nutmec5 Açılı Konveyör 220V Monofaze; Özellik 1 (Kurutma Makinesi)=Bağımsız fan - sıcaklık ve helezon kontrolü ve programlanabilir karıştırıcı çalışma süre ayarı; Özellik 2 (Kurutma Makinesi)=Hassas sıcaklık sensörleri; Enerji Tüketimi (Kurutma Makinesi)=Çalışma Ortalaması: 9,5 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 18,5 kWh; Özellik 1 (Açılı konveyör)=Uyumlu olduğu makinelere hem doldurma hem boşaltma için kullanma imkanı; Özellik 3 (Açılı konveyör)=1 kişinin kolayca yerini değiştirmesine imkan veren dengeli yapı; SET İÇERİĞİ=Kadıoğlu 5200E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi + Kadıoğlu NUTMEC5 4 Metre Açılı Kurutma Makinesi Yükleme Konveyörü",
+"facts": "Kadıoğlu 5200E Kurutma Makinesi ve Kadıoğlu NUTMEC5 Açılı Konveyör’den oluşan ceviz, fındık, badem vb kabuklu yemiş kurutma makinesi seti 2 ayrı makineden oluşmaktadır.  Makine 1: Kadıoğlu 5200E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi 5200E kurutma makinesi; ceviz, fındık, badem gibi kabuklu yemişlerin"
+},
+"BOOST1900E": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; +=Dengeli ceviz besleme fırçası; +=Motor Koruma; +=Elektronik sürücü ile yönetilen hassas hava debisi ayarı",
+"facts": "İçi tam dolmamış, içi çürük cevizler ya da cevizlerin arasındaki kırık kabuk parçacıklarını yüksek isabet oranıyla ayıran makine Kadıoğlu Boost1900E Boş – Çürük Ceviz ayırma makinesi (ceviz üfleme makinesi) cevizlerin ağırlık farkından faydalanarak çalışır."
+},
+"SM1700": {
+"imgs": 11,
+"attrs": "Menşei:=Türkiye; Enerji Kaynağı:=Traktör Hidroliği; Kova Hacmi:=~1,4 - 1,5 m³; Genel Ölçüler:=2100 × 1310 mm; Kova Uzunluğu:=1700 cm; Ağırlık:=~ 470 kg; İdeal Traktör Gücü:=40-80 hp",
+"facts": "Kadıoğlu SM‑1700 Gübrematik, organik gübre (kompost, ahır gübresi, solucan humusu, leonardit vb) uygulamalarını hem yükleme hem de serpme işlemlerini tek bir makineyle gerçekleştiren çok yönlü, kullanışlı bir tarım ekipmanıdır.  SİPARİŞ SONRASI 20 İŞ GÜNÜNDE TESLİM EDİLMEKTEDİR."
+},
+"C10P": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220 V Hane Elektriği; Uzunluk=16 cm; Genişlik=24 cm; Yükseklik=38 cm; Ağırlık=4 kg",
+"facts": "Ceviz, badem ve fındık için tasarlanmış Kadıoğlu C10 PRO Disk Sistem kırma aleti küçük üreticiler ya da evsel kullanım için tasarlanmıştır.  ÇİFT YÖNLÜ KIRMA Disk sistem ve çift yönlü çalışan motor sayesinde saat yönü ya da tersi yönde kırım yapmak mümkündür… BAŞARI ORANLARI: İyi kalitede boyları birbirine yakın olan c"
+},
+"SET002": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği (380V Opsiyonel); +=Hassas ayırma debisi ayarı (Boost3200z); +=Dahili konveyör bant (Boost3200z); +=Motor Koruma (Tüm Makinelerde); +=Elektronik sürücü kontrollü hassas çalışma hızı ayarı (C200E); SET İÇERİĞİ=Kadıoğlu Boost3200z Profesyonel Boş – Çürük Ceviz Ayırma Makinesi (Üfleme Makinesi), Kadıoğlu C200E 2 + 1 Ayıran Tamburlu Ceviz Boylama Makinesi",
+"facts": "Boş – Çürük Cevizleri ayıran Kadıoğlu Boost3200Z Model Bantlı ve invertörlü Profesyonel Boş – Çürük Ceviz ayırma makinesi ve C200 2+1 Ceviz Boylama Makinesi Seti KADIOĞLU SET002 CEVİZ AYIRMA VE BOYLAMA SETİ Makine 1: Kadıoğlu Boost3200z Profesyonel Boş – Çürük Ceviz Ayırma Makinesi (Üfleme Makinesi) İçi tam dolmamış, i"
+},
+"SET003": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği (380V Opsiyonel); +=Hassas ayırma debisi ayarı (Boost1900z); +=Dahili konveyör bant (Boost1900z); +=Motor Koruma (Tüm Makinelerde); +=Elektronik sürücü kontrollü hassas çalışma hızı ayarı (C200E); +=Yükseklik Ayarı (KB150); SET İÇERİĞİ=Kadıoğlu Boost1900z Boş – Çürük Ceviz Ayırma Makinesi (Üfleme Makinesi), Kadıoğlu KB150 Kalibre Besleme Konveyörü, Kadıoğlu C200E 2 + 1 Ayıran Tamburlu Ceviz Boylama Makinesi",
+"facts": "Boş – Çürük Cevizleri ayıran Kadıoğlu Boost1900Z Model Bantlı ve invertörlü Boş – Çürük Ceviz ayırma makinesi ile başlayan bu set; ayırıcı üfleme makinesinden çıkan sağlam cevizlerin boylama makinesine ulaştıran ara taşıyıcı Kadıoğlu KB150 Konveyör ve Kadıoğlu C200E Model Ceviz Boylama Makinesinden oluşmaktadır.  KADIO"
+},
+"HM600Z": {
+"imgs": 10,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Özellik=Silkeleme gelgit mesafesi ayarı; Çekme Bırakma Mesafesi=6 - 8 - 12 cm Ayarlı; Ağırlık=76 kg; Halat Boyu=6 Metre (Zeytin ağaçlarında halat kısaldıkça hasat başarısı artar)",
+"facts": "Halat boyu bilgilendirmesi: İncelediğiniz model zeytin hasadı için uygun olan ölçü olan 6 metre halat ile teslim edilmektedir.  Ağaçlar genç ise 3-4 metreye kadar halat kısaltılabilir.  Seçilen makinenin modeline göre değişmekle beraber Kadıoğlu Halatlı Silkeleme Makineleri hasat esnasında ağacın bağlanan kısmını 5-12"
+},
+"HMXS2": {
+"imgs": 3,
+"attrs": "Paket İçeriği=4 Adet Kadıoğlu HMX (EMR400) Zeytin Hasat Makinesi Lastiği",
+"facts": "Kadıoğlu HMX ve EMR400 Zeytin Hasat Makineleri ile uyumlu yüksek kaliteli esnek kauçuktan üretilmiş dayanıklı kanca lastikleri."
+},
+"HMXS1": {
+"imgs": 1,
+"attrs": "Paket İçeriği=1 HMX (EMR400) Zeytin Hasat Kancası + 2 Adet Zeytin Hasat Lastiği + 2 Adet Bağlantı Civatası",
+"facts": "Kadıoğlu HMX ve EMR400 Zeytin Hasat Makineleri ile uyumlu kanca – lastik seti 1 adet kanca ve 2 adet kauçuk kanca lastiğinden oluşur."
+},
+"ON1": {
+"imgs": 6,
+"attrs": "Paket İçeriği=Kadmec Motorlu Tırpan Önlüğü",
+"facts": ""
+},
+"HM600V": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Özellik=Silkeleme gelgit mesafesi ayarı; +=Ağırlık eklenebilir sabitleme sehpası; Çekme Bırakma Mesafesi=10 - 12 - 14 cm Ayarlı; Paket İçeriği=Kadıoğlu VEGA Ağaç Silkme Makinesi, Çelik Halat Seti, Sapan Seti",
+"facts": "Standart donanım: Makine, 10 metre uzunluğunda çelik halata ek olarak; 5 metre uzunluğunda ve 3 ton taşıma kapasiteli polyester vinç sapanı ile birlikte gelir."
+},
+"CKK45": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kapasite=1 saatte ortalama 60-80 kg ceviz; Makine Ebatları=40 x 22 x 16 cm",
+"facts": "Kadıoğlu CKK45 ceviz kırma makinesi, saatte ortalama 60–80 kg ceviz kırma kapasitesine sahiptir ve 2 kademeli hız ayarı sunar.  Sessiz ve yüksek torklu motoru sayesinde: Sert-çetin cevizleri ve fındıkları kolayca kırar, Ev içi kullanım için idealdir 12V motoru oldukça sessiz çalışır."
+},
+"SPDK1": {
+"imgs": 1,
+"attrs": "Paket İçeriği=1 Adet Koruyucu Kapak, 1 Adet Koruyucu Kapak Fırçası; Uyumlu Olduğu Modeller=SPD1, SPD2, SPDEKO",
+"facts": ""
+},
+"CKS100": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=100 Litre (Tek seferde ortalama 70-75 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Kadıoğlu CKS100 Ceviz Soyma Makinesi , 100 litrelik geniş kazan hacmi sayesinde yerli ya da yabancı fark etmeksizin tüm ceviz çeşitlerini nazik ve hızlı bir şekilde soyar.  İşlem Süresi ve Kapasite: Yeşil kabuğun durumuna bağlı olarak, bir kazan dolusu cevizin soyulması 3 ila 9 dakika sürmektedir.  Tek seferde 60–70 kg"
+},
+"VB180": {
+"imgs": 11,
+"attrs": "Enerji Kaynağı (Soyma Makinesi)=220V Hane Elektriği; Kazan Hacmi (Soyma Makinesi)=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi (Soyma Makinesi)=1,2 mm Çelik Rende ST37 Çelik; Özellik 1 (Soyma Makinesi)=Motor Koruması; Enerji Kaynağı (Hasat Makinesi)=Traktör PTO Çıkışı; Çekme Bırakma Mesafesi=10 cm; Set İçeriği=Kadıoğlu CKS130180EKO 180 Litre Rendeli Tip Ceviz Soyma Makinesi Kadıoğlu Vibrope Halatlı Ağaç Silkme Makinesi",
+"facts": "Kadıoğlu Vibrope Ceviz Hasat Makinesi ve Kadıoğlu 180 Litre Rendeli Ceviz Soyma Makinesi Seti (Set Fiyatıdır) Makine 1: Kadıoğlu CKS130180EKO (180 Litre) Rendeli Ceviz Soyma Makinesi: Kadıoğlu CKS130180EKO Ceviz Soyma Makinesi tüm cevizler için ideal çalışma devrine sahiptir.  180 Litre kazan hacmine sahip makine kazan"
+},
+"USTA1": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı (Soyma Makinesi)=220V Hane Elektriği; Kazan Hacmi (Soyma Makinesi)=280 Litre (Tek seferde ortalama 160-200 kg ceviz soyar); Aşındırıcı Tipi (Soyma Makinesi)=Çelik Bıçak; Özellik 1 (Soyma Makinesi)=Hassas Devir Ayarı; Özellik 2 (Soyma Makinesi)=Zaman Ayarı; Özellik 3 (Soyma Makinesi)=Tork kontrol ve motor koruma; Özellik 4 (Soyma Makinesi)=Fuji Elektronik Kontrol Sürücüsü; Enerji Kaynağı (Hasat Makinesi)=Traktör PTO Kuyruk Mili; Özellik (Hasat Makinesi)=Silkeleme gelgit mesafesi ayarı; Çekme Bırakma Mesafesi (Hasat Makinesi)=6 - 8 - 12 cm Ayarlı; Ağırlık (Hasat Makinesi)=76 kg; Model (Hasat Makinesi)=HM600M; SET İÇERİĞİ=Kadıoğlu Vibrope Master Halatlı Ağaç Silkme Makinesi (Silkeleme Ayarlı, Ağır Model) Kadıoğlu Nutmec280ED2 280 Litre Mikserli ve Bıçaklı Tip Profesyonel Ceviz Soyma Makinesi",
+"facts": "PROFESYONELLER İÇİN Kadıoğlu Vibrope Master Ceviz Hasat Makinesi ve Kadıoğlu Nutmec280ED2 Ceviz Soyma Makinesi Seti (Set Fiyatıdır) Makine 1: Kadıoğlu Nutmec280ED2 (280 Litre) Hızlı Ceviz Soyma Makinesi: Kadıoğlu Nutmec280ED2 Model Ceviz Soyma Makinesi kullanım ömrü boyunca garantili çelik rendelere, her cins cevizin h"
+},
+"MX20E": {
+"imgs": 3,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Enerji Tüketimi=Çalışma Ortalaması: 17,5 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 33 kWh; İş Hacmi=3 katlı yapı 9500 Litre iş hacmine sahiptir. Ortalama 3000-4500 kg cevizi tek seferde kurutmaktadır.",
+"facts": "Kadıoğlu MX20E Kabuklu Yemiş Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin yüksek hacimli kurutulması için geliştirilmiş profesyonel bir kurutma makinesidir.  İş Hacmi ve Kurutma Süresi 3 katlı yapı ile toplam 9500 litre iş hacmi sunar.  MX20P modeli , cevizde tek seferde yaklaşık 3000-4500 kg mah"
+},
+"BSP36S": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun boya; Sepet Hacmi=36 Litre",
+"facts": "Çeşitli meyve ve sebzelerin sıkılması için yüzlerce yıldır kullanılan geleneksel sıkım presi Kadmec BSP36S 36 Litre Manuel Meyve, Üzüm, Sebze Sıkma Presi NASIL KULLANILIR?  1: Parçalanmış meyve, sebze ya da taneleri patlatılmış üzüm paslanmaz çelik sepetin içerisine doldurulur. ) 2: Presin üzerindeki kol saat yönüne çe"
+},
+"SSP-18S": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun boya; Sepet Hacmi=18 Litre",
+"facts": "1: Parçalanmış meyve, sebze ya da taneleri patlatılmış üzüm paslanmaz çelik sepetin içerisine doldurulur. ) 2: Presin üzerindeki kol saat yönüne çevrildikçe pres tablası sepetin içerisindeki ürüne baskı yapmaya başlar.  3: Presten kova çıkartılır içerisindeki posa farklı bir kaba alınarak yeniden sıkıma hazır hale get"
+},
+"DM1509": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=0,9 kw; Diskler=Taş ve Çelik; Taş Ebatları=14 cm çap 2 cm kalınlık; Kapasite=40-60 kg/saat (Öğütülecek olan mahsüle göre değişir); Model=DM1509",
+"facts": "Kadmec DM1509 Ev Tipi Un Değirmeni Buğday, Mısır, Pirinç, Karabuğday, Nohut, Soya, Arpa, Çavdar vb granül biçiminde olan mahsüllerden un elde etmek için tasarlanmıştır."
+},
+"KB150": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Ev elektriği; Uzunluk=2 metre; Doğrudan Uyumlu Makineler=C300E, C200E Ceviz Kalibre(Boylama) Makineleri; +=PVC Bant; +=Manuel Yükseklik Ayarı",
+"facts": "Kadıoğlu KB150 modeli, Kadıoğlu C300E ve C200E modeli olan ceviz kalibre(boylama) makinelerin beslemesinde kullanılır.  KB150 ile beslenen cevizlerin boylanma yüzdesi artmaktadır, makineye sürekli olarak aynı oranda ceviz beslemesinden dolayı çalışma performansını arttırarak maksimum verime ulaşmanızı sağlar.  KB150 mo"
+},
+"T.OBY.071": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.100": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.104": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.103": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.101": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"KF85B": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=2000 mAh Lityum Batarya; Güneş Paneli=3,3W; Güvenlik=Anti-sıkışma otomatik geri açılma sistemi; Çalışma Modları=Zamanlayıcı / ışık sensörü / manuel; Yapı=Hava koşullarına dayanıklı; Boyut=4,7 x 28 x 37,9 cm; Gövde Malzemesi=ABS + Alüminyum Alaşım",
+"facts": "Kadmec KF85B, kümeslerde giriş-çıkış kontrolünü otomatik hale getirmek için geliştirilmiş ışık sensörü ve zamanlayıcı kontrollü akıllı ortadan açılır kümes kapısıdır .  Cihaz, 2000 mAh dahili batarya ile çalışır ve 3. 3W güneş paneli üzerinden şarj edilebilir."
+},
+"KF93": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=2000 mAh Lityum Batarya + Güneş Paneli 3,3W; Güneş Paneli=3.3W Solar Panel; Güvenlik=Anti-sıkışma otomatik geri açılma sistemi; Çalışma Modları=Işık sensörü + zamanlayıcı; Yapı=Hava koşullarına dayanıklı; Kapı Ölçüsü=36,32 × 27,4 × 3,77 cm",
+"facts": "Kadmec KF93, kümeslerde giriş-çıkış kontrolünü otomatik hale getirmek için geliştirilmiş ışık sensörü ve zamanlayıcı kontrollü akıllı kümes kapısıdır .  Cihaz, 2000 mAh dahili batarya ile çalışır ve enerji ihtiyacını 3. 3W güneş paneli üzerinden karşılayabilir.  Kullanım ve Montaj Önerileri 1.  Ürün ölçüleri: 36,32 × 2"
+},
+"KF90": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=12V 1500mA, 12V Adaptör; Batarya Kapasitesi=2500 mAh; Fan Ölçüsü=12 x 12 x 2,5 cm; Sensör Sistemi=Kızılötesi (IR) hayvan algılama sensörü; Kullanım Alanı=Tavuk kümesi ve diğer kanatlı hayvan barınakları, köpek kulübeleri, karavanlar",
+"facts": "Kadmec KF90 Otomatik Çalışan Havalandırma Fanı , kümes, kümes ekipmanları, küçük hayvan barınakları ve benzeri kapalı alanlarda hava sirkülasyonunu artırmak için geliştirilmiştir.  Dahili 2500 mAh bataryaya sahip olan sistem, 12V güneş paneli veya 12V adaptör ile çalıştırılabilir ve yaklaşık 1 saat içerisinde şarj edil"
+},
+"KF100B": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=2500 mAh Lityum Batarya + Güneş Enerjisi + 12V Adaptör; Ölçüler=24 x 35 cm; Çalışma Modları=Sürekli çalışma / Zamanlayıcı / Sensör kontrollü; Sensör Sistemi=Kızılötesi (IR) hayvan algılama sensörü; Sensör Çalışma Süresi=Algılama sonrası 10 dakika; Kullanım Alanı=Tavuk kümesi ve diğer kanatlı hayvan barınakları, köpek kulübeleri",
+"facts": "Kadmec KF100B Güneş Enerjili Otomatik Kümes Havalandırma Sistemi , kümes içerisindeki hava sirkülasyonunu artırmak ve daha sağlıklı bir yaşam ortamı oluşturmak için geliştirilmiştir.  Dahili 2500 mAh bataryası , güneş paneli veya adaptör ile şarj edilebilir.  Yaklaşık 1 saatlik şarj süresi ile kısa sürede yeniden kulla"
+},
+"KF01": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=5000 mAh Lityum Batarya; Ölçüler=24 x 35 cm; Güneş Paneli=7W; Güvenlik=Anti-sıkışma otomatik geri açılma sistemi; Çalışma Modları=Zamanlayıcı / ışık sensörü / manuel / APP kontrol; Yapı=Hava koşullarına dayanıklı; Boyut=34 × 31 × 3,7 cm; Gövde Malzemesi=ABS + Alüminyum Alaşım",
+"facts": "Kadmec KF01 Yana Açılır Otomatik Kümes Kapısı , tavuk kümeslerinde giriş-çıkış kontrolünü otomatik hale getirmek için geliştirilmiş, yana açılır mekanizmaya sahip akıllı kapı sistemidir .  Enerji tarafında 5000 mAh batarya kapasitesi + 7 W solar panel ile desteklenen güçlü bir yapı bulunur.  Kullanım ve Montaj Öneriler"
+},
+"KM12S": {
+"imgs": 11,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Tavuk Yumurtası Kapasitesi=12; Bıldırcın Yumurtası Kapasitesi=12; Nem Ölçer=Var; Termometre=Var; Ekran=Geniş LCD ekran; Yumurtalama Sistemi=Otomatik çevirme + geri sayım; Nem Kontrolü=Otomatik nemlendirme / nem düşürme; Çalışma Modları=Manuel + akıllı tür modları; Güç=Adaptör + yedek batarya desteği; Boyut=Boyut",
+"facts": "Kadmec KM12S 12 Yumurtalı Kuluçka Makinesi , ev ve küçük ölçekli üretimler için geliştirilmiş, yüksek verimlilik sağlayan tam otomatik kuluçka sistemidir ."
+},
+"KF77": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=2000 mAh Lityum Batarya; Ölçüler=24 x 35 cm; Güneş Paneli=3.3W Solar Panel; Güvenlik=Anti-sıkışma otomatik geri açılma sistemi; Çalışma Modları=Otomatik / Zamanlı; Yapı=Hava koşullarına dayanıklı; Boyut=Kesim ölçüsü: 30 × 25,4 cm, Kapı açıklığı: 28,7 × 22,1 cm, Tam Kapı ölçüsü: 28 × 37,9 × 4,68 cm",
+"facts": "Kadmec KF77 Işık Sensörlü ve Zamanlayıcılı Otomatik Kümes Kapısı , kümeslerde tavukların giriş ve çıkışını otomatik olarak kontrol etmek için tasarlanmış, güvenlik ve kullanım kolaylığını bir arada sunan akıllı bir sistemdir.  2000 mAh dahili lityum batarya ve 3. 3W solar panel ile desteklenen enerji yapısı sayesinde d"
+},
+"MGF1": {
+"imgs": 4,
+"attrs": "Gövde Malzemesi=ABS ve PP Plastik; Yumurta Toplama Sistemi=Özel Hazneli Yuvarlanma Sistemi; Kullanım Alanı=Tavuk Kümesleri",
+"facts": "Kadmec MGF1 MG Serisi İçin Folluk , MG serisi tavuk folluk sistemleriyle uyumlu olarak tasarlanmış, yumurta toplama sürecini daha düzenli ve hijyenik hale getiren bir tamamlayıcı parçadır."
+},
+"MG05L": {
+"imgs": 2,
+"attrs": "Gövde Malzemesi=Galvaniz Çelik + PP Plastik; Kullanım Alanı=Tavuk Kümesleri; Bölme Sayısı=5 Gözlü; Ayak Tipi=Metal Ayaklı; Yumurta Toplama Sistemi=Yuvarlanmalı Toplama Tepsisi; Montaj=Kolay Kurulum; Havalandırma=Var",
+"facts": "Kadmec MG05L 5 Gözlü Tavuk Folluğu , galvaniz çelik ve PP plastikten üretilmiş dayanıklı yapısıyla büyük sürüler için uygun, pratik bir yumurtlama çözümüdür.  5 bölmeli tasarımı sayesinde aynı anda birden fazla tavuk için düzenli kullanım sağlar."
+},
+"MG03-S": {
+"imgs": 2,
+"attrs": "Gövde Malzemesi=Galvaniz Çelik + PP Plastik; Kullanım Alanı=Tavuk Kümesleri; Bölme Sayısı=3 Gözlü; Ayak Tipi=Metal Ayaklı; Yumurta Toplama Sistemi=Yuvarlanmalı Toplama Tepsisi; Montaj=Kümes dışına monte edilen sistem; Havalandırma=Var",
+"facts": "Kadmec MG03-S 3 Gözlü Tavuk Folluğu , kümes dışına monte edilen yapısıyla tasarlanmış, dayanıklı ve pratik bir yumurtlama çözümüdür."
+},
+"MG3L": {
+"imgs": 2,
+"attrs": "Gövde Malzemesi=Galvaniz Çelik + PP Plastik; Kullanım Alanı=Tavuk Kümesleri; Bölme Sayısı=3 Gözlü; Ayak Tipi=Metal Ayaklı; Yumurta Toplama Sistemi=Yuvarlanmalı Toplama Tepsisi; Montaj=Kolay Kurulum; Havalandırma=Var",
+"facts": "Kadmec MG3L 3 Gözlü Tavuk Folluğu , yumurtacı tavuklar için hijyenik, dayanıklı ve düzenli bir yumurtlama alanı sunmak amacıyla tasarlanmıştır."
+},
+"NG7": {
+"imgs": 4,
+"attrs": "Gövde Malzemesi=ABS ve PP Plastik; Yumurta Toplama Sistemi=Özel Hazneli Yuvarlanma Sistemi; Kullanım Alanı=Tavuk Kümesleri",
+"facts": "Kadmec NG7 Asılabilir Tavuk Folluğu , yumurtacı tavuklar için hijyenik ve güvenli bir yumurtlama alanı oluşturmak amacıyla tasarlanmıştır."
+},
+"EU10": {
+"imgs": 6,
+"attrs": "Çalışma=Matkap ile çalışır (Ürüne matkap dahil değildir); Parmak Tipi=Avrupa Birliği Standartlarına A Tipi Kauçuk Parmak; Paket İçeriği=Kadmec EU10 Matkapla Çalışan Tavuk (Kanatlı Hayvan) Tüy Yolma Makinesi (Matkap hariçtir)",
+"facts": "Kadmec EU10 Matkapla Çalışan Tavuk (Kanatlı Hayvan) Tüy Yolma Makinesi , tavuk, hindi, ördek, kaz ve beç tavuğu gibi kanatlı hayvanların tüylerinin hızlı ve pratik şekilde temizlenmesi için geliştirilmiştir."
+},
+"TY190B": {
+"imgs": 5,
+"attrs": "Güç=1500W; Malzeme=Paslanmaz Çelik; Parmak Tipi=Avrupa Birliği Standartlarına 164 B Tipi Kauçuk Parmak; Tambur Çapı=60 cm; Hareket Kabiliyeti=Tekerlekli; Anahtar Tipi=Su Geçirmez Açma/Kapama Anahtarı",
+"facts": "Kadmec TY190B Tavuk Tüy Yolma Makinesi , kanatlı hayvan yetiştiriciliğinde tüy yolma işlemlerini hızlı ve pratik hale getirmek için geliştirilmiştir.  60 cm tambur çapı , 1500 W güçlü motoru ve 164 adet B Tipi kauçuk parmağı sayesinde tavuk, ördek ve benzeri kanatlı hayvanların tüylerini kısa sürede etkili şekilde temi"
+},
+"TOB205": {
+"imgs": 5,
+"attrs": "Misina Salma Sistemi=Tap & Go (Yere vurunca otomatik salan sistem); Uyumlu Motor Gücü=42 - 50 cc; Misina Uyumu=2,7 - 3,5 mm aralığında tüm misinalar; Kullanım Alanı=Çim, yoğun ot ve yabani ot temizliği; Uyumluluk=HUSQ marka 42 cc ve üzeri motorlu tırpanlara uyumludur; Paket İçeriği=Kadmec Rulmanlı Misina Başlığı",
+"facts": "2,7 mm – 3,5 mm misinalarla uyumludur.  Yüksek Kapasiteli Misina Makarası 2,7 mm – 3,5 mm arası misinalarla uyumlu geniş hacimli yapı."
+},
+"TOB201": {
+"imgs": 5,
+"attrs": "Misina Salma Sistemi=Tap & Go (Yere vurunca otomatik salan sistem); Uyumlu Motor Gücü=42 - 50 cc; Misina Uyumu=2,7 - 3,5 mm aralığında tüm misinalar; Kullanım Alanı=Çim, yoğun ot ve yabani ot temizliği; Uyumluluk=Çin menşeili motorlu tırpanlar, Oleo-Mac vb universal diş bağlantısı olan tırpanlar; Paket İçeriği=Kadmec Rulmanlı Misina Başlığı - Universal",
+"facts": "2,7 mm – 3,5 mm misinalarla uyumludur.  Yüksek Kapasiteli Misina Makarası 2,7 mm – 3,5 mm arası misinalarla uyumlu geniş hacimli yapı."
+},
+"TOB404": {
+"imgs": 3,
+"attrs": "Paket İçeriği=Kadmec Çubuklu Başlık - Universal + 2 Yedek Misina Yüzüğü; Uyumluluk=Çin menşeili motorlu tırpanlar, Oleo-Mac vb universal diş bağlantısı olan tırpanlar",
+"facts": "Başlık, 3,5 mm kalınlığa kadar düz, yuvarlak ve kare kesitli tüm misinalarla uyumludur."
+},
+"2600E-SET": {
+"imgs": 10,
+"attrs": "Enerji Kaynağı=2600E Kurutma Makinesi: 380V Trifaze - Nutmec5 Açılı Konveyör 220V Monofaze; Özellik 1 (Kurutma Makinesi)=Bağımsız fan - sıcaklık ve helezon kontrolü ve programlanabilir karıştırıcı çalışma süre ayarı; Özellik 2 (Kurutma Makinesi)=Hassas sıcaklık sensörleri; Enerji Tüketimi (Kurutma Makinesi)=Çalışma Ortalaması: 9,5 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 18,5 kWh; Özellik 1 (Açılı konveyör)=Uyumlu olduğu makinelere hem doldurma hem boşaltma için kullanma imkanı; Özellik 3 (Açılı konveyör)=1 kişinin kolayca yerini değiştirmesine imkan veren dengeli yapı; SET İÇERİĞİ=Kadıoğlu 2600E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi + Kadıoğlu NUTMEC5 4 Metre Açılı Kurutma Makinesi Yükleme Konveyörü",
+"facts": "Kadıoğlu 2600E Kurutma Makinesi ve Kadıoğlu NUTMEC5 Açılı Konveyör’den oluşan ceviz, fındık, badem vb kabuklu yemiş kurutma makinesi seti 2 ayrı makineden oluşmaktadır.  Makine 1: Kadıoğlu 2600E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi 2600E kurutma makinesi; ceviz, fındık, badem gibi kabuklu yemişlerin"
+},
+"KBB124": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Bıçak Boyu=Siparişe göre ayarlanır boylar arası fiyat farkı yoktur; Özellik=4 yönlü pistonla hareket, hidrolik kumanda kolu, çift hareketli çalışan çift bıçak; Traktör Bağlantısı=Opsiyoneldir 3 askı kolu ya da traktör ön ağırlığı kısmına bağlanacak şekilde teslim edilebilir",
+"facts": "Kadıoğlu KBB124 Tek Yönlü 4 Pistonlu 2 Bıçaklı Bağ ve Bodur Meyve Bahçesi Filiz Kesme ve Budama Makinesi, 2–2,5 cm’e kadar kalınlıktaki dallarda çapaksız ve pürüzsüz kesim performansı sunar."
+},
+"CKS90D": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=0,75 kW; Kazan Hacmi=80 Litre (Tek seferde ortalama 50-60 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Hassas Devir Ayarı; +=Tork kontrol ve motor koruma",
+"facts": "Kadıoğlu CKS90D Ceviz Soyma Makinesi elektronik sürücü ile kontrol edilen hassas çalışma devri ayarına sahiptir.  90 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizin yeşil"
+},
+"YC301AUC4": {
+"imgs": 1,
+"attrs": "Paket İçeriği=Kadıoğlu NANO - Herba İlaçlama Nozulu Plastik Uç Yedekleri 4 adet",
+"facts": "Kadıoğlu Nano ve Herba Ot İlaçlama Aparatları ile uyumlu Plastik Nozul Ucu (4 Adet) (Kullanılan tarafın aşınmış olması ihtimaline karşı set olarak değiştirilmesi tavsiye edilir) Uyarı: Bu ürün tek başına çalışmaz, yedek parçadır ."
+},
+"CKAPRO1": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=Trifaze (380V); Saatlik Kapasite=100 kg; Makine Seti İçeriği=Kadıoğlu CKK300 Vurmatik Sistem 3 Yollu Ceviz Kırma Makinesi, Kadıoğlu Boost500z Ceviz – Badem – Fındık Kabuk Ayırma Makinesi, Kadıoğlu CKA300 Ceviz İçi ve Ceviz Kabuğu Ayırma Makinesi (Titreşimli ve Fanlı)",
+"facts": ") 1 – Kadıoglu CKK300 Vurmatik Sistem 3 Yollu Ceviz Kirma Makinesi Boylamaya gerek kalmadan cevizleri kontrollü sekilde kırarak iç verimini korur 2 – Kadıoglu Boost500z Ceviz – Badem – Findik Kabuk Ayirma Makinesi Kırma sonrası içinde hiç ceviz kalmamış ceviz kabuklarını, iç ayırma işlemi öncesinde ayırır.  3 – Kadıogl"
+},
+"TAKS011": {
+"imgs": 4,
+"attrs": "Paket İçeriği=Kadmec Ot Yatırma (Desteleme, Namlu Yapma Aparatı) (Görseldeki redüktör ve testere hariçtir.); Genel Ölçü=Toplam Uzunluk: 58 cm - Yükseklik 34 cm; Ot Yatırma Kısmı Ölçüsü=Uzunluk 38 cm - Yükseklik 34 cm; Uyumluluk=26 ve 28 cm boru çaplı motorlu tırpanlar",
+"facts": ""
+},
+"TAKS0001": {
+"imgs": 8,
+"attrs": "Paket İçeriği=Kadmec Motorlu Tırpanlar İçin Fidan Bitki Koruma Aparatı (Görseldeki redüktör ve testere hariçtir.); Korumalık Çapı=28 cm; Uyumluluk=26 ve 28 cm boru çaplı motorlu tırpanlar",
+"facts": "Öne Çıkan Özellikler Tam Çevresel Koruma: 28 cm çapındaki geniş koruma halkası, bıçak veya misinanın bitkiye temasını engelleyerek güvenli ot biçmesağlar.  Evrensel Uyumluluk: 26 mm ve 28 mm boru çapına sahip tüm motorlu tırpan modelleri ile uyumludur."
+},
+"KDM100": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri (Opsiyonel)=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li ve 3'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti; Makine İçeriği=Kadıoğlu KDM1 Standart Boy Duyargalı Makine, Kadıoğlu KDM203 4'lü Diskaro Ataşmanı",
+"facts": "İncelediğiniz model duyargalı çalışan 4’lü diskaro ataşmanlı duyargalı çapa makinasıdır.  Duyarga sistemi 4 yıl garantilidir."
+},
+"KDM105U6": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 210-320 cm aralığında; Makine İçeriği=Kadıoğlu EKO Duyargalı Çapa Makinesi Şasisi, KDM207 6'lı Diskaro Ataşmanı; Opsiyonel Ataşman Seçenekleri=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li, 3'lü, 4'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti",
+"facts": "Duyarga sistemi 4 yıl garantilidir.  Sizlere bilgi vermekten memnuniyet duyarız… KLASİK DİKİM BAHÇELER VE TAÇLI AĞAÇLARIN ALTINDA ÇALIŞACAK ÖZEL ÖLÇÜLER AYNI MAKİNEYE BAĞLANABİLEN FARKLI ATAŞMAN SEÇENEKLERİ: (OPSİYONELDİR, BU SAYFADA 6’LI DİSKARO ATAŞMANLI KADIOĞLU EKO DUYARGALI ÇAPA MAKİNESİ TANITILMAKTADIR."
+},
+"NANOKB2": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Paket İçeriği=2 Adet Nano Nozul Seti, 1 Adet Yedek Nano Ucu, 2 Adet Yedek Nano İçi (Dar Giriş), 2 Adet Kolay Nano Nozul Bağlantı Aparatı Sağ Sol, Adet Bağlantı Civata Somunu",
+"facts": "3D yazıcı ile yüksek kaliteli, dayanıklı malzemeler kullanılarak üretilen bağlantı aparatı sayesinde, nozulların tüm metal yüzeylere montajı oldukça pratik ve hızlı bir şekilde yapılabilir.  Nano XN nozullarının çalışma basıncı 2-5 bar aralığındadır.  Tek nozul ile elde edilebilen maksimum püskürtme genişliği 4,5 – 5"
+},
+"KDR101S": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=Traktör Hidrolik Sistemi; Güç İhtiyacı=180 bar basınç, dakikada 30 lt/dak yağ akışı ve 2 hidrolik çıkışı olan traktörler; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti; Duyarga Özelliği=Piston çift yönlü çalışmaktadır; Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri=3'lü, 4'lü Diskaro Ataşmanları, 2'li ve 3'lü Kapama Ataşmanları, Bıçak Ataşmanı, Traktör Tırpanı Ataşmanı (Tümü Opsiyoneldir); Makine İçeriği=Kadıoğlu KDR101 Roto Toprak Frezeli Duyargalı Çapa Makinesi + Kadıoğlu KDR203 – Kadıoğlu Roto İle Uyumlu Traktör Tırpanı Ataşmanı",
+"facts": "Kolay ve Hassas Kontrol Makinede bulunan 3 fonksiyonlu kumanda kolu , operatöre pratik bir kullanım sunar."
+},
+"KDT100M": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=Traktör; Uzunluk=160-260 cm Teleskopik; Hidrolik İhtiyaç=Min. 2 hidrolik çıkışlı traktör (Tavsiye edilen 4) ve dakikada 20 litre hidrolik yağ akışı; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 200 cm; Makine İçeriği=Kadıoğlu KDT100M Ecoskid Traktör Tırpanı ve 4 mm - Kare - 500 Metre Top Motorlu Tırpan Misinası",
+"facts": "Standart motorlu tırpan misinalarıyla uyumludur (tavsiye edilen min 4 mm kalınlık ) ve yeni misina besleme sistemi oldukça kolaydır.  Tek seferde toplam 100 metre misina sarılabilir.  Kadıoğlu Traktör Ot Tırpanı Öne Çıkan Özellikleri Pistonlu uzayıp kısalma Düşük ve yüksek devirle çalışma Tamburunda Fabrika çıkış olar"
+},
+"X500": {
+"imgs": 9,
+"attrs": "Boş Ağırlık=40 kg; Dolu Ağırlık=Kum doldurulduğunda kendi ağırlığı olan 40 kg’a ek olarak 60 kg daha ilave edilebilir. Toplam ağırlık 100 kg’a ulaşır.; Çelik Çivi Sayısı=45; Çelik Çivi Uzunluğu=7,5 cm (Batma düzeyi eklenen ağırlıkla ayarlanır); Silindir Çapı=35 cm çivisiz, 50 cm çivili",
+"facts": "Daha Sağlıklı Çim İçin Etkili ve Kolay Havalandırma Kadıoğlu X500 Çim Havalandırma Silindiri, sıkışmış toprağı gevşeterek çim köklerinin hava, su ve besinle daha iyi buluşmasını sağlayan profesyonel ve kolay kullanılan bir havalandırma silindiridir.  50 cm iş genişliği sayesinde küçük ve orta ölçekli alanlarda hızlı il"
+},
+"SAMURAI.Y9": {
+"imgs": 1,
+"attrs": "Paket İçeriği=9 adet Kadmec Samurai Başlık yedek bıçağı",
+"facts": ""
+},
+"T.MSK.006P": {
+"imgs": 7,
+"attrs": "Özellik=Ergonomik, dayanıklı ve esnek malzeme",
+"facts": ""
+},
+"ON1PRO": {
+"imgs": 5,
+"attrs": "Paket İçeriği=Kadmec Motorlu Tırpan Önlüğü",
+"facts": ""
+},
+"NANO600": {
+"imgs": 10,
+"attrs": "Tank Hacmi=600 Litre; Pompa Özelliği=3 pistonlu - membranlı; Maks Basınç=50 Bar; Maks Debi=80 Litre / dakika; Güç=9,9 hp; Hava Tüpü Basıncı=3-4 Bar; Özellik=Karıştırıcılı; Makine İçeriği=Üntar UT60 600 Litre İlaçlama Pulverizatörü + Kadıoğlu Nano B Damla Önleyicili, Bahçe Tipi Ot İlaçlama Aparatı + 2 adet 2 metre ilaçlama hortumu + Traktör Şaftı",
+"facts": "Kadıoğlu NANO600 600 Litre Bağ – Bahçe Ot İlaçlama Makinesi, Üntar markalı 80 Litre/Dakika debi ve 50 bar basınç üretebilen asılır tip ilaçlama makinesine ve Kadıoğlu Nano B Ot İlaçlama Aparatına Sahip kaliteli bir ot ilaçlama (herbisit) makinesidir.  Makine içeriği: Üntar Ut 600 600 Litre Asılır Tip İlaçlama Makinesi"
+},
+"EM13": {
+"imgs": 1,
+"attrs": "Güç=1,3 kW 19000 rpm; Uyumluluk=Kadmec Euromill-50 ve 60 Serisi Makineler",
+"facts": "Euromill-25 serisi yem kırma ve un değirmenleri ile uyumlu olan EM10 elektrik motoru, makinenizin performansını korumak için geliştirilmiş güvenilir bir yedek parçadır .  1,3 kW güç ve 19000 rpm devir kapasitesi ile yüksek verimli ve dengeli bir çalışma sağlar.  110V / 220V voltaj uyumu sayesinde farklı elektrik sistem"
+},
+"EM10": {
+"imgs": 1,
+"attrs": "Güç=1,0 kW 19000 rpm; Uyumluluk=Kadmec Euromill-25 Serisi Makineler",
+"facts": "Euromill-25 serisi yem kırma ve un değirmenleri ile uyumlu olan EM10 elektrik motoru, makinenizin performansını korumak için geliştirilmiş güvenilir bir yedek parçadır .  1,0 kW güç ve 19000 rpm devir kapasitesi ile yüksek verimli ve dengeli bir çalışma sağlar.  110V / 220V voltaj uyumu sayesinde farklı elektrik sistem"
+},
+"C200EXL": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Makine Uzunluğu=280 cm; Tambur Ölçüleri=80 cm Çap x 250 cm Boy; İş Kapasitesi=1500 kg - 1800 kg; +=Elektronik sürücü kontrollü hassas çalışma hızı ayarı; +=Motor koruma ve tork kontrol",
+"facts": "Kadıoğlu C200E XL Ceviz Boylama Kalibre Makinesi kabuklu cevizi 3 farklı ebata ayırmaktadır.  İncelemekte olduğunuz model; Kadıoğlu C200E Ceviz Boylama Makinesi’nin iş kapasitesi arttırılmış versiyonudur.  İsabet oranı C200E Modeli ile aynı olmakla beraber, ceviz için saatlik ortalama 1500 kg – 1800 kg ayırma kapasites"
+},
+"YC301AUC2": {
+"imgs": 1,
+"attrs": "Paket İçeriği=Kadıoğlu NANO - Herba İlaçlama Nozulu Plastik Uç Yedekleri",
+"facts": "Kadıoğlu Nano ve Herba Ot İlaçlama Aparatları ile uyumlu Plastik Nozul Ucu (2 Adet) (Kullanılan tarafın aşınmış olması ihtimaline karşı set olarak değiştirilmesi tavsiye edilir) Uyarı: Bu ürün tek başına çalışmaz, yedek parçadır ."
+},
+"APT1": {
+"imgs": 3,
+"attrs": "Paket İçeriği=Kadmec APT1 Yükseklik Ayarlı Traktör Ön Bağlantı Aparatı (Sadece aparat fiyatıdır; ot ilaçlama aparatı ürüne dahil değildir.)",
+"facts": "Kadıoğlu APT1, Nano ve Herba ilaçlama aparatlarının, traktör önüne montajını kolaylaştıran yükseklik ayarlı bir bağlantı aparatıdır.  Nano ve Herba ilaçlama aparatları maks 5 bar basınçla kullanılmalıdır."
+},
+"MLT50": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği ya da 380V Sanayi Elektriği (Opsiyonel); Makine Tipi=Konik kırma sistemi; Motor Gücü=1,2 kW; Dış Ölçüler=105 × 65 cm; Kırma Altı Çıkış Yüksekliği=72 cm; Kırma Kapasitesi=Saatte 250 - 450 kg (Mahsüle göre değişkenlik gösterir)",
+"facts": "Kadıoğlu Multicracker50 Konik Kırma Makinesi , ceviz, fındık, badem ve kayısı çekirdeği gibi kabuklu ürünlerin kırılması için geliştirilmiş yüksek kapasiteli bir makinedir.  250 – 450 kg/saat kırma kapasitesi ile orta ölçekli işletmelerden profesyonel ve yüksek tonajlı kırım yapan tesislere kadar geniş bir kullanım ala"
+},
+"CKAPRO2": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=Trifaze (380V); Saatlik Kapasite=100 kg; Makine Seti İçeriği=Kadıoğlu CKK300 Vurmatik Sistem 3 Yollu Ceviz Kırma Makinesi, Kadıoğlu Boost500Z Ceviz – Badem – Fındık Kabuk Ayırma Makinesi, Kadıoğlu C25 PRO Disk Sistem Elektrikli Ceviz, Badem ve Fındık Kırma Makinesi, Kadıoğlu CKA300 Ceviz İçi ve Ceviz Kabuğu Ayırma Makinesi (Titreşimli ve Fanlı)",
+"facts": "Kadıoğlu CKAPRO2 Ceviz Kırma ve Ceviz Kabuğu Ayırma Makineleri Hattı , cevizlerin kırılması, boş kabukların ayrılması ve ceviz içlerinin sınıflandırılması işlemlerini bir arada gerçekleştirmek üzere tasarlanmıştır.  Makine Hattını Oluşturan Üniteler 1 – Kadıoğlu CKK300 Vurmatik Sistem 3 Yollu Ceviz Kırma Makinesi Boyla"
+},
+"B130F": {
+"imgs": 1,
+"attrs": "Kullanım amacı=Kabuklu fındık boylama; Delik Çapları=16 - 18 mm; Tambur Uzunluğu=130 cm; Boylama çıkışı=3 Farklı Boy; İş Kapasitesi=Saatlik 300 - 400 kg; Paket İçeriği=1 adet Kadıoğlu B130 2+1 Fındık Boylama Makinası, 3 adet plastik toplama kasası",
+"facts": "Kadıoğlu B130F 2+1 Fındık Boylama Makinesi , kabuklu fındıkları boyutlarına göre üç farklı gruba ayırmak için tasarlanmıştır.  16 mm ve 18 mm delik çaplarına sahip boylama tamburları sayesinde fındıkları küçük, orta ve büyük boy olarak sınıflandırır.  Makine, 16 mm’ye kadar olan fındıkları ilk toplama kasasına, 16 – 18"
+},
+"B130E": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kullanım amacı=Kabuklu ceviz kalibrasyonu; Delik Çapları=30 - 35 mm; Tambur Uzunluğu=130 cm; Boylama çıkışı=3 Farklı Boy; İş Kapasitesi=Saatlik 200 - 300 kg; Paket İçeriği=1 adet Kadıoğlu B130 2+1 Ceviz Boylama Makinesi (Görsellerdeki kasalar hariçtir)",
+"facts": "Kadıoğlu B130 2+1 Ceviz Boylama Makinesi , kabuklu cevizleri boyutlarına göre üç farklı gruba ayırmak için tasarlanmıştır.  30 mm ve 35 mm delik çaplarına sahip iki boylama tamburu sayesinde cevizleri küçük, orta ve jumbo boy olarak sınıflandırır.  Makine, 30 mm’ye kadar olan küçük cevizleri ilk toplama kasasına, 30 –"
+},
+"CFSET": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği (380V Opsiyonel); SET İÇERİĞİ=Kadıoğlu C25 PRO DİSK SİSTEM Elektrikli Ceviz, Badem ve Fındık Kırma Makinesi, Kadıoğlu Boost500z Ceviz – Badem – Fındık Kabuk Ayırma Makinesi; Ölçüler=66 X 214 X 172 cm",
+"facts": "Ceviz, badem, fındık ve benzeri sert kabuklu yemişlerin kırma ve ayırma işlerini yapan 3’lü makine seti , küçük ve orta ölçekli işletmeler ile evsel kullanım için ideal bir çözümdür.  KADIOĞLU CFSET CEVİZ – BADEM – FINDIK KIRMA VE KABUK AYIRMA SETİ Makine 1: Kadıoğlu C25 PRO DİSK SİSTEM Elektrikli Ceviz, Badem ve Fındı"
+},
+"K500M": {
+"imgs": 9,
+"attrs": "Kullanım Alanı=Ceviz, badem, fındık ve benzeri kabuklu ürünlerin kurutulması; Dış ölçüler=58 × 58 × 178 cm; Mahsul Hacmi=Yaklaşık 500 litre; Etkin kurutma alanı=Yaklaşık 450 - 500 litre; Kat Sayısı=4; Tek seferlik kurutma miktarı=Yaklaşık 200-300 kg (nem oranına ve mahsul türüne bağlıdır); Isıtıcı Tipi=Taşınabilir dizel hava ısıtıcısı; Isıtıcı Modeli=Tecnopoint TC18-08; Isıtma Gücü=5 kW; Çalışma Gerilimi=12V / 24V / 220V; Yakıt Türü=Dizel; Yakıt Tüketimi=0,11 - 0,28 litre/saat; Yakıt Deposu=Dahili; Kontrol=Dijital kontrol paneli ve uzaktan kumanda; Uzaktan Kumanda Mesafesi=Yaklaşık 15 metre; Kurutma Makinesi İçeriği=1 adet Kadıoğlu K500 dört katlı kurutma kasası, 1 adet Tecnopoint TC18-08 5 kW taşınabilir dizel ısıtıcı, 1 adet uzaktan kumanda, 1 adet 220V güç adaptörü, ısıtıcı standart bağlantı ve kullanım ekipmanları",
+"facts": "Kadıoğlu K500M, ceviz, badem ve fındık gibi kabuklu ürünleri dar bir alanda kurutmak için tasarlanmış 500 litrelik kurutma kasası ve 5 kW taşınabilir dizel ısıtıcıdan oluşan bir settir.  Set içerisindeki Tecnopoint TC18-08 dizel ısıtıcı; 12V, 24V ve 220V güç kaynaklarıyla çalışır.  500 Litre Katlı Kurutma Alanı 58 × 58"
+},
+"K500": {
+"imgs": 4,
+"attrs": "Kullanım Alanı=Ceviz, badem ve fındık vb mahsulleri kurutma; Dış ölçüler=58 × 58 × 178 cm; Toplam Hacim=600 Litre; Etkin kurutma alanı=Yaklaşık 450 - 500 litre; Kat Sayısı=4; Tek seferlik kurutma miktarı=Yaklaşık 200-300 kg (nem oranına ve mahsul türüne bağlıdır); Isıtıcı=Ürüne dahil değildir; Isıtıcı Önerileri=Elektrikli Fanlı Isıtıcı (Min 2000 Watt, Mobil dizel Webasto tipi ısıtıcı); Paket İçeriği=Kadıoğlu K500 Katlı Ceviz - Badem - Fındık Kurutma Kasası 500 Litre (ISITICI DAHİL DEĞİLDİR, EV TİPİ ELEKTRİKLİ FANLI ISITICI YA DA DİZEL WEBASTO İLE KULLANABİLİRSİNİZ)",
+"facts": "Kadıoğlu K500, ceviz, badem ve fındık gibi kabuklu ürünleri dar bir alanda daha fazla miktarda, sağlıklı ve hızlı bir şekilde kurutmak için tasarlanmış dört katlı bir kurutma kasasıdır.  500 Litre Kurutma Alanı 58 × 58 × 178 cm ölçülerindeki kasanın toplam hacmi yaklaşık 600 litredir.  Alt bölümdeki 100 litrelik ısıtıc"
+},
+"B130": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kullanım amacı=Kabuklu ceviz kalibrasyonu; Delik Çapları=30 - 35 mm; Tambur Uzunluğu=130 cm; Boylama çıkışı=3 Farklı Boy; İş Kapasitesi=Saatlik 200 - 300 kg; Paket İçeriği=1 adet Kadıoğlu B130 2+1 Ceviz Boylama Makinesi, 3 adet plastik toplama kasası",
+"facts": "Kadıoğlu B130 2+1 Ceviz Boylama Makinesi , kabuklu cevizleri boyutlarına göre üç farklı gruba ayırmak için tasarlanmıştır.  30 mm ve 35 mm delik çaplarına sahip iki boylama tamburu sayesinde cevizleri küçük, orta ve jumbo boy olarak sınıflandırır.  Makine, 30 mm’ye kadar olan küçük cevizleri ilk toplama kasasına, 30 –"
+},
+"S632": {
+"imgs": 1,
+"attrs": "Uzunluk=6 m; Genişlik=3 m; Yükseklik=2 m; Toplam alan=18 m²; İskelet malzemesi=Galvanizli çelik boru; Boru ölçüsü=25 × 0,7 mm; Sera örtüsü=Güçlendirilmiş polietilen film; Örtü yoğunluğu=140 g/m²; UV koruması=UV4; Havalandırma=Böcek tüllü geniş pencereler",
+"facts": "Kadmec S632 Kuruluma Hazır Tünel Sera , 6 × 3 metre ölçüleri ve 18 m² kullanım alanıyla sebze, meyve ve farklı bitkilerin yetiştirilmesi için geniş bir alan sunar.  Galvanizli çelik borulardan oluşan sağlam iskeleti ve UV4 korumalı güçlendirilmiş sera örtüsü, farklı hava koşullarına karşı dayanıklılık sunar."
+},
+"S4532": {
+"imgs": 1,
+"attrs": "Uzunluk=4,5 m; Genişlik=3 m; Yükseklik=2 m; Toplam alan=13,5 m²; İskelet malzemesi=Galvanizli çelik boru; Boru ölçüsü=25 × 0,7 mm; Sera örtüsü=Güçlendirilmiş polietilen film; Örtü yoğunluğu=140 g/m²; UV koruması=UV4; Havalandırma=Böcek tüllü geniş pencereler",
+"facts": "Kadmec S4532 Kuruluma Hazır Tünel Sera , 4,5 × 3 metre ölçüleri ve 13,5 m² kullanım alanıyla sebze, meyve ve farklı bitkilerin yetiştirilmesi için uygun bir ortam sunar.  Galvanizli çelik borulardan oluşan sağlam iskeleti ve UV4 korumalı güçlendirilmiş sera örtüsü, farklı hava koşullarına karşı dayanıklılık sunar."
+},
+"S8425": {
+"imgs": 1,
+"attrs": "Uzunluk=8 m; Genişlik=4 m; Yükseklik=2,5 m; Toplam alan=32 m²; İskelet malzemesi=Galvanizli çelik boru; Boru ölçüsü=25 × 0,7 mm; Sera örtüsü=Güçlendirilmiş polietilen film; Örtü yoğunluğu=140 g/m²; UV koruması=UV4; Havalandırma=Böcek tüllü geniş pencereler",
+"facts": "Kadmec S8425 Kuruluma Hazır Tünel Sera , 8 × 4 metre ölçüleriyle sebze, meyve ve farklı bitkilerin kontrollü koşullarda yetiştirilmesi için geniş bir kullanım alanı sunar.  Galvanizli çelik borulardan oluşan sağlam iskeleti ve UV4 korumalı güçlendirilmiş sera örtüsü, farklı hava koşullarına karşı dayanıklılık sağlar."
+},
+"N3040": {
+"imgs": 3,
+"attrs": "Ölçüler=30 × 40 cm; Yüzey malzemesi=Plastik; Sıcaklık Ayarı=Sabit Sıcaklık",
+"facts": "Kadmec N3040 Civciv Isıtma Plakası , civcivlerin gelişim döneminde ihtiyaç duyduğu sıcaklığı sağlamak için tasarlanmıştır.  30 W güç tüketimiyle çalışan sistem, kızılötesi ampullere kıyasla daha az enerji tüketir ve açık ısı kaynaklarına göre yangın riskini azaltmaya yardımcı olur."
+},
+"N2530": {
+"imgs": 6,
+"attrs": "Ölçüler=25 × 30 cm; Yüzey malzemesi=Plastik; Sıcaklı Ayarı=Sabit Sıcaklık",
+"facts": "Kadmec N2530 Civciv Isıtma Plakası , civcivlerin gelişim döneminde ihtiyaç duyduğu sıcaklığı sağlamak için tasarlanmıştır.  20 W düşük güç tüketimiyle çalışan ısıtma plakası, kızılötesi ampullere kıyasla daha az enerji tüketir ve açık ısı kaynaklarına göre yangın riskini azaltmaya yardımcı olur."
+},
+"EU PROFI": {
+"imgs": 5,
+"attrs": "Ölçüler=30 × 40 × 3 cm; Yüzey malzemesi=ABS plastik; Sıcaklık ayarı=Var; Kullanım pozisyonları=Yatay, duvara monte ve ayaklı kullanım",
+"facts": "Kadmec DCH3040 Civciv Isıtma Plakası , civcivlerin gelişim döneminde ihtiyaç duyduğu sıcaklığı sağlamak için tasarlanmıştır."
+},
+"C50": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Ev Elektriği; Malzeme=Paslanmaz Çelik; Saatlik Kapasite=50 - 80 kg kırma, 90 - 130 kg çizme",
+"facts": "Kadıoğlu C50 Ev Tipi Zeytin Kırma ve Çizme Makinesi, evde kendi zeytinini hazırlamak isteyenler için iki farklı işlevi tek makinede bir araya getirir.  BAŞARI ORANI VE KULLANIM ÖNERİSİ: Boylarına ayrılmamış zeytinlerde kırma başarısı: %60 – %80 Boylarına ayrılmış kırmaya uygun zeytinde başarı oranı: %95 ve üzeri Çizme"
+},
+"6500G": {
+"imgs": 9,
+"attrs": "Enerji kaynağı=LPG, Doğalgaz ya da Propan - 380 V Sanayi Elektriği ya da 220 V Hane Elektriği (Tümü Opsiyonel); Silo Hacmi=6500 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 3 - 3,5 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Gaz yakıt; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 6500G Gaz Yakıtlı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 6500 Litre , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir kurutma makinesidir.  Makinede bulunan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve"
+},
+"PRO8000": {
+"imgs": 3,
+"attrs": "Güç Kaynağı=Traktör; Uyumlu Olduğu Modeller=Spedo Fruipick Silkeleme Makineleri; Özellik=Tek yaygı sistemine sahip tek yönlü çalışan aynı anda 2 ağaç hasat eden model",
+"facts": "Kadıoğlu PRO8000 Yaprak Ayırmalı Hasat Treyleri yaygı makinesi tek seferde 2 ağacın birden hasatını yapacak şekilde tasarlanmıştır.  Yaygı boyu 8 metre x 16 metredir Spedo Fruipick hasat makinesi ile birlikte kullanılabilir."
+},
+"LM50CAV": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220 V Hane Elektriği; Malzeme=Paslanmaz Çelik ve Gıdaya Uygun Plastik Boya; Saatlik Kapasite=Ortalama 2000 kg Yaş Üzüm; Makine İçeriği=Kadmec LM50SS Üzüm Sapı Alma ve Üzüm Patlatma Makinesi, Kadmec KSP1 Paslanmaz Bunkerli Üzüm Tahliye Sehpası",
+"facts": "Kadmec LM50CAV Üzüm Sapı Ayırma ve Dane Patlatma Makinesi, gıdaya temas eden birçok parçası paslanmaz çelikten üretilmiş, yarı paslanmaz gövde yapısına sahip dayanıklı bir modeldir.  750W gücünde, 1400 dev/dak hızında motoru sayesinde mekanizmasındaki tüm parçaları zorlanmadan ve stabil şekilde çalıştırır."
+},
+"KVS23": {
+"imgs": 3,
+"attrs": "Paket İçeriği=1 adet 2 metre - 3 tonluk Vinç Kayışı; Uyumluluk=Kadıoğlu Vibrope, Kadıoğlu Vibrope X, Kadıoğlu VEGA ve Kadıoğlu Vibrope Master",
+"facts": ""
+},
+"2600EMF": {
+"imgs": 6,
+"attrs": "Enerji kaynağı=220 V Hane Elektriği; Silo Hacmi=2800 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 1,5 - 2 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Elektrik Enerjisi; Enerji Tüketimi=Çalışma Ortalaması: 6 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 11,5 kWh; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 2600EMF Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem gibi kabuklu yemişlerin kontrollü ve dengeli şekilde kurutulması için geliştirilmiş profesyonel bir kurutma makinesidir.  Kadıoğlu 2600EMF Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , stabil ve homojen bir kurut"
+},
+"PL1900": {
+"imgs": 1,
+"attrs": "Uyumlu Olduğu Modeller=Kadıoğlu Boost1900Z Boş - Çürük Ceviz Ayırma Makinesi; Paket İçeriği=Yükseltme Platformu (Tekerleksiz)",
+"facts": "Kadıoğlu 1900z Boş – Çürük Ceviz Ayırma Makinesi’nin Kadıoğlu C200 2+1 Ceviz Boylama Makinesi ile birlikte uyumla çalışmasını sağlayan yükseltme platformu."
+},
+"SET1900Z": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği (380V Opsiyonel); +=Hassas ayırma debisi ayarı (Boost1900z); +=Dahili konveyör bant (Boost1900z); +=Motor Koruma (Tüm Makinelerde); +=Elektronik sürücü kontrollü hassas çalışma hızı ayarı (C200E); SET İÇERİĞİ=Kadıoğlu Boost1900Z Boş - Çürük Ceviz Ayırma Makinesi (Üfleme Makinesi), Kadıoğlu C200E 2 + 1 Ayıran Tamburlu Ceviz Boylama Makinesi",
+"facts": "Boş – Çürük Cevizleri ayıran Kadıoğlu Boost1900z Model Bantlı ve invertörlü Profesyonel Boş – Çürük Ceviz ayırma makinesi ve C200 2+1 Ceviz Boylama Makinesi ikisi bir arada KADIOĞLU 1900Z CEVİZ AYIKLAMA VE BOYLAMA MAKİNESİ Makine 1: Kadıoğlu Boost1900Z Boş – Çürük Ceviz Ayırma Makinesi (Üfleme Makinesi) Kadıoğlu BOOST1"
+},
+"KDA1500-1": {
+"imgs": 2,
+"attrs": "Enerji İhtiyacı=380V Trifaze Sanayi Elektriği (220V Opsiyonel)",
+"facts": ""
+},
+"KDA1500": {
+"imgs": 1,
+"attrs": "Enerji İhtiyacı=380V Trifaze Sanayi Elektriği (220V Opsiyonel)",
+"facts": ""
+},
+"BOOST5100Z": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; İş Kapasitesi=2000-3000 kg/saat; Fan Ayarı=Elektronik Sürücü ile Hassas Ayarlanabilir; Kullanım Alanı=Ceviz İşleme Tesisleri",
+"facts": "Kadıoğlu 5100Z , yüksek kapasiteli ceviz işleme tesisleri için geliştirilen profesyonel bir boş ve çürük ceviz ayırma makinesidir.  5,5 kW motor gücü ve 2000 – 3000 kg/saat iş kapasitesiyle kontinü çalışan ceviz işleme hatlarına uyum sağlayacak şekilde tasarlanmıştır."
+},
+"KDRS4": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri (Opsiyonel)=KDR203 Traktör Tırpanı, KDM300 Dal Süpürgesi, KDM300EKO Dal Süpürgesi, KS100 Star Çapa",
+"facts": "Kadıoğlu KDRS4 2 Pistonlu Sıra Üzeri Set Yapma ve Ot Mücadele Makinesi , meyve bahçeleri ve bağlarda sıra üzeri toprak seti oluşturmak ve yabancı ot mücadelesi yapmak amacıyla geliştirilmiştir.  Makinede bulunan 4’lü diskaro kapama ataşmanı , sıra üzerlerinde düzenli ve homojen set oluşumu sağlar.  Derinlik ayar tekerl"
+},
+"KDM500": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri (Opsiyonel)=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li ve 3'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti",
+"facts": "Duyarga sistemi 4 yıl garantilidir."
+},
+"CS050": {
+"imgs": 6,
+"attrs": "Boş Ağırlık=16 kg; Dolu Ağırlık=Su Doldurulursa: 65 Kg ± 8 Kg Kum Doldurulursa: 95 Kg ± 15 Kg",
+"facts": "Çim Ekiminde Etkili Sıkıştırma ve Düzgün Zemin… Kadmec 50 cm çim ve toprak ezme silindiri, çim ekimi sonrası toprağı ideal şekilde sıkıştırarak tohumların yüzeye tutunmasını artıran ve homojen çim çıkışı sağlayan pratik bir silindirdir.  Yaklaşık 16 kg boş ağırlığı , doldurulduğunda 65 – 95 kg seviyelerine ulaşarak zem"
+},
+"CS070": {
+"imgs": 6,
+"attrs": "Boş Ağırlık=20 kg; Dolu Ağırlık=Su Doldurulursa: 90 Kg ± 8 Kg Kum Doldurulursa: 125 Kg ± 15 Kg",
+"facts": "Kadmec 70 cm çim ve toprak ezme silindiri, çim ekimi sonrası toprağı ideal şekilde sıkıştırarak tohumların yüzeye tutunmasını artıran ve verimli çim çıkışı sağlayan pratik bir ekipmandır.  Boş halde yaklaşık 20 kg olan ürün, doldurulduğunda 90 – 125 kg seviyelerine çıkarak zemine istenilen basıncı uygular."
+},
+"HM600MS": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Özellik=Silkeleme gelgit mesafesi ayarı; Çekme Bırakma Mesafesi=10 - 12 - 14 cm Ayarlı; Sapan Özelliği=3 tonluk 5 metre polyester sapan",
+"facts": "İncelemekte olduğunuz model; Kadıoğlu Vibrope Master Ağaç Silkeleme Makinesi’nin çelik halat yerine 3 ton 5 metre boyunda polyester vinç sapanı kullanılmış versiyonudur.  Halat boyu bilgilendirmesi: İncelemekte olduğunuz model standart 5 metre – 3 ton yüke dayanıklı vinç sapanı ile teslim edilmektedir.  Seçilen makinen"
+},
+"MX20P": {
+"imgs": 2,
+"attrs": "Enerji kaynağı=Pelet Yakıtı, 380 V Sanayi Elektriği; İş Hacmi=3 katlı yapı 9000 Litre iş hacmine sahiptir. (3000-4500 kg cevizi tek seferde kurutmaktadır.); Isıtıcı Enerji Kaynağı=Pelet yakıtı, fındık kabuğu, ceviz kabuğu",
+"facts": "Kadıoğlu MX20P Kabuklu Yemiş Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin yüksek hacimli ve homojen şekilde kurutulması için tasarlanmış profesyonel bir makinedir.  MX20P modelinde ısıtıcı yakıtı olarak pelet, fındık kabuğu veya ceviz kabuğu kullanılabilir.  İş Hacmi ve Kurutma Kapasitesi 3 katlı"
+},
+"KH100": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "Herba ile 2,5 – 10 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan Herba Ot İlaçlama Aparatı ilacı tozlamadan atar.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat hızla ilaçlama yapılı"
+},
+"KH101": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Hortum=Paket içerisinden 2 adet 2 metre hortum çıkmaktadır.",
+"facts": "Herba ile 2,5 – 10 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan Herba Ot İlaçlama Aparatı ilacı tozlamadan atar.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat hızla ilaçlama yapılı"
+},
+"MX15E": {
+"imgs": 5,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Enerji Tüketimi=Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 15 kW/h; İş Hacmi=3 katlı yapı 5000 Litre iş hacmine sahiptir. (2000-2500 kg cevizi tek seferde kurutmaktadır.)",
+"facts": "Kadıoğlu MX15E Modeli Ceviz Kurutma Makinesi içerisi katlı yapıya sahiptir.  MX15E Modeli’nde Isıtıcılar ve fan sistemi 380V sanayi elektriği ile çalışır.  MX150EKO modeli ile aynı kapasiteye ve kurutma sürelerine sahiptir bu modele ek olarak katlar arası geçiş pnömatik pistonlarla sağlanır.  Alt kattaki mahsül kuruduğ"
+},
+"MX15EKO": {
+"imgs": 5,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Enerji Tüketimi=Çalışma Ortalaması: 7,4 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 14 kWh; İş Hacmi=3 katlı yapı 5000 Litre iş hacmine sahiptir. (2000-2500 kg cevizi tek seferde kurutmaktadır.)",
+"facts": "Kadıoğlu MX15EKO Katlı Ceviz Kurutma Makinesi , ceviz üreticileri için tasarlanmış, katlı yapıya sahip yüksek verimli bir kurutma makinesidir .  MX15EKO modelinde ısıtıcılar ve fan sistemi 380V sanayi elektriği ile çalışır , böylece homojen ve kontrollü kurutma sağlar.  İş Hacmi ve Kurutma Kapasitesi 3 katlı yapı ile t"
+},
+"XN1": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "Kadıoğlu NANO XN1 EXTRA Bom Uzatma Nozulları (Yeni nesil çatal meme) halihazırdaki kanatlı ilaçlama makinelerinin ilaçlama genişliğini arttırmaya yarar.  Tüm parçaları ayrı ayrı değiştirilebilir nitelikte olan NANO XN1 Nozullar uçuşmaya sebep olacak mikro damlacıklar üretmez.  Maksimum 16 km/saat hızla kullanıma uygund"
+},
+"KB250": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Ev elektriği; Uzunluk=2,5 metre; Doğrudan Uyumlu Makineler=Magnum 2 ve Magnum 3 Yatay Ceviz Soyma Makineleri; +=PVC Bant; +=Geniş Ürün Dökme Haznesi",
+"facts": "Kadıoğlu KB250 modeli, Kadıoğlu Magnum 2 ve Magnum 3 modeli olan yatay ceviz soyma makinelerin beslemesinde kullanılır.  KB120 modeli hafif ve tekerlekli yapısı sayesinde kolayca taşınabilmektedir."
+},
+"FAN80": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boya, paslanmaz çelik",
+"facts": "Kadıoğlu Nutmec FAN80 Fındık Kırma Makinesi üzerinde kırma boyutu ayarı mevcuttur.  Bu ayırıcı fan sayesinde fındığın çeşidine göre %30 – %60 arası iç fındık çıkarma başarısı göstererek işçilikten ciddi oranda tasarruf sağlar."
+},
+"BA.033S": {
+"imgs": 4,
+"attrs": "Paket İçeriği=3 Adet Saplı Kadmec Çim - Yaprak Toplama Tırmığı",
+"facts": ""
+},
+"BA.033": {
+"imgs": 4,
+"attrs": "Paket İçeriği=3 Adet Sapsız Kadmec Çim - Yaprak Toplama Tırmığı",
+"facts": ""
+},
+"T.DB.108": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.107": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.106": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.DB.105": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.914": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.913": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.912": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.911": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"T.OB.910": {
+"imgs": 1,
+"attrs": "",
+"facts": ""
+},
+"KDT112": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Hidrolik İhtiyaç=Dakikada 20 litre hidrolik yağ akışı; Özellik=Hidrolik Kumanda Kolu",
+"facts": "Traktörün önden monte edilen ve traktör hidroliğiyle çalışan dal süpürge makinası Kadıoğlu KDT112, Bağ ve bahçelerdeki budanmış dalları ortaya toplar.  KDT112 Dal Süpürge Makinesi fırçaları özel üretim PVC malzemeden üretilmiştir.  Çalışma bomu uzunluğu traktör orta noktası baz alınarak 220 cm – 330 cm olarak uzayıp kı"
+},
+"KDT110": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Hidrolik İhtiyaç=Dakikada 15 litre hidrolik yağ akışı; Uzunluk=110-180 cm Teleskopik; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 180 cm; Özellik=Hidrolik Kumanda Kolu",
+"facts": "Traktörün önden monte edilen ve traktör hidroliğiyle çalışan dal süpürge makinası Kadıoğlu KDT110, Bağ ve bahçelerdeki budanmış dalları ortaya toplar.  KDT110 Dal Süpürme Makinesi fırçaları özel üretim PVC malzemeden üretilmiştir.  Çalışma bomu uzunluğu traktör orta noktası baz alınarak 110 cm – 180 cm olarak uzayıp kı"
+},
+"KDT100S": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Hidrolik İhtiyaç=Min. 2 hidrolik çıkışlı traktör (Tavsiye edilen 4) ve dakikada 15 litre hidrolik yağ akışı; Uzunluk=160-260 cm Teleskopik; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 200 cm",
+"facts": "Kadıoğlu KDT100S Dal Süpürme Makinesi, bağ ve meyve bahçelerindeki budama atıklarını traktör yoluna süpürmek için tasarlanmış ekonomik ve güçlü bir yardımcıdır.  Emsalsiz esnek PVC parmaklar ağaçlara zarar vermeden en ince dalları ve yaprakları, ayrıca 15 cm’ye kadar olan kalın dalları kolayca ortaya süpürür.  Teleskop"
+},
+"KCP80": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=Traktör; Uzunluk=160-260 cm Teleskopik; Hidrolik İhtiyaç=Min. 2 hidrolik çıkışlı traktör (Tavsiye edilen 4) ve dakikada 20 litre hidrolik yağ akışı; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 200 cm",
+"facts": "Kadıoğlu KCP80 bu sorunun çözümü için tasarlanmış güçlü bir süpürge ve ot yolma makinedir.  Öne Çıkan Özellikler: Kolay Montaj: Traktör 3 askı koluna bağlanarak hızlıca çalışmaya hazır hale getirilebilir."
+},
+"KDM505T": {
+"imgs": 1,
+"attrs": "Uyumlu Olduğu Modeller=Roto ve KDM505 Şasileri",
+"facts": "Kadıoğlu KDM505 Şasi ile uyumlu denge tekerleği setidir."
+},
+"KDM505": {
+"imgs": 1,
+"attrs": "Özellik=1 Piston",
+"facts": ""
+},
+"KDMSETYAP2": {
+"imgs": 4,
+"attrs": "",
+"facts": "Kadıoğlu KDM505 Tek Pistonlu ataşman taşıyıcı şasi ile dilediğiniz özellikte makine siparişi oluşturabilirsiniz.  Kadıoğlu KDM505 Şasi Traktör Tırpanı ve Dal Süpürme Makinelerinde kullanılmaktadır."
+},
+"KDT300": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik İhtiyaç=Min. 2 hidrolik çıkışlı traktör ve dakikada 20 litre hidrolik yağ akışı; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 200 cm; Özellik=Hidrolik kumanda kolu ile 4 eksende biçici başlık hareketleri",
+"facts": "Standart motorlu tırpan misinalarıyla kullanılır (Tavsiye 3,5 – 4 mm) ve yeni misina beslemesi oldukça kolaydır.  Tek seferde toplamda 100 metre misina sarılır.  Kadıoğlu KDT300 Traktör Ot Tırpanı Öne Çıkan Özellikleri Pistonlu uzayıp kısalma ve yukarı aşağı açı ayarları Düşük ve yüksek devirle çalışma Tamburunda Fabr"
+},
+"KDT100": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=Traktör; Uzunluk=160-260 cm Teleskopik; Hidrolik İhtiyaç=Min. 2 hidrolik çıkışlı traktör (Tavsiye edilen 4) ve dakikada 20 litre hidrolik yağ akışı; Maksimum Bom Uzama Boyu=Traktör orta noktasından sağa doğru 200 cm",
+"facts": "Standart motorlu tırpan misinalarıyla uyumludur (tavsiye edilen min 4 mm kalınlık ) ve yeni misina besleme sistemi oldukça kolaydır.  Tek seferde toplam 100 metre misina sarılabilir.  Kadıoğlu Traktör Ot Tırpanı Öne Çıkan Özellikleri Pistonlu uzayıp kısalma Düşük ve yüksek devirle çalışma Tamburunda Fabrika çıkış olar"
+},
+"ROTOSETYAP": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri (Opsiyonel)=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li ve 3'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti",
+"facts": ""
+},
+"KS101": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu Roto Çapa Makinesi Şasisine bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDR20140": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu Roto Duyargalı Çapa Makinesi Şasisi ile çalışır",
+"facts": ""
+},
+"KDR20150": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu Roto Duyargalı Çapa Makinesi Şasisi ile çalışır",
+"facts": "50 cm çaplı olan model 70 hp ve üzeri traktörler için tavsiye edilmektedir.  Daha düşük güçte bir traktörünüz var ise 40 cm çaplı olan freze modelini tercih ediniz."
+},
+"KDM300": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=Traktör hidroliği ya da hidrolik dağıtıcılı Kadıoğlu Makine Ataşman Taşıyıcı şaseleri",
+"facts": ""
+},
+"KDR203": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör hidroliği ya da hidrolik dağıtıcılı Kadıoğlu Makine Ataşman Taşıyıcı şaseleri",
+"facts": ""
+},
+"KDR202": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu Roto Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDR101": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=Traktör Hidrolik Sistemi; Güç İhtiyacı=180 bar basınç, dakikada 30 lt/dak yağ akışı ve 2 hidrolik çıkışı olan traktörler; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti; Duyarga Özelliği=Piston çift yönlü çalışmaktadır; Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri=3'lü, 4'lü Diskaro Ataşmanları, 2'li ve 3'lü Kapama Ataşmanları, Bıçak Ataşmanı, Traktör Tırpanı Ataşmanı (Tümü Opsiyoneldir)",
+"facts": "Kolay ve Hassas Kontrol Makinede bulunan 3 fonksiyonlu kumanda kolu , operatöre pratik bir kullanım sunar."
+},
+"SPDEKO": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=Traktör ve İlaçlama Makinesi; Çalışma Yönü=Çift Yönlü; +=Açı ayarlı Teejet Nozullar; +=Manuel olarak uzayıp kısalabilen bom",
+"facts": "Makine 2 adet sahiptir."
+},
+"SPD1": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=Traktör ve İlaçlama Makinesi; Çalışma Yönü=Çift Yönlü; Özellik=4 eksende pistonlar ile hareket; +=Açı Ayarlı Teejet Nozullar",
+"facts": "Makine 2 adet sahiptir."
+},
+"SPD2": {
+"imgs": 10,
+"attrs": "Enerji Kaynağı=Traktör ve İlaçlama Makinesi; Çalışma Yönü=Çift Yönlü; Özellik=4 eksende pistonlar ile hareket; +=Hidrolik kumanda kolu; +=Açı Ayarlı Teejet Nozullar",
+"facts": "Makine 3 adet pistona ve hareketleri yöneten kumanda koluna sahiptir."
+},
+"KDMSETYAP": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri (Opsiyonel)=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li ve 3'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti; Duyarga Özelliği=Piston çift yönlü çalışmaktadır",
+"facts": "Duyarga sistemi 4 yıl garantilidir."
+},
+"KDM2013": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDM201": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDM204": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "3’lü diskaro ataşmanı ile benzer işi yapar ancak 3’lü diskaro ataşmanına göre çok daha derine inebilir."
+},
+"KDM202": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu EKO Duyargalı Çapa Makinesi ile çalıştırılan 3’lü disk ataşmanı daha çok dar dikim asma bağlar için tercih edilen ve yaygın olarak kullanılan toprak işleme ataşmanıdır."
+},
+"KDM206": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu EKO Duyargalı Çapa Makinesi ile çalıştırılan 4’lü disk ataşmanı klasik, yarı bodur meyve bahçeleri ya da geniş dikim aralığına sahip bağlar için tavsiye edilen çapalayıcı ataşmandır."
+},
+"KDM203": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu EKO Duyargalı Çapa Makinesi ile çalıştırılan 4’lü disk ataşmanı klasik, yarı bodur meyve bahçeleri ya da geniş dikim aralığına sahip bağlar için tavsiye edilen çapalayıcı ataşmandır."
+},
+"KDM205": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDM205U": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDM1": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör; Güç İhtiyacı=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında",
+"facts": "Duyarga sistemi 4 yıl garantilidir."
+},
+"ECR250": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör; Ağırlık=900 kg; İş Genişliği=Kapalı 150 cm - Açık 250 cm",
+"facts": ""
+},
+"KDM600": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Hidrolik Güç Gereksinimi=15 Litre/Dakika Hidrolik Yağ Akışı; Duyarga Özelliği=Piston tek yönlü çalışır; Bıçak Uzunluğu=50 cm",
+"facts": "15 litre/ saat hidrolik yağ akışı olan tüm marka ve model traktörlere tam uyumludur."
+},
+"KS100": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör; Uzunluk=160-260 cm Teleskopik",
+"facts": "Günde ortalama 80-140 dönüm alan çapalamak mümkündür."
+},
+"KBB24": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Bıçak Boyu=200 cm; Özellik=3 yönlü pistonla sağ - sol ve yukarı - aşağı hareket",
+"facts": "Kadıoğlu KBB24 Bar Tipi Budama Makinesi, asma bağları ve bodur meyve bahçelerinde 2–2,5 cm kalınlığa kadar dalları temiz ve çapaksız bir şekilde kesmek için geliştirilmiştir.  Makinenin İtalya’da üretilen çift hareketli yüksek kaliteli bıçakları , hem yukarı-aşağı hem sağ-sol hareket edebilen 3 yönlü piston sistemi ile"
+},
+"KBB2": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Bıçak Boyu=200 cm; Özellik=1 yönlü pistonla hareket (Yukarı - aşağı yönde)",
+"facts": "Kadıoğlu KBB2 Bar Tipi Budama Makinesi, asma bağları ve bodur meyve bahçelerinde 2–2,5 cm kalınlığa kadar dalları temiz ve çapaksız bir şekilde kesmek için tasarlanmıştır.  200 cm standart bıçak boyu ile yüksek performans sunan KBB2, istenirse özel ölçü ve özelliklerde de üretilebilmektedir.  KBB2, hem çapaksız kesim ,"
+},
+"KBB14": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Bıçak Boyu=200 cm; Özellik=2 yönlü pistonla hareket",
+"facts": "Kadıoğlu KBB14 Tek Yönlü 2 Pistonlu Bağ ve Bodur Meyve Bahçesi Filiz Kesme ve Budama Makinesi, 2-2,5 cm’e kadar kalın dallarda çapaksız ve pürüzsüz kesim sağlar.  Makinenin 2 yönlü piston sistemi , hem yukarı-aşağı hem de sağ-sol hareket ederek farklı açılardan budama yapmayı kolaylaştırır.  200 cm standart bıçak boyu"
+},
+"KBB1": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=Traktör Hidroliği; Bıçak Boyu=200 cm; Özellik=1 yönlü pistonla hareket",
+"facts": "Kadıoğlu KBB1 Bar Tipi Budama Makinesi, asma bağları ve bodur meyve bahçelerinde 2–2,5 cm kalınlığa kadar dalları temiz ve çapaksız şekilde kesmek için tasarlanmıştır.  Bıçak boyu 200 cm olup, siparişe göre farklı ölçülerde veya özel özelliklerde üretim yapılabilmektedir.  Bu sayede KBB1, hem çapaksız kesim , hem de 2–"
+},
+"ZY100": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=Benzin",
+"facts": "Kadıoğlu ZY100 Zeytin Yaprağı Ayırma Makinesi hasat esnasında yaygıya dökülen yapraklar ile zeytinleri ayırma işini yapar.  Benzinli 4 zamanlı motorla çalışmaktadır."
+},
+"SE2": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği",
+"facts": "Kadıoğlu Defne Yaprağı Dökme Makinesi SE2 yaprak defne yaprağı ayırma, silkeleme işçililiğinde büyük ölçüde tasarruf ve iş kalitesinde artış sağlar.  1 kişi birkaç işçinin yapacağı işi yorulmadan yapar.  Makine 2 yıl garanti ile sunulmaktadır."
+},
+"HM600X": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Çekme Bırakma Mesafesi=6 cm",
+"facts": "Bu boy, genç ağaçlarda 4-6 metre yaşlı ağaçlarda ise 8-10 metrelere çıkabilmektedir.  Seçilen makinenin modeline göre değişmekle beraber Kadıoğlu Halatlı Silkeleme Makineleri hasat esnasında ağacın bağlanan kısmını 5-12 cm arası çeker bırakır."
+},
+"HM600EKO": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Çekme Bırakma Mesafesi=6 cm",
+"facts": "Bu boy, genç ağaçlarda 4-6 metre yaşlı ağaçlarda ise 8-10 metrelere çıkabilmektedir.  Seçilen makinenin modeline göre değişmekle beraber Kadıoğlu Halatlı Silkeleme Makineleri hasat esnasında ağacın bağlanan kısmını 5-12 cm arası çeker bırakır."
+},
+"HM600": {
+"imgs": 14,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Çekme Bırakma Mesafesi=10 cm",
+"facts": "Kadıoğlu Vibrope Halatlı Ağaç Silkme Makinesi , güçlü şasesi ve kolay kullanımı sayesinde 10. 000’in üzerinde kullanıcı tarafından tercih edilen, Türkiye’nin en yaygın halatlı silkeleme makinelerinden biridir.  Bu boy, genç ağaçlarda 4 – 6 metre yaşlı ağaçlarda ise 8 – 10 metrelere çıkabilmektedir.  Seçilen makinenin m"
+},
+"HM600M": {
+"imgs": 10,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Özellik=Silkeleme gelgit mesafesi ayarı; Çekme Bırakma Mesafesi=6 - 8 - 12 cm Ayarlı; Ağırlık=76 kg",
+"facts": "Bu boy, genç ağaçlarda 4 – 6 metre yaşlı ağaçlarda ise 8 – 10 metrelere çıkabilmektedir.  Seçilen makinenin modeline göre değişmekle beraber Kadıoğlu Halatlı Silkeleme Makineleri hasat esnasında ağacın bağlanan kısmını 5-12 cm arası çeker bırakır."
+},
+"BURSA2851": {
+"imgs": 3,
+"attrs": "Traktör Gücü Tavsiyesi=BURSA2851 Modeli için: Min 60 Hp ve üzeri kullanabilir. (Tavsiye Min 80 hp)",
+"facts": "Bu piston, Teflon yataklar üzerinde 45 cm kayarak çalışır En ağır arazi koşullarında çalışacak şekilde özel üretim disk göbekleri GÖRSELDEKİ DİSKARO ÖRNEKTİR."
+},
+"BURSA2446": {
+"imgs": 3,
+"attrs": "Traktör Gücü Tavsiyesi=BURSA2446 Modeli için: Min 45 Hp ve üzeri kullanabilir. (Tavsiye Min 75 hp)",
+"facts": "Bu piston, Teflon yataklar üzerinde 45 cm kayarak çalışır En ağır arazi koşullarında çalışacak şekilde özel üretim disk göbekleri GÖRSELDEKİ DİSKARO ÖRNEKTİR."
+},
+"BURSA2046": {
+"imgs": 3,
+"attrs": "Traktör Gücü Tavsiyesi=BURSA2046 Modeli için: Min 35 Hp ve üzeri kullanabilir. (Tavsiye Min 60 hp)",
+"facts": "Bu piston, Teflon yataklar üzerinde 45 cm kayarak çalışır En ağır arazi koşullarında çalışacak şekilde özel üretim disk göbekleri GÖRSELDEKİ DİSKARO ÖRNEKTİR."
+},
+"BURSA2451": {
+"imgs": 3,
+"attrs": "Traktör Gücü Tavsiyesi=BURSA2451 Modeli için: Min 50 Hp ve üzeri kullanabilir. (Tavsiye Min 80 hp)",
+"facts": "Bu piston, Teflon yataklar üzerinde 45 cm kayarak çalışır En ağır arazi koşullarında çalışacak şekilde özel üretim disk göbekleri GÖRSELDEKİ DİSKARO ÖRNEKTİR."
+},
+"BURSA2051": {
+"imgs": 3,
+"attrs": "Traktör Gücü Tavsiyesi=BURSA2051 Modeli için: Min 40 Hp ve üzeri kullanabilir. (Tavsiye Min 65 hp)",
+"facts": "Bu piston, Teflon yataklar üzerinde 45 cm kayarak çalışır En ağır arazi koşullarında çalışacak şekilde özel üretim disk göbekleri GÖRSELDEKİ DİSKARO ÖRNEKTİR."
+},
+"6JETDNS": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 6 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC102LITE": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 2 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC101EKO": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=1 adet kol ve 2 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC102": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 4 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC401": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=20 - 50 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 2 adet yatay ilaç püskürtme kolları",
+"facts": "Salınım hareketini 12 V traktör aküsünden, ilaçlama basıncını ise ilaçlama tankının pompasından alan cihazın, tüm marka ve model ilaçlama tanklarına montajı oldukça kolaydır.  Toplamda 12-13 metreye kadar iş genişliği sağlanabilir.  Kesişim alanı çıkartıldığında 9,5 metre etkili iş genişliği vardır.  10 bar basınçla ç"
+},
+"YC401EKO": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=20 - 50 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 2 adet yatay ilaç püskürtme kolları",
+"facts": "Salınım hareketini 12 V traktör aküsünden, ilaçlama basıncını ise ilaçlama tankının pompasından alan cihazın, tüm marka ve model ilaçlama tanklarına montajı oldukça kolaydır.  Toplamda 12-13 metreye kadar iş genişliği sağlanabilir.  Kesişim alanı çıkartıldığında 9,5 metre etkili iş genişliği vardır.  10 bar basınçla ç"
+},
+"4JETDANSEKO": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 4 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"6JETDANSEKO": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 6 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC6JETEKO": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 6 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC102EKO": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=12V Traktör Aküsü ve İlaçlama Makinesinin Pompası; Malzeme=Pirinç, paslanmaz çelik, elektrostatik boya; Pompa Gerekliliği=10 - 20 Bar arası düzenli basınç verebilen ilaçlama makineleri; Çıkış Sayısı=2 adet kol ve 4 adet JET çıkış",
+"facts": "Elektrojet hareketli ilaçlama başlığı 2 yıl garantilidir.  Etkili ilaçlamayı garantileyen çalışma prensibi Elektrojet ilaçlama başlıkları tıpkı badana fırçasıyla badana yapar gibi aynı bölgeye ilacı 2 ya da isteğe göre daha çok kez ulaştırma prensibi ile çalışır.  10-20 bar düzenli basınç verebilen tüm ilaçlama tankla"
+},
+"YC300B": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "Sadece diplere atım: Standart NANO Aparatında olduğu gibi tam kaplama şeklinde atım: Nano ile 2,5 – 11 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan NANO Ot İlaçlama Aparatı ilacı tozlamadan atar.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ort"
+},
+"YC300BEKO": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "Sadece diplere atım: Standart NANO Aparatında olduğu gibi tam kaplama şeklinde atım: Nano ile 2,5 – 11 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan NANO Ot İlaçlama Aparatı ilacı tozlamadan atar.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ort"
+},
+"YC300EKO": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "2,5–10 metre aralığında iş genişliği ile ot ilacı uygulamak mümkündür.  2–5 bar pompa basıncı ile çalışan aparat, ilacı tozlamadan, tıpkı ince bir yağmur gibi homojen bir şekilde dağıtır.  Nozullar 4 yıl garantili olup, uzun ömürlü ve güvenilir kullanım sağlar.  SU TÜKETİM MİKTARLARI 4 bar basınç ve 6 km/saat hızla il"
+},
+"YC300": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "Nano ile 2,5 – 10 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan NANO Ot İlaçlama Aparatı ilacı tozlamadan atar.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat hızla ilaçlama yapılırk"
+},
+"TBK300": {
+"imgs": 2,
+"attrs": "Enerji İhtiyacı=380V Trifaze Sanayi Elektriği",
+"facts": "Tam dolu halde ortalam 2 römork ceviz almaktadır."
+},
+"NutmecS54": {
+"imgs": 2,
+"attrs": "Hacim=7200 Litre; Enerji Kaynağı=220V-380V Opsiyonel",
+"facts": "Kadıoğlu NutmecS54 ceviz, badem gibi kabuklu yemişlerin işlem esnasında ara bekletme ya da işlem sonrası nakliye edilmesi için kullanılan metal kasadır.  Kadıoğlu NutmecS54 modeli, yan ve zemin duvarlarında bulunan gözenekler ıslak cevizin suyunun süzülmesini ve kuru cevizin de havalandırmasını sağlayacak şekilde tasar"
+},
+"NutmecS24": {
+"imgs": 2,
+"attrs": "Hacim=2600 Litre; Enerji Kaynağı=220V-380V Opsiyonel",
+"facts": "Kadıoğlu NutmecS24 ceviz, badem gibi kabuklu yemişlerin işlem esnasında ara bekletme ya da işlem sonrası nakliye edilmesi için kullanılan metal kasadır.  Kadıoğlu NutmecS24 modeli, tekerlekli sistemi sayesinde kolayca taşınabilmektedir."
+},
+"MAGNUM3": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; Dış Tambur Hacmi=1350 Litre; +=Hassas devir ayarı; +=Motor ve tork koruma",
+"facts": "Kadıoğlu MAGNUM 3 , çift tamburlu sistemi ile profesyonel ceviz soyma işlemleri için geliştirilmiş bir makinedir.  Dış tambur cevizi yolarken, iç tarafta dönen 2.  Dış tambur hacmi 1350 litre olup, tamamen doluyken yaklaşık 600–700 kg ceviz alabilir.  İşlem süresi, cevizin yeşil kabuk durumu ve makinenin çalışma hızına"
+},
+"MAGNUM2": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Dış Tambur Hacmi=950 Litre; +=Hassas devir ayarı; +=Motor ve tork koruma; +=Dahili gözle ayırma sehpası; +=Fuji Elektronik Kontro Sürücüsü",
+"facts": "Kadıoğlu Magnum 2 Yatay Ceviz Soyma Makinesi çift tamurla soyma yapan profesyonel bir makinedir.  Dış tambur soyma yaparken içeride dönen 2.  Magnum 2 ceviz soyma makinesi tek bir makine olarak ya da ceviz işleme tesislerinde ünite olarak tercih edilebilir.  Ortalama işlem süresi: Dış tambur hacmi 950 litredir.  Tambur"
+},
+"KB300": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Uzunluk=3 Metre; Doğrudan Uyumlu Makineler=Kadıoğlu Magnum 2, Magnum 3 Ceviz Soyma Makineleri; +=Motor koruma; +=Çalışma hızı ayarı",
+"facts": "Kadıoğlu KB300 Yatay Konveyör Bant ceviz soyma işlemi sonrasında gözle kontrol ve çürük, kırık ceviz ayırma için özel olarak dizayn edilmiş yüksek kalitede endüstriyel malzemelerle üretilmiş bir konveyör banttır.  1 ana, 2 yan yolu olan bant rahat çalışma olanağı sunar.  Çalışma hızı ayarı sayesinde 2-4 ya da 6 persone"
+},
+"NUTMEC5": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Uzunluk=5 Metre; Doğrudan Uyumlu Makineler=Kadıoğlu 2600, 5200 ve 5500 Serisi Kurutma Makineleri; +=Motor koruma; +=Kolay gergi ayarı",
+"facts": "Kadıoğlu NUTMEC5 açılı konveyör bant ceviz, badem, fındık gibi kabuklu yemişlerin Kadıoğlu 5200 VE 5500 Serisi kurutma makinelerine doldurulması ve tahliyesi için tasarlanmış ve uzun yıllar kullanılacak şekilde yüksek kaliteli endüstriyel malzemelerle üretilmiştir."
+},
+"NUTMEC7K": {
+"imgs": 11,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Uzunluk=5 Metre; Doğrudan Uyumlu Makineler=Kadıoğlu 2600, 5200, 5500 ve 6500 Serisi Kurutma Makineleri; +=Kolay yükseklik ayarı; +=Kolay gergi ayarı",
+"facts": "Kadıoğlu NUTMEC7K yükseklik ayarlı açılı konveyör bant ceviz, badem, fındık gibi kabuklu yemişlerin Kadıoğlu 5200, 5500 ve 6500 serisi kurutma makinelerine doldurulması ve tahliyesi için tasarlarlanmış ve uzun yıllar kullanılacak şekilde yüksek kaliteli endüstriyel malzemelerle üretilmiştir."
+},
+"FKS100": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=80 Litre; Aşındırıcı Tipi=Çelik Rende; +=Motor Koruması",
+"facts": "Kullanışlı, kompakt tasarımıyla Kadıoğlu FKS100 fıstık soyma makinesi ile kırmızı kabuklu, salkım (çöplü) ve yeşil (boz fıstık) antepfıstığı kavlamak oldukça kolaydır."
+},
+"FAM350": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; İş Kapasitesi=Ortalama 150 - 350 Kg/Saat; Yükseklik=140 cm; Genişlik=93 cm; Uzunluk=80 cm; Ağırlık=140 kg",
+"facts": "Kadıoğlu FAM350 Fındık Ayıklama Makinesi, hasat edilen fındığın kabuk, taş ve tozdan ayrıştırılmasını sağlar ve içi boş fındıkları güvenle ayırır.  Ortalama 150–350 kg/saat iş kapasitesi ile verimli ayıklama yapar.  220V hane elektriği ile çalışır, yüksekliği 140 cm, genişliği 93 cm ve uzunluğu 80 cm olan kompakt bir y"
+},
+"BKS130T": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; İş Kapasitesi=600 - 900 kg/saat (Ortalamadır bademin durumuna göre değişir)",
+"facts": "Saatte ortalama 600-900 kg yeşil kabuklu bademin yeşil kabuğunu ayıran Badem soyma makinesi Kadıoğlu BKS130T kompakt tasarımı sayesinde oldukça kullanışlı ve bakımı kolaydır."
+},
+"BKS130E": {
+"imgs": 10,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Ortalama Kapasite=400-800 Kg / Saat; Soyma Sistemi=Kauçuk ve Metal Sıyırıcılar; Kullanım=Yerli ve Yabancı Badem Çeşitleri",
+"facts": "Kadıoğlu BKS130E Badem Soyma Makinesi, yeşil kabuklu bademlerin dış kabuğunu hızlı ve güvenilir şekilde ayırmak için geliştirilmiştir.  Saatte ortalama 400 – 800 kg kapasitesi sayesinde küçük ve orta ölçekli işletmelerden profesyonel üreticilere kadar geniş bir kullanım alanına sahiptir.  Yerli ve yabancı birçok badem"
+},
+"cikcik": {
+"imgs": 2,
+"attrs": "",
+"facts": ""
+},
+"C1E": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=İnsan Gücü",
+"facts": "BADEM, CEVİZ, KAYISI ÇEKİRDEĞİ, FINDIK VB SERT KABUKLULARDA EMSALSİZ BAŞARI Kadıoğlu C1E Hassas Ceviz Kırma Aleti’nin özel mekanizması ve çelik dişleri sayesinde tüm sert kabukluları zorlanmadan, kolayca kırabilirsiniz."
+},
+"C1": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=İnsan Gücü",
+"facts": "BADEM, CEVİZ, KAYISI ÇEKİRDEĞİ, FINDIK VB SERT KABUKLULARDA EMSALSİZ BAŞARI Kadıoğlu C1 Hassas Ceviz Kırma Aleti’nin özel mekanizması ve çelik dişleri sayesinde tüm sert kabukluları zorlanmadan, kolayca kırabilirsiniz."
+},
+"CKK100": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boya, paslanmaz çelik",
+"facts": "Kadıoğlu CKK100 Ceviz Kırtma Makinesi kolay kullanılır, yüksek kapasiteli ceviz kırma makinesidir.  CKK100 ceviz kırma makinesi özellikle baklavacılar, ceviz toptancıları ve yoğun ceviz kullanımı olan işletmeler tarafından tercih edilmektedir.  %80 Kelebek çıkarma oranı kırılacak ceviz kalibre edildiğinde %95′ e kadar"
+},
+"CKK200": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boya, paslanmaz çelik",
+"facts": "Kadıoğlu CKK200 Ceviz ve Fındık Kırma Makinesi mahsülü kırmadan önce boylarına göre ayırmaya yarayan boylama silindirine sahiptir.  Cevizde %80-95 aralığında kelebek çıkarma oranına sahiptir."
+},
+"CKK50": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boya, paslanmaz çelik",
+"facts": "Kadıoğlu CKK50 Modeli Fındık – Ceviz Kırma Makinesi endüstriyel motora ve tek kırıcı silindire sahip, küçük – orta ölçekli işletmelerin ihtiyacını karşılayacak nitelikte ceviz kırma makinesidir. Kırma ayarının hassas bir şekilde yapılmasına imkan veren tasarıma sahip kırma makinasının, doğru ayar yapıldığında %90’lara"
+},
+"BOOST3200Z": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; +=Hassas ayırma debisi ayarı; +=Dahili konveyör bant; +=Motor Koruma",
+"facts": "İçi tam dolmamış, içi çürük cevizler ya da cevizlerin arasındaki kırık kabuk parçacıklarını yüksek isabet oranıyla ayıran makine Kadıoğlu Boost3200z Boş – Çürük Ceviz ayırma makinesi cevizlerin ağırlık farkından faydalanarak çalışır."
+},
+"BOOST1900Z": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Ayırma Kapasitesi=Saatlik 500-700 kg (Yüksek İsabet Oranıyla Ayırma); +=Hassas ayırma debisi ayarı; +=Dahili konveyör bant; +=Motor Koruma",
+"facts": "İçi tam dolmamış, içi çürük cevizler ya da cevizlerin arasındaki kırık kabuk parçacıklarını yüksek isabet oranıyla ayıran makine Kadıoğlu Boost1900Z Boş – Çürük Ceviz ayırma makinesi (ceviz üfleme makinesi) cevizlerin ağırlık farkından faydalanarak çalışır."
+},
+"C200E": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Makine Uzunluğu=230 cm; Tambur Ölçüleri=65 cm Çap x 190 cm Boy; İş Kapasitesi=Ortalama 800 kg - 1000 kg/saat; +=Elektronik sürücü kontrollü hassas çalışma hızı ayarı; +=Motor koruma ve tork kontrol",
+"facts": "Kadıoğlu C200E Ceviz Boylama Kalibre Makinesi kabuklu cevizi 3 farklı ebata ayırmaktadır.  Ceviz için saatlik ortalama 800 kg – 1000 kg ayırma kapasitesine sahiptir.  Standart Boylama Ölçüleri Aşağıda Belirtilmiştir (Farklı ölçülerde sipariş için bizimle iletişime geçiniz) 3.  Boy: 0 – 28 mm 2."
+},
+"C300E": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Uzunluk=340 cm; İş Kapasitesi=Ortalama 750 kg - 1000 kg/saat",
+"facts": "Kadıoğlu C300E Ceviz Boylama Makinesi kabuklu cevizi 4 farklı ebata ayırmaktadır.  Ceviz için saatlik ortalama 750 kg – 1000 kg ayırma kapasitesine sahiptir.  Standart Boylama Ölçüleri (Farklı ölçülerde sipariş için bizimle iletişime geçiniz) 4.  Boy: 0 – 28 mm 3.  Boy: 28 – 32 mm 2.  Boy: 32 – 36 mm Elek üstü: >36 mm"
+},
+"CKS90160S": {
+"imgs": 1,
+"attrs": "Uyumluluk=Kadıoğlu CKS90160 Serisi Ceviz Soyma Makineleri",
+"facts": "Kadıoğlu CKS90160 Serisi Ceviz Soyma Makineleri ile uyumlu eleme sehpası Bilgilendirme: Sehpanın montajı için makinenin çıkış kısmına matkap ile uygun ölçüde delik açmak gereklidir."
+},
+"CKS130S": {
+"imgs": 1,
+"attrs": "Uyumluluk=Kadıoğlu CKS130 Serisi Ceviz Soyma Makineleri",
+"facts": "Kadıoğlu 130 Serisi Ceviz Soyma Makineleri ile uyumlu eleme sehpası Bilgilendirme: Sehpanın montajı için makinenin çıkış kısmına matkap ile uygun ölçüde delik açmak gereklidir."
+},
+"KA1300": {
+"imgs": 1,
+"attrs": "Enerji kaynağı=220V Hane Elektriği; Uyumluluk=Kadıoğlu 1300 Serisi Ceviz Kurutma Makineleri",
+"facts": "Kadıoğlu 1300 Serisi Ceviz Kurutma Makineleri ile uyumludur.  220V hane elektriği ile çalışan ataşman çok eksende serbest bir biçimde hareket edecek şekilde tasarlanmıştır."
+},
+"1300KE": {
+"imgs": 3,
+"attrs": "Enerji kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boyalı; Kasa Hacmi=1300 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 600 - 800 kg aralığındadır.); +=Hassas sıcaklık sensörü; Enerji Tüketimi=Çalışma Ortalaması: 3,4 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 6,5 kWh",
+"facts": "Kadıoğlu 1300E Ceviz Kurutma Makinesi ve KA1300E Karıştırma Ataşmanı Seti , ceviz üreticileri için tasarlanmış profesyonel ve kullanımı kolay bir kurutma makinesidir.  1300 litre hacimli kasa tipi tasarım ile 600 – 800 kg yaş cevizi yaklaşık 30 – 50 saat aralığında güvenli bir şekilde kurutabilirsiniz.  220V ev elektri"
+},
+"1300EG": {
+"imgs": 3,
+"attrs": "Enerji kaynağı=220V Hane Elektriği; Enerji Tüketimi=Çalışma Ortalaması: 3,4 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 6,5 kWh; Malzeme=Galvaniz Sac; Kasa Hacmi=1300 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 600 - 800 kg aralığındadır.); +=Hassas sıcaklık sensörü",
+"facts": "Kadıoğlu Kasa Tipi Ceviz Kurutma Makinası 1300EG’nin hacmi 1300 Litre’dir.  600 – 800 kg aralığında yaş cevizi ortalama 30 – 50 saat aralığında kurutmaktadır.  220 V ev elektriği ile çalışır.  Ortalama kurutma süreleri: Ceviz için: 30 – 50 saat (Mahsül ve dış ortam nem oranına göre değişir.  ⚠️ CKM1300EG Teknik Uyarı K"
+},
+"1300E": {
+"imgs": 3,
+"attrs": "Enerji kaynağı=220V Hane Elektriği; Enerji Tüketimi=Çalışma Ortalaması: 3,4 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 6,5 kWh; Malzeme=Gıdaya uygun boyalı; Kasa Hacmi=1300 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 600 - 800 kg aralığındadır.); +=Hassas sıcaklık sensörü",
+"facts": "Kadıoğlu Kasa Tipi Ceviz Kurutma Makinesi 1300E , ceviz üreticileri için tasarlanmış güvenli ve kullanımı kolay bir kurutma çözümüdür.  1300 litre hacme sahip kasa tipi tasarımı sayesinde, 600 – 800 kg yaş cevizi ortalama 30 – 50 saat aralığında kurutabilir.  Makine 220V ev elektriği ile çalıştığından kullanımı hem güv"
+},
+"MX25E": {
+"imgs": 8,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Enerji Tüketimi=Çalışma Ortalaması: 22,10 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 42 kWh; İş Hacmi=3 katlı yapı 25000 Litre iş hacmine sahiptir. (8000-10000 kg cevizi tek seferde kurutmaktadır.)",
+"facts": "Kadıoğlu MX25E Kabuklu Yemiş Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin yüksek hacimli kurutulması için tasarlanmış profesyonel bir kurutma makinesidir.  Isıtıcılar ve fan sistemi 380V sanayi elektriği ile çalışmaktadır.  İş Hacmi ve Kurutma Kapasitesi 3 katlı yapı ile toplam 25. 000 litre iş h"
+},
+"MX25P": {
+"imgs": 5,
+"attrs": "Enerji kaynağı=Pelet Yakıtı, 380 V Sanayi Elektriği; İş Hacmi=3 katlı yapı 25000 Litre iş hacmine sahiptir. (8000-10000 kg cevizi tek seferde kurutmaktadır.); Isıtıcı Enerji Kaynağı=Pelet yakıtı, fındık kabuğu, ceviz kabuğu",
+"facts": "Kadıoğlu MX25P Kabuklu Yemiş Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin yüksek hacimli kurutulması için geliştirilmiş profesyonel bir makinedir.  MX25P modelinde ısıtıcı yakıtı olarak pelet, fındık kabuğu veya ceviz kabuğu kullanılabilir.  İş Hacmi ve Kurutma Kapasitesi 3 katlı yapı ile toplam"
+},
+"5600M": {
+"imgs": 1,
+"attrs": "Enerji kaynağı=Motorin, 380 V Sanayi Elektriği; Silo Hacmi=5600 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 2 - 3 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Motorin; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 5600M Motorin Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir makinedir.  Makinede bulunan yükseklik ayarı , çuval ve konveyör bant için 2 tahliye çıkışı ve numune kontrol gözü gibi detay"
+},
+"5600P": {
+"imgs": 1,
+"attrs": "Enerji kaynağı=Granül tipi yakıt, 380 V Sanayi Elektriği; Silo Hacmi=5600 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 2 - 3 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Pelet Yakıtı, Fındık Kabuğu, Ceviz Kabuğu; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 5600P Pelet Yakıtı Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin verimli ve kontrollü şekilde kurutulması için tasarlanmış profesyonel bir makinedir.  Makinede bulunan yükseklik ayarı , çuval ve konveyör bant için 2 tahliye çıkışı ve numune kontrol gözü gibi"
+},
+"5600E": {
+"imgs": 4,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Silo Hacmi=5600 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 2 - 3 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Elektrik Enerjisi; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 5600E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir makinedir.  Makinede bulunan yükseklik ayarı , çuval ve konveyör bant için 2 tahliye çıkışı ve numune kontrol gözü gibi deta"
+},
+"2600E": {
+"imgs": 6,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Silo Hacmi=2800 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 1,5 - 2 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Elektrik Enerjisi; Enerji Tüketimi=Çalışma Ortalaması: 6 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 11,5 kWh; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 2600E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem gibi kabuklu yemişlerin kontrollü ve dengeli şekilde kurutulması için geliştirilmiş profesyonel bir kurutma makinesidir.  Kadıoğlu 2600E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , 380V sanayi elektriği ile çalış"
+},
+"6500E": {
+"imgs": 12,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Silo Hacmi=6500 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 3 - 3,5 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Elektrik Enerjisi; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri; Enerji Tüketimi=Çalışma Ortalaması: 9,5 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 18,5 kWh",
+"facts": "Kadıoğlu 6500E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir makinedir.  Makinede bulunan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve konveyör bant için 2 tahliye çı"
+},
+"6500M": {
+"imgs": 6,
+"attrs": "Enerji kaynağı=Motorin, 380 V Sanayi Elektriği; Silo Hacmi=6500 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 3 - 3,5 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Motorin; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 6500M Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir kurutma makinesidir.  Makinede bulunan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve konveyör bant için 2 tahliye çıkışı , ve numune kontrol gözü"
+},
+"6500P": {
+"imgs": 7,
+"attrs": "Enerji kaynağı=Granül tipi yakıt, 380 V Sanayi Elektriği; Silo Hacmi=6500 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 3 - 3,5 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Pelet Yakıtı, Fındık Kabuğu, Ceviz Kabuğu; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 6500P Pelet Yakıtı Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir kurutma makinesidir.  Makinede bulunan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve konveyör bant içi"
+},
+"5200P": {
+"imgs": 9,
+"attrs": "Enerji kaynağı=Granül tipi yakıt, 380 V Sanayi Elektriği; Silo Hacmi=5200 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 2 - 3 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Pelet Yakıtı, Fındık Kabuğu, Ceviz Kabuğu; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 5200P Pelet Yakıtı Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir kurutma makinesidir.  Makinede bulunan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve konveyör bant içi"
+},
+"5200M": {
+"imgs": 3,
+"attrs": "Enerji kaynağı=Motorin, 380 V Sanayi Elektriği; Silo Hacmi=5200 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 2 - 3 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Motorin; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 5200M Motorin Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem ve diğer kabuklu yemişlerin kontrollü ve verimli şekilde kurutulması için tasarlanmış profesyonel bir kurutma makinesidir.  Makinede bulunan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve konveyör bant için 2 t"
+},
+"5200E": {
+"imgs": 15,
+"attrs": "Enerji kaynağı=380 V Sanayi Elektriği; Silo Hacmi=5200 Litre (Kaç kg mahsül alacağı mahsülün çeşidine ve hasat edildiği dönemdeki nem oranına göre değişmekle beraber ortalama 2 - 3 ton aralığındadır.); Isıtıcı Enerji Kaynağı=Elektrik Enerjisi; Enerji Tüketimi=Çalışma Ortalaması: 9,5 kWh Tüm ısıtıcılar, fan ve karıştırıcı aktifse maksimum 18,5 kWh; +=Karıştırıcı çalışma süresi ayarı. (2 saat içerisinde kaç dakika çalışacağı programlanabilir özelliktedir.); +=Bağımsız fan - sıcaklık ve helezon kontrolü; +=Hassas sıcaklık sensörleri",
+"facts": "Kadıoğlu 5200E Ceviz, Fındık, Badem Kurutma Makinesi , ceviz, fındık, badem gibi kabuklu yemişlerin kontrollü ve dengeli şekilde kurutulması için tasarlanmış profesyonel bir kurutma çözümüdür.  Makinede yer alan yükseklik ayarı , çeki demiri ile kolay yer değişimi , çuval ve konveyör bant için 2 tahliye çıkışı , ve num"
+},
+"Nutmec280": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Kazan Hacmi=280 Litre (Tek seferde ortalama 110-130 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak",
+"facts": "Kadıoğlu Nutmec280 Model Ceviz Soyma Makinesi traktör pto çıkışından güç alan bir ceviz soyma makinesidir.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna göre değişmekle beraber tek işlem süresi 3 – 10 dakika aralığındadır."
+},
+"Nutmec180": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=Traktör PTO Çıkışı; Kazan Hacmi=190 Litre (Tek seferde ortalama 110-130 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak",
+"facts": "Kadıoğlu Nutmec180 Model Ceviz Soyma Makinesi traktör pto çıkışından güç alan bir ceviz soyma makinesidir.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna göre değişmekle beraber tek işlem süresi 3 – 10 dakika aralığındadır."
+},
+"Master350": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; Kazan Hacmi=350 Litre (Tek seferde ortalama 200-250 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Kadıoğlu Master350 Ceviz Soyma Makinesi , orta ölçekli üretim yapan çiftçiler ve işletmeler için geliştirilmiş profesyonel ve dayanıklı bir ceviz soyma makinesidir .  Makine, 350 litre kazan hacmi ile tek seferde ortalama 200 – 250 kg ceviz soyma kapasitesi sunar.  Ortalama İşlem Süresi Cevizin yeşil kabuğunun durumuna"
+},
+"Master350S": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; Kazan Hacmi=350 Litre (Tek seferde ortalama 200-250 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Hızlı, Nazik ve Verimli Ceviz Soyma Kadıoğlu Master350S, 350 litre kazan hacmi ile orta ölçekli üretimler için ideal kapasite sunan profesyonel bir ceviz soyma makinesidir.  Bu sayede tek seferde yapılan işlem, ceviz kabuğunun durumuna bağlı olarak ortalama 6 – 15 dakika içinde tamamlanır.  Dayanıklı ve Kullanıcı Dostu"
+},
+"CKS40": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=40 Litre (Tek seferde ortalama 20-25 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Kadıoğlu CKS40 (Pratiko 40) Ceviz Soyma Makinesi tüm cevizler için ideal çalışma devrine sahiptir.  40 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizin yeşil kabuğunun duru"
+},
+"CKS80D": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=80 Litre (Tek seferde ortalama 50-60 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Hassas Devir Ayarı; +=Tork kontrol ve motor koruma",
+"facts": "Kadıoğlu CKS80D Ceviz Soyma Makinesi elektronik sürücü ile kontrol edilen hassas çalışma devri ayarına sahiptir.  80 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizin yeşil"
+},
+"CKS80": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=80 Litre (Tek seferde ortalama 50-60 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Türkiye’nin en yaygın kullanılan ceviz soyma makinelerinden biri olan Kadıoğlu CKS80 , tüm ceviz çeşitleri için ideal çalışma devrine sahiptir.  80 litre kazan hacmi ile tek seferde yaklaşık 50–60 kg ceviz soyabilir.  Makine, 220V hane elektriği ile çalışır ve motor koruma özelliği ile güvenli kullanım sağlar.  Ortalam"
+},
+"Nutmec280ED3": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; Kazan Hacmi=280 Litre (Tek seferde ortalama 160-200 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Hassas Devir Ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma; +=Fuji Elektronik Kontrol Sürücüsü Tercih Edilmiştir",
+"facts": "Kadıoğlu Nutmec280ED3 Model Ceviz Soyma Makinesi kullanım ömrü boyunca garantili çelik rendelere, her cins cevizin hassas bir şekilde temizlenmesini sağlayan hassas devir ayarına, iş hızını ve iş kalitesini arttıran gözle eleme sehpasına sahiptir.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna göre değişmekle"
+},
+"Nutmec280ED2": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=280 Litre (Tek seferde ortalama 160-200 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Hassas Devir Ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma; +=Fuji Elektronik Kontrol Sürücüsü",
+"facts": "Kadıoğlu Nutmec280ED2 Ceviz Soyma Makinesi , yüksek kapasiteli üretim yapan ceviz yetiştiricileri için geliştirilmiş mikserli ve bıçaklı tip profesyonel bir ceviz soyma makinesidir .  Makinede bulunan 280 litre kazan hacmi , tek seferde ortalama 160 – 200 kg ceviz soyma kapasitesi sunar.  Ayrıca makine 220V hane elektr"
+},
+"Nutmec180ED": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği (380V Opsiyonel); Kazan Hacmi=190 Litre (Tek seferde ortalama 110-130 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Hassas Devir Ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma",
+"facts": "Kadıoğlu Nutmec180ED Model Ceviz Soyma Makinesi kullanım ömrü boyunca garantili çelik bıçak tipi aşındırıcılara, her cins cevizin hassas bir şekilde temizlenmesini sağlayan hassas devir ayarına, iş hızını ve iş kalitesini arttıran gözle eleme sehpasına sahiptir.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna"
+},
+"CKS130180D": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Hassas Devir Ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma",
+"facts": "Kadıoğlu CKS130180D Ceviz Soyma Makinesi elektronik sürücü ile kontrol edilen hassas çalışma devri ayarına sahiptir.  180 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizin y"
+},
+"CKS130180EKOD": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Hassas Devir Ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma",
+"facts": "Kadıoğlu CKS130180EKOD Ceviz Soyma Makinesi elektronik sürücü ile kontrol edilen hassas çalışma devri ayarına sahiptir.  180 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizi"
+},
+"CKS130180": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Kadıoğlu CKS130180 Ceviz Soyma Makinesi tüm cevizler için ideal çalışma devrine sahiptir.  180 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna gör"
+},
+"CKS130180EKO": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Motor Koruması",
+"facts": "Kadıoğlu CKS130180EKO Ceviz Soyma Makinesi tüm cevizler için ideal çalışma devrine sahiptir.  180 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna"
+},
+"CKS90161": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Motor Koruması",
+"facts": "Kadıoğlu CKS90161 Ceviz Soyma Makinesi tüm cevizler için ideal çalışma devrine sahiptir.  Ortalama işlem süresi: Cevizin yeşil kabuğunun durumuna göre değişmekle beraber tek işlem süresi 6 – 15 dakika aralığındadır."
+},
+"CKS90160": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Motor Koruması",
+"facts": "Kadıoğlu CKS90160 , tüm ceviz çeşitleri için ideal çalışma devrine sahip profesyonel bir ceviz soyma makinesidir.  180 litre kazan hacmi ile tek seferde yaklaşık 100–120 kg ceviz soyabilir.  Makine, uzun yıllar sorunsuz kullanım için yüksek kaliteli endüstriyel malzemelerle üretilmiş olup, 220V hane elektriği ile çalış"
+},
+"CKS90161D": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Hassas devir ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma; +=Fuji Elektronik Kontrol Sürücüsü",
+"facts": "Kadıoğlu CKS90161D Ceviz Soyma Makinesi , cevizlerin yeşil kabuklarının hızlı, güvenli ve kontrollü şekilde soyulması için geliştirilmiş profesyonel bir ceviz soyma makinesidir .  220V hane elektriği ile çalışabilmesi , makinenin her türlü üretim alanında kolaylıkla kullanılmasını sağlar.  180 litre kazan hacmi sayesin"
+},
+"CKS90160D": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=Çelik Bıçak; +=Hassas çalışma devri ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma; +=Fuji Elektronik Kontrol Sürücüsü",
+"facts": "Kadıoğlu CKS90160D Ceviz Soyma Makinesi , cevizlerin yeşil kabuklarının hızlı ve güvenli şekilde soyulması için geliştirilmiş profesyonel bir ceviz soyma makinesidir .  220V hane elektriği ile çalışabilmesi , makinenin hem küçük hem de orta ölçekli üreticiler tarafından kolaylıkla kullanılmasını sağlar.  180 litre kaza"
+},
+"KE20": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan Gücü (Kriko); Malzeme=Gıdaya temas eden tüm parçalar paslanmaz çelik; Sepet Hacmi=20 Litre",
+"facts": "Kadıoğlu Kriko20 Ekonomik Meyve – Üzüm Sıkma Presi 3 tonluk kriko ile presleme sağlar.  Şasesi 6 ton yüke dayanıklı mukavemetli parçalardan oluşmaktadır.  Eğer tane patlatmadan, sap ayrılmadan sıkım yapılacaksa aynı üzümlere 2-3 ayrı presleme işlemi gerekebilir."
+},
+"PT650E": {
+"imgs": 2,
+"attrs": "Güç Kaynağı=220 V Hane Elektriği; Piston Gücü=1-6 Ton Arası Ayarlı; Sepet Hacmi=50 Litre; Malzeme=Gıdaya temas eden tüm malzemeler paslanmaz çelik",
+"facts": "En Yüksek Verimli Presleme Su Çıkarma Oranı Kadıoğlu PT650E, meyve, sebze ve özellikle üzüm sıkımı için geliştirilmiş güçlü bir hidrolik pres makinesidir.  Güçlü Hidrolik Sistem ve Yüksek Sıkım Verimi Makine, 1–6 ton arası ayarlanabilir hidrolik piston gücü ile farklı ürünler için ideal basınç ayarı yapma imkânı sunar."
+},
+"PT650": {
+"imgs": 5,
+"attrs": "Güç Kaynağı=220 V Hane Elektriği; Piston Gücü=1-6 Ton Arası Ayarlı; Öğütücü Kapasitesi=Saatlik 400 - 600 kg; Malzeme=Gıdaya temas eden tüm malzemeler paslanmaz çelik; İş hacmi (Sepet)=50 Litre",
+"facts": "Yüksek Verimli Öğütme ve Presleme Tek Makinede Kadıoğlu PT650 Prestoo, meyveler ve sebzeleri aroma kaybı olmadan, çekirdek kırmadan öğütüp yüksek verimle presleyebilen profesyonel bir makinedir.  Güçlü Hidrolik Sistem ve Dayanıklı Yapı Makine, 1–6 ton arası ayarlanabilir presleme gücüne sahip hidrolik piston ile yüksek"
+},
+"C2": {
+"imgs": 2,
+"attrs": "",
+"facts": "Kadıoğlu C2 Model Zeytin Kırma Aleti zeytin ebatına göre kırma miktarı yapılabilen kullanışlı ve ekonomik bir el aletidir.  C2 model zeytin kırma aleti aynı zamanda ceviz ve fındık kıracağıdır.  TAVSİYE: Çoğunlukla ceviz, badem, kayısı çekirdeği gibi sert kabukluları kıracaksanız, bütün iç çıkarma oranı daha yüksek ola"
+},
+"KE1002": {
+"imgs": 1,
+"attrs": "Malzeme=Gıdaya uygun PE; Uyumlu Modeller=Kadmec KE1001 Üzüm Çöpü Ayırma Eleği",
+"facts": ""
+},
+"KE202": {
+"imgs": 1,
+"attrs": "Malzeme=Paslanmaz çelik; Uyumlu Modeller=Kadıoğlu Kriko20, Speidel 20 Litre Hidropres, Grifo 20 Litre Hidropres",
+"facts": ""
+},
+"KE201": {
+"imgs": 1,
+"attrs": "Malzeme=Kolay temizlenen dayanıklı naylon malzeme; Uyumlu Modeller=Kadıoğlu Kriko20 Pres",
+"facts": ""
+},
+"KE1001": {
+"imgs": 1,
+"attrs": "Malzeme=Paslanmaz çelik elek; Uyumlu Modeller=Grifo P Serisi Makineler; Ölçüleri=En 51 cm Boy 71 cm Derinlik 12 cm Delik Çapı 3 cm",
+"facts": ""
+},
+"KE100": {
+"imgs": 1,
+"attrs": "Malzeme=Paslanmaz çelik elek ve gıdaya uygun plastik kasa; Uyumlu Modeller=Grifo P Serisi Makineler",
+"facts": ""
+},
+"FSP12W": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Gıdaya uygun boya ve de ahşap; Sepet Hacmi=12 Litre",
+"facts": "1: Parçalanmış meyve, sebze ya da taneleri patlatılmış üzüm ahşap hazne içerisine doldurulur. ) 2: Presin üzerindeki kol saat yönüne çevrildikçe pres tablası sepetin içerisindeki ürüne baskı yapmaya başlar.  3: Presten kova çıkartılır içerisindeki posa farklı bir kaba alınarak yeniden sıkıma hazır hale getirilir.  Ek"
+},
+"SSP-14S": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun boya; Sepet Hacmi=15 Litre",
+"facts": "1: Parçalanmış meyve, sebze ya da taneleri patlatılmış üzüm paslanmaz çelik sepetin içerisine doldurulur. ) 2: Presin üzerindeki kol saat yönüne çevrildikçe pres tablası sepetin içerisindeki ürüne baskı yapmaya başlar.  3: Presten kova çıkartılır içerisindeki posa farklı bir kaba alınarak yeniden sıkıma hazır hale get"
+},
+"SP18W": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Gıdaya uygun boya ve de ahşap; Ölçüler=x; Sepet Hacmi=18 Litre",
+"facts": "1: Parçalanmış meyve, sebze ya da taneleri patlatılmış üzüm ahşap hazne içerisine doldurulur. ) 2: Presin üzerindeki kol saat yönüne çevrildikçe pres tablası sepetin içerisindeki ürüne baskı yapmaya başlar.  3: Presten kova çıkartılır içerisindeki posa farklı bir kaba alınarak yeniden sıkıma hazır hale getirilir.  Ek"
+},
+"SP30S": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Gıdaya uygun boya ve ahşap; Sepet Hacmi=30 Litre",
+"facts": "1: Parçalanmış meyve, sebze ya da taneleri patlatılmış üzüm paslanmaz çelik sepetin içerisine doldurulur. ) 2: Presin üzerindeki kol saat yönüne çevrildikçe pres tablası sepetin içerisindeki ürüne baskı yapmaya başlar.  3: Presten kova çıkartılır içerisindeki posa farklı bir kaba alınarak yeniden sıkıma hazır hale get"
+},
+"TSP45F": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=İnsan gücü; Malzeme=Paslanmaz çelik ve gıdaya uygun boya; Ölçüler=24 x 24 x 35 cm; Kapasite=Tek seferde ortalama 1,5 - 2,5 kg Sıkım",
+"facts": "1: Parçalanmış ya da dilimlenmiş meyve ya da sebze paslanmaz çelik sepetin içerisine doldurulur. ) 2: Meyve, sebze presinin üzerindeki kol saat yönüne çevrildikçe pres tablası sepetin içerisindeki ürüne baskı yapmaya başlar.  3: Presten kova çıkartılır içerisindeki posa farklı bir kaba alınarak yeniden sıkıma hazır ha"
+},
+"MT100": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=İnsan Gücü; Malzeme=Döküm gövde; Kapasite=Saatte ortalama 300-400 mısır koçanı",
+"facts": ""
+},
+"CTA1500": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor=1,5 kW",
+"facts": "%100 – %100 Kuru Koçanlı Mısır İçin Uygundur.  Makine, saatte 2500 kg mısır tanelerini ayırma kapasitesine sahiptir ve yüksek iş hacmi sayesinde yoğun çalışmalar için idealdir.  1,5 kW motoru yla verimli ve kesintisiz bir performans sunar."
+},
+"EM25WL": {
+"imgs": 6,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.0 kW; Motor Devri=19000 Devir/Dakika; Kapasite=300 kg/saat (Kaba Öğütme) - 100 kg/saat (İnce Öğütme); Giriş Ağzı=3 cm",
+"facts": "Kadmec Euromill 25 Hububat Öğütme Makinesi yeni nesil bir öğütme makinesidir.  4 ayrı elek sayesinde 4 ayrı kalınlıkta öğütme yapılabilir.  2. 0 mm , 4. 0 mm , 6. 0 mm , 8. 0 mm elek ölçüleri Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme"
+},
+"EM50": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.3 kW; Motor Devri=19000 Devir/Dakika; Kapasite=350 kg/saat (Kaba Öğütme) - 120 kg/saat (İnce Öğütme); Kova Hacmi=50 Litre",
+"facts": "Kadmec Euromill 50Hububat Öğütme Makinesi yeni nesil bir öğütme makinesidir.  4 ayrı elek sayesinde 4 ayrı kalınlıkta öğütme yapılabilir.  2. 0 mm , 4. 0 mm , 6. 0 mm , 8. 0 mm elek ölçüleri Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme K"
+},
+"EM60": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.3 kW; Motor Devri=19000 Devir/Dakika; Kapasite=350 kg/saat (Kaba Öğütme) - 120 kg/saat (İnce Öğütme); Kova Hacmi=60 Litre; Giriş Ağzı=3 cm",
+"facts": "Kadmec Euromill 60 Hububat Öğütme Makinesi yeni nesil bir öğütme makinesidir.  4 ayrı elek sayesinde 4 ayrı kalınlıkta öğütme yapılabilir Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme Kırmızı biber çekme (Biberler uygun ebatta olmalıdır."
+},
+"EM25": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.0 kW; Motor Devri=19000 Devir/Dakika; Kapasite=300 kg/saat (Kaba Öğütme) - 100 kg/saat (İnce Öğütme); Kova Hacmi=25 Litre; Giriş Ağzı=3 cm",
+"facts": "Kadmec Euromill 25 Hububat Öğütme Makinesi yeni nesil bir öğütme makinesidir.  4 ayrı elek sayesinde 4 ayrı kalınlıkta öğütme yapılabilir.  2. 0 mm , 4. 0 mm , 6. 0 mm , 8. 0 mm elek ölçüleri Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme"
+},
+"UT05": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=İnsan Gücü; Malzeme=Gıdaya uygun boyalı; Saatlik Kapasite=400 - 700 kg yaş üzüm",
+"facts": "Kadmec UT05 Manuel Üzüm Sapı Alma Aleti üzüm danelerini salkımdan ayırır ve üzümleri kırarak preslenmeye ya da fermantasyona hazır hale getirir."
+},
+"KSP1": {
+"imgs": 2,
+"attrs": "Malzeme=Bunker Kısmı Paslanmaz Çeliktir; Uyumlu Olduğu Modeller=DM, SM, DEN, P Serisi Grifo Makineleri",
+"facts": ""
+},
+"EFC1500": {
+"imgs": 3,
+"attrs": "Motor=1,5kW 2800 rpm; Enerji Kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boyalı; Saatlik Kapasite=500-800 kg",
+"facts": "Kadmec EFC1500 meyve ve sebzelerin meyve suyu elde etmek için preslenmesi ya da doğrudan fermantasyona uygun hale getirilmesi için üretilen endüstriyel tip meyve öğütücü makinedir."
+},
+"YC300HER412": {
+"imgs": 11,
+"attrs": "Paket İçeriği=1 Adet: Micron Herbi-412 Disk Tipi Tasarruflu CDA Ot İlaçlama Pulverizatörü – 12 Litre Inter Tank İle 1 Adet: Kadıoğlu Nano Ot İlaçlama Aparatı (Damla Önleyicili)",
+"facts": "✅ 2’li Set Alımda Ek %5 İndirim Avantajı Sağlamaktadır."
+},
+"S90": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1,0 hp; Kazan Ölçüsü ve Özelliği=90 cm x 30 cm: 166 Litre 304 Paslanmaz Çelik",
+"facts": "Kadıoğlu S90 Salça Karıştırma Makinesi , küçük ve orta ölçekli işletmelerin yanı sıra evde salça yapan kullanıcıların işini kolaylaştırmak amacıyla özel olarak tasarlanmıştır.  Kadıoğlu S90 , yüksek sıcaklıklara dayanıklı endüstriyel malzemeler kullanılarak üretilmiştir.  ÇELİK KAZAN ÖLÇÜSÜ (90 CM ÇAP – 166 LİTRE HACİM"
+},
+"BFK200": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=380V; Saatlik Kapasite=Ortalama 200 kg iç badem; Bütün İç Çıkarma Oranı=Yüzde 85 - 97 Aralığındadır (Badem çeşidine göre değişir)",
+"facts": "Kadıoğlu BFK200, saatte 200 kg iç badem çıkarma kapasitesine sahiptir.  %97’ye varan tam iç verimiyle nazik bir şekilde kırma işlemi sağlar.  Badem kırma ve ayırma hattı , kırma ve iç ayırma işlemlerinin %98’ine kadarını otomatik olarak gerçekleştirir."
+},
+"KDM103": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında; Ataşman Seçenekleri (Opsiyonel)=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li ve 3'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti; Makine İçeriği=Kadıoğlu KDM1 Standart Boy Duyargalı Makine, Kadıoğlu KDM203 4'lü Diskaro Ataşmanı, Kadıoğlu KDM201 Kapama Ataşmanı",
+"facts": "İncelediğiniz model duyargalı çalışan 4’lü diskaro ve ağaç, fidan diplerinde set oluşturmaya yarayan kapama ataşmanı ile birlikte set modeldir.  Duyarga sistemi 4 yıl garantilidir."
+},
+"BKS3000": {
+"imgs": 10,
+"attrs": "Enerji Kaynağı=380V Sanayi Elektriği; Motor Gücü=5,5 kW; İş Kapasitesi=2500-3500 kg (Ortalamadır bademin durumuna göre değişir)",
+"facts": "Saatte ortalama 2500-3500 kg yeşil kabuklu bademin yeşil kabuğunu ayıran Kadıoğlu BKS3000 Badem soyma makinesi, yerli – yabancı farketmeksizin pek çok badem çeşidini güvenle soyar.  Kadıoğlu BKS3000 Badem soyma makinesi aynı anda iki adet soyucu tamburla çalışır, esnek kauçuk parmaklar sayesinde bademi yeşil kabuğundan"
+},
+"KDM2014": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KDM505P": {
+"imgs": 1,
+"attrs": "Özellik=2 Piston",
+"facts": ""
+},
+"KDR100": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör; Güç İhtiyacı=Dakikada 30 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Uzatma Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 160-260 cm aralığında",
+"facts": "Duyarga sistemi 4 yıl garantilidir."
+},
+"KCP80F": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Traktör hidroliği ya da hidrolik dağıtıcılı Kadıoğlu Makine Ataşman Taşıyıcı şaseleri",
+"facts": ""
+},
+"KRDK2": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu ROTO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": ""
+},
+"KRD5": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu ROTO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu ROTO Duyargalı Çapa Makinesi ile çalıştırılan 5’li disk ataşmanı klasik dikim meyve bahçeleri, zeytinlikler, ceviz, badem fıstık çapası için idealdir."
+},
+"KRD3": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu ROTO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu ROTO Duyargalı Çapa Makinesi ile çalıştırılan 3’li disk ataşmanı bodur meyve bahçeleri ya da dar dikim aralığına sahip bağlar için tavsiye edilen çapalayıcı ataşmandır."
+},
+"KRD2": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu ROTO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu ROTO Duyargalı Çapa Makinesi ile çalıştırılan 2’li disk ataşmanı bodur meyve bahçeleri ya da dar dikim aralığına sahip bağlar için tavsiye edilen çapalayıcı ataşmandır."
+},
+"KDM104U6": {
+"imgs": 11,
+"attrs": "Enerji Kaynağı=Traktör; Hidrolik Güç İsteği=Dakikada 20 Litre Hidrolik Yağ Akışı; Hidrolik Çıkış İhtiyacı=Minimum 2 (Piston Fonksiyonu İçin 4 tavsiye edilir); Bom Uzunluğu=Traktör orta noktasından sağa doğru 210-320 cm aralığında; Makine İçeriği=Kadıoğlu EKO Duyargalı Çapa Makinesi Şasisi, KDM207 6'lı Diskaro Ataşmanı, KDM205U Uzun Tip Çapalama Bıçağı Ataşmanı, KDM2014 4'lü Kapama Ataşmanı; Opsiyonel Ataşman Seçenekleri=3'lü, 4'lü, 5'li Disk Ataşmanları, 2'li, 3'lü, 4'lü kapama ataşmanları, kısa ve uzun tip ot kökleme bıçağı ataşmanları, pulluk seti; Garanti=4 yıl hidrolik beyin, 1 yıl mekanik garanti",
+"facts": "Duyarga sistemi 4 yıl garantilidir.  Sizlere bilgi vermekten memnuniyet duyarız… KLASİK DİKİM BAHÇELER VE TAÇLI AĞAÇLARIN ALTINDA ÇALIŞACAK ÖZEL ÖLÇÜLER TEK MAKİNE 3 ATAŞMAN SET (ÇAPALAMA BIÇAĞI, 6’LI DİSKARO, 4’LÜ KAPAMA) Farklı ataşman seçenekleri için bizimle iletişime geçiniz."
+},
+"KDM207": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=Kadıoğlu EKO Duyargalı Çapa Makinesi'ne bağlanarak çalıştırılır",
+"facts": "Kadıoğlu EKO Duyargalı Çapa Makinesi ile çalıştırılan 6’lı disk ataşmanı klasik, yarı bodur meyve bahçeleri ya da geniş dikim aralığına sahip bağlar ya da klasik dikim meyve bahçeleri, zeytinlikler için tavsiye edilen duyargalı çapalayıcı ataşmandır."
+},
+"NANOM2": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=Traktör ve İlaçlama Makinesi; Çalışma Yönü=Çift Yönlü; Özellik=4 eksende pistonlar ile hareket; +=Hidrolik kumanda kolu; +=Basınç ayarlı damla önleyiciye sahip Nano Nozullar",
+"facts": "Makine, 3 piston ve hareketleri yöneten bir kumanda koluna sahiptir.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat hızla ilaçlama yapılırken 10 dönümde ortalama 137 litre su tüketimi olur.  10 metre genişlikte ot ilacı atılırsa 6 km/saat hızla ilaçl"
+},
+"YC300H": {
+"imgs": 8,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Hortum=Paket içerisinden 2 adet 2 metre hortum çıkmaktadır.",
+"facts": "Nano ile 2,5 – 10 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan NANO Ot İlaçlama Aparatı ilacı tozlamadan atar.  SU TÜKETİM MİKTARLARI 4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat h"
+},
+"BG300": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=380V Trifaze; Motor Gücü=5,5 kW; Kapasite=110 - 200 kg/saat",
+"facts": "Kadmec BG300, kuru ya da taze farketmeksizin sığır kemikleri, kanatlı hayvan kemikleri, balık kemikleri, koyun kemikleri ve diğer tüm hayvan kemiklerini kırmak için özel olarak tasarlanmış bir kemik kırma – öğütme makinesidir.  Öğütme boyutu 5-60 mm arasında değişmektedir."
+},
+"EM50P": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.3 kW; Motor Devri=19000 Devir/Dakika; Kapasite=350 kg/saat (Kaba Öğütme) - 120 kg/saat (İnce Öğütme); Kova Hacmi=50 Litre; Giriş Ağzı=3 cm",
+"facts": "Kadmec Euromill 50P Hububat Öğütme Makinesi yeni nesil bir öğütme makinesidir.  4 ayrı elek sayesinde 4 ayrı kalınlıkta öğütme yapılabilir.  2. 0 mm , 4. 0 mm , 6. 0 mm , 8. 0 mm elek ölçüleri Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme"
+},
+"EM25P": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=1.0 kW; Motor Devri=19000 Devir/Dakika; Kapasite=300 kg/saat (Kaba Öğütme) - 100 kg/saat (İnce Öğütme); Kova Hacmi=25 Litre; Giriş Ağzı=3 cm",
+"facts": "Kadmec Euromill 25P Hububat Öğütme Makinesi yeni nesil bir öğütme makinesidir.  4 ayrı elek sayesinde 4 ayrı kalınlıkta öğütme yapılabilir.  2. 0 mm , 4. 0 mm , 6. 0 mm , 8. 0 mm elek ölçüleri Bazı kullanım alanları: Mısır Unu Yapma Yem için buğday, arpa, yulaf öğütme ya da kırma Şeker öğütme Tuz öğütme Karabiber çekme"
+},
+"DFC9": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=3.0 kW; Kapasite=400 - 600 kg/saat (Ortalamadır mahsülün çeşidi ve durumuna göre değişir)",
+"facts": "2 ayrı elek sayesinde 2 ayrı kalınlıkta öğütme yapılabilir.  ELEK BOYUTLARI İNCE ELEK = 2. 0 MM KALIN ELEK = 3."
+},
+"KH100D": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında",
+"facts": "Herba ile 2,5 – 10 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan Kadıoğlu Herba Ot İlaçlama Aparatı ilacı tozlamadan atar.  4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat hızla ilaçla"
+},
+"YC301A": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Paket İçeriği=1 Adet Nano Nozul Seti, 1 Adet Yedek Nano Ucu, 1 Adet Yedek Nano İçi (Dar Giriş)",
+"facts": "Bu nozullar, maksimum 16 km/saat hızla kullanılmak üzere uygundur; daha yüksek hızlarda püskürtme deseninde kaymalar olabilir.  Nano XN nozullarının çalışma basıncı 2-5 bar aralığındadır.  Tek nozul ile elde edilebilen maksimum püskürtme genişliği 4,5 – 5 metre arasındadır.  Çift nozul kullanıldığında ise maksimum 10"
+},
+"NANO2": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Paket İçeriği=2 Adet Nano Nozul Seti, 2 Adet Ayarlı Damla Önleyici, 2 Adet Nipel, 2 Adet Yedek Nano Ucu, 2 Adet Yedek Nano İçi (Dar Giriş)",
+"facts": "Bu nozullar, maksimum 16 km/saat hızla kullanılmak üzere uygundur; daha yüksek hızlarda püskürtme deseninde kaymalar olabilir.  Nano XN nozullarının çalışma basıncı 2-5 bar aralığındadır.  Tek nozul ile elde edilebilen maksimum püskürtme genişliği 4,5 – 5 metre arasındadır.  Çift nozul kullanıldığında ise maksimum 10"
+},
+"NANO1": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Paket İçeriği=2 Adet Nano Nozul Seti, 2 Adet Yedek Nano Ucu, 2 Adet Yedek Nano İçi (Dar Giriş)",
+"facts": "Bu nozullar, maksimum 16 km/saat hızla kullanılmak üzere uygundur; daha yüksek hızlarda püskürtme deseninde kaymalar olabilir.  Nano XN nozullarının çalışma basıncı 2-5 bar aralığındadır.  Tek nozul ile elde edilebilen maksimum püskürtme genişliği 4,5 – 5 metre arasındadır.  Çift nozul kullanıldığında ise 10 metre iş"
+},
+"NANO3": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Paket İçeriği=2 Adet Nano Nozul Seti, 2 Adet Ayarlı Damla Önleyici, 2 Adet Nipel, 2 Adet Yedek Nano Ucu, 2 Adet Yedek Nano İçi (Dar Giriş)",
+"facts": "Bu nozullar, maksimum 16 km/saat hızla kullanılmak üzere uygundur; daha yüksek hızlarda püskürtme deseninde kaymalar olabilir.  Nano XN nozullarının çalışma basıncı 2-5 bar aralığındadır.  Tek nozul ile elde edilebilen maksimum püskürtme genişliği 4,5 – 5 metre arasındadır.  Çift nozul kullanıldığında ise maksimum 10"
+},
+"YC300EKOH": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İlaçlama Makinesi Pompası; Basınç İhtiyacı=2 - 5 Bar Aralığında; Hortum=Paket içerisinden 2 adet 2 metre hortum çıkmaktadır.",
+"facts": "Nano ile 2,5 – 10 metre aralığında iş genişliğinde ot ilacı uygulamak mümkündür.  2 – 5 bar aralığında pompa basıncı ile kullanılan NANO Ot İlaçlama Aparatı ilacı tozlamadan atar.  SU TÜKETİM MİKTARLARI 4 bar basınç ve 6 km/saat hızla ilaçlama yaparken ortalama tüketim: 8 metre genişlikte ot ilacı atılırsa 6 km/saat h"
+},
+"KTE1": {
+"imgs": 13,
+"attrs": "Uyumlu Olduğu Araçlar=2007 - 2024 Arası Fiat Ducato - Citroen Jumper - Peugeot Boxer",
+"facts": "2007 – 2024 ARASI PSA GRUBU UYUMLU DUCATO, BOXER, JUMPER ARAÇLAR İÇİN MOTOSİKLET VE ELEKTRİKLİ BİSİKLET TAŞIMA APARATI Montajı kolaydır.  200-250 kg taşıma kapasitesi."
+},
+"BOOST500Z": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Motor Gücü=0,14 kW; Ölçüler=125 x 50 x 60 cm",
+"facts": "Cevizde kabuk içi kalan mahsül fazla olacağı için %20 – %40 – Bademde %60-90 – Fındıkta %70-95 aralığındadır."
+},
+"C3A": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=İnsan Gücü",
+"facts": "Kadıoğlu TAŞKIRAN C3A Kabuklu Yemiş Kırma Aleti Ceviz, badem, kayısı çekirdeği, fındık vb tüm sert kabukluların içine zarar vermeden, kalite kaybına uğratmadan bütün çıkartmanın en iyi yollarından birisidir.  60 KAT BASINÇ Özel mekanizması sayesinde, tutma koluna uygulanan 50 kg’lık bir baskı kırıcı dişlerin 3 tona kad"
+},
+"HMA100K": {
+"imgs": 4,
+"attrs": "Uyumluluk=Metal Sırtlıklı HMX Zeytin Hasat Makineleri; Özellik=Taşıma gücü ayarı",
+"facts": "EĞER ÇANTA İSKELETİNİN YAN KISMI DÜZ İSE DİĞER HMA100 MODELİNİ TERCİH EDİNİZ."
+},
+"PRE3": {
+"imgs": 1,
+"attrs": "Enerji Kaynağı=380V Trifaze Sanayi Elektriği; Dış Tambur Hacmi=1350 Litre; Özellik=Motor ve tork koruma",
+"facts": "Kadıoğlu PRE3 Yatay Ceviz Yıkama Ünitesi, cevizlerin soyma işlemi öncesi yeşil kabuğunun yumuşaması, ceviz üzerindeki yaprak, cevizler içerisindeki küçük taşlar ve dalların temizlenmesi için kullanılmaktadır.  Kadıoğlu Magnum3 ya da Magnum2 ceviz soyma makinelerinde ön işlem ünitesi olarak görev yapmaktadır.  Magnum 3"
+},
+"KHMY6HSV": {
+"imgs": 5,
+"attrs": "Sapanların Özelliği=3 Ton 5 Metre ve 3 Ton 2 Metre (2 Sapan); Paket İçeriği=2 adet sapan, 1 adet kelepçe, 1 adet kanca; Uyumluluk=Kadıoğlu Vibrope Ağaç Silkme Makinesi",
+"facts": "Kadıoğlu Vibrope Ağaç Silkeleme Makinesi için uygun kelepçesi ve kancası ile birlikte hasat sapanı seti… Tercih edilen sapan, vibrasyon iletimi için en uygun ölçü olan 3 ton – 5 metredir."
+},
+"KHMY6HMSA": {
+"imgs": 5,
+"attrs": "Sapanların Özelliği=3 Ton 5 Metre ve 3 Ton 2 Metre (2 Sapan); Paket İçeriği=2 adet sapan, 2 adet kelepçe, 1 adet kanca; Uyumluluk=Kadıoğlu Vibrope Master Ağaç Silkme Makinesi",
+"facts": "Kadıoğlu Vibrope Master Ağaç Silkeleme Makinesi için uygun kelepçeleri ve kancası ile birlikte hasat sapanı seti… Tercih edilen sapan, vibrasyon iletimi için en uygun ölçü olan 3 ton – 5 metredir."
+},
+"TY190": {
+"imgs": 5,
+"attrs": "Güç=1500W; Malzeme=Paslanmaz Çelik; Parmak Tipi=Avrupa Birliği Standartlarına 164 A tipi Kauçuk Parmak; Tambur Çapı=60 cm; Hareket Kabiliyeti=Tekerlekli; Anahtar Tipi=Su Geçirmez Açma/Kapama Anahtarı",
+"facts": "Kadmec TY190 Tavuk Tüy Yolma Makinesi , kanatlı hayvan yetiştiriciliğinde tüy yolma işlemlerini hızlı ve pratik hale getirmek için geliştirilmiştir.  60 cm tambur çapı , 1500 W güçlü motoru ve 164 adet A Tipi kauçuk parmağı sayesinde tavuk, ördek ve benzeri kanatlı hayvanların tüylerini kısa sürede etkili şekilde temiz"
+},
+"KM52": {
+"imgs": 4,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Tavuk Yumurtası Kapasitesi=52; Bıldırcın Yumurtası Kapasitesi=52; Nem Ölçer=Var; Termometre=Var",
+"facts": ""
+},
+"Vip1": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=AA Kalem Pil; Ölçüler=24 x 35 cm",
+"facts": ""
+},
+"MT50": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İnsan Gücü",
+"facts": "Kadmec MT50 Mısır taneleme aleti mısır unu yapmak için ya da mısırı koçanından ayırma ihtiyacı olanlar ya da kümes hayvanı besleyenler için vazgeçilmez bir alettir."
+},
+"C3": {
+"imgs": 3,
+"attrs": "Enerji Kaynağı=İnsan Gücü",
+"facts": "Kadıoğlu TAŞKIRAN C3 Kabuklu Yemiş Kırma Aleti Ceviz, badem, kayısı çekirdeği, fındık vb tüm sert kabukluların içine zarar vermeden, kalite kaybına uğratmadan bütün çıkartmanın en iyi yollarından birisidir.  60 KAT BASINÇ Özel mekanizması sayesinde, tutma koluna uygulanan 50 kg’lık bir baskı kırıcı dişlerin 3 tona kada"
+},
+"C10": {
+"imgs": 7,
+"attrs": "Enerji Kaynağı=İnsan Gücü; Uzunluk=16 cm; Genişlik=13 cm; Yükseklik=38 cm (Sapsız); Ağırlık=4 kg",
+"facts": "Ceviz ve fındık için tasarlanmış Kadıoğlu C10 DİSK SİSTEM Ceviz, badem, fındık kırma aleti küçük üreticiler ya da evsel kullanım için tasarlanmıştır.  BAŞARI ORANLARI: İyi kalitede boyları birbirine yakın olan cevizde (Chandler vb çeşitler) %70-90 aralığında kelebek çıkarma İyi kalidede fındıkta %80-95 aralığında hasar"
+},
+"KHMY6HX": {
+"imgs": 2,
+"attrs": "Çelik Halat Kalınlığı=8 mm (Mekanik silkme makineleri için titreşimi en iyi ileten kalınlıktır); Paket İçeriği=10 Metre 8 mm çelik halat, 4 adet çelik halat kelepçesi, 2 adet çelik halat muhafazası, 1 adet vinç kancası, 1 adet polyester sapan; Uyumluluk=Kadıoğlu Vibrope X ve Vibrope EKO Ağaç Silkme Makineleri",
+"facts": "Tercih edilen halat, vibrasyon iletimi için en uygun ölçü olan 8 mm kalınlıktadır."
+},
+"KHMY6HS": {
+"imgs": 2,
+"attrs": "Çelik Halat Kalınlığı=8 mm (Mekanik silkme makineleri için titreşimi en iyi ileten kalınlıktır); Paket İçeriği=10 Metre 8 mm çelik halat, 4 adet çelik halat kelepçesi, 2 adet çelik halat muhafazası, 1 adet Vibrope bağlantı parçası, 1 adet vinç kancası, 1 adet polyester sapan; Uyumluluk=Kadıoğlu Vibrope Ağaç Silkme Makinesi",
+"facts": "Tercih edilen halat, vibrasyon iletimi için en uygun ölçü olan 8 mm kalınlıktadır."
+},
+"KHMY6HMS": {
+"imgs": 2,
+"attrs": "Çelik Halat Kalınlığı=8 mm (Mekanik silkme makineleri için titreşimi en iyi ileten kalınlıktır); Paket İçeriği=10 Metre 8 mm çelik halat, 4 adet çelik halat kelepçesi, 2 adet çelik halat muhafazası, 1 adet halat u demiri, 1 adet vinç kancası, 1 adet polyester sapan; Uyumluluk=Kadıoğlu Vibrope Master Ağaç Silkme Makinesi",
+"facts": "Tercih edilen halat, vibrasyon iletimi için en uygun ölçü olan 8 mm kalınlıktadır."
+},
+"KHMY6HM": {
+"imgs": 2,
+"attrs": "Çelik Halat Kalınlığı=8 mm (Mekanik silkme makineleri için titreşimi en iyi ileten kalınlıktır); Paket İçeriği=10 Metre 8 mm çelik halat, 4 adet çelik halat kelepçesi, 2 adet çelik halat muhafazası, 1 adet halat u demiri; Uyumluluk=Kadıoğlu Vibrope Master Ağaç Silkme Makinesi",
+"facts": ""
+},
+"KHMY6H": {
+"imgs": 2,
+"attrs": "Çelik Halat Kalınlığı=8 mm (Mekanik silkme makineleri için titreşimi en iyi ileten kalınlıktır); Paket İçeriği=10 Metre 8 mm çelik halat, 4 adet çelik halat kelepçesi, 2 adet çelik halat muhafazası; Uyumluluk=Kadıoğlu Vibrope Serisi Mekanik Hasat Makineleri",
+"facts": "Kadıoğlu Vibrope – Kadıoğlu Vibrope X – Kadıoğlu Vibrope Master – Kadıoğlu Vibrope EKO Modelleri için uygun halat kelepçeleriyle birlikte çelik halat seti Tercih edilen halat, vibrasyon iletimi için en uygun ölçü olan 8 mm kalınlıktadır."
+},
+"CKK300": {
+"imgs": 9,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Malzeme=Gıdaya uygun boya, çeşitli metal ve plastik malzemeler",
+"facts": "Kadıoğlu CKK300 iç kelebeğe zarar vermeden ceviz kırmayı amaçlayan profesyonel kullanıma uygun bir ceviz kırma makinesidir.  Kırma seviye ayarı mevcut olan makine, saatlik ortalama 100 kg ceviz kırmaktadır."
+},
+"CKS40RN": {
+"imgs": 1,
+"attrs": "Uyumlu Olduğu Modeller=CKS40; Paket İçeriği=6 Parça Ceviz Soyma Makinesi Rendesi",
+"facts": "40 Litre kazan hacmine sahip olan Kadıoğlu CKS40 Ceviz Soyma Makinesi için yedek rende takımı.  CKS40 ceviz soyma makinesi ile uyumludur."
+},
+"CKS130RN": {
+"imgs": 1,
+"attrs": "Uyumlu Olduğu Modeller=CKS130EKO, CKS130EKOD, CKS130, CKS130D; Paket İçeriği=9 Parça Ceviz Soyma Makinesi Rendesi",
+"facts": "170 Litre kazan hacmine sahip olan Kadıoğlu CKS130 Serisi Ceviz Soyma Makinesi için yedek rende takımı.  CKS130EKO, CKS130EKOD, CKS130 ve CKS130D Ceviz Soyma Modelleri ile uyumludur."
+},
+"CKS80RN": {
+"imgs": 1,
+"attrs": "Uyumlu Olduğu Modeller=CKS80, CKS80D; Paket İçeriği=7 Parça Ceviz Soyma Makinesi Rendesi",
+"facts": "80 Litre kazan hacmine sahip olan Kadıoğlu CKS80 Ceviz Soyma Makinesi için yedek rende takımı.  CKS80 ve CKS80D Ceviz Soyma Makineleri için uygundur."
+},
+"CKS130180EKODF": {
+"imgs": 2,
+"attrs": "Enerji Kaynağı=220V Hane Elektriği; Kazan Hacmi=180 Litre (Tek seferde ortalama 100-120 kg ceviz soyar); Aşındırıcı Tipi=1,2 mm Çelik Rende ST37 Çelik; +=Hassas Devir Ayarı; +=Zaman Ayarı; +=Tork kontrol ve motor koruma",
+"facts": "Kadıoğlu CKS130180EKODF Ceviz Soyma Makinesi elektronik sürücü ile kontrol edilen hassas çalışma devri ayarına sahiptir.  180 Litre kazan hacmine sahip makine kazanının içinde döşeli halde bulundan dayanıklı rendeler en ince kabuklu yerli ve yabancı ceviz cinslerini nazikçe soymayı sağlar.  Ortalama işlem süresi: Ceviz"
+},
+"PF650F": {
+"imgs": 2,
+"attrs": "Malzeme=Kolay temizlenen, kaplamalı, dayanıklı naylon malzeme; Uyumlu Modeller=Kadıoğlu PT650 Pres",
+"facts": ""
+},
+"63840Y": {
+"imgs": 2,
+"attrs": "Malzeme=Naylon; Uyumluluk=Speidel 180 Litre Balonlu Pres, Grifo 180 Litre Balonlu Pres",
+"facts": ""
+},
+"63286Y": {
+"imgs": 2,
+"attrs": "Malzeme=Naylon; Uyumluluk=Speidel 90 Litre Balonlu Pres, Grifo 90 Litre Balonlu Pres",
+"facts": ""
+},
+"63273Y": {
+"imgs": 2,
+"attrs": "Malzeme=Naylon; Uyumluluk=Speidel 40 Litre Balonlu Pres, Grifo 40 Litre Balonlu Pres",
+"facts": ""
+},
+"63230Y": {
+"imgs": 2,
+"attrs": "Malzeme=Naylon; Uyumluluk=Speidel 20 Litre Balonlu Pres, Grifo 20 Litre Balonlu Pres",
+"facts": ""
+},
+"C1HEDIYE": {
+"imgs": 5,
+"attrs": "Enerji Kaynağı=İnsan Gücü",
+"facts": "BADEM, CEVİZ, KAYISI ÇEKİRDEĞİ, FINDIK VB SERT KABUKLULARDA EMSALSİZ BAŞARI Kadıoğlu C1 Hassas Ceviz Kırma Aleti’nin özel mekanizması ve çelik dişleri sayesinde tüm sert kabukluları zorlanmadan, kolayca kırabilirsiniz."
+},
+"PRO2": {
+"imgs": 5,
+"attrs": "Güç Kaynağı=220 V Hane Elektriği; Pres Piston Gücü=1-6 Ton Arası Ayarlı; Malzeme=Gıdaya temas eden tüm malzemeler paslanmaz çelik; Kapasite=Saate Ortalama 250 - 500 kg Şıra Elde Etmek Mümkündür. (Kullanıma göre değişir)",
+"facts": "Üzüm tanelerinin salkımından ayrılması ve tanelerinin patlatılması işini yapan “ Grifo DMCAV Üzüm Sapı Alma ve Üzüm Patlatma Makinesi ” ve 6 tona kadar basınçla üzüm sıkarak şıra çıkarma verimi çok yüksek olan “ Kadıoğlu PT650E Pistonlu Meyve ve Üzüm Pres Makinesi ” seti."
+}
+}

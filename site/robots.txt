@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cart/
+Disallow: /*/cart/
+
+Sitemap: https://huskron.com/sitemap.xml
