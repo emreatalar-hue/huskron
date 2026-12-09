@@ -165,8 +165,6 @@ def build(lang, mode):
     for i, (sku, ln, slug, price, online) in enumerate(PRODUCTS):
         url = f"{BASE}/products/{slug}/"
         offer = {"@type": "Offer", "price": str(price), "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url}
-        if online:
-            offer["shippingDetails"] = ship
         items.append({"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": text(lang, ln, d), "sku": sku,
                       "image": BASE + MAINIMG.get(sku, f"/images/products/{slug}.jpg"), "brand": {"@type": "Brand", "name": "Huskron"}, "url": url, "offers": offer}})
     faq = [(238, 239), (240, 241), (242, 243)]

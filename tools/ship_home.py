@@ -27,11 +27,27 @@ def fix_card(m, U):
         c = c.replace('<button class="btn btn-acc btn-sm add" type="button">', f'<button class="btn btn-acc btn-sm add" type="button"{attrs}>', 1)
     return c
 
+import csv
+MAN = {}
+for r in csv.DictReader(open(os.path.join(ROOT, "deploy/img/image-manifest.csv"), encoding="utf-8")):
+    if r["index"] == "1": MAN[r["sku"]] = r["file"]
+NMAN = {re.sub(r"[^a-z0-9]", "", k.lower()): k for k in MAN}
+ALIAS = {"VEGA": "HM600V", "MAGNUM 2": "MAGNUM2"}
+FIX = "if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"
+miss = set()
+def local_img(m):
+    sku, src = m.group(1), m.group(2)
+    k = ALIAS.get(sku.upper(), sku); k = k if k in MAN else NMAN.get(re.sub(r"[^a-z0-9]", "", k.lower()))
+    if not k: miss.add(sku); return m.group(0)
+    return f'data-sku="{sku}"><img src="/images/products/{MAN[k]}" data-fb="{src}"'
+
 for lang in UI:
     f = os.path.join(SITE, "" if lang == "en" else lang, "index.html")
     h = open(f, encoding="utf-8").read()
     if "const HKS=" in h: continue
     U = UI[lang]
+    h = re.sub(r'data-sku="([^"]+)"><img src="(https://kadmec\.com/[^"]+)"', local_img, h)
+    h = re.sub(r'(<img src="/images/products/[^"]+" data-fb="[^"]+"[^>]*?)onerror="this\.remove\(\)"', lambda m: m.group(1) + 'onerror="' + FIX + '"', h)
     h = CARD.sub(lambda m: fix_card(m, U), h)
     # finder: decide by shipping class, not by price
     h, n1 = re.subn(r"\(m\[2\]<=3000\?'<button type=\"button\" class=\"btn btn-acc add\" ",
@@ -48,3 +64,5 @@ for lang in UI:
     h = h.replace("<script>\n{\nconst HKM=", inj + "\nconst HKM=", 1)
     open(f, "w", encoding="utf-8").write(h)
     print(lang, "cards/finder/cart patched:", n1, n2, n3, "HKS" in h)
+
+if miss: print("homepage photos without a code match:", sorted(miss))
