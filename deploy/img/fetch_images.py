@@ -10,10 +10,16 @@ from PIL import Image
 
 API = "https://kadmec.com/wp-json/wc/store/v1/products?per_page=100&page={}"
 UA = {"User-Agent": "Mozilla/5.0 (Huskron image sync)"}
-def get(url, tries=3):
+DEADLINE = time.time() + int(os.environ.get("PHOTO_TIME_LIMIT", "900"))  # never let the build hang: stop downloading after 15 min
+MAXBYTES = 25 * 1024 * 1024
+def get(url, tries=2):
     for i in range(tries):
+        if time.time() > DEADLINE: raise TimeoutError("photo time limit reached")
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: return r.read()
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                b = r.read(MAXBYTES + 1)
+                if len(b) > MAXBYTES: raise ValueError("file too large")
+                return b
         except Exception:
             if i == tries - 1: raise
             time.sleep(1 + i * 2)
@@ -64,11 +70,15 @@ def work(j):
     sku, u, dest = j
     if os.path.exists(dest): return True
     try:
-        im = Image.open(io.BytesIO(get(u))); im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
-        im.thumbnail((a.max, a.max)); im.save(dest, "WEBP", quality=a.quality, method=4); return True
+        im = Image.open(io.BytesIO(get(u)))
+        if im.width * im.height > 60_000_000: raise ValueError("image too large")
+        im.draft("RGB", (a.max, a.max))          # JPEG: decode at reduced size, keeps memory low
+        im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
+        im.thumbnail((a.max, a.max)); tmp = dest + ".part"
+        im.save(tmp, "WEBP", quality=a.quality, method=4); im.close(); os.replace(tmp, dest); return True
     except Exception as e:
         rep.append(f"{sku}: failed {os.path.basename(dest)} ({e})"); return False
-with ThreadPoolExecutor(6) as ex: res = list(ex.map(work, jobs))
+with ThreadPoolExecutor(int(os.environ.get("PHOTO_THREADS", "3"))) as ex: res = list(ex.map(work, jobs))
 rep.insert(0, f"saved {sum(res)} of {sum(map(len, man.values()))} photos ({len(jobs) - sum(res)} failed)")
 open(os.path.join(os.path.dirname(os.path.abspath(a.out)), "_report.txt"), "w", encoding="utf-8").write("\n".join(rep) + "\n")
 print("\n".join(rep[:40]))
