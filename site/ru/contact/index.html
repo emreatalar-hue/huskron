@@ -323,7 +323,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  const RATE_EUR=0.91,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
  let CUR='';try{CUR=localStorage.getItem('hk-cur')||''}catch(e){}
- if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=EU.includes(r)?'EUR':'USD'}
+ if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(r)?'EUR':'USD'))}
  const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v)}};
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const ck=document.getElementById('ck');let cs='';try{cs=localStorage.getItem('hk-consent')||''}catch(e){}

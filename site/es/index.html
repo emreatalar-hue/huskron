@@ -459,7 +459,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
  let CUR='USD';
  try{CUR=localStorage.getItem('hk-cur')||'';}catch(e){}
- if(CUR!=='USD'&&CUR!=='EUR'){const reg=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=EU.includes(reg)?'EUR':'USD';}
+ if(CUR!=='USD'&&CUR!=='EUR'){const reg=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(reg)?'EUR':'USD'));}
  const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v));}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v).toLocaleString('en-US');}};
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const res=document.getElementById('res'),fd=document.getElementById('finder');
