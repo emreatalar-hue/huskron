@@ -1,0 +1,2829 @@
+{
+ "BKS130E": {
+  "name": "BKS130E écaleuse à amandes électrique",
+  "short": "Écaleuse à amandes électrique de 400–800 kg par heure. Des racleurs en caoutchouc et en métal retirent le brou vert des variétés locales et importées.",
+  "body": [
+   "Les amandes fraîches tombent de l’arbre enveloppées d’un brou vert qu’il faut retirer avant le séchage. L’écaleuse à amandes BKS130E assure cette étape sur un simple courant domestique de 220 V : elle s’installe dans une grange, un hangar de conditionnement ou une cour, sans aucune installation triphasée.",
+   "À l’intérieur, le système d’écalage associe des racleurs en caoutchouc et des racleurs en métal, qui travaillent ensemble pour séparer rapidement et sûrement le brou vert de l’amande. Le caoutchouc offre un contact plus souple, le métal un contact plus ferme : le brou part, tandis que l’amande elle-même est manipulée avec soin.",
+   "La capacité moyenne est de 400 à 800 kg par heure selon la récolte. Cette plage convient aux petits et moyens producteurs comme aux professionnels qui veulent une machine à écaler les amandes à brancher sur prise, aussi bien pour les variétés locales qu’importées."
+  ],
+  "features": [
+   "Capacité moyenne de 400–800 kg par heure",
+   "Racleurs en caoutchouc et en métal combinés",
+   "Pour variétés d’amandes locales et importées",
+   "Fonctionne sur le 220 V monophasé domestique"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "400–800 kg/h"
+   ],
+   [
+    "Système d’écalage",
+    "Racleurs en caoutchouc et en métal"
+   ],
+   [
+    "Variétés",
+    "Amandes locales et importées"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "BKS130T": {
+  "name": "BKS130T écaleuse à amandes sur tracteur",
+  "short": "Écaleuse à amandes entraînée par tracteur qui retire le brou vert de 600–900 kg d’amandes par heure, sur la prise de force, sans branchement électrique.",
+  "body": [
+   "Dans bien des amanderaies, le tracteur arrive bien avant la ligne électrique. La BKS130T est entraînée par la prise de force du tracteur : l’écaleuse à amandes travaille partout où le tracteur peut aller, y compris en bordure de verger le jour de la récolte.",
+   "Le débit moyen est de 600 à 900 kg d’amandes vertes par heure. Comme pour toute écaleuse, le chiffre réel dépend de l’état de la récolte : la maturité et l’adhérence du brou sur la coque jouent toutes deux un rôle.",
+   "La conception est compacte et mécaniquement simple, ce qui facilite l’utilisation quotidienne et l’entretien pendant la courte et intense saison d’écalage. Pour les producteurs qui veulent retirer le brou vert sans investir dans une installation électrique, c’est une façon pratique de passer du travail manuel à la machine."
+  ],
+  "features": [
+   "600–900 kg par heure selon la récolte",
+   "Entraînement par la prise de force du tracteur",
+   "Châssis compact, entretien facile",
+   "Aucun raccordement au réseau électrique"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "600–900 kg/h (selon la récolte)"
+   ],
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ]
+  ]
+ },
+ "BKS3000": {
+  "name": "BKS3000 écaleuse à amandes à double tambour",
+  "short": "Écaleuse à amandes à double tambour pour 2 500–3 500 kg d’amandes vertes par heure, entraînée par un moteur de 5,5 kW sur courant industriel triphasé 380 V.",
+  "body": [
+   "La BKS3000 est faite pour le volume. Deux tambours d’écalage travaillent en même temps et, à l’intérieur, des doigts souples en caoutchouc détachent le brou vert de l’amande. Le résultat : une écaleuse à amandes d’une capacité moyenne de 2 500 à 3 500 kg par heure, le chiffre exact dépendant de la récolte.",
+   "Elle traite une large gamme de variétés d’amandes, locales et importées, ce qui compte pour les transformateurs qui achètent auprès de plusieurs producteurs pendant la saison. La puissance vient d’un moteur de 5,5 kW sur alimentation triphasée 380 V : sa place est dans une usine de transformation, une coopérative ou une grande exploitation disposant d’un raccordement industriel.",
+   "Dans une ligne de transformation, la BKS3000 se place en tête : les amandes vertes entrent, et les amandes écalées ressortent prêtes pour le séchage et la suite du traitement. Son double tambour est la principale différence avec les modèles monophasés et sur tracteur de la gamme."
+  ],
+  "features": [
+   "Capacité moyenne de 2 500–3 500 kg par heure",
+   "Deux tambours d’écalage travaillant simultanément",
+   "Doigts souples en caoutchouc pour retirer le brou",
+   "Moteur de 5,5 kW, 380 V triphasé"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "2 500–3 500 kg/h (selon la récolte)"
+   ],
+   [
+    "Système d’écalage",
+    "Double tambour"
+   ],
+   [
+    "Puissance moteur",
+    "5,5 kW"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ]
+  ]
+ },
+ "FAM350": {
+  "name": "FAM350 batteuse à noisettes électrique (nettoyeuse à noisettes)",
+  "short": "Batteuse et nettoyeuse à noisettes électrique de 150–350 kg par heure. Sépare les noisettes de l’involucre, des pierres et de la poussière, et retire les vides.",
+  "body": [
+   "À la récolte, les noisettes arrivent souvent mêlées d’involucres, de petites pierres et de poussière, et une partie d’entre elles sont vides. La nettoyeuse à noisettes FAM350 sépare tout cela et laisse des noisettes propres, prêtes pour le séchage ou la vente.",
+   "La capacité de travail moyenne est de 150 à 350 kg par heure. Elle fonctionne sur le courant domestique de 220 V : un producteur peut l’installer dans un hangar ou une cour sans raccordement industriel.",
+   "La machine est compacte : 140 cm de haut, 93 cm de large et 80 cm de long, pour un poids de 140 kg. Comme elle occupe peu de place au sol, c’est une batteuse à noisettes judicieuse pour les vergers familiaux et les petits producteurs qui veulent remplacer le tri manuel par une machine qui élimine aussi de façon fiable les noisettes vides."
+  ],
+  "features": [
+   "Capacité moyenne de 150–350 kg par heure",
+   "Élimine involucres, pierres et poussière",
+   "Sépare les noisettes vides",
+   "Courant domestique 220 V monophasé",
+   "140 × 93 × 80 cm, 140 kg"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "150–350 kg/h"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Dimensions (H × l × L)",
+    "140 × 93 × 80 cm"
+   ],
+   [
+    "Poids",
+    "140 kg"
+   ]
+  ]
+ },
+ "FKS100": {
+  "name": "FKS100 écaleuse à pistaches (pistache d’Antep, de Siirt, etc.)",
+  "short": "Écaleuse à pistaches compacte avec tambour de 80 litres à râpes en acier. Retire la peau rouge des pistaches d’Antep et de Siirt sur courant 220 V.",
+  "body": [
+   "Les pistaches doivent être débarrassées de leur peau extérieure rouge et tendre peu après la récolte. L’écaleuse à pistaches FKS100 s’en charge dans un tambour de 80 litres garni de râpes en acier ; elle travaille sur les fruits à peau rouge comme sur les grappes encore sur leur rafle et sur les pistaches vertes (boz).",
+   "Elle fonctionne sur le courant domestique de 220 V et intègre une protection du moteur : elle peut servir dans un bâtiment agricole ou un petit local de transformation sans câblage particulier. Sa conception compacte limite l’encombrement et la rend facile à manipuler.",
+   "Elle convient donc parfaitement aux producteurs de pistaches de type Antep et Siirt qui écalent aujourd’hui à la main ou font appel à un prestataire, et qui veulent leur propre machine pour traiter la récolte à leur rythme."
+  ],
+  "features": [
+   "Tambour de 80 L à râpes en acier",
+   "Pour pistaches rouges, en grappes et vertes",
+   "Protection du moteur contre les surcharges",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "80 L"
+   ],
+   [
+    "Système d’écalage",
+    "Râpes en acier"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS100": {
+  "name": "CKS100 écaleuse à noix à râpes avec mélangeur, 100 L",
+  "short": "Écaleuse à noix de 100 litres avec mélangeur intégré et râpes en acier de 1,2 mm. Un tambour plein est écalé en 3–9 minutes environ sur le 220 V domestique.",
+  "body": [
+   "La CKS100 ajoute un élément important au tambour à râpes : un mélangeur. Pendant la rotation du tambour, il maintient les noix en mouvement sur les râpes en acier ST37 de 1,2 mm, si bien que toute la charge est travaillée de façon homogène et que moins de noix ressortent avec des restes de brou vert.",
+   "Selon l’état du brou, un tambour plein de 100 litres est écalé en 3 à 9 minutes environ, et la machine traite avec douceur les variétés de noix locales et importées.",
+   "Comme écaleuse à noix, elle se situe entre les modèles compacts de 80 litres et les grands tambours. Elle se branche toujours sur une prise domestique de 220 V et s’installe dans une grange ou une cour sans nouveau câblage ; la protection du moteur évite les surcharges lorsque le tambour est plein."
+  ],
+  "features": [
+   "3–9 minutes par tambour plein",
+   "Mélangeur intégré pour un écalage homogène",
+   "Râpes en acier ST37 de 1,2 mm",
+   "Protection du moteur, 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "100 L (env. 70–75 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm avec mélangeur, acier ST37"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS130180": {
+  "name": "CKS130180 écaleuse à noix à râpes sur support, 180 L",
+  "short": "Écaleuse à noix à râpes de 180 litres sur support avec crible. Écale 100–120 kg de noix vertes par cycle et tamise le brou détaché à la sortie du tambour.",
+  "body": [
+   "L’écalage n’est que la moitié du travail ; l’autre moitié consiste à sortir des noix propres du brou humide. La CKS130180 est livrée sur un support avec crible : les noix écalées tombent sur une grille où le brou détaché et les petits débris passent au travers, avant que les noix partent au lavage et au séchage.",
+   "Le tambour de 180 litres est garni de râpes en acier ST37 de 1,2 mm et prend environ 100 à 120 kg de noix par cycle. Sa vitesse est réglée pour convenir aux noix en général, et les râpes retirent le brou vert en douceur, même sur les variétés locales et importées à coque fine.",
+   "Cette écaleuse à noix fonctionne sur le courant domestique de 220 V avec protection du moteur contre les surcharges. Elle convient aux producteurs qui écalent déjà en volume et veulent moins de manutention entre le tambour et l’aire de séchage."
+  ],
+  "features": [
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "Support avec crible inclus",
+   "Râpes en acier ST37 de 1,2 mm",
+   "220 V monophasé, protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Support",
+    "Support avec crible inclus"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS130180D": {
+  "name": "CKS130180D écaleuse à noix à râpes à vitesse variable sur support, 180 L",
+  "short": "Écaleuse à noix de 180 litres avec variateur électronique, minuterie et support avec crible. Écale env. 100–120 kg de noix par cycle sur le 220 V domestique.",
+  "body": [
+   "La CKS130180D réunit les principales options de la gamme à râpes de 180 litres. Un variateur électronique permet de régler précisément la vitesse du tambour, une minuterie arrête chaque cycle d’elle-même et un support avec crible élimine le brou détaché à la sortie des noix.",
+   "Pourquoi régler la vitesse ? En début de saison le brou adhère fortement, en fin de saison il est mou, et les variétés à coque fine se marquent facilement. Avec une vitesse réglable, vous adaptez l’écaleuse à noix à la récolte du moment au lieu de traiter chaque cycle de la même façon. Le contrôle du couple et la protection du moteur préservent l’entraînement quand le tambour est plein.",
+   "Le tambour prend environ 100 à 120 kg de noix par cycle et il est garni de râpes en acier ST37 de 1,2 mm. Le tout fonctionne sur le courant domestique de 220 V, ce qui en fait un poste d’écalage complet pour les exploitations sans triphasé."
+  ],
+  "features": [
+   "Variateur électronique de vitesse",
+   "Minuterie qui termine chaque cycle automatiquement",
+   "Support avec crible inclus",
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "Contrôle du couple et protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Commandes",
+    "Vitesse variable électronique, minuterie"
+   ],
+   [
+    "Support",
+    "Support avec crible inclus"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "CKS130180EKO": {
+  "name": "CKS130180EKO écaleuse à noix à râpes, 180 L",
+  "short": "Écaleuse à noix économique à râpes de 180 litres pour 100–120 kg de noix vertes par cycle. Râpes en acier, protection du moteur et courant domestique 220 V.",
+  "body": [
+   "Tous les producteurs n’ont pas besoin de commandes électroniques ou d’un support. La CKS130180EKO garde le grand tambour de 180 litres et laisse de côté les options : une écaleuse à noix simple pour les exploitations qui privilégient la capacité par cycle.",
+   "Le tambour est garni de râpes en acier ST37 de 1,2 mm et prend environ 100 à 120 kg de noix fraîches à la fois. Sa vitesse est fixe, réglée pour convenir aux noix en général, et les râpes soulèvent le brou vert en douceur, y compris sur les variétés locales et importées à coque fine.",
+   "Elle se branche sur une prise domestique standard de 220 V et dispose d’une protection du moteur contre les surcharges : elle peut travailler dans une grange, une cour ou en bordure de verger. Les producteurs qui voudront plus tard le réglage de vitesse ou un support avec crible peuvent se tourner vers les versions D et sur support du même tambour."
+  ],
+  "features": [
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "Râpes en acier ST37 de 1,2 mm",
+   "Protection du moteur contre les surcharges",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS130180EKOD": {
+  "name": "CKS130180EKOD écaleuse à noix à râpes à vitesse variable, 180 L",
+  "short": "Écaleuse à noix de 180 litres avec variateur électronique et minuterie. Écale env. 100–120 kg par cycle sur le 220 V, avec contrôle du couple intégré.",
+  "body": [
+   "La version EKOD reprend le tambour économique de 180 litres et lui ajoute un variateur électronique avec réglage précis de la vitesse et une minuterie de cycle. Réglez la vitesse selon la variété et l’état du brou, réglez la durée, et la machine termine le cycle sans que personne ait à la surveiller.",
+   "En pratique, c’est la minuterie qui économise de la main-d’œuvre : une seule personne peut charger le tambour, lancer le cycle, puis laver ou trier le lot précédent pendant qu’il tourne. Le contrôle du couple et la protection du moteur sécurisent l’entraînement quand le tambour est plein.",
+   "Le tambour de 180 litres est garni de râpes en acier ST37 de 1,2 mm et contient environ 100 à 120 kg de noix par cycle. Comme le reste de la série, cette écaleuse à noix fonctionne sur le courant domestique de 220 V. Elle n’a pas de support avec crible ; si vous en voulez un, voyez la CKS130180D."
+  ],
+  "features": [
+   "Variateur électronique de vitesse",
+   "Minuterie qui termine chaque cycle automatiquement",
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "Contrôle du couple et protection du moteur",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Commandes",
+    "Vitesse variable électronique, minuterie"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "CKS130180EKODF": {
+  "name": "CKS130180EKODF écaleuse à noix à râpes à variateur Fuji, 180 L",
+  "short": "Écaleuse à noix de 180 litres avec variateur électronique Fuji, vitesse variable et minuterie. Écale env. 100–120 kg de noix vertes par cycle sur le 220 V.",
+  "body": [
+   "Ce qui distingue la CKS130180EKODF de ses sœurs, c’est l’entraînement : la vitesse est pilotée par un variateur électronique Fuji. Elle offre toujours un réglage précis de la vitesse et une minuterie de cycle, pour que chaque lot tourne à la vitesse dont le brou a besoin et pendant exactement la durée choisie.",
+   "Le tambour contient 180 litres, soit environ 100 à 120 kg de noix par cycle, et il est garni de râpes en acier ST37 de 1,2 mm qui retirent le brou vert en douceur sur les variétés locales et importées. Le contrôle du couple et la protection du moteur préservent l’entraînement à pleine charge.",
+   "Pour qui compare les modèles, cette écaleuse à noix a le même tambour et la même capacité que l’EKOD, la différence étant le variateur Fuji. Elle fonctionne sur le courant domestique de 220 V et n’inclut pas de support avec crible."
+  ],
+  "features": [
+   "Variateur électronique de vitesse Fuji",
+   "Vitesse variable et minuterie de cycle",
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "Râpes en acier ST37 de 1,2 mm",
+   "Contrôle du couple et protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Commandes",
+    "Variateur électronique Fuji, vitesse variable, minuterie"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "CKS40": {
+  "name": "CKS40 écaleuse à noix à râpes pour amateurs, 40 L (Pratiko 40)",
+  "short": "Écaleuse à noix compacte de 40 litres (Pratiko 40) pour amateurs. Écale environ 20–25 kg de noix vertes par cycle sur un courant domestique 220 V ordinaire.",
+  "body": [
+   "La CKS40, également vendue sous le nom de Pratiko 40, est la plus petite écaleuse à noix à râpes de la gamme et la façon la plus simple de passer à l’écalage mécanique. Elle est pensée pour les noyers du jardin, les petits vergers familiaux et tous ceux qui en ont assez d’éplucher le brou vert à la main.",
+   "Son tambour de 40 litres est garni de râpes en acier ST37 de 1,2 mm et prend environ 20 à 25 kg de noix par cycle. La vitesse du tambour est réglée pour convenir aux noix en général, et les râpes retirent le brou vert en douceur, même sur les variétés locales et importées à coque fine.",
+   "Cette machine à écaler les noix se branche sur une prise normale de 220 V et possède une protection du moteur contre les surcharges. Si votre récolte augmente, le même système à râpes existe avec des tambours plus grands : votre façon de travailler reste la même."
+  ],
+  "features": [
+   "Tambour de 40 L, env. 20–25 kg par cycle",
+   "Râpes en acier ST37 de 1,2 mm",
+   "Se branche sur une prise domestique 220 V",
+   "Protection du moteur contre les surcharges"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "40 L (env. 20–25 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS80": {
+  "name": "CKS80 écaleuse à noix à râpes, 80 L",
+  "short": "Écaleuse à noix à râpes de 80 litres qui écale environ 50–60 kg de noix vertes par cycle. Fonctionne sur le 220 V domestique avec protection du moteur.",
+  "body": [
+   "La CKS80 est un choix courant dans les vergers familiaux pour une raison simple : elle est assez grande pour une vraie récolte et se branche pourtant sur une prise domestique.",
+   "Les noix fraîches entrent dans le tambour de 80 litres, qui prend environ 50 à 60 kg par cycle. Les râpes en acier ST37 de 1,2 mm qui garnissent le tambour décollent le brou vert, et le tambour tourne à une vitesse réglée pour convenir aux noix en général : les variétés locales et importées sont écalées sans brutalité.",
+   "Cette écaleuse à noix fonctionne sur le courant domestique de 220 V, et la protection du moteur évite les surcharges. Pour les producteurs qui quittent une écaleuse d’amateur, elle fait plus que doubler la taille du lot sans changer la simplicité du branchement sur prise. Des versions à vitesse variable et plus grandes existent lorsque le retrait du brou vert demande plus de contrôle ou plus de volume."
+  ],
+  "features": [
+   "Tambour de 80 L, env. 50–60 kg par cycle",
+   "Râpes en acier ST37 de 1,2 mm",
+   "Courant domestique 220 V monophasé",
+   "Protection du moteur contre les surcharges"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "80 L (env. 50–60 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS80D": {
+  "name": "CKS80D écaleuse à noix à râpes à vitesse variable, 80 L",
+  "short": "Écaleuse à noix de 80 litres à variateur électronique. Écale env. 50–60 kg par cycle en 5–13 minutes et ménage les variétés de noix à coque fine.",
+  "body": [
+   "Le brou des noix change au fil de la saison. En début de saison il adhère, en fin de saison il est mou, et les variétés à coque fine se rayent facilement. La CKS80D y répond par un variateur électronique et un réglage précis de la vitesse : vous faites tourner le tambour plus vite sur les brous tenaces et plus lentement sur les coques délicates.",
+   "Le tambour de 80 litres prend environ 50 à 60 kg de noix par cycle et il est garni de râpes en acier ST37 de 1,2 mm. Un cycle type dure de 5 à 13 minutes, selon l’état du brou vert.",
+   "Le contrôle du couple et la protection du moteur sécurisent l’entraînement à pleine charge. La machine fonctionne sur le courant domestique de 220 V : cette écaleuse à noix apporte aux petits producteurs le réglage de vitesse sans rien changer à leur installation électrique."
+  ],
+  "features": [
+   "Variateur électronique de vitesse",
+   "Tambour de 80 L, env. 50–60 kg par cycle",
+   "5–13 minutes par cycle",
+   "Contrôle du couple et protection du moteur",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "80 L (env. 50–60 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Réglage de vitesse",
+    "Variateur électronique de vitesse"
+   ],
+   [
+    "Durée du cycle",
+    "5–13 min par cycle selon le brou"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "CKS90160": {
+  "name": "CKS90160 écaleuse à noix à lames en acier, 180 L",
+  "short": "Écaleuse à noix à lames en acier de 180 litres pour env. 100–120 kg de noix vertes par cycle. Cycle type de 6–15 minutes sur le courant domestique 220 V.",
+  "body": [
+   "Au lieu de râpes, la CKS90160 utilise des lames en acier pour retirer le brou vert. C’est une écaleuse à noix professionnelle dont la vitesse de tambour est réglée pour convenir aux noix en général, construite avec des matériaux de qualité industrielle pour une longue durée de service.",
+   "Le tambour de 180 litres prend environ 100 à 120 kg de noix par cycle. Un cycle dure généralement de 6 à 15 minutes selon l’état du brou : le producteur peut ainsi organiser un rythme régulier de chargement, d’écalage et de déchargement tout au long de la journée.",
+   "Elle fonctionne sur le courant domestique de 220 V avec protection du moteur contre les surcharges, ce qui simplifie l’installation dans les exploitations sans triphasé. Choisissez-la plutôt que les modèles à râpes si vous préférez une machine à lames ; choisissez la version D si vous voulez aussi le réglage de vitesse et une minuterie."
+  ],
+  "features": [
+   "Système d’écalage à lames en acier",
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "6–15 minutes par cycle",
+   "220 V monophasé, protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier"
+   ],
+   [
+    "Durée du cycle",
+    "6–15 min par cycle selon le brou"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "CKS90160D": {
+  "name": "CKS90160D écaleuse à noix à lames en acier à vitesse variable, 180 L",
+  "short": "Écaleuse à noix à lames en acier de 180 litres avec variateur Fuji et minuterie. Écalage maîtrisé d’env. 100–120 kg de noix par cycle sur le 220 V.",
+  "body": [
+   "La CKS90160D est l’écaleuse à lames de 180 litres avec commande électronique complète. Un variateur électronique Fuji permet un réglage précis de la vitesse du tambour, et une minuterie fixe la durée de chaque cycle : les résultats restent réguliers du premier au dernier lot de la journée.",
+   "Les lames en acier retirent le brou vert rapidement et en toute sécurité. Comme les lames agissent plus directement sur le brou que les râpes, pouvoir réduire la vitesse est utile lorsqu’un lot contient des noix à coque fine. Le contrôle du couple et la protection du moteur préservent l’entraînement à pleine charge.",
+   "Le tambour prend environ 100 à 120 kg de noix par cycle. Comme cette écaleuse à noix fonctionne sur le courant domestique de 220 V, elle convient aussi bien aux petits qu’aux moyens producteurs, sans raccordement triphasé. Ce modèle n’inclut pas de support avec crible."
+  ],
+  "features": [
+   "Variateur électronique de vitesse Fuji",
+   "Minuterie pour des cycles de durée constante",
+   "Lames en acier pour retirer le brou vert",
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "Contrôle du couple et protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier"
+   ],
+   [
+    "Commandes",
+    "Variateur électronique Fuji, vitesse variable, minuterie"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "CKS90161": {
+  "name": "CKS90161 écaleuse à noix à lames en acier sur support, 180 L",
+  "short": "Écaleuse à noix à lames en acier de 180 litres sur support avec crible. Écale environ 100–120 kg de noix vertes par cycle, en 6–15 minutes en général.",
+  "body": [
+   "La CKS90161, c’est l’écaleuse à lames de 180 litres avec une place pour les noix. Elle repose sur un support avec crible : les noix écalées sortent du tambour sur une grille où le brou détaché et les petits débris tombent avant le lavage.",
+   "Des lames en acier retirent le brou vert, et le tambour tourne à une vitesse réglée pour convenir aux noix en général. Chaque lot représente environ 100 à 120 kg de noix, et un cycle dure de 6 à 15 minutes selon la maturité et la fermeté du brou.",
+   "La machine fonctionne sur le courant domestique de 220 V. Pour les producteurs qui veulent un système à lames et moins de manutention entre l’écalage et le séchage, cette écaleuse à noix est une évolution pratique de la version sans support. Si vous avez aussi besoin du réglage de vitesse et d’une minuterie, voyez la CKS90161D."
+  ],
+  "features": [
+   "Système d’écalage à lames en acier",
+   "Support avec crible inclus",
+   "Tambour de 180 L, env. 100–120 kg par cycle",
+   "6–15 minutes par cycle",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier"
+   ],
+   [
+    "Support",
+    "Support avec crible inclus"
+   ],
+   [
+    "Durée du cycle",
+    "6–15 min par cycle"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "CKS90161D": {
+  "name": "CKS90161D écaleuse à noix à lames en acier à vitesse variable sur support, 180 L",
+  "short": "Écaleuse à noix à lames de 180 litres avec variateur Fuji, minuterie et support avec crible. Écale et pré-trie environ 100–120 kg de noix par cycle.",
+  "body": [
+   "La CKS90161D réunit toutes les options proposées sur l’écaleuse à lames de 180 litres. Un variateur électronique Fuji assure un réglage précis de la vitesse, une minuterie gère la durée du cycle et un support avec crible sépare le brou détaché à la sortie des noix.",
+   "Les lames en acier arrachent rapidement le brou vert. Comme le tambour se vide sur le support, l’opérateur voit tout de suite si la vitesse et la durée conviennent au lot, et ajuste le cycle suivant en conséquence. Le contrôle du couple et la protection du moteur sécurisent l’entraînement quand le tambour est plein.",
+   "Chaque lot représente environ 100 à 120 kg de noix. Elle fonctionne sur le courant domestique de 220 V et s’installe donc presque n’importe où sur l’exploitation. Pour le producteur qui veut une seule écaleuse à noix qui écale, gère la durée du cycle et pré-trie sur un même poste, elle réunit les trois options sur une seule machine."
+  ],
+  "features": [
+   "Variateur électronique de vitesse Fuji",
+   "Minuterie pour des cycles de durée constante",
+   "Support avec crible inclus",
+   "Écalage à lames, env. 100–120 kg par cycle",
+   "Contrôle du couple et protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "180 L (env. 100–120 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier"
+   ],
+   [
+    "Commandes",
+    "Variateur électronique Fuji, vitesse variable, minuterie"
+   ],
+   [
+    "Support",
+    "Support avec crible inclus"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "CKS90D": {
+  "name": "CKS90D écaleuse à noix à râpes à vitesse variable, 90 L",
+  "short": "Écaleuse à noix à vitesse variable avec variateur électronique et moteur de 0,75 kW. Des râpes en acier de 1,2 mm retirent le brou en douceur sur le 220 V.",
+  "body": [
+   "La CKS90D est une machine à râpes de taille moyenne équipée d’un variateur électronique. Le réglage précis de la vitesse permet d’adapter le tambour à la récolte, ce qui aide avec les variétés à coque fine qui se marquent facilement et avec les brous encore très adhérents en début de saison.",
+   "Son tambour est garni de râpes en acier ST37 de 1,2 mm qui retirent le brou vert en douceur sur les variétés de noix locales et importées. La puissance vient d’un moteur de 0,75 kW, et le contrôle du couple avec protection du moteur préserve l’entraînement quand le tambour est chargé.",
+   "Fonctionnant sur le courant domestique de 220 V, cette écaleuse à noix convient aux vergers familiaux qui veulent la vitesse variable sans passer à un tambour plus grand ni au triphasé. Grâce au variateur électronique, le moteur de 0,75 kW peut faire tourner le tambour à la vitesse dont le lot de noix a besoin, de la première à la dernière cueillette."
+  ],
+  "features": [
+   "Râpes en acier ST37 de 1,2 mm",
+   "Variateur électronique de vitesse",
+   "Moteur de 0,75 kW",
+   "Contrôle du couple et protection du moteur",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "90 L"
+   ],
+   [
+    "Puissance moteur",
+    "0,75 kW"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm, acier ST37"
+   ],
+   [
+    "Réglage de vitesse",
+    "Variateur électronique de vitesse"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "MAGNUM2": {
+  "name": "MAGNUM 2 écaleuse à noix horizontale",
+  "short": "Écaleuse à noix horizontale à double tambour, tambour extérieur de 950 L, variateur Fuji et table de contrôle intégrée. Fonctionne sur le 220 V domestique.",
+  "body": [
+   "La MAGNUM 2 fait passer l’écalage des noix du travail par cycles à un procédé horizontal et continu. Elle écale avec deux tambours : le tambour extérieur réalise l’écalage tandis qu’un second tambour tourne à l’intérieur.",
+   "Le tambour extérieur a un volume de 950 litres. Un variateur électronique Fuji permet un réglage précis de la vitesse, et une protection du moteur et du couple préserve l’entraînement. Une table de contrôle intégrée permet à un opérateur de vérifier les noix à l’œil à leur sortie et de retirer celles qui demandent une attention particulière.",
+   "Elle peut servir d’écaleuse à noix autonome ou de poste dans une ligne de transformation des noix, par exemple avec un convoyeur d’alimentation en amont et une bande de contrôle en aval. Malgré sa taille, elle fonctionne sur le courant domestique de 220 V."
+  ],
+  "features": [
+   "Écalage horizontal à double tambour, en continu",
+   "Tambour extérieur de 950 L",
+   "Variateur électronique Fuji à vitesse variable",
+   "Table de contrôle intégrée",
+   "Protection du moteur et du couple, 220 V"
+  ],
+  "specs": [
+   [
+    "Volume du tambour extérieur",
+    "950 L"
+   ],
+   [
+    "Système d’écalage",
+    "Double tambour horizontal, en continu"
+   ],
+   [
+    "Commandes",
+    "Variateur électronique Fuji, vitesse variable"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur et du couple"
+   ]
+  ]
+ },
+ "MAGNUM3": {
+  "name": "MAGNUM 3 écaleuse à noix horizontale",
+  "short": "Écaleuse à noix horizontale industrielle à double tambour de 1 350 L. Contient env. 600–700 kg de noix et écale en continu sur courant triphasé 380 V.",
+  "body": [
+   "La MAGNUM 3 est la plus grande des deux écaleuses à noix horizontales ; elle s’adresse aux usines de transformation et aux gros producteurs. Comme la MAGNUM 2, elle écale avec un double tambour : le tambour extérieur arrache le brou vert tandis qu’un second tambour tourne à l’intérieur.",
+   "Le tambour extérieur contient 1 350 litres, soit environ 600 à 700 kg de noix lorsqu’il est entièrement plein. La durée de traitement dépend de l’état du brou et de la vitesse de travail choisie, et cette vitesse est réglable selon la récolte.",
+   "Une protection du moteur et du couple préserve l’entraînement, et la machine fonctionne sur courant industriel triphasé 380 V. Dans une ligne de transformation des noix, la prélaveuse PRE 3 peut être placée en amont pour ramollir le brou et éliminer feuilles et pierres, tandis que la MAGNUM 3 assure le retrait continu du brou vert à l’échelle industrielle."
+  ],
+  "features": [
+   "Tambour extérieur de 1 350 L, env. 600–700 kg",
+   "Double tambour horizontal, écalage en continu",
+   "Vitesse réglable",
+   "Protection du moteur et du couple",
+   "Courant industriel 380 V triphasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour extérieur",
+    "1 350 L (env. 600–700 kg de noix)"
+   ],
+   [
+    "Système d’écalage",
+    "Double tambour horizontal, en continu"
+   ],
+   [
+    "Commandes",
+    "Vitesse variable"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur et du couple"
+   ]
+  ]
+ },
+ "Master350": {
+  "name": "Master350 écaleuse à noix professionnelle à râpes avec mélangeur, 350 L",
+  "short": "Écaleuse à noix professionnelle de 350 litres avec mélangeur. Écale environ 200–250 kg de noix vertes par cycle sur courant industriel triphasé 380 V.",
+  "body": [
+   "La Master350 est conçue pour les exploitations et entreprises de taille moyenne pour lesquelles un tambour plus petit ne suffit plus. Son tambour de 350 litres prend environ 200 à 250 kg de noix par cycle, ce qui réduit le nombre de chargements lors d’une journée de récolte chargée.",
+   "À l’intérieur, le tambour est garni de râpes en acier ST37 de 1,2 mm, et un mélangeur fait tourner la charge pour que les noix du fond d’un lot lourd soient écalées aussi régulièrement que celles du dessus. Cela compte d’autant plus que le poids du lot augmente.",
+   "La machine fonctionne sur courant industriel triphasé 380 V et dispose d’une protection du moteur contre les surcharges. C’est un choix solide pour les producteurs disposant du triphasé qui veulent une écaleuse à noix professionnelle et durable. Une version avec support avec crible, la Master350S, est également disponible."
+  ],
+  "features": [
+   "Tambour de 350 L, env. 200–250 kg par cycle",
+   "Mélangeur intérieur pour un écalage homogène",
+   "Râpes en acier ST37 de 1,2 mm",
+   "Protection du moteur contre les surcharges",
+   "Courant industriel 380 V triphasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "350 L (env. 200–250 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm avec mélangeur, acier ST37"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "Master350S": {
+  "name": "Master350S écaleuse à noix professionnelle à râpes avec mélangeur et support, 350 L",
+  "short": "Écaleuse à noix professionnelle de 350 litres avec mélangeur et support avec crible. Écale env. 200–250 kg par cycle en 6–15 minutes sur le 380 V triphasé.",
+  "body": [
+   "Rapide, douce et efficace : la Master350S offre aux producteurs de taille moyenne un tambour de 350 litres associé à un support avec crible. Les noix écalées tombent sur la grille où le brou détaché s’en va, si bien que les noix qui arrivent au lavage sont déjà plus propres.",
+   "Chaque lot contient environ 200 à 250 kg de noix. Selon le brou, un cycle est généralement terminé en 6 à 15 minutes. Un mélangeur fait tourner la charge contre les râpes en acier ST37 de 1,2 mm pour un résultat homogène dans tout le tambour.",
+   "L’alimentation se fait sur courant industriel triphasé 380 V, avec protection du moteur contre les surcharges. Pour les exploitations qui traitent leur propre récolte et achètent aussi chez leurs voisins, cette écaleuse à noix associe une grande capacité par cycle à un passage plus simple du tambour au séchoir."
+  ],
+  "features": [
+   "Tambour de 350 L, env. 200–250 kg par cycle",
+   "6–15 minutes par cycle",
+   "Mélangeur et support avec crible",
+   "Râpes en acier ST37 de 1,2 mm",
+   "380 V triphasé, protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "350 L (env. 200–250 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "râpes en acier de 1,2 mm avec mélangeur, acier ST37"
+   ],
+   [
+    "Support",
+    "Support avec crible inclus"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur contre les surcharges"
+   ]
+  ]
+ },
+ "Nutmec180": {
+  "name": "Nutmec180 écaleuse à noix professionnelle sur tracteur, 190 L",
+  "short": "Écaleuse à noix de 190 litres entraînée par la prise de force du tracteur. Écale environ 110–130 kg de noix vertes par cycle en 3–10 minutes, sans électricité.",
+  "body": [
+   "Les vergers sans alimentation électrique fiable peuvent tout de même écaler les noix à la machine. La Nutmec180 tire sa puissance de la prise de force du tracteur : l’écaleuse à noix peut être stationnée à côté des arbres et travailler partout où va le tracteur.",
+   "Le tambour de 190 litres prend environ 110 à 130 kg de noix par cycle et utilise des lames en acier pour retirer le brou vert. Selon l’état du brou, un cycle dure entre 3 et 10 minutes.",
+   "Comme l’écalage peut se faire au verger, les noix passent vite de l’arbre au tambour, sans devoir d’abord rapporter les fruits verts à la grange. Pour les producteurs qui ont déjà un tracteur, c’est une façon simple d’ajouter une machine à écaler les noix professionnelle sans aucuns travaux électriques."
+  ],
+  "features": [
+   "Entraînement par la prise de force du tracteur",
+   "Tambour de 190 L, env. 110–130 kg par cycle",
+   "Lames en acier pour retirer le brou vert",
+   "3–10 minutes par cycle",
+   "Aucun raccordement au réseau électrique"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "190 L (env. 110–130 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier"
+   ],
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Durée du cycle",
+    "3–10 min par cycle"
+   ]
+  ]
+ },
+ "Nutmec180ED": {
+  "name": "Nutmec180ED écaleuse à noix vitesse 2×, 190 L",
+  "short": "Écaleuse à noix électrique de 190 litres, vitesse 2×, vitesse variable et minuterie. Écale env. 110–130 kg par cycle sur le 220 V, 380 V en option.",
+  "body": [
+   "La Nutmec180ED est la version électrique et double vitesse de l’écaleuse de 190 litres sur tracteur. À la place de la prise de force, un variateur électronique fait tourner le tambour, avec réglage précis de la vitesse et minuterie, pour que chaque lot tourne à la bonne vitesse pendant la bonne durée.",
+   "Des lames en acier réalisent l’écalage, et le tambour de 190 litres prend environ 110 à 130 kg de noix par cycle. Pouvoir régler la vitesse permet de nettoyer soigneusement chaque variété de noix, des brous fermes de début de saison aux brous mous de fin de saison. Le contrôle du couple et la protection du moteur préservent l’entraînement en charge.",
+   "L’alimentation standard est le courant domestique de 220 V, et une version 380 V est proposée en option pour les exploitations disposant du triphasé. Elle convient aux producteurs qui veulent une écaleuse à noix rapide sur le courant de l’exploitation plutôt que sur un tracteur."
+  ],
+  "features": [
+   "Écalage à lames, vitesse 2×",
+   "Vitesse variable électronique et minuterie",
+   "Tambour de 190 L, env. 110–130 kg par cycle",
+   "220 V en standard, 380 V en option",
+   "Contrôle du couple et protection du moteur"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "190 L (env. 110–130 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier"
+   ],
+   [
+    "Commandes",
+    "Vitesse variable électronique, minuterie"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé, 380 V en option"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "Nutmec280": {
+  "name": "Nutmec280 écaleuse à noix professionnelle sur tracteur avec mélangeur, 280 L",
+  "short": "Écaleuse à noix de 280 litres sur tracteur avec mélangeur. Entraînée par la prise de force, elle écale env. 110–130 kg de noix par cycle en 3 à 10 minutes.",
+  "body": [
+   "La Nutmec280 associe un tambour plus grand de 280 litres à l’entraînement par la prise de force du tracteur. Un mélangeur intérieur fait tourner les noix contre les lames en acier, ce qui aide toute la charge à s’écaler de façon homogène au lieu de laisser intactes les noix du fond du tambour.",
+   "Le lot spécifié est d’environ 110 à 130 kg de noix, et un cycle dure entre 3 et 10 minutes selon l’état du brou vert. Comme la puissance vient du tracteur, la machine peut travailler en bordure de verger ou dans une cour sans aucune alimentation électrique.",
+   "Pour les producteurs qui récoltent avec un tracteur et veulent retirer le brou vert sur place, cette écaleuse à noix garde le travail près des arbres et évite des manutentions supplémentaires de fruits lourds et humides."
+  ],
+  "features": [
+   "Entraînement par la prise de force du tracteur",
+   "Tambour de 280 L avec mélangeur",
+   "Lames en acier pour retirer le brou vert",
+   "3–10 minutes par cycle"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "280 L (env. 110–130 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier avec mélangeur"
+   ],
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Durée du cycle",
+    "3–10 min par cycle"
+   ]
+  ]
+ },
+ "Nutmec280ED2": {
+  "name": "Nutmec280ED2 écaleuse à noix à lames en acier avec mélangeur, vitesse 2×, 280 L",
+  "short": "Écaleuse à noix de 280 litres avec mélangeur et lames en acier, vitesse 2×. Variateur Fuji, vitesse variable, minuterie ; env. 160–200 kg par cycle en 220 V.",
+  "body": [
+   "La Nutmec280ED2 est une écaleuse à noix professionnelle avec mélangeur et lames en acier qui fonctionne pourtant sur le courant domestique de 220 V : les gros producteurs peuvent travailler par grands lots sans raccordement triphasé.",
+   "Son tambour de 280 litres écale environ 160 à 200 kg de noix par cycle. Le mélangeur maintient la charge en mouvement contre les lames, et un variateur électronique Fuji assure un réglage précis de la vitesse ainsi qu’une minuterie : vous adaptez chaque lot à l’état du brou et à la variété.",
+   "Le contrôle du couple et la protection du moteur préservent l’entraînement quand le tambour est plein. La minuterie permet à un seul opérateur de préparer la charge suivante pendant que le cycle en cours tourne, ce qui fait travailler le tambour sans interruption pendant une longue récolte. Les lames en acier conviennent aux producteurs qui préfèrent une écaleuse à lames aux râpes."
+  ],
+  "features": [
+   "Tambour de 280 L, env. 160–200 kg par cycle",
+   "Mélangeur et écalage à lames en acier, vitesse 2×",
+   "Variateur Fuji, vitesse variable et minuterie",
+   "Contrôle du couple et protection du moteur",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "280 L (env. 160–200 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier avec mélangeur"
+   ],
+   [
+    "Commandes",
+    "Variateur électronique Fuji, vitesse variable, minuterie"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "Nutmec280ED3": {
+  "name": "Nutmec280ED3 écaleuse à noix à lames en acier avec mélangeur, vitesse 2×, 280 L (380 V)",
+  "short": "Écaleuse à noix double vitesse de 280 litres pour sites en triphasé. Mélangeur, lames en acier, variateur Fuji et minuterie ; env. 160–200 kg par cycle en 380 V.",
+  "body": [
+   "La Nutmec280ED3 est la version triphasée de l’écaleuse à lames de 280 litres avec mélangeur. Elle convient aux exploitations, coopératives et petites usines de transformation qui font déjà tourner leurs équipements sur courant industriel 380 V.",
+   "Le tambour de 280 litres prend environ 160 à 200 kg de noix par cycle. Les lames en acier et un mélangeur intérieur décollent le brou vert dans toute la charge, et le variateur électronique Fuji offre un réglage précis de la vitesse ainsi qu’une minuterie : la machine se règle pour chaque variété et chaque étape de la récolte.",
+   "Le contrôle du couple et la protection du moteur sécurisent l’entraînement sous fortes charges. Pour une écaleuse à noix à grands lots sur raccordement industriel, c’est le modèle à considérer. Le triphasé convient aussi aux sites où plusieurs machines partagent déjà une alimentation industrielle."
+  ],
+  "features": [
+   "Tambour de 280 L, env. 160–200 kg par cycle",
+   "Mélangeur et écalage à lames en acier, vitesse 2×",
+   "Variateur Fuji, vitesse variable et minuterie",
+   "Contrôle du couple et protection du moteur",
+   "Courant industriel 380 V triphasé"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "280 L (env. 160–200 kg de noix par cycle)"
+   ],
+   [
+    "Système d’écalage",
+    "Lames en acier avec mélangeur"
+   ],
+   [
+    "Commandes",
+    "Variateur électronique Fuji, vitesse variable, minuterie"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Protection",
+    "Contrôle du couple et protection du moteur"
+   ]
+  ]
+ },
+ "PRE3": {
+  "name": "PRE 3 pré-écaleuse à noix (laveuse à noix)",
+  "short": "Prélaveuse à noix horizontale PRE 3 avec tambour de 1 350 L. Ramollit le brou vert et retire feuilles, pierres et brindilles avant l’écaleuse, en 380 V.",
+  "body": [
+   "Une alimentation propre, c’est un meilleur écalage. La PRE 3 est une unité horizontale de lavage des noix placée avant l’écaleuse à noix dans une ligne de transformation. Elle ramollit le brou vert avant l’écalage et élimine les feuilles, petites pierres et brindilles qui arrivent avec la récolte.",
+   "Elle est conçue comme unité de prétraitement des écaleuses à noix horizontales MAGNUM 3 et MAGNUM 2. Le tambour a un volume de 1 350 litres, et une protection du moteur et du couple préserve l’entraînement. L’alimentation se fait sur courant industriel triphasé 380 V.",
+   "Pour les usines qui retirent le brou vert en continu, cette prélaveuse à noix permet à l’écaleuse en aval de travailler sur un brou plus tendre avec moins de corps étrangers : le poste d’écalage reçoit un flux plus propre et plus régulier."
+  ],
+  "features": [
+   "Tambour horizontal de 1 350 L",
+   "Ramollit le brou vert avant l’écalage",
+   "Élimine feuilles, petites pierres et brindilles",
+   "Unité de prétraitement pour MAGNUM 2 et MAGNUM 3",
+   "380 V triphasé, protection du moteur et du couple"
+  ],
+  "specs": [
+   [
+    "Volume du tambour",
+    "1 350 L"
+   ],
+   [
+    "Fonction",
+    "Prélavage et ramollissement du brou"
+   ],
+   [
+    "Compatible avec",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Protection",
+    "Protection du moteur et du couple"
+   ]
+  ]
+ },
+ "USTA1": {
+  "name": "Nutmec280ED2 ensemble écaleuse à noix et récolteuse à noix Master",
+  "short": "Ensemble récolte et écalage des noix : secoueur Vibrope Master HM600M à course de 6/8/12 cm et écaleuse à noix Nutmec280ED2, env. 160–200 kg par cycle.",
+  "body": [
+   "Cet ensemble couvre les deux grands travaux de la récolte des noix. La première machine est le Vibrope Master HM600M, un secoueur d’arbres à câble, modèle lourd, entraîné par la prise de force du tracteur. Sa course de secouage se règle sur 6, 8 ou 12 cm, et il pèse 76 kg.",
+   "La seconde machine est la Nutmec280ED2, une écaleuse à noix professionnelle avec tambour de 280 litres, mélangeur et lames en acier. Elle écale environ 160 à 200 kg de noix par cycle, avec un variateur électronique Fuji pour un réglage précis de la vitesse, une minuterie, ainsi que le contrôle du couple et la protection du moteur. L’écaleuse fonctionne sur le courant domestique de 220 V.",
+   "Secouer les arbres, ramasser les noix et les écaler le même jour : en achetant les deux ensemble, le producteur professionnel dispose d’un équipement cohérent de la récolte à l’écalage pour retirer le brou vert à grande échelle."
+  ],
+  "features": [
+   "Secoueur d’arbres à câble Vibrope Master HM600M",
+   "Course de secouage réglable sur 6, 8 ou 12 cm",
+   "Écaleuse Nutmec280ED2, env. 160–200 kg par cycle",
+   "Variateur Fuji, vitesse variable et minuterie",
+   "Secoueur sur prise de force, écaleuse en 220 V"
+  ],
+  "specs": [
+   [
+    "Écaleuse",
+    "Nutmec280ED2, 280 L, lames en acier, vitesse 2×"
+   ],
+   [
+    "Alimentation de l’écaleuse",
+    "220 V monophasé"
+   ],
+   [
+    "Secoueur",
+    "Vibrope Master HM600M"
+   ],
+   [
+    "Entraînement du secoueur",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course de secouage",
+    "6 / 8 / 12 cm réglable"
+   ],
+   [
+    "Poids du secoueur",
+    "76 kg"
+   ]
+  ]
+ },
+ "VB180": {
+  "name": "CKS130180EKO ensemble écaleuse à noix 180 L et récolteuse à noix Vibrope",
+  "short": "Ensemble récolte et écalage des noix : secoueur à câble Vibrope sur prise de force et écaleuse à noix CKS130180EKO de 180 litres, env. 100–120 kg par cycle.",
+  "body": [
+   "Cet ensemble associe une récolteuse à noix et une écaleuse à noix : le producteur fait tomber la récolte et retire le brou vert avec un matériel assorti. Il se compose de deux machines distinctes.",
+   "Le Vibrope est un secoueur d’arbres à câble qui tire sa puissance de la prise de force du tracteur, avec une course de secouage de 10 cm. Il fait tomber les noix de l’arbre sans que personne ait à grimper ni à gauler les branches.",
+   "La seconde machine est la CKS130180EKO, une écaleuse à noix à râpes de 180 litres. Son tambour est garni de râpes en acier ST37 de 1,2 mm, prend environ 100 à 120 kg de noix par cycle et tourne à une vitesse adaptée aux noix en général : les variétés locales et importées sont écalées en douceur. Elle fonctionne sur le courant domestique de 220 V avec protection du moteur. Ensemble, ces machines conviennent aux vergers familiaux qui veulent mécaniser à la fois la récolte et le retrait du brou vert."
+  ],
+  "features": [
+   "Secoueur d’arbres à câble Vibrope sur prise de force",
+   "Course de secouage de 10 cm",
+   "Écaleuse CKS130180EKO, tambour de 180 L",
+   "Env. 100–120 kg de noix par cycle",
+   "Écaleuse en 220 V avec protection du moteur"
+  ],
+  "specs": [
+   [
+    "Écaleuse",
+    "CKS130180EKO, 180 L, râpes en acier de 1,2 mm"
+   ],
+   [
+    "Alimentation de l’écaleuse",
+    "220 V monophasé"
+   ],
+   [
+    "Secoueur",
+    "Secoueur à câble Vibrope"
+   ],
+   [
+    "Entraînement du secoueur",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course de secouage",
+    "10 cm"
+   ]
+  ]
+ },
+ "2600E": {
+  "name": "2600E séchoir à noix, noisettes et amandes programmable à chauffage électrique, 2 800 L",
+  "short": "Séchoir à noix programmable avec silo de 2 800 L et chauffage électrique. Sèche env. 1,5–2 t de noix, noisettes ou amandes par charge en 380 V triphasé.",
+  "body": [
+   "Le 2600E est le modèle compact de la gamme de séchoirs à silo programmables, conçu pour un séchage maîtrisé et homogène des noix, noisettes et amandes. Son silo de 2 800 litres prend environ 1,5 à 2 tonnes par charge ; le poids exact dépend de la récolte et de son humidité à la cueillette.",
+   "La chaleur est fournie par des résistances électriques, et la machine fonctionne sur courant industriel 380 V. Le ventilateur, la température et la vis sans fin se règlent indépendamment, et vous pouvez programmer combien de minutes le mélangeur tourne dans chaque période de 2 heures. Des capteurs de température de précision maintiennent l’air de séchage à la valeur choisie.",
+   "La consommation moyenne est de 6 kWh, avec un maximum de 11,5 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Pour les producteurs qui passent du séchage à l’air libre à un séchoir à noix qu’ils peuvent programmer et laisser tourner, c’est une taille de départ judicieuse."
+  ],
+  "features": [
+   "Silo de 2 800 L, env. 1,5–2 t par charge",
+   "Résistances électriques, 380 V triphasé",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Moyenne 6 kWh, maximum 11,5 kWh"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "2 800 L (env. 1,5–2 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Résistances électriques"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 6 kWh, max. 11,5 kWh"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "2600EMF": {
+  "name": "2600EMF séchoir à noix, noisettes et amandes programmable monophasé, 2 800 L",
+  "short": "Séchoir à noix programmable de 2 800 L qui fonctionne sur le 220 V domestique. Sèche env. 1,5–2 t de noix, noisettes ou amandes par charge, sans triphasé.",
+  "body": [
+   "Beaucoup d’exploitations ont assez de récolte pour un séchoir à silo, mais pas le raccordement triphasé pour le faire tourner. Le 2600EMF résout ce problème : c’est la version monophasée du séchoir programmable de 2 800 litres, et il fonctionne sur le courant domestique de 220 V.",
+   "Le silo contient environ 1,5 à 2 tonnes de noix, noisettes ou amandes par charge, selon la récolte et son humidité. Des résistances électriques fournissent la chaleur, tandis que le réglage indépendant du ventilateur, de la température et de la vis sans fin, une durée de mélange programmable dans chaque période de 2 heures et des capteurs de température de précision assurent un séchage stable et homogène.",
+   "La consommation moyenne est de 6 kWh, avec un maximum de 11,5 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Pour une exploitation familiale qui veut un vrai séchoir à noix sans renforcer son installation électrique, c’est le modèle par lequel commencer."
+  ],
+  "features": [
+   "Fonctionne sur le 220 V monophasé domestique",
+   "Silo de 2 800 L, env. 1,5–2 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Moyenne 6 kWh, maximum 11,5 kWh"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "2 800 L (env. 1,5–2 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Résistances électriques"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 6 kWh, max. 11,5 kWh"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "5200E": {
+  "name": "5200E séchoir à noix, noisettes et amandes programmable à chauffage électrique, 5 200 L",
+  "short": "Séchoir à noix programmable de 5 200 L à chauffage électrique pour 2–3 t de noix, noisettes ou amandes par charge. Moyenne 9,5 kWh en 380 V triphasé.",
+  "body": [
+   "Le 5200E est un séchoir à noix à chauffage électrique pour les producteurs qui doivent sécher 2 à 3 tonnes de noix, noisettes ou amandes à la fois. Son silo de 5 200 litres est conçu pour un séchage maîtrisé et homogène, la charge par lot dépendant de la récolte et de l’humidité à la cueillette.",
+   "Des détails pratiques facilitent le travail quotidien. Le réglage en hauteur et un timon permettent de déplacer facilement le séchoir, et deux trappes de vidange permettent de vider en sacs ou sur un convoyeur à bande.",
+   "La commande est programmable : ventilateur, température et vis sans fin se règlent indépendamment, et la durée de mélange se programme dans chaque période de 2 heures, avec des capteurs de température de précision qui surveillent l’air. La consommation moyenne est de 9,5 kWh, avec un maximum de 18,5 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Il fonctionne sur courant industriel 380 V."
+  ],
+  "features": [
+   "Silo de 5 200 L, env. 2–3 t par charge",
+   "Moyenne 9,5 kWh, maximum 18,5 kWh",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Deux trappes de vidange, sacs ou convoyeur",
+   "Réglage en hauteur et timon"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "5 200 L (env. 2–3 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Résistances électriques"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 9,5 kWh, max. 18,5 kWh"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "5200M": {
+  "name": "5200M séchoir à noix, noisettes et amandes programmable à chauffage au gasoil, 5 200 L",
+  "short": "Séchoir à noix chauffé au gasoil avec silo de 5 200 L pour env. 2–3 t de noix, noisettes ou amandes par charge. Ventilateur, température et vis programmables.",
+  "body": [
+   "Sur le 5200M, la chaleur provient d’un brûleur gasoil plutôt que de résistances électriques, tandis que le courant industriel 380 V alimente les commandes, le ventilateur et la vis sans fin. Il convient donc aux exploitations qui préfèrent chauffer au gasoil.",
+   "Le silo de 5 200 litres sèche environ 2 à 3 tonnes de noix, noisettes, amandes et fruits à coque similaires par charge, selon la récolte et l’humidité. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange se programme dans chaque période de 2 heures, et des capteurs de température de précision assurent un séchage maîtrisé et efficace.",
+   "Autour du silo, vous retrouvez les mêmes équipements pratiques que sur le reste de la gamme 5200 : réglage en hauteur, timon pour déplacer le séchoir à noix et deux trappes de vidange pour vider en sacs ou sur un convoyeur à bande."
+  ],
+  "features": [
+   "Chauffage par brûleur gasoil",
+   "Silo de 5 200 L, env. 2–3 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "380 V triphasé pour ventilateur et commandes"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "5 200 L (env. 2–3 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur gasoil"
+   ],
+   [
+    "Combustible",
+    "Gasoil"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "5200P": {
+  "name": "5200P séchoir à noix, noisettes et amandes programmable à chauffage aux pellets, 5 200 L",
+  "short": "Séchoir à noix à pellets avec silo de 5 200 L. Brûle pellets, coques de noix ou de noisettes et sèche env. 2–3 t par charge avec commande programmable.",
+  "body": [
+   "Les transformateurs de noix et de noisettes terminent la saison avec des tas de coques. Le 5200P peut les valoriser : son brûleur fonctionne aux pellets, aux coques de noix ou aux coques de noisettes, tandis que le courant industriel 380 V alimente les commandes, le ventilateur et la vis sans fin.",
+   "Le silo de 5 200 litres contient environ 2 à 3 tonnes de noix, noisettes ou amandes par charge, selon la récolte et l’humidité. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange est programmable dans chaque période de 2 heures, et des capteurs de température de précision assurent un séchage maîtrisé et efficace.",
+   "Réglage en hauteur, timon pour un déplacement facile et trappes de vidange pour sacs ou convoyeur à bande complètent ce séchoir à noix. Il convient aux producteurs qui veulent sécher avec un combustible granulé dont ils disposent peut-être déjà sur place."
+  ],
+  "features": [
+   "Brûle pellets, coques de noix ou de noisettes",
+   "Silo de 5 200 L, env. 2–3 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Trappes de vidange pour sacs ou convoyeur"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "5 200 L (env. 2–3 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur à pellets (pellets, coques de noix ou de noisettes)"
+   ],
+   [
+    "Combustible",
+    "Pellets, coques de noix, coques de noisettes"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "5600E": {
+  "name": "5600E séchoir à noix, noisettes et amandes programmable à chauffage électrique, 5 600 L",
+  "short": "Séchoir à noix électrique de 5 600 L, durée de mélange programmable et réglage indépendant ventilateur, température et vis. Env. 2–3 t par charge en 380 V.",
+  "body": [
+   "Le 5600E offre un silo de 5 600 litres à chauffage électrique pour les noix, noisettes, amandes et autres fruits à coque. Selon la récolte et son humidité à la cueillette, une charge représente environ 2 à 3 tonnes.",
+   "Le séchage se pilote par des commandes indépendantes pour le ventilateur, la température et la vis sans fin. Vous programmez combien de minutes le mélangeur tourne dans chaque période de 2 heures, pour que les fruits soient brassés aussi souvent que la récolte l’exige, et des capteurs de température de précision maintiennent l’air de séchage stable.",
+   "Réglage en hauteur, deux trappes de vidange pour sacs ou convoyeur à bande et une fenêtre de contrôle des échantillons sont intégrés : contrôler et vider le séchoir à noix est simple. Il fonctionne entièrement sur courant industriel 380 V, ce qui convient aux exploitations en triphasé qui préfèrent la chaleur électrique à la manipulation de combustible."
+  ],
+  "features": [
+   "Silo de 5 600 L, env. 2–3 t par charge",
+   "Résistances électriques, 380 V triphasé",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Fenêtre de contrôle et deux trappes de vidange"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "5 600 L (env. 2–3 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Résistances électriques"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "5600M": {
+  "name": "5600M séchoir à noix, noisettes et amandes programmable à chauffage au gasoil, 5 600 L",
+  "short": "Séchoir à noix chauffé au gasoil avec silo de 5 600 L. Sèche env. 2–3 t de noix, noisettes ou amandes par charge, ventilateur et température programmables.",
+  "body": [
+   "Le 5600M utilise un brûleur gasoil comme source de chaleur, le courant industriel 380 V alimentant le ventilateur, la vis sans fin et les commandes. Le silo de 5 600 litres sèche noix, noisettes, amandes et autres fruits à coque par charges d’environ 2 à 3 tonnes, selon la récolte et l’humidité.",
+   "Vous décidez de la conduite du séchoir. Ventilateur, température et vis sans fin se règlent indépendamment, et la durée de mélange se programme dans chaque période de 2 heures. Des capteurs de température de précision aident à maintenir la chaleur dans la plage choisie pendant tout le cycle.",
+   "Réglage en hauteur, deux trappes de vidange pour sacs ou convoyeur à bande et une fenêtre de contrôle des échantillons font partie de la conception. Pour les producteurs qui chauffent au gasoil et veulent un séchoir à noisettes ou à noix de grande capacité, ce modèle associe chauffage au combustible et commande entièrement programmable."
+  ],
+  "features": [
+   "Chauffage par brûleur gasoil",
+   "Silo de 5 600 L, env. 2–3 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Réglage en hauteur et fenêtre de contrôle"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "5 600 L (env. 2–3 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur gasoil"
+   ],
+   [
+    "Combustible",
+    "Gasoil"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "5600P": {
+  "name": "5600P séchoir à noix, noisettes et amandes programmable à chauffage aux pellets, 5 600 L",
+  "short": "Séchoir à noix à pellets de 5 600 L qui brûle pellets, coques de noix ou de noisettes. Sèche env. 2–3 t de fruits à coque par charge, commande programmable.",
+  "body": [
+   "Le 5600P est construit autour d’un brûleur à combustible granulé : pellets, coques de noix ou coques de noisettes. Pour les transformateurs qui cassent leurs propres fruits, les coques d’une saison peuvent aider à chauffer le séchage de la saison suivante.",
+   "Son silo de 5 600 litres prend environ 2 à 3 tonnes de noix, noisettes ou amandes, selon la récolte et l’humidité. Réglage indépendant du ventilateur, de la température et de la vis sans fin, durée de mélange programmable dans chaque période de 2 heures et capteurs de température de précision assurent un séchage efficace et maîtrisé. Ventilateur et commandes fonctionnent sur courant industriel 380 V.",
+   "La vidange se fait par deux trappes, l’une pour les sacs et l’autre pour un convoyeur à bande, tandis que le réglage en hauteur et une fenêtre de contrôle des échantillons facilitent l’installation et les vérifications en cours de séchage. C’est un séchoir à noix pratique pour les exploitations qui veulent utiliser coques ou pellets dans un silo plus grand."
+  ],
+  "features": [
+   "Brûle pellets, coques de noix ou de noisettes",
+   "Silo de 5 600 L, env. 2–3 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "380 V triphasé pour ventilateur et commandes"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "5 600 L (env. 2–3 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur à pellets (pellets, coques de noix ou de noisettes)"
+   ],
+   [
+    "Combustible",
+    "Pellets, coques de noix, coques de noisettes"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "6500E": {
+  "name": "6500E séchoir à noix, noisettes et amandes programmable à chauffage électrique, 6 500 L",
+  "short": "Séchoir à noix électrique de 6 500 L pour env. 3–3,5 t de noix, noisettes ou amandes par charge. Commande programmable ; moyenne 9,5 kWh en 380 V triphasé.",
+  "body": [
+   "Le 6500E est le plus grand modèle à chauffage électrique de la série de séchoirs à silo. Son silo de 6 500 litres prend environ 3 à 3,5 tonnes de noix, noisettes, amandes ou autres fruits à coque par charge, selon la récolte et son humidité.",
+   "Des résistances électriques sur courant industriel 380 V fournissent la chaleur. La consommation moyenne est de 9,5 kWh, avec un maximum de 18,5 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange est programmable dans chaque période de 2 heures, et des capteurs de température de précision maîtrisent le séchage.",
+   "Pour le déplacer, le séchoir dispose d’un réglage en hauteur et d’un timon, et deux trappes de vidange permettent de vider en sacs ou sur un convoyeur à bande. Pour les producteurs disposant du triphasé et d’une grosse récolte, c’est un séchoir à noix de grande capacité sans manipulation de combustible."
+  ],
+  "features": [
+   "Silo de 6 500 L, env. 3–3,5 t par charge",
+   "Moyenne 9,5 kWh, maximum 18,5 kWh",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Réglage en hauteur et timon"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "6 500 L (env. 3–3,5 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Résistances électriques"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 9,5 kWh, max. 18,5 kWh"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "6500G": {
+  "name": "6500G séchoir à noix, noisettes et amandes programmable à chauffage au gaz, 6 500 L",
+  "short": "Séchoir à noix au gaz avec silo de 6 500 L pour env. 3–3,5 t de fruits à coque par charge. Fonctionne au GPL, gaz naturel ou propane ; 380 V ou 220 V au choix.",
+  "body": [
+   "Là où le gaz est le combustible le plus pratique, le 6500G est le grand silo à choisir. Son brûleur peut être configuré pour le GPL, le gaz naturel ou le propane, et la partie électrique existe en courant industriel 380 V ou domestique 220 V, le tout en option.",
+   "Le silo de 6 500 litres sèche environ 3 à 3,5 tonnes de noix, noisettes, amandes et autres fruits à coque par charge, selon la récolte et l’humidité. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange est programmable dans chaque période de 2 heures, et des capteurs de température de précision rendent le procédé maîtrisé et efficace.",
+   "Au quotidien, le réglage en hauteur, un timon pour le déplacer et des trappes de vidange pour sacs ou convoyeur à bande facilitent le travail. Comme le combustible et l’alimentation électrique sont au choix, ce séchoir à noix peut être configuré selon les énergies déjà disponibles sur votre site."
+  ],
+  "features": [
+   "Brûleur à gaz : GPL, gaz naturel ou propane",
+   "Silo de 6 500 L, env. 3–3,5 t par charge",
+   "Alimentation 380 V ou 220 V au choix",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "6 500 L (env. 3–3,5 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur à gaz (GPL, gaz naturel ou propane)"
+   ],
+   [
+    "Combustible",
+    "GPL, gaz naturel ou propane"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé ou 220 V monophasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "6500M": {
+  "name": "6500M séchoir à noix, noisettes et amandes programmable à chauffage au gasoil, 6 500 L",
+  "short": "Séchoir à noix chauffé au gasoil, silo de 6 500 L pour env. 3–3,5 t de noix, noisettes ou amandes par charge. Commande programmable sur courant 380 V.",
+  "body": [
+   "Les grosses récoltes demandent une grande capacité de séchage. Le 6500M associe un silo de 6 500 litres à un brûleur gasoil et sèche environ 3 à 3,5 tonnes de noix, noisettes, amandes et autres fruits à coque par charge, selon la récolte et l’humidité. Ventilateur, vis sans fin et commandes fonctionnent sur courant industriel 380 V.",
+   "Le séchage se règle par le réglage indépendant du ventilateur, de la température et de la vis sans fin, avec une durée de mélange programmable dans chaque période de 2 heures. Des capteurs de température de précision surveillent l’air pour que le séchoir à noix respecte la température choisie.",
+   "Côté pratique, le réglage en hauteur et un timon facilitent le déplacement de la machine, deux trappes de vidange permettent de vider en sacs ou sur un convoyeur à bande, et une fenêtre de contrôle des échantillons permet de vérifier les fruits en cours de séchage."
+  ],
+  "features": [
+   "Chauffage par brûleur gasoil",
+   "Silo de 6 500 L, env. 3–3,5 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Deux trappes de vidange, sacs ou convoyeur"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "6 500 L (env. 3–3,5 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur gasoil"
+   ],
+   [
+    "Combustible",
+    "Gasoil"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "6500P": {
+  "name": "6500P séchoir à noix, noisettes et amandes programmable à chauffage aux pellets, 6 500 L",
+  "short": "Séchoir à noix à pellets de 6 500 L qui brûle pellets, coques de noix ou de noisettes. Sèche env. 3–3,5 t de fruits à coque par charge, commande programmable.",
+  "body": [
+   "Le 6500P apporte le chauffage aux coques et aux pellets à la plus grande taille de la série de séchoirs à silo. Son brûleur accepte les pellets, les coques de noix ou les coques de noisettes, ce qui convient aux transformateurs qui produisent déjà des coques sur place. Ventilateur, vis sans fin et commandes fonctionnent sur courant industriel 380 V.",
+   "Le silo de 6 500 litres sèche environ 3 à 3,5 tonnes de noix, noisettes, amandes et autres fruits à coque par charge, selon la récolte et l’humidité. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange se programme dans chaque période de 2 heures, et des capteurs de température de précision assurent un séchage maîtrisé et efficace.",
+   "Un timon et le réglage en hauteur rendent le séchoir facile à déplacer, et deux trappes de vidange desservent sacs ou convoyeur à bande. Choisissez ce séchoir à noix de grande capacité lorsque les coques ne manquent pas et que la récolte exige le plus grand silo de la série."
+  ],
+  "features": [
+   "Brûle pellets, coques de noix ou de noisettes",
+   "Silo de 6 500 L, env. 3–3,5 t par charge",
+   "Durée de mélange programmable sur chaque période de 2 heures",
+   "Réglage indépendant ventilateur, température et vis sans fin",
+   "Réglage en hauteur et timon"
+  ],
+  "specs": [
+   [
+    "Volume du silo",
+    "6 500 L (env. 3–3,5 t selon la récolte et l’humidité)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur à pellets (pellets, coques de noix ou de noisettes)"
+   ],
+   [
+    "Combustible",
+    "Pellets, coques de noix, coques de noisettes"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Commandes",
+    "Durée de mélange programmable, réglage indépendant ventilateur / température / vis sans fin, capteurs de précision"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "1300E": {
+  "name": "1300E séchoir à noix, noisettes et amandes à chauffage électrique, 1 300 L",
+  "short": "Séchoir à noix de type armoire, 1 300 L, pour env. 600–800 kg de noix humides par charge. Sèche les noix en 30–50 heures environ sur le 220 V domestique.",
+  "body": [
+   "Les petits vergers de noyers ont rarement besoin d’un silo. Le 1300E est un séchoir à noix de type armoire conçu pour être sûr et simple à utiliser, avec un caisson de 1 300 litres qui contient environ 600 à 800 kg de fruits frais, selon la récolte et son humidité.",
+   "Le séchage des noix humides prend en moyenne 30 à 50 heures environ. Comme la machine fonctionne sur le courant domestique de 220 V, elle peut s’installer dans un garage ou un bâtiment agricole sans câblage industriel. La consommation moyenne est de 3,4 kWh, avec un maximum de 6,5 kWh à pleine charge, et un capteur de température de précision maîtrise l’air de séchage.",
+   "L’intérieur est revêtu d’une peinture de qualité alimentaire. Outre les noix, il peut sécher noisettes et amandes, ce qui en fait un séchoir à fruits à coque pratique pour les petits vergers."
+  ],
+  "features": [
+   "Armoire de 1 300 L, env. 600–800 kg par charge",
+   "Env. 30–50 heures pour les noix",
+   "Courant domestique 220 V monophasé",
+   "Moyenne 3,4 kWh, maximum 6,5 kWh",
+   "Peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de l’armoire",
+    "1 300 L (env. 600–800 kg selon la récolte et l’humidité)"
+   ],
+   [
+    "Durée de séchage",
+    "Env. 30–50 h pour les noix"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 3,4 kWh, max. 6,5 kWh"
+   ],
+   [
+    "Finition",
+    "Peinture de qualité alimentaire"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "1300EG": {
+  "name": "1300EG séchoir à noix, noisettes et amandes à chauffage électrique, galvanisé, 1 300 L",
+  "short": "Séchoir à noix de type armoire galvanisé, 1 300 L, pour env. 600–800 kg de noix humides par charge. Sèche en 30–50 heures environ sur le 220 V domestique.",
+  "body": [
+   "Le 1300EG est la version galvanisée du séchoir armoire de 1 300 litres. Sa caisse est en tôle d’acier galvanisée, tandis que le volume, la capacité et l’alimentation électrique restent identiques à ceux du modèle peint.",
+   "Il prend environ 600 à 800 kg de noix humides et les sèche en 30 à 50 heures en moyenne. La durée réelle dépend de la récolte et de l’humidité de l’air ambiant : un automne humide signifie des cycles plus longs. Le séchoir à noix fonctionne sur le courant domestique de 220 V et utilise un capteur de température de précision pour maîtriser l’air de séchage.",
+   "La consommation moyenne est de 3,4 kWh, avec un maximum de 6,5 kWh à pleine charge. Noisettes et amandes peuvent aussi être séchées : un petit verger peut ainsi traiter plusieurs cultures avec un seul séchoir compact."
+  ],
+  "features": [
+   "Caisse en tôle d’acier galvanisée",
+   "Armoire de 1 300 L, env. 600–800 kg par charge",
+   "Env. 30–50 heures pour les noix",
+   "Moyenne 3,4 kWh, maximum 6,5 kWh",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Volume de l’armoire",
+    "1 300 L (env. 600–800 kg)"
+   ],
+   [
+    "Durée de séchage",
+    "Env. 30–50 h pour les noix"
+   ],
+   [
+    "Caisse",
+    "Tôle d’acier galvanisée"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 3,4 kWh, max. 6,5 kWh"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "1300KE": {
+  "name": "1300KE ensemble séchoir à noix, noisettes et amandes à chauffage électrique et accessoire mélangeur, 1 300 L",
+  "short": "Séchoir à noix armoire de 1 300 L livré avec un accessoire mélangeur. Sèche env. 600–800 kg de noix humides en 30–50 heures environ sur le 220 V domestique.",
+  "body": [
+   "Cet ensemble associe le séchoir à noix de type armoire de 1 300 litres à un accessoire de mélange. Le séchoir est conçu pour être professionnel tout en restant simple à utiliser, et l’accessoire ajoute le brassage à l’armoire pour retourner la charge pendant le séchage.",
+   "L’armoire contient environ 600 à 800 kg de noix humides, selon la récolte et son humidité, et les sèche en toute sécurité en 30 à 50 heures environ. Elle fonctionne sur le courant domestique de 220 V et utilise un capteur de température de précision pour maîtriser l’air de séchage.",
+   "La consommation moyenne est de 3,4 kWh, avec un maximum de 6,5 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. L’armoire est revêtue d’une peinture de qualité alimentaire. Pour les petits producteurs qui veulent un séchoir avec brassage dès le premier jour, l’ensemble évite de monter l’accessoire plus tard."
+  ],
+  "features": [
+   "Armoire de 1 300 L, env. 600–800 kg par charge",
+   "Accessoire mélangeur inclus",
+   "Env. 30–50 heures pour les noix",
+   "Moyenne 3,4 kWh, maximum 6,5 kWh",
+   "220 V monophasé, peinture alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de l’armoire",
+    "1 300 L (env. 600–800 kg)"
+   ],
+   [
+    "Durée de séchage",
+    "Env. 30–50 h pour les noix"
+   ],
+   [
+    "Mélangeur",
+    "Accessoire KA1300 inclus"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 3,4 kWh, max. 6,5 kWh"
+   ],
+   [
+    "Finition",
+    "Peinture de qualité alimentaire"
+   ]
+  ]
+ },
+ "2600E-SET": {
+  "name": "2600E ensemble séchoir à noix et noisettes programmable et convoyeur incliné Nutmec5, 2 800 L",
+  "short": "Ensemble séchoir : séchoir à noix et noisettes 2600E programmable électrique de 2 800 L et convoyeur incliné Nutmec5 de 4 m pour remplir et vider le silo.",
+  "body": [
+   "Charger un séchoir à silo à la main est un travail lent et pénible. Cet ensemble associe le séchoir électrique 2600E au convoyeur de chargement incliné Nutmec5 : noix, noisettes et amandes montent dans le silo par bande plutôt qu’au seau.",
+   "Le 2600E possède un silo de 2 800 litres à chauffage électrique sur courant triphasé 380 V. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange est programmable, et des capteurs de température de précision assurent un séchage maîtrisé et homogène.",
+   "Le Nutmec5 est un convoyeur incliné de 4 mètres qui fonctionne sur courant monophasé 220 V. Il sert aussi bien à remplir qu’à vider les machines compatibles, et sa construction équilibrée permet à une seule personne de le déplacer facilement. Ensemble, ils transforment un séchoir à noix isolé en un petit poste de séchage efficace."
+  ],
+  "features": [
+   "Séchoir 2600E, silo de 2 800 L, chauffage électrique",
+   "Convoyeur incliné Nutmec5, 4 m",
+   "Le convoyeur remplit et vide les machines compatibles",
+   "Convoyeur équilibré, déplaçable par une personne",
+   "Séchoir en 380 V, convoyeur en 220 V"
+  ],
+  "specs": [
+   [
+    "Séchoir",
+    "2600E, 2 800 L, électrique, programmable"
+   ],
+   [
+    "Convoyeur",
+    "Nutmec5, incliné, 4 m"
+   ],
+   [
+    "Alimentation",
+    "Séchoir 380 V triphasé ; convoyeur 220 V monophasé"
+   ],
+   [
+    "Consommation du séchoir",
+    "Moyenne 9,5 kWh, max. 18,5 kWh"
+   ]
+  ]
+ },
+ "5200E-SET": {
+  "name": "5200E ensemble séchoir à noix et noisettes programmable et convoyeur incliné Nutmec5, 5 200 L",
+  "short": "Ensemble séchoir et convoyeur : séchoir à noix 5200E programmable électrique de 5 200 L et convoyeur incliné Nutmec5 de 4 m. Moyenne 9,5 kWh, séchoir en 380 V.",
+  "body": [
+   "Deux machines distinctes, un seul flux de séchage. Cet ensemble réunit le séchoir à noix électrique programmable 5200E et le convoyeur incliné Nutmec5 de 4 mètres : le silo se remplit et se vide sans soulever de caisses.",
+   "Le 5200E possède un silo de 5 200 litres pour les noix, noisettes et amandes. Ventilateur, température et vis sans fin se règlent indépendamment, la durée de mélange est programmable, et des capteurs de température de précision surveillent l’air de séchage. La consommation moyenne est de 9,5 kWh, avec un maximum de 18,5 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Le séchoir nécessite une alimentation triphasée 380 V.",
+   "Le convoyeur Nutmec5 fonctionne sur courant monophasé 220 V et sert aussi bien au chargement qu’au déchargement des machines compatibles. Sa construction équilibrée permet à une seule personne de le repositionner facilement lorsque le travail passe à une autre machine."
+  ],
+  "features": [
+   "Séchoir 5200E, silo de 5 200 L, chauffage électrique",
+   "Moyenne 9,5 kWh, maximum 18,5 kWh",
+   "Convoyeur incliné Nutmec5, 4 m",
+   "Le convoyeur charge et décharge les machines compatibles",
+   "Séchoir en 380 V, convoyeur en 220 V"
+  ],
+  "specs": [
+   [
+    "Séchoir",
+    "5200E, 5 200 L, électrique, programmable"
+   ],
+   [
+    "Convoyeur",
+    "Nutmec5, incliné, 4 m"
+   ],
+   [
+    "Alimentation",
+    "Séchoir 380 V triphasé ; convoyeur 220 V monophasé"
+   ],
+   [
+    "Consommation du séchoir",
+    "Moyenne 9,5 kWh, max. 18,5 kWh"
+   ]
+  ]
+ },
+ "K500": {
+  "name": "K500 caisson de séchage à étages pour noix, amandes et noisettes, 500 L",
+  "short": "Caisson de séchage à quatre étages avec env. 450–500 L de volume utile pour 200–300 kg de noix, amandes ou noisettes. Avec votre propre chauffage ou canon gasoil.",
+  "body": [
+   "Le K500 sèche plus de fruits sur moins de surface au sol. C’est un caisson de séchage à quatre étages pour noix, amandes et noisettes, de 58 × 58 × 178 cm, d’un volume total d’environ 600 litres. Environ 450 à 500 litres de ce volume servent effectivement au séchage ; la partie basse accueille le chauffage.",
+   "Une charge représente environ 200 à 300 kg, selon la récolte et son humidité. Le chauffage n’est pas fourni. Vous pouvez utiliser un radiateur soufflant électrique d’au moins 2 000 W ou un chauffage à air au gasoil portatif.",
+   "Le K500 est ainsi un séchoir à noix simple pour les petits producteurs qui possèdent déjà un chauffage, ou qui veulent choisir leur propre source de chaleur selon l’électricité disponible sur place."
+  ],
+  "features": [
+   "Quatre étages, env. 450–500 L de volume utile",
+   "Env. 200–300 kg par charge",
+   "Encombrement 58 × 58 × 178 cm",
+   "Chauffage non fourni",
+   "Radiateur soufflant min. 2 000 W ou chauffage gasoil"
+  ],
+  "specs": [
+   [
+    "Volume de séchage",
+    "Env. 450–500 L (600 L au total)"
+   ],
+   [
+    "Charge par lot",
+    "Env. 200–300 kg selon l’humidité et la récolte"
+   ],
+   [
+    "Étages",
+    "4"
+   ],
+   [
+    "Dimensions extérieures",
+    "58 × 58 × 178 cm"
+   ],
+   [
+    "Chauffage",
+    "Non fourni ; radiateur soufflant min. 2 000 W ou chauffage gasoil portatif"
+   ],
+   [
+    "Cultures",
+    "Noix, amande, noisette"
+   ]
+  ]
+ },
+ "K500M": {
+  "name": "K500M séchoir à étages pour noix et noisettes à chauffage au gasoil Webasto (500 L)",
+  "short": "Séchoir à noix et noisettes à quatre étages, 500 L, avec chauffage gasoil portatif de 5 kW. Sèche env. 200–300 kg par charge ; chauffage en 12 V, 24 V ou 220 V.",
+  "body": [
+   "Le K500M est la version complète du caisson de séchage K500 : l’armoire à quatre étages est livrée avec un chauffage à air au gasoil portatif de 5 kW, une télécommande et un adaptateur secteur 220 V, prête à sécher noix, amandes, noisettes et fruits à coque similaires dans un petit espace.",
+   "Le caisson mesure 58 × 58 × 178 cm et offre environ 450 à 500 litres de volume de séchage utile, soit environ 200 à 300 kg par charge selon l’humidité et la récolte. Le chauffage est un Tecnopoint TC18-08 à réservoir de carburant intégré. Il consomme de 0,11 à 0,28 litre de gasoil par heure et peut fonctionner en 12 V, 24 V ou 220 V.",
+   "Un panneau de commande numérique et une télécommande d’une portée d’environ 15 mètres simplifient les réglages. Comme le chauffage fonctionne en 12 V ou 24 V aussi bien qu’en 220 V, ce séchoir à noix n’est pas lié à une prise domestique."
+  ],
+  "features": [
+   "Chauffage gasoil portatif de 5 kW inclus",
+   "Quatre étages, env. 450–500 L de volume utile",
+   "Consommation de gasoil de 0,11–0,28 L par heure",
+   "Chauffage en 12 V, 24 V ou 220 V",
+   "Panneau numérique et télécommande, portée env. 15 m"
+  ],
+  "specs": [
+   [
+    "Volume de séchage",
+    "Env. 450–500 L"
+   ],
+   [
+    "Charge par lot",
+    "Env. 200–300 kg"
+   ],
+   [
+    "Étages",
+    "4"
+   ],
+   [
+    "Dimensions extérieures",
+    "58 × 58 × 178 cm"
+   ],
+   [
+    "Chauffage",
+    "Tecnopoint TC18-08, gasoil portatif 5 kW"
+   ],
+   [
+    "Consommation de carburant",
+    "0,11–0,28 L/h"
+   ],
+   [
+    "Tension du chauffage",
+    "12 V / 24 V / 220 V"
+   ],
+   [
+    "Commande",
+    "Panneau numérique et télécommande (env. 15 m)"
+   ],
+   [
+    "Contenu de la livraison",
+    "Caisson de séchage K500, chauffage gasoil, télécommande, adaptateur 220 V, raccords"
+   ]
+  ]
+ },
+ "MX15E": {
+  "name": "MX15E séchoir à noix et noisettes à étages programmable à chauffage électrique, 5 000 L",
+  "short": "Séchoir à noix à étages : 5 000 L sur 3 niveaux et transfert automatique entre niveaux. Sèche env. 2 000–2 500 kg de noix par charge en courant 380 V.",
+  "body": [
+   "Le MX15E est un séchoir à noix à étages construit sur trois niveaux, d’un volume de travail total de 5 000 litres. Il sèche environ 2 000 à 2 500 kg de noix en une seule charge, avec résistances et ventilateur sur courant industriel 380 V.",
+   "Ce qui le distingue, c’est la façon dont la récolte se déplace. Le transfert entre niveaux se fait par vérins pneumatiques : lorsque les fruits du niveau inférieur sont secs, la couche suivante peut descendre sans que personne ait à pelleter. La capacité et les durées de séchage sont identiques à celles du modèle économique ; le transfert automatique est l’équipement en plus.",
+   "La consommation maximale est de 15 kW avec toutes les résistances, le ventilateur et le mélangeur en marche. Pour les producteurs et petits transformateurs qui sèchent de gros volumes chaque saison, ce séchoir à étages réduit la manutention entre les niveaux."
+  ],
+  "features": [
+   "Volume de travail de 5 000 L sur 3 niveaux",
+   "Env. 2 000–2 500 kg de noix par charge",
+   "Transfert pneumatique entre niveaux",
+   "Chauffage électrique, 380 V triphasé",
+   "Maximum 15 kW avec tout en marche"
+  ],
+  "specs": [
+   [
+    "Volume de travail",
+    "5 000 L sur 3 niveaux (2 000–2 500 kg de noix)"
+   ],
+   [
+    "Chauffage",
+    "Électrique"
+   ],
+   [
+    "Transfert",
+    "Automatique entre niveaux"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Max. 15 kW avec résistances, ventilateur et mélangeur en marche"
+   ]
+  ]
+ },
+ "MX15EKO": {
+  "name": "MX15EKO séchoir à noix et noisettes à étages programmable à chauffage électrique, 5 000 L",
+  "short": "Séchoir à noix à étages économique, 5 000 L sur 3 niveaux. Sèche env. 2 000–2 500 kg de noix par charge en courant 380 V, pour une moyenne de 7,4 kWh.",
+  "body": [
+   "Le MX15EKO est un séchoir à noix à étages conçu pour l’efficacité. Sa structure sur trois niveaux offre 5 000 litres de volume de travail et sèche environ 2 000 à 2 500 kg de noix à la fois, tandis que résistances et ventilateur sur courant industriel 380 V assurent un séchage homogène et maîtrisé.",
+   "Les chiffres d’énergie aident à planifier : la consommation moyenne est de 7,4 kWh, avec un maximum de 14 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Outre les noix, le séchoir traite noisettes et amandes.",
+   "Le chauffage électrique en 380 V signifie qu’il n’y a ni brûleur à installer ni combustible à stocker pendant la saison. La disposition sur trois niveaux convient aux producteurs qui veulent faire passer une grosse récolte de noix dans une seule machine, par lots d’environ deux tonnes, plutôt que de la répartir entre plusieurs petits séchoirs ou une aire de séchage."
+  ],
+  "features": [
+   "Volume de travail de 5 000 L sur 3 niveaux",
+   "Env. 2 000–2 500 kg de noix par charge",
+   "Moyenne 7,4 kWh, maximum 14 kWh",
+   "Chauffage électrique, 380 V triphasé",
+   "Sèche noix, noisettes et amandes"
+  ],
+  "specs": [
+   [
+    "Volume de travail",
+    "5 000 L sur 3 niveaux (2 000–2 500 kg de noix)"
+   ],
+   [
+    "Chauffage",
+    "Électrique"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 7,4 kWh, max. 14 kWh"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "MX20E": {
+  "name": "MX20E séchoir à noix à étages programmable à chauffage électrique, 9 500 L",
+  "short": "Séchoir à noix à étages électrique de 9 500 L sur 3 niveaux. Sèche env. 3 000–4 500 kg de noix par charge ; moyenne 17,5 kWh en 380 V triphasé.",
+  "body": [
+   "Pour le séchage à grand volume de noix, noisettes, amandes et autres fruits à coque, le MX20E offre une structure sur trois niveaux d’un volume de travail total de 9 500 litres. En noix, cela représente environ 3 000 à 4 500 kg en une seule charge.",
+   "La chaleur vient de résistances électriques sur courant industriel 380 V. La consommation moyenne est de 17,5 kWh et le maximum de 33 kWh, atteint lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent. Ces chiffres permettent de vérifier facilement la charge par rapport à votre raccordement électrique avant l’installation, et d’estimer le coût de fonctionnement par charge selon votre propre tarif.",
+   "C’est un séchoir à noix professionnel destiné aux grandes exploitations, aux coopératives et aux transformateurs. Le chauffage électrique évite d’entretenir un brûleur et de stocker du combustible, et la disposition sur trois niveaux garde un grand volume de fruits sur un encombrement réduit."
+  ],
+  "features": [
+   "Volume de travail de 9 500 L sur 3 niveaux",
+   "Env. 3 000–4 500 kg de noix par charge",
+   "Moyenne 17,5 kWh, maximum 33 kWh",
+   "Chauffage électrique, 380 V triphasé",
+   "Sèche noix, noisettes et amandes"
+  ],
+  "specs": [
+   [
+    "Volume de travail",
+    "9 500 L sur 3 niveaux (3 000–4 500 kg de noix)"
+   ],
+   [
+    "Chauffage",
+    "Électrique"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 17,5 kWh, max. 33 kWh"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "MX20P": {
+  "name": "MX20P séchoir à noix à étages programmable à chauffage aux pellets, 9 000 L",
+  "short": "Séchoir à noix à étages à pellets, 9 000 L sur 3 niveaux. Brûle pellets ou coques de fruits et sèche env. 3 000–4 500 kg de noix par charge.",
+  "body": [
+   "Le MX20P est conçu pour un séchage homogène et à grand volume des noix, noisettes, amandes et autres fruits à coque. Son générateur de chaleur peut brûler des pellets, des coques de noisettes ou des coques de noix : un transformateur peut l’alimenter avec des matières produites sur place.",
+   "Trois niveaux offrent un volume de travail total de 9 000 litres, de quoi sécher environ 3 000 à 4 500 kg de noix en une charge. Ventilateur et commandes fonctionnent sur courant industriel 380 V, et les trois niveaux empilent un grand volume de fruits sur un encombrement réduit au lieu de l’étaler sur une aire de séchage.",
+   "Pour les producteurs qui cassent et vendent les cerneaux, chaque saison laisse des coques derrière elle. Les utiliser comme combustible dans un grand séchoir à noix à étages est une façon pratique de valoriser cette matière tout en séchant des tonnes de noix à la fois."
+  ],
+  "features": [
+   "Brûle pellets, coques de noix ou de noisettes",
+   "Volume de travail de 9 000 L sur 3 niveaux",
+   "Env. 3 000–4 500 kg de noix par charge",
+   "380 V triphasé pour ventilateur et commandes"
+  ],
+  "specs": [
+   [
+    "Volume de travail",
+    "9 000 L sur 3 niveaux (3 000–4 500 kg de noix)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur à pellets"
+   ],
+   [
+    "Combustible",
+    "Pellets, coques de noix, coques de noisettes"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Cultures",
+    "Noix, noisette, amande"
+   ]
+  ]
+ },
+ "MX25E": {
+  "name": "MX25E séchoir à noix à étages programmable à chauffage électrique, 25 000 L",
+  "short": "Séchoir à noix à étages industriel : 25 000 L sur 3 niveaux pour env. 8 000–10 000 kg de noix par charge. Chauffage électrique sur courant triphasé 380 V.",
+  "body": [
+   "Le MX25E est le plus grand séchoir à noix à étages électrique de la gamme ; il est destiné au séchage à grand volume des noix, noisettes, amandes et autres fruits à coque. Trois niveaux offrent un volume de travail total de 25 000 litres, soit environ 8 000 à 10 000 kg de noix en une charge.",
+   "Résistances et ventilateur fonctionnent sur courant industriel 380 V. La consommation moyenne est de 22,1 kWh, avec un maximum de 42 kWh lorsque toutes les résistances, le ventilateur et le mélangeur fonctionnent.",
+   "À cette échelle, le chargement compte autant que le séchage. Le MX25E est compatible avec les alimentateurs MX25K et KB800 : il s’intègre dans une ligne de transformation avec chargement mécanique au lieu d’un remplissage manuel des niveaux. Le chauffage électrique évite aussi de gérer un approvisionnement en combustible ou un brûleur pendant la saison."
+  ],
+  "features": [
+   "Volume de travail de 25 000 L sur 3 niveaux",
+   "Env. 8 000–10 000 kg de noix par charge",
+   "Moyenne 22,1 kWh, maximum 42 kWh",
+   "Compatible avec les alimentateurs MX25K et KB800",
+   "Chauffage électrique, 380 V triphasé"
+  ],
+  "specs": [
+   [
+    "Volume de travail",
+    "25 000 L sur 3 niveaux (8 000–10 000 kg de noix)"
+   ],
+   [
+    "Chauffage",
+    "Électrique"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Consommation d’énergie",
+    "Moyenne 22,1 kWh, max. 42 kWh"
+   ],
+   [
+    "Alimentateurs compatibles",
+    "MX25K, KB800"
+   ]
+  ]
+ },
+ "MX25P": {
+  "name": "MX25P séchoir à noix à étages programmable à chauffage aux pellets, 25 000 L",
+  "short": "Séchoir à noix à étages à pellets, 25 000 L sur 3 niveaux pour env. 8 000–10 000 kg de noix par charge. Brûle pellets ou coques de noix et de noisettes.",
+  "body": [
+   "Le MX25P a la même taille que le MX25E mais remplace le chauffage électrique par un brûleur à pellets. Il peut brûler des pellets, des coques de noisettes ou des coques de noix, tandis que ventilateur et commandes fonctionnent sur courant industriel 380 V.",
+   "Trois niveaux offrent 25 000 litres de volume de travail, soit environ 8 000 à 10 000 kg de noix par charge. Il est conçu pour le séchage à grand volume des noix, noisettes, amandes et autres fruits à coque en usine de transformation.",
+   "Pour le chargement, il fonctionne avec les alimentateurs MX25K et KB800 : les niveaux se remplissent mécaniquement. Associé aux coques issues de votre propre ligne de cassage, ce séchoir à noix permet à une grande usine de réutiliser ses sous-produits pour la chaleur. C’est le choix des sites où le combustible en coques ou en pellets est plus facile à garantir qu’une forte puissance électrique pour le chauffage."
+  ],
+  "features": [
+   "Brûle pellets, coques de noix ou de noisettes",
+   "Volume de travail de 25 000 L sur 3 niveaux",
+   "Env. 8 000–10 000 kg de noix par charge",
+   "Compatible avec les alimentateurs MX25K et KB800",
+   "380 V triphasé pour ventilateur et commandes"
+  ],
+  "specs": [
+   [
+    "Volume de travail",
+    "25 000 L sur 3 niveaux (8 000–10 000 kg de noix)"
+   ],
+   [
+    "Chauffage",
+    "Brûleur à pellets"
+   ],
+   [
+    "Combustible",
+    "Pellets, coques de noix, coques de noisettes"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Alimentateurs compatibles",
+    "MX25K, KB800"
+   ]
+  ]
+ },
+ "BFK200": {
+  "name": "BFK200 ligne de cassage d’amandes et de séparation des coques avec casseur conique",
+  "short": "Ligne de cassage d’amandes et de séparation des coques avec casseur conique. Produit env. 200 kg d’amandons par heure avec un taux d’amandons entiers de 85–97 %.",
+  "body": [
+   "La BFK200 est une casseuse d’amandes complète avec ligne de séparation. Un casseur conique ouvre les coques en douceur, puis la ligne sépare les amandons des coques : l’opérateur obtient des amandons propres plutôt qu’un mélange à trier à la main.",
+   "La capacité est d’environ 200 kg d’amandons par heure. Le taux d’amandons entiers va de 85 à 97 % selon la variété ; avec des amandes adaptées, jusqu’à 97 % des amandons sortent entiers. La ligne automatise jusqu’à 98 % du travail de cassage et de séparation des amandons.",
+   "Elle fonctionne en 380 V. Pour les producteurs d’amandes qui veulent vendre des amandons plutôt que des amandes en coque, ou les petits transformateurs qui cassent à façon, elle transforme un travail très manuel en procédé continu et préserve la qualité des amandons."
+  ],
+  "features": [
+   "Env. 200 kg d’amandons par heure",
+   "85–97 % d’amandons entiers selon la variété",
+   "Système de cassage conique",
+   "Cassage et séparation des coques automatisés",
+   "Alimentation 380 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 200 kg d’amandons/h"
+   ],
+   [
+    "Taux d’amandons entiers",
+    "85–97 % (selon la variété)"
+   ],
+   [
+    "Système de cassage",
+    "Conique"
+   ],
+   [
+    "Alimentation",
+    "380 V"
+   ]
+  ]
+ },
+ "C1": {
+  "name": "C1 casse-noix pour noix, amandes, noisettes et noyaux d’abricot (cassage vertical de précision) (socle en bois inclus)",
+  "short": "Casse-noix manuel pour noix, amandes, noisettes et noyaux d’abricot. Cassage vertical de précision avec dents en acier ; socle en bois inclus.",
+  "body": [
+   "Le C1 est un casse-noix à main construit autour d’un mécanisme de cassage vertical à dents en acier. Il ouvre sans grand effort les fruits à coque dure comme les amandes, les noix, les noyaux d’abricot et les noisettes, avec un bon contrôle sur le cerneau.",
+   "Il ne nécessite pas d’électricité et il est livré avec un socle en bois : il est prêt à l’emploi sur une table ou un établi. Il convient à l’usage domestique, aux boutiques à la ferme et aux producteurs qui cassent de petites quantités pour leur propre table ou pour la vente."
+  ],
+  "features": [
+   "Mécanisme de cassage vertical de précision",
+   "Dents de cassage en acier",
+   "Socle en bois inclus",
+   "Aucune électricité nécessaire",
+   "Noix, amande, noisette, noyau d’abricot"
+  ],
+  "specs": [
+   [
+    "Fonctionnement",
+    "Manuel, vertical"
+   ],
+   [
+    "Socle",
+    "Bois, inclus"
+   ],
+   [
+    "Cultures",
+    "Noix, amande, noisette, noyau d’abricot"
+   ]
+  ]
+ },
+ "C10": {
+  "name": "C10 casse-noix manuel à disque pour noix, amandes et noisettes",
+  "short": "Casse-noix manuel à disque pour noix, amandes et noisettes. Env. 70–90 % de cerneaux entiers sur noix homogènes ; compact, il ne pèse que 4 kg.",
+  "body": [
+   "Le C10 casse les fruits avec un système à disque actionné à la main ; il est conçu pour les petits producteurs et l’usage domestique. Sur des noix de bonne qualité et de calibre homogène, comme la Chandler, il donne environ 70 à 90 % de cerneaux entiers. Sur de bonnes noisettes, 80 à 95 % sortent intactes.",
+   "Il mesure 16 × 13 × 38 cm sans la manivelle et pèse 4 kg : il trouve sa place sur un plan de travail ou un étal de marché. Aucune électricité n’est nécessaire, ce qui rend ce casse-noix facile à utiliser partout."
+  ],
+  "features": [
+   "Système de cassage à disque à manivelle",
+   "70–90 % de cerneaux entiers sur noix homogènes",
+   "80–95 % de noisettes de qualité intactes",
+   "16 × 13 × 38 cm, 4 kg",
+   "Aucune électricité nécessaire"
+  ],
+  "specs": [
+   [
+    "Fonctionnement",
+    "Manivelle, système à disque"
+   ],
+   [
+    "Dimensions",
+    "16 × 13 × 38 cm (sans manivelle)"
+   ],
+   [
+    "Poids",
+    "4 kg"
+   ],
+   [
+    "Cultures",
+    "Noix, amande, noisette"
+   ]
+  ]
+ },
+ "C10P": {
+  "name": "C10 PRO casse-noix électrique à disque pour noix, amandes et noisettes",
+  "short": "Casse-noix électrique à disque pour noix, amandes et noisettes. Moteur réversible qui casse dans les deux sens ; 4 kg, fonctionne sur le 220 V domestique.",
+  "body": [
+   "Le C10 PRO est la version électrique du casse-noix à disque, conçu pour les petits producteurs et l’usage domestique avec les noix, amandes et noisettes. Son moteur fonctionne dans les deux sens : vous cassez avec le disque tournant dans le sens horaire ou antihoraire.",
+   "Il fonctionne sur le courant domestique de 220 V, mesure 16 × 24 × 38 cm et pèse 4 kg. Avec le moteur à la place de la manivelle, cette machine à casser les noix électrique convient aux foyers et boutiques à la ferme qui cassent régulièrement sans avoir besoin d’une machine de production."
+  ],
+  "features": [
+   "Système de cassage électrique à disque",
+   "Moteur réversible, casse dans les deux sens",
+   "Courant domestique 220 V monophasé",
+   "16 × 24 × 38 cm, 4 kg"
+  ],
+  "specs": [
+   [
+    "Fonctionnement",
+    "Électrique, système à disque, deux sens"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Dimensions",
+    "16 × 24 × 38 cm"
+   ],
+   [
+    "Poids",
+    "4 kg"
+   ]
+  ]
+ },
+ "C1E": {
+  "name": "C1E casse-noix pour noix, amandes, noisettes et noyaux d’abricot (sans établi)",
+  "short": "Casse-noix manuel pour noix, amandes, noisettes et noyaux d’abricot. Cassage vertical de précision avec dents en acier ; livré sans établi.",
+  "body": [
+   "Le C1E possède le même mécanisme de cassage vertical de précision et les mêmes dents en acier que le C1, et ouvre sans grand effort les fruits à coque dure comme les amandes, les noix, les noyaux d’abricot et les noisettes.",
+   "La différence, c’est le socle : le C1E est livré sans établi ni socle en bois, pour que vous le fixiez sur votre propre table ou établi. Il ne nécessite pas d’électricité. Pour qui dispose déjà d’un plan de travail solide, c’est un casse-noix compact qui rend le cassage manuel rapide et maîtrisé."
+  ],
+  "features": [
+   "Mécanisme de cassage vertical de précision",
+   "Dents de cassage en acier",
+   "Livré sans établi ni socle",
+   "Aucune électricité nécessaire",
+   "Noix, amande, noisette, noyau d’abricot"
+  ],
+  "specs": [
+   [
+    "Fonctionnement",
+    "Manuel, vertical"
+   ],
+   [
+    "Socle",
+    "Non inclus"
+   ],
+   [
+    "Cultures",
+    "Noix, amande, noisette, noyau d’abricot"
+   ]
+  ]
+ },
+ "C25P": {
+  "name": "C25 PRO casse-noix électrique à disque pour noix, amandes et noisettes (sans calibrage préalable)",
+  "short": "Casse-noix électrique à disque avec moteur silencieux de 0,25 kW. Casse env. 40–70 kg de noix, amandes ou noisettes par heure, sans calibrage préalable.",
+  "body": [
+   "Le C25 PRO est la version à moteur plus puissant du casse-noix à disque C10 PRO. Il est conçu pour les petits producteurs et l’usage domestique avec les noix, amandes et noisettes, et ne demande pas de calibrer les fruits au préalable.",
+   "Un moteur de 0,25 kW entraîne le système à disque et reste assez silencieux pour un usage en intérieur. La capacité moyenne est de 40 à 70 kg par heure selon la récolte. La machine fonctionne sur le courant domestique de 220 V, mesure 30 × 45 × 60 cm et pèse 20 kg.",
+   "Ce mélange de débit régulier, de faible bruit et d’encombrement modeste fait de cette machine à casser les noix une évolution pratique pour les boutiques à la ferme, les petits vendeurs de cerneaux et les foyers qui cassent une grande partie de leur propre récolte. Sans calibrage préalable, les fruits passent directement du stockage au casseur, ce qui économise une étape de tri."
+  ],
+  "features": [
+   "Env. 40–70 kg par heure selon la récolte",
+   "Moteur silencieux de 0,25 kW, utilisable en intérieur",
+   "Aucun calibrage préalable nécessaire",
+   "Courant domestique 220 V monophasé",
+   "30 × 45 × 60 cm, 20 kg"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "40–70 kg/h (selon la récolte)"
+   ],
+   [
+    "Puissance moteur",
+    "0,25 kW"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Dimensions",
+    "30 × 45 × 60 cm"
+   ],
+   [
+    "Poids",
+    "20 kg"
+   ]
+  ]
+ },
+ "C3": {
+  "name": "Taskiran C3 casse-noix pour noix, amandes et noisettes",
+  "short": "Casse-noix Taskiran C3 pour noix, amandes, noisettes et noyaux d’abricot. 50 kg sur le levier donnent jusqu’à 3 tonnes aux dents, cerneaux préservés entiers.",
+  "body": [
+   "Le Taskiran C3 est un casse-noix à levier conçu pour ouvrir les coques dures sans abîmer le cerneau. Son mécanisme multiplie la force par 60 : une poussée de 50 kg sur le levier produit jusqu’à 3 tonnes aux dents de cassage.",
+   "Grâce à ce bras de levier, noix, amandes, noyaux d’abricot et noisettes se cassent sans grand effort, et les cerneaux s’extraient entiers sans perte de qualité. Entièrement manuel, il ne demande aucune électricité, ce qui convient à l’usage domestique, aux boutiques à la ferme et à la petite production de cerneaux."
+  ],
+  "features": [
+   "Mécanisme à levier, force multipliée par 60",
+   "50 kg sur le levier, jusqu’à 3 tonnes",
+   "Aide à extraire des cerneaux entiers et intacts",
+   "Noix, amande, noisette, noyau d’abricot",
+   "Aucune électricité nécessaire"
+  ],
+  "specs": [
+   [
+    "Fonctionnement",
+    "Levier manuel"
+   ],
+   [
+    "Cultures",
+    "Noix, amande, noisette, noyau d’abricot"
+   ]
+  ]
+ },
+ "C3A": {
+  "name": "Taskiran C3A casse-noix pour noix, amandes et noisettes (modèle sur socle en bois)",
+  "short": "Casse-noix à levier Taskiran C3A sur socle en bois. Casse noix, amandes, noisettes et noyaux d’abricot avec une force multipliée par 60 au niveau des dents.",
+  "body": [
+   "Le Taskiran C3A utilise le même mécanisme à levier que le C3 mais il est monté sur un socle en bois : il reste stable sur une table et il est prêt à l’emploi. Une poussée de 50 kg sur le levier produit jusqu’à 3 tonnes aux dents de cassage.",
+   "Avec ce bras de levier, noix, amandes, noyaux d’abricot et noisettes s’ouvrent facilement et les cerneaux sortent entiers, sans perte de qualité. Aucune électricité n’est nécessaire. Ce casse-noix convient bien aux cuisines, aux étals de marché et aux producteurs qui cassent leurs fruits à la main par petits lots."
+  ],
+  "features": [
+   "Socle en bois pour une installation stable",
+   "Mécanisme à levier, force multipliée par 60",
+   "50 kg sur le levier, jusqu’à 3 tonnes",
+   "Noix, amande, noisette, noyau d’abricot",
+   "Aucune électricité nécessaire"
+  ],
+  "specs": [
+   [
+    "Fonctionnement",
+    "Levier manuel"
+   ],
+   [
+    "Socle",
+    "Bois"
+   ],
+   [
+    "Cultures",
+    "Noix, amande, noisette, noyau d’abricot"
+   ]
+  ]
+ },
+ "CKK100": {
+  "name": "CKK100 casseuse de noix",
+  "short": "Casseuse de noix pour pâtisseries, grossistes et gros utilisateurs. Env. 80 % de cerneaux entiers, jusqu’à 95 % avec des noix calibrées ; fonctionne en 220 V.",
+  "body": [
+   "La CKK100 est une casseuse de noix simple à utiliser et à forte capacité. Elle est particulièrement appréciée des fabricants de baklava, des grossistes en noix et des autres entreprises qui consomment de grandes quantités de noix et ont besoin de cerneaux en bon état.",
+   "La qualité du cassage dépend beaucoup de ce qui entre dans la machine. Avec des noix tout-venant, la CKK100 donne environ 80 % de cerneaux entiers (demi-cerneaux en papillon). Lorsque les noix sont d’abord calibrées par taille, ce taux monte jusqu’à 95 %. L’associer à une calibreuse est donc le moyen d’en tirer le meilleur.",
+   "La construction associe peinture de qualité alimentaire et acier inoxydable, et la machine fonctionne sur le courant domestique de 220 V : elle s’installe dans un atelier, une cuisine ou un petit local de transformation sans raccordement industriel. Pour les entreprises qui achètent des noix en coque et les cassent elles-mêmes, c’est une machine à casser les noix fiable qui économise beaucoup de travail manuel."
+  ],
+  "features": [
+   "Env. 80 % de cerneaux entiers (papillons)",
+   "Jusqu’à 95 % avec des noix calibrées",
+   "Peinture alimentaire et acier inoxydable",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Taux de cerneaux entiers",
+    "Env. 80 %"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "CKK200": {
+  "name": "CKK200 casseuse de noix et noisettes avec calibrage",
+  "short": "Casseuse de noix et noisettes avec cylindre de calibrage intégré. Trie les fruits par taille avant le cassage : 80–95 % de cerneaux entiers, en 220 V.",
+  "body": [
+   "La taille influe fortement sur la netteté du cassage d’une noix. La CKK200 règle cette question dans la machine : un cylindre de calibrage sépare la récolte par taille avant qu’elle n’atteigne le casseur, si bien que chaque calibre est cassé dans des conditions adaptées.",
+   "Résultat en noix : un taux de cerneaux entiers (papillons) de 80 à 95 %. La machine casse aussi les noisettes : une seule unité couvre les deux cultures pour les producteurs et transformateurs qui traitent les deux.",
+   "Elle est construite en peinture de qualité alimentaire et acier inoxydable et fonctionne sur le courant domestique de 220 V. Pour une entreprise qui veut une haute qualité de cerneaux sans acheter une calibreuse séparée, cette casseuse de noix à calibrage intégré réunit calibrage et cassage dans une seule unité, ce qui fait gagner de la place dans un petit local de transformation."
+  ],
+  "features": [
+   "Cylindre de calibrage intégré, tri par taille",
+   "80–95 % de cerneaux de noix entiers",
+   "Casse noix et noisettes",
+   "Peinture alimentaire et acier inoxydable",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Taux de cerneaux entiers",
+    "80–95 % (noix)"
+   ],
+   [
+    "Calibrage",
+    "Cylindre de calibrage intégré"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "CKK300": {
+  "name": "CKK300 casseuse de noix à percussion à 3 voies (sans calibrage préalable)",
+  "short": "Casseuse de noix à percussion à trois voies pour usage professionnel. Casse env. 100 kg de noix par heure, cassage réglable ; aucun calibrage préalable nécessaire.",
+  "body": [
+   "La CKK300 est une casseuse de noix professionnelle conçue pour ouvrir la coque sans abîmer le cerneau. Elle utilise un système à percussion sur trois voies et casse en moyenne environ 100 kg de noix par heure.",
+   "Comme elle ne demande pas de calibrer les noix au préalable, les fruits peuvent passer directement du stockage à la machine. Le niveau de cassage est réglable : vous l’adaptez à la variété et à l’épaisseur de coque travaillées pour protéger les demi-cerneaux.",
+   "La machine est construite en peinture de qualité alimentaire et en divers matériaux métalliques et plastiques, et fonctionne sur le courant domestique de 220 V. Elle convient aux nuciculteurs qui vendent des cerneaux, aux petites entreprises de transformation et aux commerces qui cassent des noix chaque jour et veulent des résultats réguliers sans étape de calibrage."
+  ],
+  "features": [
+   "Système de cassage à percussion, 3 voies",
+   "Env. 100 kg de noix par heure",
+   "Aucun calibrage préalable nécessaire",
+   "Niveau de cassage réglable",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 100 kg/h"
+   ],
+   [
+    "Système de cassage",
+    "Percussion, 3 voies"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, métal et plastique"
+   ]
+  ]
+ },
+ "CKK45": {
+  "name": "CKK45 casseuse de noix et noisettes",
+  "short": "Casseuse de noix et noisettes compacte pour env. 60–80 kg de noix par heure. Deux vitesses et moteur silencieux à couple élevé ; 40 × 22 × 16 cm.",
+  "body": [
+   "La CKK45 fait entrer une casseuse de noix motorisée dans un espace pas plus grand qu’un appareil de cuisine. Elle mesure 40 × 22 × 16 cm et casse environ 60 à 80 kg de noix par heure.",
+   "Deux réglages de vitesse permettent de l’adapter à la récolte. Son moteur 12 V à couple élevé ouvre facilement les noix et noisettes dures et reste assez silencieux pour un usage à la maison. La machine est fournie pour le courant domestique de 220 V.",
+   "Pour les foyers qui ont quelques noyers, les petites boutiques à la ferme et les vendeurs de cerneaux qui veulent arrêter de casser à la main, elle offre un vrai débit sans envahir l’atelier. Les deux vitesses sont utiles lorsque la dureté des coques varie d’un lot à l’autre. C’est une façon simple de transformer une récolte familiale en cerneaux propres."
+  ],
+  "features": [
+   "Env. 60–80 kg de noix par heure",
+   "Deux réglages de vitesse",
+   "Moteur 12 V silencieux à couple élevé",
+   "Courant domestique 220 V",
+   "Compacte : 40 × 22 × 16 cm"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "60–80 kg/h de noix"
+   ],
+   [
+    "Vitesses",
+    "2"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Dimensions",
+    "40 × 22 × 16 cm"
+   ]
+  ]
+ },
+ "CKK50": {
+  "name": "CKK50 casseuse de noix et noisettes",
+  "short": "Casseuse de noix et noisettes avec moteur industriel et rouleau unique. Réglage fin du cassage pour petites et moyennes entreprises, en 220 V.",
+  "body": [
+   "La CKK50 est une casseuse de noisettes et de noix dimensionnée pour les petites et moyennes entreprises. Un moteur industriel entraîne un rouleau de cassage unique, ce qui garde le mécanisme simple et facile à entretenir.",
+   "Sa conception permet de régler précisément le cassage. C’est important, car noix et noisettes diffèrent par la taille et l’épaisseur de coque, et c’est le bon réglage qui décide du nombre de cerneaux sortant entiers. Régler soigneusement la machine pour chaque culture et chaque lot est le principal moyen d’améliorer le rendement en cerneaux.",
+   "La CKK50 est construite en peinture de qualité alimentaire et acier inoxydable, et fonctionne sur le courant domestique de 220 V. C’est une casseuse de noix judicieuse pour les boutiques à la ferme, les petits transformateurs et les pâtisseries qui cassent noix et noisettes et veulent une seule machine réglable pour chaque culture."
+  ],
+  "features": [
+   "Moteur industriel et rouleau de cassage unique",
+   "Réglage précis du cassage",
+   "Casse noix et noisettes",
+   "Peinture alimentaire et acier inoxydable",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Système de cassage",
+    "Rouleau unique, réglable"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "FAN80": {
+  "name": "FAN80 casseuse de noisettes avec séparation des coques",
+  "short": "Casseuse de noisettes avec ventilateur de séparation des coques. Cassage réglable, sépare 30–60 % des amandons selon la variété ; fonctionne sur le 220 V domestique.",
+  "body": [
+   "Casser les noisettes n’est que la moitié du travail ; c’est trier les amandons parmi les coques qui prend du temps. La casseuse de noisettes FAN80 s’occupe des deux. Elle casse les fruits avec un réglage de cassage ajustable, puis un ventilateur séparateur souffle les coques loin des amandons.",
+   "Selon la variété de noisette, le ventilateur sépare 30 à 60 % des amandons de leurs coques, ce qui économise beaucoup de tri manuel. Le réglage du cassage permet d’adapter la machine à la taille et à la coque de vos noisettes.",
+   "Construite en peinture de qualité alimentaire et acier inoxydable, elle fonctionne sur le courant domestique de 220 V. C’est un choix pratique pour les producteurs de noisettes et petits transformateurs qui veulent vendre des amandons et réduire la main-d’œuvre nécessaire au cassage et au nettoyage."
+  ],
+  "features": [
+   "Casse et sépare dans une seule machine",
+   "Séparation de 30–60 % des amandons selon la variété",
+   "Cassage réglable",
+   "Peinture alimentaire et acier inoxydable",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Séparation des amandons",
+    "30–60 % (selon la variété)"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "MLT50": {
+  "name": "Multicracker50 casseuse conique professionnelle pour noix, amandes, noisettes et noyaux d’abricot",
+  "short": "Casseuse conique Multicracker50 pour noix, noisettes, amandes et noyaux d’abricot. Casse 250–450 kg par heure avec un moteur de 1,2 kW.",
+  "body": [
+   "La Multicracker50 est une casseuse conique à forte capacité pour noix, noisettes, amandes et noyaux d’abricot. Un seul système de cassage conique traite les quatre cultures : le transformateur n’a pas besoin d’une machine distincte pour chacune.",
+   "La capacité de cassage est de 250 à 450 kg par heure selon la récolte. Cette plage couvre les entreprises de taille moyenne comme les usines professionnelles qui cassent de gros tonnages. Un moteur de 1,2 kW entraîne le cône, et la machine fonctionne sur le courant domestique de 220 V ou, en option, sur courant industriel 380 V.",
+   "L’encombrement est de 105 × 65 cm, et la sortie sous le casseur se trouve à 72 cm de hauteur. Cela laisse la place pour une caisse, un bac ou un convoyeur en dessous, ce qui facilite l’intégration de cette casseuse de noix dans une ligne existante de cassage et de séparation."
+  ],
+  "features": [
+   "250–450 kg par heure selon la récolte",
+   "Système de cassage conique",
+   "Moteur de 1,2 kW, 220 V ou 380 V en option",
+   "Encombrement 105 × 65 cm",
+   "Sortie à 72 cm de hauteur sous le casseur"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "250–450 kg/h (selon la récolte)"
+   ],
+   [
+    "Système de cassage",
+    "Conique"
+   ],
+   [
+    "Puissance moteur",
+    "1,2 kW"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V (en option)"
+   ],
+   [
+    "Encombrement",
+    "105 × 65 cm"
+   ],
+   [
+    "Hauteur de sortie",
+    "72 cm"
+   ]
+  ]
+ },
+ "KB150": {
+  "name": "KB150 convoyeur d’alimentation pour calibreuse",
+  "short": "Convoyeur d’alimentation KB150 pour calibreuses à noix. Une bande PVC de 2 m assure aux calibreuses C200E et C300E un flux régulier et constant, en 220 V.",
+  "body": [
+   "Une calibreuse à noix travaille au mieux lorsqu’elle reçoit un flux régulier de fruits. Le KB150 est un convoyeur d’alimentation conçu pour les calibreuses à noix C300E et C200E (calibrage par taille), qu’il alimente à débit constant.",
+   "Cette alimentation régulière augmente le taux de calibrage et permet à la calibreuse de fonctionner à pleine efficacité, au lieu d’être surchargée un moment puis de tourner à vide l’instant d’après.",
+   "Le convoyeur mesure 2 mètres de long avec une bande en PVC, et sa hauteur se règle manuellement sur l’entrée de la calibreuse. Il fonctionne sur le courant domestique de 220 V. Pour les producteurs et transformateurs qui utilisent déjà une C200E ou une C300E, c’est un ajout simple qui rend la ligne de calibrage plus régulière et réduit le besoin d’alimenter la machine à la main."
+  ],
+  "features": [
+   "Alimente les calibreuses à noix C200E et C300E",
+   "Bande transporteuse en PVC de 2 m",
+   "Réglage manuel de la hauteur",
+   "Flux régulier pour un meilleur calibrage",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "2 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Compatible avec",
+    "C200E, C300E"
+   ],
+   [
+    "Hauteur",
+    "Réglable manuellement"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "KB250": {
+  "name": "KB250 convoyeur d’alimentation pour écaleuse à noix horizontale",
+  "short": "Convoyeur d’alimentation KB250 pour écaleuses à noix horizontales MAGNUM 2 et MAGNUM 3. Bande PVC de 2,5 m avec large trémie d’entrée, en 220 V.",
+  "body": [
+   "Les écaleuses horizontales ont besoin d’un apport régulier de noix pour travailler en continu. Le KB250 est un convoyeur d’alimentation construit pour cette tâche : il sert à charger les écaleuses à noix horizontales MAGNUM 2 et MAGNUM 3.",
+   "Les noix sont versées dans une large trémie de produit puis transportées sur une bande PVC de 2,5 mètres jusqu’à l’entrée de l’écaleuse. Une trémie large permet de vider les caisses rapidement sans en renverser.",
+   "Le convoyeur fonctionne sur le courant domestique de 220 V : il n’ajoute rien à la charge triphasée de la ligne de transformation. Pour tous ceux qui utilisent une écaleuse MAGNUM, il supprime le levage à l’étape du chargement et aide à garder un flux régulier vers l’écaleuse, ce dont une machine à écaler les noix en continu a besoin pour bien fonctionner."
+  ],
+  "features": [
+   "Alimente les écaleuses MAGNUM 2 et MAGNUM 3",
+   "Bande PVC de 2,5 m",
+   "Large trémie d’entrée du produit",
+   "Courant domestique 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "2,5 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Compatible avec",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "KB300": {
+  "name": "KB300 convoyeur de tri des noix horizontal à 3 voies, 3 m",
+  "short": "Convoyeur de tri des noix horizontal de 3 m avec 1 voie centrale et 2 latérales. Vitesse réglable pour le contrôle visuel par 2, 4 ou 6 personnes après l’écalage.",
+  "body": [
+   "Après l’écalage, les noix ont encore besoin d’un œil humain. Le KB300 est un convoyeur horizontal conçu pour le contrôle visuel et le retrait des noix pourries et cassées une fois le brou vert retiré.",
+   "La bande comporte une voie centrale et deux voies latérales, pour un travail confortable : les opérateurs se placent des deux côtés et trient au passage des noix. La vitesse de travail est réglable : la ligne s’adapte à une équipe de 2, 4 ou 6 personnes selon votre volume.",
+   "Il mesure 3 mètres de long, il est construit en matériaux industriels de haute qualité, dispose d’une protection du moteur et fonctionne sur le courant domestique de 220 V. Le KB300 est directement compatible avec les écaleuses à noix horizontales MAGNUM 2 et MAGNUM 3 et constitue le poste de contrôle d’une ligne d’écalage."
+  ],
+  "features": [
+   "Longueur 3 m, 1 voie centrale et 2 latérales",
+   "Vitesse de travail réglable",
+   "Pour des équipes de tri de 2, 4 ou 6 personnes",
+   "Compatible avec MAGNUM 2 et MAGNUM 3",
+   "Protection du moteur, 220 V monophasé"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "3 m"
+   ],
+   [
+    "Voies",
+    "1 centrale, 2 latérales"
+   ],
+   [
+    "Vitesse",
+    "Réglable"
+   ],
+   [
+    "Compatible avec",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "KB800": {
+  "name": "KB800 convoyeur de distribution pour séchoirs à étages",
+  "short": "Convoyeur de distribution KB800 de 8 m pour séchoirs à noix à étages. Monté sur plusieurs séchoirs MX25E ou MX25P, il les remplit par trappes pneumatiques.",
+  "body": [
+   "Lorsqu’une usine fait tourner plus d’un séchoir à étages MX25, les remplir un par un devient un goulet d’étranglement. Le KB800 est un convoyeur de distribution monté au-dessus de plusieurs séchoirs MX25, qu’il alimente à partir d’une seule bande.",
+   "Des trappes qui s’ouvrent et se ferment par vérins pneumatiques dirigent les noix vers le séchoir à remplir. Le convoyeur mesure 8 mètres de long et utilise une bande PVC ainsi que des matériaux industriels de haute qualité.",
+   "Il est directement compatible avec les séchoirs à noix MX25E et MX25P et peut être fourni en 220 V ou 380 V. Pour les transformateurs qui équipent une halle de séchage de plusieurs grands séchoirs, le KB800 transforme des machines séparées en une seule ligne de séchage coordonnée, avec moins de manutention entre l’écalage et le séchage."
+  ],
+  "features": [
+   "Bande transporteuse PVC de 8 m",
+   "Trappes pneumatiques à ouverture et fermeture",
+   "Se monte au-dessus de plusieurs séchoirs MX25",
+   "Compatible avec MX25E et MX25P",
+   "Alimentation 220 V ou 380 V"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "8 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Trappes",
+    "Pneumatiques, ouverture/fermeture"
+   ],
+   [
+    "Compatible avec",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V"
+   ]
+  ]
+ },
+ "KDA1500": {
+  "name": "KDA1500 séparateur de branches et de feuilles pour noix et amandes",
+  "short": "Séparateur de branches et de feuilles KDA1500 pour la réception des noix et amandes. Nettoie la récolte avant écalage et séchage ; 380 V triphasé, 220 V en option.",
+  "body": [
+   "Les noix et amandes récoltées arrivent souvent mêlées de branches et de feuilles. Le KDA1500 sépare ces matières dès la réception : une récolte plus propre passe à l’étape suivante de la transformation.",
+   "Retirer tôt branches et feuilles protège les écaleuses et les séchoirs situés plus loin dans la ligne et réduit la quantité de débris à retirer à la main par la suite.",
+   "Le séparateur est conçu à la fois pour les noix et les amandes. Il fonctionne sur courant industriel triphasé 380 V, avec une version 220 V en option pour les sites sans raccordement triphasé. Pour les producteurs et transformateurs qui reçoivent de gros volumes d’un coup, cette machine de nettoyage à la réception est une première étape pratique dans une ligne de transformation des noix ou des amandes, placée avant l’écaleuse."
+  ],
+  "features": [
+   "Sépare branches et feuilles à la réception",
+   "Pour noix et amandes",
+   "Protège écaleuses et séchoirs en aval",
+   "380 V triphasé, 220 V en option"
+  ],
+  "specs": [
+   [
+    "Utilisation",
+    "Nettoyage des noix et amandes à la réception"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé (220 V en option)"
+   ]
+  ]
+ },
+ "KDA1500-1": {
+  "name": "BYS500 séparateur souffleur de feuilles pour amandes",
+  "short": "Séparateur souffleur de feuilles BYS500 pour la réception. Retire les feuilles des amandes récoltées avant l’écalage ; 380 V triphasé, 220 V en option.",
+  "body": [
+   "Le BYS500 est un séparateur souffleur de feuilles pour amandes. Il utilise l’air pour chasser les feuilles de la récolte à la réception, avant que les amandes partent à l’écalage : sa place est tout au début de la ligne de transformation.",
+   "Éliminer les feuilles à ce stade protège les machines situées plus loin et permet à l’écaleuse à amandes de travailler sur des amandes plutôt que sur des débris. Moins de feuilles signifie aussi moins de tri manuel par la suite, ce qui compte surtout les jours où de grosses charges arrivent du verger en même temps.",
+   "Il fonctionne sur courant industriel triphasé 380 V, avec le 220 V en option pour les sites sans raccordement triphasé. Pour les exploitations d’amandes et les sites d’écalage qui reçoivent surtout des amandes, c’est un nettoyeur de réception simple et dédié qui permet au reste de la ligne de travailler sur une récolte propre."
+  ],
+  "features": [
+   "Séparation des feuilles par air",
+   "Pour le nettoyage des amandes à la réception",
+   "Protège les machines en aval",
+   "380 V triphasé, 220 V en option"
+  ],
+  "specs": [
+   [
+    "Utilisation",
+    "Nettoyage des amandes à la réception"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé (220 V en option)"
+   ]
+  ]
+ }
+}

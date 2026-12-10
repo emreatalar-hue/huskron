@@ -1,0 +1,2450 @@
+{
+ "KDM505P": {
+  "name": "KDM505P – Chasis ligero para desbrozadora y barredora (doble pistón)",
+  "short": "Chasis portaherramientas ligero KDM505P con dos cilindros hidráulicos para montar desbrozadora para tractor o barredora de ramas en frutales y viñedos.",
+  "body": [
+   "El KDM505P es la versión de doble pistón del chasis portaherramientas ligero KDM505. Sujeta una desbrozadora o una barredora en el lateral del tractor, de modo que un mismo bastidor sirve para la hierba en verano y para los restos de poda tras el corte de invierno.",
+   "El segundo cilindro hidráulico añade un movimiento más para colocar el cabezal de trabajo. Ese ajuste extra es importante en filas donde cambian la distancia entre troncos, el nivel del terreno o la altura de la copa, y hay que situar la desbrozadora o el cepillo con más precisión de la que permite un bastidor de un solo cilindro."
+  ],
+  "features": [
+   "Dos cilindros hidráulicos para posicionar el cabezal",
+   "Chasis portaherramientas de uso ligero",
+   "Admite desbrozadoras para tractor",
+   "Admite barredoras de ramas"
+  ],
+  "specs": [
+   [
+    "Cilindros",
+    "2"
+   ]
+  ]
+ },
+ "KDM505T": {
+  "name": "KDM505T – Juego de ruedas de equilibrio de acero compatible con chasis KDM505 y ROTO",
+  "short": "Juego de ruedas de equilibrio de acero para chasis KDM505 y ROTO. Apoya el extremo exterior del bastidor para que el apero trabaje a altura constante en la fila.",
+  "body": [
+   "Este juego de ruedas de equilibrio de acero se adapta a los chasis portaherramientas KDM505 y ROTO. Apoya el extremo exterior del bastidor, donde trabaja el apero, y permite que la herramienta siga el terreno a una altura estable en lugar de clavarse o levantarse en filas irregulares.",
+   "Montar las ruedas es una mejora práctica para quienes trabajan filas largas con terreno cambiante o quieren resultados más uniformes con el cabezal desbrozador, la barredora o el intercepas."
+  ],
+  "features": [
+   "Ruedas de equilibrio de acero",
+   "Compatible con el chasis KDM505",
+   "Compatible con el chasis ROTO",
+   "Ayuda a mantener una altura de trabajo constante"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Chasis KDM505 y ROTO"
+   ]
+  ]
+ },
+ "KDM600": {
+  "name": "Capamatik – Accesorio intercepas para chisels y cultivadores",
+  "short": "Capamatik, accesorio intercepas para chisels y cultivadores: cuchilla de 50 cm guiada por palpador que trabaja entre árboles con 15 L/min de hidráulica del tractor.",
+  "body": [
+   "La mayoría de los agricultores ya tienen un chisel o un cultivador que trabaja bien la calle, pero que no puede acercarse a los troncos. Capamatik resuelve ese problema. Es un accesorio intercepas que se atornilla al apero existente y añade una cuchilla de 50 cm para la franja entre los árboles, de modo que la calle y la línea de árboles se trabajan en la misma pasada.",
+   "Un brazo palpador detecta cada tronco y un cilindro hidráulico de simple efecto aparta la cuchilla y después la deja volver a la fila. La potencia procede de la hidráulica del tractor y la exigencia es modesta: 15 L/min de caudal de aceite. Por eso puede adaptarse prácticamente a cualquier marca y modelo de tractor sin bombas adicionales.",
+   "En las plantaciones donde escardar a mano alrededor de los árboles exige demasiada mano de obra, esta cuchilla escardadora intercepas es una forma práctica de mecanizar el trabajo con el equipo que ya tiene."
+  ],
+  "features": [
+   "Se monta en chisels y cultivadores existentes",
+   "Cuchilla escardadora intercepas de 50 cm",
+   "Cilindro palpador de simple efecto",
+   "Funciona con 15 L/min de caudal hidráulico del tractor",
+   "Trabaja la línea de árboles y la calle a la vez"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "15 L/min"
+   ],
+   [
+    "Palpador",
+    "Cilindro de simple efecto"
+   ],
+   [
+    "Longitud de la cuchilla",
+    "50 cm"
+   ]
+  ]
+ },
+ "KDMSETYAP": {
+  "name": "Intercepas Eco (configúrelo con los accesorios que quiera)",
+  "short": "Configure su intercepas Eco: chasis con palpador y alcance de 160–260 cm, equipado con los discos, aporcadores, cuchillas o arado que necesiten sus filas.",
+  "body": [
+   "No hay dos plantaciones iguales. La distancia entre árboles, los postes de la espaldera, el tipo de suelo y el tamaño del tractor cambian las herramientas que tienen sentido. Este intercepas Eco se configura bajo pedido: se parte del chasis con palpador y se eligen los accesorios que se adaptan a sus filas.",
+   "Las opciones incluyen trenes de 3, 4 y 5 discos, aporcadores de 2 y 3 cuerpos, cuchillas cortarraíces cortas y largas y un juego de arado. El brazo trabaja de 160 a 260 cm a la derecha del eje central del tractor, y un cilindro palpador de doble efecto desplaza la herramienta alrededor de cada tronco y la devuelve a la fila, de modo que puede cultivar cerca de las plantas sin una segunda persona caminando al lado.",
+   "En el tractor se necesitan al menos 2 tomas hidráulicas; se recomiendan 4 para utilizar la función del cilindro. La válvula hidráulica del palpador tiene 4 años de garantía y las piezas mecánicas, 1 año."
+  ],
+  "features": [
+   "Configurado con los accesorios que usted elija",
+   "Palpador hidráulico de doble efecto",
+   "Alcance del brazo de 160–260 cm desde el centro del tractor",
+   "Mín. 2 tomas hidráulicas, 4 recomendadas",
+   "Garantía de 4 años en la válvula del palpador y 1 año en la parte mecánica"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ]
+  ]
+ },
+ "KDR100": {
+  "name": "ROTO KDR100 – Chasis con palpador para intercepas (sin accesorios)",
+  "short": "Chasis con palpador para intercepas ROTO KDR100, suministrado sin accesorios. Palpador de doble efecto, alcance de 160–260 cm y demanda hidráulica de 30 L/min.",
+  "body": [
+   "El KDR100 es el chasis ROTO con palpador sin equipar, la base sobre la que se construye un intercepas completo. Es adecuado para quienes ya saben qué herramientas quieren o prefieren ir añadiendo accesorios con el tiempo en lugar de comprar un conjunto cerrado.",
+   "El brazo alcanza de 160 a 260 cm a la derecha del centro del tractor. Cuando el brazo palpador toca un tronco o un poste, el cilindro de doble efecto aparta la herramienta y la vuelve a meter en la fila una vez superado el obstáculo. Así se puede cultivar cerca de las plantas sin dañar la corteza ni las raíces.",
+   "En el tractor, el chasis necesita 30 L/min de caudal de aceite hidráulico y al menos 2 tomas hidráulicas; se recomiendan 4 para el cilindro de extensión. El sistema palpador tiene 4 años de garantía."
+  ],
+  "features": [
+   "Chasis con palpador sin equipar, accesorios no incluidos",
+   "Palpador hidráulico de doble efecto",
+   "Alcance de 160–260 cm desde el centro del tractor",
+   "Necesita 30 L/min de caudal hidráulico",
+   "4 años de garantía en el sistema palpador"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Requisitos hidráulicos",
+    "180 bar, 30 L/min, 2 tomas"
+   ],
+   [
+    "Palpador",
+    "Cilindro de doble efecto"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Accesorios",
+    "No incluidos"
+   ]
+  ]
+ },
+ "KDR101": {
+  "name": "Intercepas Roto (conjunto con fresa de discos)",
+  "short": "Intercepas ROTO suministrado con fresa de discos. Palpador de doble efecto, mando de 3 funciones y alcance de 160–260 cm para las filas de frutales.",
+  "body": [
+   "Este conjunto ROTO llega listo para trabajar: el chasis intercepas con palpador viene equipado con una fresa de discos para mullir el suelo y cortar las malas hierbas en la línea de árboles.",
+   "El control se realiza con una palanca de 3 funciones, que da al operario un manejo sencillo y preciso de la máquina. El brazo alcanza de 160 a 260 cm a la derecha del centro del tractor, y el cilindro palpador de doble efecto guía los discos alrededor de cada tronco antes de devolverlos a la fila.",
+   "El tractor debe suministrar 180 bar de presión, 30 L/min de caudal de aceite y 2 tomas hidráulicas. El chasis admite además otras herramientas opcionales, como trenes de 3 y 4 discos, aporcadores de 2 y 3 cuerpos, una cuchilla y una desbrozadora para tractor. La válvula hidráulica del palpador tiene 4 años de garantía y las piezas mecánicas, 1 año."
+  ],
+  "features": [
+   "Fresa de discos incluida",
+   "Palanca de mando de 3 funciones",
+   "Cilindro palpador de doble efecto",
+   "Requiere 180 bar, 30 L/min y 2 tomas",
+   "4 años de garantía en la válvula del palpador"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Requisitos hidráulicos",
+    "180 bar, 30 L/min, 2 tomas"
+   ],
+   [
+    "Palpador",
+    "Cilindro de doble efecto"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ]
+  ]
+ },
+ "KDR101S": {
+  "name": "Conjunto Roto de intercepas rotativo y desbrozadora para tractor",
+  "short": "Intercepas rotativo ROTO con desbrozadora para tractor KDR203: un solo chasis con palpador para labrar en primavera y controlar la hierba en la línea de árboles.",
+  "body": [
+   "Muchas plantaciones necesitan dos trabajos distintos en la línea de árboles: labrar al principio de la temporada y desbrozar cuando la hierba se impone. Este conjunto cubre ambos con un solo chasis con palpador. Combina el intercepas ROTO KDR101 con la desbrozadora para tractor KDR203.",
+   "Se cambian las herramientas en el mismo bastidor y se mantienen los mismos mandos. Una palanca de 3 funciones controla la máquina, el brazo alcanza de 160 a 260 cm a la derecha del centro del tractor y el palpador de doble efecto desplaza el cabezal de trabajo alrededor de troncos y postes.",
+   "El tractor debe aportar 180 bar, 30 L/min de caudal de aceite y 2 tomas hidráulicas. Otras opciones para el chasis son trenes de 3 y 4 discos, aporcadores y una cuchilla. La garantía es de 4 años en la válvula hidráulica del palpador y de 1 año en las piezas mecánicas."
+  ],
+  "features": [
+   "Intercepas KDR101 y desbrozadora KDR203 en un conjunto",
+   "Labra y desbroza con un solo chasis",
+   "Palanca de mando de 3 funciones",
+   "Alcance del brazo de 160–260 cm",
+   "4 años de garantía en la válvula del palpador"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Requisitos hidráulicos",
+    "180 bar, 30 L/min, 2 tomas"
+   ],
+   [
+    "Palpador",
+    "Cilindro de doble efecto"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Incluye",
+    "Intercepas ROTO KDR101, desbrozadora KDR203"
+   ]
+  ]
+ },
+ "KDR20140": {
+  "name": "KDR20140 – Fresa vertical compatible con chasis Roto con palpador (40 cm de diámetro)",
+  "short": "Fresa intercepas de eje vertical KDR20140 con rotor de 40 cm para el chasis ROTO con palpador. Recomendada para tractores de menos de 70 CV en filas de frutales.",
+  "body": [
+   "El KDR20140 es una fresa de eje vertical para el chasis intercepas ROTO con palpador. Sus púas giran sobre un eje vertical para desmenuzar el suelo y enterrar las malas hierbas alrededor de árboles y cepas.",
+   "Esta es la versión de 40 cm de diámetro. Es el modelo indicado si su tractor tiene menos de 70 CV; para 70 CV o más se recomienda el modelo de rotor mayor de la misma serie. El accesorio funciona únicamente en el chasis ROTO."
+  ],
+  "features": [
+   "Rotor de 40 cm de diámetro",
+   "Púas verticales para labrar en la fila",
+   "Recomendada para tractores de menos de 70 CV",
+   "Compatible con el chasis ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Diámetro del rotor",
+    "40 cm"
+   ],
+   [
+    "Tractor recomendado",
+    "Tractores de menos de 70 CV"
+   ],
+   [
+    "Compatible con",
+    "Chasis ROTO con palpador"
+   ]
+  ]
+ },
+ "KDR20150": {
+  "name": "KDR20150 – Fresa vertical compatible con chasis Roto con palpador (50 cm de diámetro)",
+  "short": "Fresa vertical KDR20150 con rotor de 50 cm para el chasis intercepas ROTO con palpador. Desmenuza el suelo junto a los troncos; para tractores de 70 CV o más.",
+  "body": [
+   "Los tractores más grandes pueden mover un rotor más ancho, y el KDR20150 está pensado para ellos. Esta fresa de eje vertical se monta en el chasis ROTO con palpador y trabaja el suelo alrededor de árboles y cepas, rompiendo los terrones y enterrando las malas hierbas.",
+   "El modelo de 50 cm de diámetro se recomienda para tractores de 70 CV o más. Si su tractor tiene menos potencia, elija la versión de 40 cm."
+  ],
+  "features": [
+   "Rotor de 50 cm de diámetro",
+   "Púas verticales para labrar junto a los troncos",
+   "Recomendada para tractores de 70 CV o más",
+   "Compatible con el chasis ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Diámetro del rotor",
+    "50 cm"
+   ],
+   [
+    "Tractor recomendado",
+    "Tractores de 70 CV o más"
+   ],
+   [
+    "Compatible con",
+    "Chasis ROTO con palpador"
+   ]
+  ]
+ },
+ "KDR202": {
+  "name": "KDR202 – Juego de cuchilla compatible con intercepas Roto",
+  "short": "Juego de cuchilla escardadora KDR202 para el intercepas ROTO. Corta las malas hierbas justo bajo la superficie de la línea de árboles sin voltear el suelo.",
+  "body": [
+   "Cuando las malas hierbas son pequeñas y el suelo no necesita un trabajo profundo, a menudo basta con una cuchilla. El juego de cuchilla KDR202 se monta en el intercepas ROTO con palpador y corta las hierbas justo por debajo de la superficie.",
+   "La cuchilla trabaja bajo la superficie sin voltear la tierra. El palpador ROTO la guía alrededor de los troncos y la devuelve a la fila."
+  ],
+  "features": [
+   "Juego de cuchilla escardadora",
+   "Corte superficial de las malas hierbas",
+   "No voltea el suelo",
+   "Compatible con el intercepas ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Cuchilla escardadora"
+   ],
+   [
+    "Compatible con",
+    "Intercepas ROTO con palpador"
+   ]
+  ]
+ },
+ "KDR203": {
+  "name": "KDR203 – Desbrozadora para tractor compatible con Roto y KM1",
+  "short": "Desbrozadora intercepas KDR203 para portaherramientas ROTO y KM1. Desbrozadora hidráulica que corta hierba y malas hierbas en la fila de frutales y viñedos.",
+  "body": [
+   "El KDR203 convierte un portaherramientas ROTO o KM1 en una desbrozadora hidráulica para la línea de árboles. Corta la hierba y las malas hierbas a lo largo de la fila y entre árboles y cepas, donde no llega una desbrozadora de calle convencional.",
+   "Funciona con la hidráulica del tractor o con un chasis portaherramientas equipado con su propio distribuidor hidráulico. Quienes ya tienen un intercepas ROTO pueden usar el mismo chasis para desbrozar cuando termina la temporada de laboreo."
+  ],
+  "features": [
+   "Desbrozadora hidráulica para la fila",
+   "Compatible con el chasis ROTO",
+   "Compatible con el chasis KM1",
+   "Funciona con la hidráulica del tractor o del portaherramientas"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor o chasis portaherramientas con distribuidor hidráulico"
+   ],
+   [
+    "Compatible con",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDRS4": {
+  "name": "KDRS4 Máquina aporcadora y de control de malas hierbas en la fila con 2 pistones",
+  "short": "Aporcador intercepas KDRS4 para control de malas hierbas, con 2 cilindros hidráulicos. Forma caballones uniformes en frutales y viñedos, alcance de 160–260 cm.",
+  "body": [
+   "El KDRS4 se ha desarrollado para dos trabajos que en frutales y viñedos suelen ir juntos: formar un caballón de tierra a lo largo de la fila y mantenerlo libre de malas hierbas. Un aporcador de 4 discos arrastra la tierra hacia las plantas y forma un caballón regular y uniforme, mientras una rueda de control de profundidad ayuda a mantener constante la profundidad de trabajo.",
+   "Dos cilindros hidráulicos mueven la unidad de trabajo, y el brazo trabaja de 160 a 260 cm a la derecha del centro del tractor. El tractor necesita al menos 2 tomas hidráulicas; se recomiendan 4 para la función del cilindro.",
+   "El bastidor admite además herramientas opcionales, de modo que la misma máquina puede utilizarse fuera de la temporada de aporcado: la desbrozadora para tractor KDR203, las barredoras de ramas KDM300 y KDM300EKO y el escardador de estrellas KS100 Star."
+  ],
+  "features": [
+   "Aporcado y control de malas hierbas en una sola pasada",
+   "Aporcador de 4 discos para caballones uniformes",
+   "2 cilindros hidráulicos",
+   "Alcance de 160–260 cm desde el centro del tractor",
+   "Desbrozadora, barredora de ramas y escardador de estrellas opcionales"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas)"
+   ],
+   [
+    "Alcance",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Opciones",
+    "Desbrozadora KDR203, barredora KDM300 / KDM300EKO, escardador de estrellas KS100"
+   ]
+  ]
+ },
+ "KRD2": {
+  "name": "KRD2 – Grada de 2 discos compatible con intercepas ROTO",
+  "short": "Grada de 2 discos KRD2 para el intercepas ROTO con palpador. Un tren de discos estrecho para frutales enanos y viñedos con poca separación entre filas.",
+  "body": [
+   "El KRD2 es la grada de discos más estrecha de la gama ROTO: un tren de 2 discos que mulle el suelo y corta las malas hierbas en la franja entre árboles o cepas.",
+   "Por su anchura de trabajo compacta se recomienda para frutales enanos y viñedos con marcos de plantación estrechos, donde un tren más ancho rozaría las plantas. Se monta en el intercepas ROTO con palpador."
+  ],
+  "features": [
+   "Tren de 2 discos para filas estrechas",
+   "Mulle el suelo y corta las malas hierbas en la fila",
+   "Para frutales enanos y viñedos estrechos",
+   "Compatible con el intercepas ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "2"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Roto con palpador"
+   ],
+   [
+    "Uso",
+    "Frutales enanos y filas de viñedo estrechas"
+   ]
+  ]
+ },
+ "KRD3": {
+  "name": "KRD3 – Grada de 3 discos compatible con intercepas ROTO",
+  "short": "Grada de 3 discos KRD3 para el intercepas ROTO con palpador. Mulle el suelo y corta las malas hierbas en frutales enanos y viñedos con marcos estrechos.",
+  "body": [
+   "Con 3 discos, el KRD3 es la grada de discos de tamaño intermedio para el intercepas ROTO con palpador. Trabaja la franja de suelo bajo los árboles, rompiendo la costra superficial y cortando las malas hierbas a su paso.",
+   "El KRD3 se recomienda para frutales enanos y viñedos con plantación densa, cuando se busca algo más de anchura de trabajo que con el tren más pequeño sin rozar las plantas."
+  ],
+  "features": [
+   "Tren de 3 discos para plantación densa",
+   "Rompe la costra y corta las malas hierbas",
+   "Para frutales enanos y viñedos estrechos",
+   "Compatible con el intercepas ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "3"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Roto con palpador"
+   ],
+   [
+    "Uso",
+    "Frutales enanos y viñedos estrechos"
+   ]
+  ]
+ },
+ "KRD5": {
+  "name": "KRD5 – Grada de 5 discos compatible con intercepas ROTO",
+  "short": "Grada de 5 discos KRD5 para el intercepas ROTO. Tren ancho para frutales tradicionales, olivares y plantaciones de nogal, almendro y pistachero.",
+  "body": [
+   "Los árboles muy espaciados dejan una franja ancha que cultivar, y el KRD5 está dimensionado para ella. Este tren de 5 discos se monta en el intercepas ROTO con palpador y mulle el suelo mientras corta las malas hierbas alrededor de los árboles.",
+   "Es la grada de discos recomendada para frutales de marco tradicional, olivares y plantaciones de frutos secos como nogal, almendro y pistachero, donde los discos adicionales cubren más terreno en cada pasada."
+  ],
+  "features": [
+   "Tren de 5 discos para una franja más ancha",
+   "Para olivar, nogal, almendro y pistachero",
+   "Adecuado para marcos de plantación tradicionales",
+   "Compatible con el intercepas ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "5"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Roto con palpador"
+   ],
+   [
+    "Uso",
+    "Frutales tradicionales, olivos, nogales, almendros y pistacheros"
+   ]
+  ]
+ },
+ "KRDK2": {
+  "name": "KRDK2 – Aporcador de 2 cuerpos compatible con intercepas ROTO",
+  "short": "Aporcador de 2 cuerpos KRDK2 para el intercepas ROTO con palpador. Arrastra la tierra hacia la fila para formar un caballón alrededor de cada árbol o cepa.",
+  "body": [
+   "El aporcado, o recalce, arrastra la tierra suelta desde la calle hacia las plantas y la acumula alrededor del pie de árboles y cepas. El aporcador KRDK2 lo hace con 2 cuerpos aporcadores montados en el intercepas ROTO con palpador.",
+   "El palpador ROTO permite que el aporcador trabaje cerca de los troncos y los rodee, de modo que el caballón se forma a lo largo de toda la fila y no solo entre plantas."
+  ],
+  "features": [
+   "2 cuerpos aporcadores",
+   "Forma caballones a lo largo de la fila",
+   "Trabaja cerca de los troncos gracias al palpador",
+   "Compatible con el intercepas ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Cuerpos",
+    "2"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Roto con palpador"
+   ]
+  ]
+ },
+ "KS100": {
+  "name": "KS100 Star Escardador de estrellas para frutales y viñedos",
+  "short": "Escardador de estrellas KS100 Star para frutales y viñedos, con brazo telescópico de 160–260 cm. Limpia la línea de árboles y cubre unas 80–140 decáreas al día.",
+  "body": [
+   "El KS100 Star es un escardador de estrellas autónomo para quienes quieren mantener limpias las filas de árboles y cepas sin un chasis completo con palpador. Se monta en el tractor y trabaja la franja bajo las plantas mientras se avanza por la calle.",
+   "Unas ruedas en forma de estrella ruedan por la capa superior del suelo, la remueven y arrancan las malas hierbas jóvenes antes de que se establezcan. Como la acción es superficial, es adecuado para pasadas regulares durante la temporada más que para un único laboreo profundo.",
+   "El brazo es telescópico y regulable de 160 a 260 cm, de modo que la misma máquina puede ajustarse a distintas separaciones entre filas, tanto en frutales como en viñedos. El rendimiento diario depende de la longitud de las filas y de la velocidad, pero lo habitual son unas 80–140 decáreas (unas 8–14 ha) al día."
+  ],
+  "features": [
+   "Escarda en la fila con ruedas de estrella",
+   "Brazo telescópico de 160–260 cm",
+   "Unas 80–140 decáreas (8–14 ha) al día",
+   "Máquina autónoma montada en el tractor"
+  ],
+  "specs": [
+   [
+    "Alcance",
+    "160–260 cm, telescópico"
+   ],
+   [
+    "Rendimiento diario",
+    "Unas 8–14 ha"
+   ],
+   [
+    "Accionamiento",
+    "Tractor"
+   ]
+  ]
+ },
+ "KS101": {
+  "name": "KS101 – Escardador de estrellas Star compatible con Roto",
+  "short": "Escardador de estrellas KS101 para el chasis ROTO. Sus ruedas en estrella rompen la costra y arrancan las malas hierbas jóvenes en la fila de frutales y viñedos.",
+  "body": [
+   "El escardador de estrellas KS101 se adapta al chasis intercepas ROTO y añade la escarda con ruedas de estrella a la misma máquina que lleva sus discos, aporcadores o fresa.",
+   "Las ruedas en forma de estrella avanzan por la fila y remueven la capa superior, arrancando las malas hierbas jóvenes y rompiendo la costra superficial sin labrar en profundidad. Es una buena herramienta para pasadas ligeras y frecuentes entre laboreos más intensos con el mismo bastidor ROTO."
+  ],
+  "features": [
+   "Escardador con ruedas de estrella",
+   "Rompe la costra superficial",
+   "Arranca las malas hierbas jóvenes",
+   "Compatible con el chasis ROTO con palpador"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Escardador de estrellas"
+   ],
+   [
+    "Compatible con",
+    "Chasis ROTO con palpador"
+   ]
+  ]
+ },
+ "ROTOSETYAP": {
+  "name": "Intercepas Roto (configúrelo con los accesorios que quiera)",
+  "short": "Configure su intercepas ROTO: chasis con palpador y alcance de 160–260 cm, equipado con los discos, aporcadores, cuchillas o arado que necesite su plantación.",
+  "body": [
+   "El chasis ROTO es la plataforma tanto para herramientas pasivas, como discos y aporcadores, como para herramientas accionadas, como fresas y desbrozadoras. En lugar de comprar un conjunto cerrado, usted define el intercepas según su cultivo, la anchura de las filas y su tractor.",
+   "Los accesorios disponibles incluyen trenes de 3, 4 y 5 discos, aporcadores de 2 y 3 cuerpos, cuchillas cortarraíces cortas y largas y un juego de arado. Monte lo que monte, el palpador hidráulico sigue la fila: cuando toca un tronco o un poste, la herramienta se aparta y luego vuelve, de modo que el suelo se trabaja cerca de cada planta.",
+   "El brazo alcanza de 160 a 260 cm a la derecha del centro del tractor. El tractor necesita al menos 2 tomas hidráulicas, y se recomiendan 4 para la función del cilindro. La garantía es de 4 años en la válvula hidráulica del palpador y de 1 año en las piezas mecánicas."
+  ],
+  "features": [
+   "Fabricado bajo pedido con los accesorios que elija",
+   "Admite herramientas pasivas y accionadas",
+   "Palpador hidráulico de troncos",
+   "Alcance de 160–260 cm desde el centro del tractor",
+   "Garantía de 4 años en la válvula del palpador y 1 año en la parte mecánica"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ]
+  ]
+ },
+ "X75L": {
+  "name": "X75L Barrena plantadora para taladro, modelo largo",
+  "short": "Barrena plantadora larga X75L para taladro inalámbrico. 7,5 cm de ancho y 45 cm de largo para hoyos más profundos para plantones, plántulas y bulbos en el huerto.",
+  "body": [
+   "Coloque la X75L en el portabrocas de un taladro inalámbrico y tendrá una barrena para plantar que abre hoyos limpios con menos esfuerzo que un plantador manual. Mide 7,5 cm de ancho y 45 cm de largo, así que llega más hondo que la versión corta, lo que ayuda con plantones y bulbos grandes.",
+   "Úsela para plántulas, hortalizas, flores y otras plantas cuando haya que abrir muchos hoyos. Se recomienda un taladro inalámbrico de 14 V o más para trabajar con suavidad. Fabricada en Turquía."
+  ],
+  "features": [
+   "7,5 cm de diámetro",
+   "45 cm de largo para hoyos más profundos",
+   "Para taladros inalámbricos, se recomiendan 14 V o más",
+   "Para plántulas, hortalizas y flores"
+  ],
+  "specs": [
+   [
+    "Diámetro",
+    "7,5 cm"
+   ],
+   [
+    "Longitud",
+    "45 cm"
+   ],
+   [
+    "Accionamiento",
+    "Taladro, se recomiendan 14 V o más"
+   ]
+  ]
+ },
+ "X75S": {
+  "name": "X75S Barrena plantadora para taladro, modelo corto",
+  "short": "Barrena plantadora corta X75S para taladro inalámbrico. 7,5 cm de ancho, 25 cm de largo; abre hoyos limpios para plántulas, flores y hortalizas en bancal o maceta.",
+  "body": [
+   "Trasplantar a mano una bandeja de plántulas es un trabajo lento. La barrena plantadora X75S se acopla a un taladro inalámbrico y abre un hoyo limpio de 7,5 cm con cada empuje, de modo que las filas de hortalizas, flores y plantas jóvenes se plantan más rápido y con menos esfuerzo.",
+   "Su longitud de 25 cm resulta práctica en bancales elevados, macetas y arriates donde no se necesita profundidad. Use un taladro inalámbrico de 14 V o más para trabajar con suavidad. Fabricada en Turquía."
+  ],
+  "features": [
+   "7,5 cm de diámetro",
+   "25 cm de longitud para bancales y macetas",
+   "Para taladros inalámbricos, se recomiendan 14 V o más",
+   "Agiliza la plantación de plántulas"
+  ],
+  "specs": [
+   [
+    "Diámetro",
+    "7,5 cm"
+   ],
+   [
+    "Longitud",
+    "25 cm"
+   ],
+   [
+    "Accionamiento",
+    "Taladro, se recomiendan 14 V o más"
+   ]
+  ]
+ },
+ "SE2": {
+  "name": "SE2 Deshojadora de laurel",
+  "short": "Deshojadora de laurel SE2 que funciona con corriente doméstica de 220 V. Separa las hojas de laurel de las ramas cosechadas: un operario sustituye a varios peones.",
+  "body": [
+   "Separar a mano las hojas de laurel de las ramas cortadas es uno de los pasos más lentos de la producción de hoja de laurel. La deshojadora de laurel SE2 mecaniza ese paso: se introducen las ramas cosechadas y la máquina las sacude y separa las hojas de la madera.",
+   "La ventaja práctica está en la mano de obra. Una sola persona puede hacer, sin cansarse, el trabajo que de otro modo necesitaría varios trabajadores manuales, y la hoja deshojada sale más homogénea, lo que mejora la calidad del lote que pasa al secado y la selección.",
+   "La SE2 funciona con corriente doméstica normal de 220 V monofásica, por lo que puede instalarse en un almacén agrícola o en una zona de envasado sin suministro trifásico ni tractor. La máquina se entrega con 2 años de garantía."
+  ],
+  "features": [
+   "Separa las hojas de laurel de las ramas",
+   "Un operario sustituye a varios trabajadores manuales",
+   "Funciona con corriente doméstica de 220 V",
+   "Se entrega con 2 años de garantía"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Cultivo",
+    "Laurel"
+   ]
+  ]
+ },
+ "DP220": {
+  "name": "DP220 Trituradora de ramas para tractor",
+  "short": "Trituradora de ramas para tractor DP220 con martillos y 217 cm de anchura de trabajo. Accionada por toma de fuerza, para restos de poda, hierba y rastrojos, 740 kg.",
+  "body": [
+   "Tras la poda de invierno, la madera que queda en las calles tiene que ir a algún sitio. La trituradora de ramas DP220 la convierte en acolchado allí mismo, sin acarreo ni quema, y la materia orgánica vuelve al suelo.",
+   "Es una máquina polivalente: los martillos trituran las ramas, pero también cortan hierba, malas hierbas y rastrojos de cultivo, de modo que el mismo equipo puede usarse como desbrozadora de martillos durante toda la temporada.",
+   "La DP220 se acopla al enganche tripuntal del tractor y toma la potencia de la toma de fuerza. La anchura de trabajo es de 217 cm, las dimensiones totales son 229 cm de ancho, 141 cm de largo y 108 cm de alto, y el peso total es de 740 kg. Con una sola máquina para los restos de poda y la vegetación de la calle, hay un apero menos que enganchar y mantener."
+  ],
+  "features": [
+   "Martillos para ramas, hierba y rastrojos",
+   "217 cm de anchura de trabajo",
+   "Accionamiento por toma de fuerza, enganche tripuntal",
+   "740 kg de peso total"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Anchura de trabajo",
+    "217 cm"
+   ],
+   [
+    "Dimensiones",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Herramientas de corte",
+    "Martillos"
+   ],
+   [
+    "Peso",
+    "740 kg"
+   ]
+  ]
+ },
+ "DT230": {
+  "name": "DT230 Recogedora de ramas para frutales y viñedos",
+  "short": "Recogedora de ramas DT230 para frutales y viñedos con anchura de trabajo regulable de 135–230 cm. Agrupa la madera de poda en un cordón para la trituradora.",
+  "body": [
+   "Los restos de poda dispersos por la calle ralentizan el triturado y dificultan su retirada. La recogedora de ramas DT230 agrupa esa madera en una línea detrás del tractor, lista para una trituradora de ramas o para cargarla.",
+   "Se acopla al enganche tripuntal del tractor y sus mangueras hidráulicas se conectan a las tomas del tractor. Las alas laterales se desmontan y se vuelven a montar con facilidad, lo que permite trabajar a 135 cm o a 230 cm de ancho según la separación entre filas.",
+   "En frutales y viñedos que trituran la poda cada año, recoger primero significa que la trituradora trabaja sobre una única línea ordenada en lugar de perseguir ramas por toda la calle. Además, mantiene las ramas fuera de la línea de árboles antes de empezar las labores de primavera, cuando cultivadores y pulverizadores necesitan el paso libre."
+  ],
+  "features": [
+   "Anchura de trabajo regulable de 135–230 cm",
+   "Alas laterales desmontables",
+   "Enganche tripuntal",
+   "Funciona con la hidráulica del tractor"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Enganche de 3 puntos + hidráulica del tractor"
+   ],
+   [
+    "Anchura de trabajo",
+    "135–230 cm, regulable"
+   ]
+  ]
+ },
+ "KDT100S": {
+  "name": "KDT100S – Barredora de ramas para frutales y viñedos (cepillo trasero)",
+  "short": "Barredora de ramas trasera KDT100S para frutales y viñedos. Sus dedos flexibles de PVC sacan la poda de debajo de los árboles a la calle; hidráulica de 15 L/min.",
+  "body": [
+   "La madera de poda que cae bajo la copa es la más difícil de alcanzar con una trituradora. La barredora de ramas KDT100S la barre desde la línea de árboles hasta el paso del tractor, donde puede triturarse o recogerse.",
+   "El trabajo lo hacen unos dedos flexibles de PVC. Barren hacia la calle tanto ramillas finas y hojas como ramas gruesas de hasta 15 cm, sin dañar los árboles. La barredora se monta detrás del tractor en un brazo telescópico regulable de 160 a 260 cm, con un alcance máximo de 200 cm a la derecha del centro del tractor.",
+   "Funciona con la hidráulica del tractor y necesita 15 L/min de caudal de aceite. El tractor debe tener al menos 2 tomas hidráulicas; se recomiendan 4. Es una forma económica de despejar las filas antes del triturado."
+  ],
+  "features": [
+   "Dedos de barrido flexibles de PVC",
+   "Mueve ramas de hasta 15 cm de grosor",
+   "Brazo telescópico de 160–260 cm",
+   "Funciona con 15 L/min de hidráulica del tractor",
+   "Mín. 2 tomas hidráulicas, 4 recomendadas"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "15 L/min"
+   ],
+   [
+    "Brazo",
+    "160–260 cm, telescópico"
+   ],
+   [
+    "Alcance máximo",
+    "200 cm a la derecha del centro del tractor"
+   ]
+  ]
+ },
+ "KDT100SEKO": {
+  "name": "KDT100SEKO – Barredora de ramas trasera",
+  "short": "Barredora de ramas trasera KDT100SEKO, versión Eco. Saca la madera de poda de debajo de árboles y cepas a la calle con un brazo telescópico de 160–260 cm.",
+  "body": [
+   "La KDT100SEKO es el modelo Eco de la barredora de ramas trasera. Hace el mismo trabajo de llevar la poda desde la línea de árboles hasta la calle, lista para la trituradora, y es adecuada para quienes buscan una máquina sencilla para esta tarea.",
+   "La barredora va detrás del tractor en un brazo telescópico regulable de 160 a 260 cm y alcanza hasta 200 cm a la derecha del centro del tractor, por lo que puede ajustarse a distintas separaciones entre filas.",
+   "La demanda hidráulica es baja: 15 L/min de caudal de aceite del tractor. Se necesitan al menos 2 tomas hidráulicas y se recomiendan 4. Combínela con una trituradora de ramas para despejar y triturar la poda en dos pasadas rápidas, dejando la línea de árboles limpia para las labores de primavera."
+  ],
+  "features": [
+   "Barredora de ramas trasera Eco",
+   "Brazo telescópico de 160–260 cm",
+   "Hasta 200 cm de alcance desde el centro del tractor",
+   "15 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "15 L/min"
+   ],
+   [
+    "Brazo",
+    "160–260 cm, telescópico"
+   ],
+   [
+    "Alcance máximo",
+    "200 cm a la derecha del centro del tractor"
+   ]
+  ]
+ },
+ "KDT110": {
+  "name": "KDT110 – Barredora de ramas frontal unidireccional",
+  "short": "Barredora de ramas frontal unidireccional KDT110 con palanca de mando hidráulica. Cepillos de PVC que llevan la poda a la calle; brazo telescópico de 110–180 cm.",
+  "body": [
+   "Montar la barredora de ramas en la parte delantera del tractor pone los cepillos a la vista del conductor. Así trabaja la KDT110: barre las ramas de poda de las filas de viñedos y frutales y las reúne en el centro de la calle.",
+   "Sus cepillos están fabricados con un material de PVC de producción especial. El brazo de trabajo se extiende y se recoge entre 110 cm y 180 cm, medidos desde el centro del tractor, de modo que los cepillos se ajustan a la fila y se recogen en la cabecera o ante obstáculos. El montaje frontal deja además libre el enganche trasero para otros equipos. Una palanca de mando hidráulica controla los movimientos.",
+   "La KDT110 es una barredora unidireccional y funciona con la hidráulica del tractor, con una necesidad de 15 L/min de caudal de aceite."
+  ],
+  "features": [
+   "Montaje frontal para una buena visibilidad",
+   "Barrido en un solo sentido",
+   "Brazo telescópico de 110–180 cm",
+   "Palanca de mando hidráulica",
+   "15 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "15 L/min"
+   ],
+   [
+    "Brazo",
+    "110–180 cm, telescópico"
+   ],
+   [
+    "Alcance máximo",
+    "180 cm a la derecha del centro del tractor"
+   ]
+  ]
+ },
+ "KDT112": {
+  "name": "KDT112 – Barredora de ramas frontal bidireccional",
+  "short": "Barredora de ramas frontal bidireccional KDT112 con palanca de mando hidráulica. Cepillos de PVC que llevan la poda de ambos lados a la calle; 20 L/min.",
+  "body": [
+   "La KDT112 es el modelo bidireccional de la familia de barredoras de ramas frontales. Montada en la parte delantera del tractor y accionada por su hidráulica, reúne las ramas de poda de las filas de viñedos y frutales en el centro de la calle y despeja ambos lados a medida que avanza.",
+   "Los cepillos están fabricados con PVC de producción especial. El brazo de trabajo se extiende y se recoge entre 220 cm y 330 cm, medidos desde el centro del tractor, lo que la hace adecuada para separaciones entre filas más anchas. Todos los movimientos se realizan con una palanca de mando hidráulica.",
+   "La máquina necesita 20 L/min de caudal de aceite hidráulico. Para quienes tienen filas largas de poda, trabajar ambos lados en una sola pasada reduce los viajes por la parcela y permite entrar antes con la trituradora."
+  ],
+  "features": [
+   "Barredora frontal bidireccional",
+   "Despeja ambos lados hacia la calle",
+   "Brazo de trabajo de 220–330 cm",
+   "Palanca de mando hidráulica",
+   "20 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ]
+  ]
+ },
+ "DP220X": {
+  "name": "DP220X Trituradora de ramas para tractor",
+  "short": "Trituradora de ramas y desbrozadora DP220X con unidad lateral hidráulica en cilindro deslizante. Tritura ramas de hasta 15 cm y corta hierba junto a troncos; 820 kg.",
+  "body": [
+   "La DP220X hace dos trabajos en una pasada. Su rotor principal con martillos tritura ramas de poda de hasta 15 cm de grosor, y la misma máquina trabaja como desbrozadora de hierba en la calle.",
+   "Lo que la distingue de la DP220 estándar es el accesorio desbrozador hidráulico montado en un cilindro deslizante. Amplía el corte más allá del rotor principal y se acerca a los árboles para cortar las malas hierbas que crecen al pie de los troncos, donde una trituradora fija deja una franja sin cortar. El cilindro deslizante permite al operario meter y sacar la unidad lateral alrededor de los troncos.",
+   "La DP220X funciona con la toma de fuerza del tractor y necesita 2 tomas hidráulicas para la unidad lateral. Sus dimensiones totales son 229 cm de ancho, 141 cm de largo y 108 cm de alto, y pesa 820 kg."
+  ],
+  "features": [
+   "Tritura ramas de hasta 15 cm",
+   "Martillos en el rotor principal",
+   "Unidad lateral hidráulica para el pie de los troncos",
+   "Toma de fuerza más 2 tomas hidráulicas",
+   "820 kg de peso total"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor + 2 tomas hidráulicas"
+   ],
+   [
+    "Anchura de trabajo",
+    "217 cm + 60 cm"
+   ],
+   [
+    "Dimensiones",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Herramientas de corte",
+    "Martillos"
+   ],
+   [
+    "Peso",
+    "820 kg"
+   ]
+  ]
+ },
+ "ECR250": {
+  "name": "ECOROLLER – Rodillo para acolchado de malas hierbas y rotura de rastrojo",
+  "short": "Rodillo aplastador ECOROLLER para acolchar malas hierbas y romper rastrojo, plegable de 250 cm de anchura a 150 cm. Rodillo de 900 kg para cubiertas vegetales.",
+  "body": [
+   "El aplastado con rodillo es una forma de controlar las cubiertas vegetales y las malas hierbas sin laboreo ni herbicida. El tractor arrastra el ECOROLLER por la parcela, tumbando las plantas y aplastando sus tallos para que formen una capa de acolchado en la superficie.",
+   "Esa capa sombrea el suelo, frena la aparición de nuevas malas hierbas y ayuda a conservar la humedad. El mismo rodillo rompe también el rastrojo después de la cosecha, por lo que encaja tanto en el manejo del suelo de las plantaciones como en las rotaciones de cultivos extensivos.",
+   "La anchura de trabajo es de 250 cm abierto, y la máquina se pliega a 150 cm para desplazarse entre parcelas y pasar por portones. La máquina pesa 900 kg. Es adecuada para quienes manejan las cubiertas vegetales y las malas hierbas de forma mecánica y quieren dejar una capa de acolchado sobre el suelo en lugar de suelo desnudo."
+  ],
+  "features": [
+   "Acolchado de malas hierbas y rotura de rastrojo",
+   "250 cm abierto, 150 cm plegado",
+   "900 kg de peso",
+   "Rodillo aplastador arrastrado por tractor"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Tractor"
+   ],
+   [
+    "Anchura de trabajo",
+    "150 cm plegado, 250 cm abierto"
+   ],
+   [
+    "Peso",
+    "900 kg"
+   ]
+  ]
+ },
+ "KCP80": {
+  "name": "KCP80 Limpiadora de malas hierbas en aceras para tractor",
+  "short": "Limpiadora de malas hierbas en aceras KCP80 para tractor. Cepilla hierba y suciedad de bordillos, caminos y adoquines con un brazo lateral telescópico de 160–260 cm.",
+  "body": [
+   "Las malas hierbas que crecen en las juntas de bordillos, aceras y adoquines entrelazados son lentas de quitar a mano y vuelven cada temporada. La KCP80 es una barredora y arrancadora de malas hierbas montada en el tractor y pensada justo para ese problema, para ayuntamientos, patios de explotaciones, fincas y zonas de trabajo pavimentadas.",
+   "El cabezal de cepillo trabaja desde un brazo lateral telescópico regulable de 160 a 260 cm, con un alcance máximo de 200 cm a la derecha del centro del tractor. Así el tractor puede seguir por la calzada o el patio mientras el cabezal sigue la línea del bordillo o el borde pavimentado.",
+   "El montaje es rápido: la máquina se acopla al enganche tripuntal del tractor y queda lista para trabajar. Funciona con la hidráulica del tractor con 20 L/min de caudal de aceite y necesita al menos 2 tomas hidráulicas, con 4 recomendadas."
+  ],
+  "features": [
+   "Barre y arranca las malas hierbas del pavimento",
+   "Brazo lateral telescópico de 160–260 cm",
+   "Hasta 200 cm de alcance desde el centro del tractor",
+   "Enganche tripuntal",
+   "20 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Brazo",
+    "160–260 cm, telescópico"
+   ],
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas)"
+   ],
+   [
+    "Alcance máximo",
+    "200 cm a la derecha del centro del tractor"
+   ]
+  ]
+ },
+ "KDMSETYAP2": {
+  "name": "KDM505 Configurador de chasis (configúrelo con los accesorios que quiera)",
+  "short": "Configure su máquina sobre el chasis portaherramientas KDM505 de un cilindro: elija desbrozadora, barredora de ramas o cepillos para filas de frutales y viñedos.",
+  "body": [
+   "El KDM505 es un chasis portaherramientas de un solo cilindro, el mismo bastidor que se utiliza en las desbrozadoras para tractor y las barredoras de ramas de esta gama. Esta ficha le permite pedirlo como una máquina completa construida en torno a los accesorios que realmente necesita.",
+   "Quien tiene hierba en la línea de árboles y restos de poda cada invierno puede usar un cabezal desbrozador en verano y una barredora después de la poda con un solo portaherramientas. Otros quizá quieran una única herramienta específica. En ambos casos, la máquina se monta según sus especificaciones en lugar de venderse como un conjunto cerrado.",
+   "Indíquenos su cultivo, la separación entre filas y su tractor, y el conjunto KDM505 se configura con los cabezales adecuados para su trabajo. Elegir un portaherramientas para varios trabajos reduce además el número de bastidores, mangueras y conexiones en la explotación."
+  ],
+  "features": [
+   "Chasis portaherramientas KDM505 de un cilindro",
+   "Fabricado bajo pedido con los accesorios elegidos",
+   "Admite cabezales desbrozadores para tractor",
+   "Admite cabezales de barredora de ramas"
+  ],
+  "specs": [
+   [
+    "Chasis",
+    "KDM505, un cilindro"
+   ]
+  ]
+ },
+ "KDT100": {
+  "name": "KDT100 Desbrozadora para tractor Ecoskid",
+  "short": "Desbrozadora de hilo para tractor KDT100 Ecoskid para frutales y viñedos. Corta la hierba junto a troncos y postes con hilo en un brazo telescópico de 160–260 cm.",
+  "body": [
+   "Las cuchillas y los troncos no se llevan bien. La KDT100 Ecoskid es una desbrozadora para tractor que corta con hilo de desbrozadora convencional, por lo que puede trabajar pegada a árboles, cepas y postes y eliminar la hierba que deja una trituradora.",
+   "El cabezal va en un brazo telescópico regulable de 160 a 260 cm, que se extiende y se recoge mediante un cilindro hidráulico, con un alcance máximo de 200 cm a la derecha del centro del tractor. Puede trabajar a velocidad baja o alta según la hierba.",
+   "Utiliza hilo de desbrozadora normal, con un mínimo recomendado de 4 mm, y el sistema de alimentación del hilo es fácil de recargar; se pueden enrollar hasta 100 m de una vez. En el tractor necesita 20 L/min de caudal de aceite y al menos 2 tomas hidráulicas, con 4 recomendadas."
+  ],
+  "features": [
+   "Corta con hilo, no con cuchillas",
+   "Brazo telescópico de 160–260 cm",
+   "Funcionamiento a velocidad baja y alta",
+   "Admite hasta 100 m de hilo",
+   "20 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Brazo",
+    "160–260 cm, telescópico"
+   ],
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas)"
+   ],
+   [
+    "Alcance máximo",
+    "200 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Hilo",
+    "Hilo de desbrozadora estándar, mín. 4 mm"
+   ]
+  ]
+ },
+ "KDT100M": {
+  "name": "KDT100M Desbrozadora para tractor Ecoskid con 500 m de hilo",
+  "short": "Desbrozadora de hilo para tractor KDT100M Ecoskid con bobina de 500 m de hilo cuadrado de 4 mm, lista para una larga temporada de desbroce junto a árboles y cepas.",
+  "body": [
+   "Se trata de la desbrozadora para tractor KDT100 Ecoskid suministrada junto con una bobina de 500 m de hilo de desbrozadora cuadrado de 4 mm, para empezar la temporada con hilo de sobra.",
+   "La Ecoskid corta con hilo en lugar de cuchillas, lo que le permite trabajar cerca de troncos, cepas y postes. El cabezal va en un brazo telescópico de 160–260 cm con extensión por cilindro, alcanza hasta 200 cm a la derecha del centro del tractor y puede trabajar a velocidad baja o alta. La recarga es sencilla, con hasta 100 m de hilo enrollados cada vez.",
+   "El tractor debe aportar 20 L/min de caudal de aceite hidráulico y al menos 2 tomas hidráulicas; se recomiendan 4. Más adelante puede usarse cualquier hilo de desbrozadora estándar, con 4 mm como mínimo recomendado."
+  ],
+  "features": [
+   "Incluye 500 m de hilo cuadrado de 4 mm",
+   "Desbroce con hilo cerca de los troncos",
+   "Brazo telescópico de 160–260 cm",
+   "Admite hasta 100 m de hilo",
+   "20 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Brazo",
+    "160–260 cm, telescópico"
+   ],
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas)"
+   ],
+   [
+    "Alcance máximo",
+    "200 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Incluye",
+    "500 m de hilo cuadrado de 4 mm"
+   ]
+  ]
+ },
+ "KDT300": {
+  "name": "KDT300 Desbrozadora para tractor Ecoskid con ruedas, 3 pistones y palanca de mando",
+  "short": "Desbrozadora para tractor KDT300 Ecoskid con ruedas, 3 cilindros y palanca de mando. Cabezal de hilo en 4 ejes que sigue filas irregulares de frutales y viñas.",
+  "body": [
+   "Las filas irregulares, las pendientes y las líneas de troncos variables son donde un cabezal desbrozador fijo tiene problemas. La KDT300 Ecoskid da más control al operario: tres cilindros hidráulicos, manejados desde una única palanca de mando hidráulica, mueven el cabezal en 4 ejes.",
+   "Esos movimientos incluyen extender y recoger el brazo y ajustar el ángulo del cabezal hacia arriba y hacia abajo, de modo que el hilo puede situarse cerca de árboles y cepas a lo largo de toda la fila. La desbrozadora va sobre ruedas y puede trabajar a velocidad baja o alta según la hierba. El alcance máximo es de 200 cm a la derecha del centro del tractor.",
+   "Utiliza hilo de desbrozadora estándar, se recomiendan 3,5–4 mm, y admite hasta 100 m en un solo bobinado. El tractor necesita al menos 2 tomas hidráulicas y 20 L/min de caudal de aceite."
+  ],
+  "features": [
+   "3 cilindros hidráulicos, movimiento del cabezal en 4 ejes",
+   "Una sola palanca de mando hidráulica",
+   "Diseño con ruedas",
+   "Hilo de 3,5–4 mm, hasta 100 m",
+   "20 L/min de caudal hidráulico"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2"
+   ],
+   [
+    "Alcance máximo",
+    "200 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Hilo",
+    "3,5–4 mm, hasta 100 m"
+   ]
+  ]
+ },
+ "KBB1": {
+  "name": "KBB1 Despuntadora unilateral de 1 pistón para viñedo y frutales enanos",
+  "short": "Despuntadora unilateral KBB1 para viñedo y frutales enanos, con 1 cilindro hidráulico y barra de corte de 200 cm. Cortes limpios en brotes de hasta 2–2,5 cm.",
+  "body": [
+   "La KBB1 es la despuntadora de barra más sencilla de la gama: un lado, un cilindro y una barra de corte de 200 cm. Está pensada para filas de viña y frutales enanos, donde los brotes de verano y la madera fina de hasta 2–2,5 cm de grosor deben recortarse de forma rápida y limpia.",
+   "La barra alternativa corta limpiamente, sin dejar extremos desgarrados ni rebabas, algo importante para la sanidad de la planta después del despunte. El único cilindro posiciona la barra, y la máquina recorta un lado de la fila en cada pasada.",
+   "Funciona con la hidráulica del tractor. La cuchilla de 200 cm es la estándar, pero la KBB1 también puede fabricarse en otras longitudes o con características especiales bajo pedido, para adaptarla a formas de vegetación poco habituales. Es una elección sensata para viñedos pequeños que quieren despuntar mecánicamente sin una máquina compleja."
+  ],
+  "features": [
+   "Despuntadora unilateral",
+   "1 cilindro hidráulico",
+   "Barra de corte de 200 cm, otras medidas bajo pedido",
+   "Cortes limpios de hasta 2–2,5 cm",
+   "Funciona con la hidráulica del tractor"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Capacidad de corte",
+    "Ramas de hasta 2–2,5 cm"
+   ],
+   [
+    "Lados",
+    "1"
+   ],
+   [
+    "Cilindros",
+    "1"
+   ],
+   [
+    "Cuchilla",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB124": {
+  "name": "KBB124 Despuntadora unilateral de 4 pistones y 2 cuchillas para viñedo y frutales enanos",
+  "short": "Despuntadora de viñedo unilateral KBB124 con 4 cilindros hidráulicos y dos cuchillas de doble acción. Cortes limpios y uniformes en brotes y ramas de hasta 2–2,5 cm.",
+  "body": [
+   "Para quienes quieren el máximo control en un lado de la fila, la KBB124 combina 4 cilindros hidráulicos con dos cuchillas de corte. Los cilindros mueven el cabezal de corte en cuatro direcciones, todas manejadas desde una palanca de mando hidráulica, de modo que las barras se adaptan a la vegetación y no al revés.",
+   "Ambas cuchillas son de doble acción, y la máquina realiza cortes limpios y sin rebabas en brotes y ramas de hasta 2–2,5 cm de grosor en viñedos y frutales enanos.",
+   "La longitud de la cuchilla se fija bajo pedido, de modo que la despuntadora puede adaptarse a la altura de su espaldera. El enganche al tractor también se elige al hacer el pedido: puede suministrarse para el enganche tripuntal o para el portacontrapesos delantero del tractor. La potencia procede de la hidráulica del tractor."
+  ],
+  "features": [
+   "4 cilindros hidráulicos, palanca de mando hidráulica",
+   "Dos cuchillas de doble acción",
+   "Corta brotes de hasta 2–2,5 cm",
+   "Longitud de cuchilla bajo pedido",
+   "Montaje tripuntal o en el portacontrapesos delantero"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Capacidad de corte",
+    "Ramas de hasta 2–2,5 cm"
+   ],
+   [
+    "Lados",
+    "1"
+   ],
+   [
+    "Cilindros",
+    "4"
+   ],
+   [
+    "Cuchilla",
+    "Longitud bajo pedido"
+   ]
+  ]
+ },
+ "KBB14": {
+  "name": "KBB14 Despuntadora unilateral de 2 pistones para viñedo y frutales enanos",
+  "short": "Despuntadora de viñedo unilateral KBB14 con 2 cilindros hidráulicos para movimiento arriba-abajo e izquierda-derecha. Barra de 200 cm, cortes limpios hasta 2–2,5 cm.",
+  "body": [
+   "La KBB14 añade un segundo cilindro hidráulico a la despuntadora unilateral y, con él, una segunda dirección de movimiento. La barra puede moverse arriba y abajo y también a izquierda y derecha, lo que facilita recortar con distintos ángulos a lo largo de una fila de viña o de un seto de frutales enanos.",
+   "Corta brotes y ramas de hasta 2–2,5 cm de grosor y deja cortes lisos sin rebabas. La longitud estándar de la barra es de 200 cm, una medida práctica para el despunte de verano de cultivos en espaldera.",
+   "La máquina funciona con la hidráulica del tractor y recorta un lado de la fila en cada pasada. Se sitúa entre el modelo básico de un cilindro y la versión de cuatro cilindros, para quienes necesitan más posicionamiento del que ofrece el modelo de entrada."
+  ],
+  "features": [
+   "Despuntadora unilateral",
+   "2 cilindros: arriba-abajo e izquierda-derecha",
+   "Barra de corte estándar de 200 cm",
+   "Cortes limpios de hasta 2–2,5 cm",
+   "Funciona con la hidráulica del tractor"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Capacidad de corte",
+    "Ramas de hasta 2–2,5 cm"
+   ],
+   [
+    "Lados",
+    "1"
+   ],
+   [
+    "Cilindros",
+    "2"
+   ],
+   [
+    "Cuchilla",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB2": {
+  "name": "KBB2 Prepodadora bilateral de 1 pistón para viñedo y frutales enanos",
+  "short": "Despuntadora de viñedo bilateral KBB2 con 1 cilindro hidráulico para movimiento arriba-abajo. Recorta ambos lados de la fila con cortes limpios de hasta 2–2,5 cm.",
+  "body": [
+   "Recortar ambos lados de una fila de viña en una sola pasada ahorra viajes por cada fila frente a trabajar un lado cada vez. La KBB2 es la despuntadora de barra bilateral para viñedos y frutales enanos, construida en torno a un único cilindro hidráulico que sube y baja el cabezal de corte.",
+   "Está diseñada para cortar ramas de hasta 2–2,5 cm de grosor de forma limpia y sin rebabas, de modo que el recorte deja heridas limpias en la planta. La longitud estándar de la barra es de 200 cm.",
+   "Si sus filas necesitan otra medida o una configuración especial, la KBB2 puede fabricarse con dimensiones y especificaciones a medida bajo pedido. Funciona con la hidráulica del tractor. Con un solo cilindro que manejar, es fácil de ajustar y de utilizar, lo que la hace adecuada para viñedos que quieren un despunte bilateral de la forma más sencilla."
+  ],
+  "features": [
+   "Recorta ambos lados de la fila",
+   "1 cilindro para movimiento arriba-abajo",
+   "Barra de corte estándar de 200 cm",
+   "Cortes limpios de hasta 2–2,5 cm",
+   "Disponible en medidas especiales"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Capacidad de corte",
+    "Ramas de hasta 2–2,5 cm"
+   ],
+   [
+    "Lados",
+    "2"
+   ],
+   [
+    "Cilindros",
+    "1"
+   ],
+   [
+    "Cuchilla",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB24": {
+  "name": "KBB24 Despuntadora bilateral de 3 pistones para viñedo y frutales enanos",
+  "short": "Despuntadora de viñedo bilateral KBB24 con 3 cilindros hidráulicos y cuchillas italianas de doble acción. Barra de 200 cm, cortes limpios de hasta 2–2,5 cm.",
+  "body": [
+   "La KBB24 es la despuntadora de barra bilateral para quienes buscan a la vez rendimiento y control. Recorta ambos lados de una fila de viña o de frutales enanos en una sola pasada, y 3 cilindros hidráulicos mueven el cabezal de corte a derecha e izquierda y también arriba y abajo.",
+   "Las cuchillas de doble acción son unidades de alta calidad fabricadas en Italia. Junto con el sistema de cilindros de tres vías, logran cortes limpios y sin rebabas en brotes y ramas de hasta 2–2,5 cm de grosor, incluso cuando la barra debe seguir una vegetación irregular. Ambos movimientos son hidráulicos, por lo que la barra puede ajustarse desde el asiento del tractor.",
+   "La longitud estándar de la barra es de 200 cm y la máquina funciona con la hidráulica del tractor. Es adecuada para grandes plantaciones en espaldera donde el despunte de verano debe seguir el ritmo del crecimiento."
+  ],
+  "features": [
+   "Recorta ambos lados en una sola pasada",
+   "3 cilindros: derecha-izquierda y arriba-abajo",
+   "Cuchillas de doble acción fabricadas en Italia",
+   "Barra de corte estándar de 200 cm",
+   "Cortes limpios de hasta 2–2,5 cm"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Capacidad de corte",
+    "Ramas de hasta 2–2,5 cm"
+   ],
+   [
+    "Lados",
+    "2"
+   ],
+   [
+    "Cilindros",
+    "3"
+   ],
+   [
+    "Cuchilla",
+    "200 cm"
+   ]
+  ]
+ },
+ "BURSA2046": {
+  "name": "BURSA2046 Grada de discos profesional en X, 190 cm de anchura, discos de 20 × 46 cm, 780 kg",
+  "short": "Grada de discos profesional en X BURSA2046: 190 cm de anchura de trabajo, 20 discos de 46 cm, 780 kg. Para tractores desde 35 CV; se recomiendan 60 CV o más.",
+  "body": [
+   "La BURSA2046 es el modelo de acceso a la serie de gradas de discos profesionales en X y el indicado para tractores pequeños. Puede arrastrarla un tractor desde 35 CV, aunque se recomiendan 60 CV o más para trabajar con holgura.",
+   "La grada lleva 20 discos de 46 cm de diámetro en una anchura de trabajo de 190 cm, con un peso total de 780 kg. Los bujes de los discos están fabricados especialmente para soportar las condiciones de campo más duras, y el cilindro hidráulico trabaja deslizándose 45 cm sobre cojinetes de teflón.",
+   "Por su anchura compacta, encaja bien en parcelas pequeñas, calles de frutales y explotaciones con tractores de menor potencia, pero cuyo suelo sigue necesitando una grada de discos robusta para labores primarias y secundarias."
+  ],
+  "features": [
+   "190 cm de anchura de trabajo",
+   "20 discos de 46 cm de diámetro",
+   "780 kg de peso",
+   "Desde 35 CV, se recomiendan 60 CV o más",
+   "Cilindro que se desliza 45 cm sobre cojinetes de teflón"
+  ],
+  "specs": [
+   [
+    "Anchura de trabajo",
+    "190 cm"
+   ],
+   [
+    "Discos",
+    "20 × 46 cm"
+   ],
+   [
+    "Peso",
+    "780 kg"
+   ],
+   [
+    "Tractor",
+    "Mín. 35 CV, se recomiendan 60 CV o más"
+   ]
+  ]
+ },
+ "BURSA2051": {
+  "name": "BURSA2051 Grada de discos profesional en X, 190 cm de anchura, discos de 20 × 51 cm, 790 kg",
+  "short": "Grada de discos profesional en X BURSA2051 con 20 discos de 51 cm en 190 cm de anchura de trabajo. Pesa 790 kg; para tractores desde 40 CV, se recomiendan 65 CV.",
+  "body": [
+   "La BURSA2051 mantiene el bastidor compacto de 190 cm del modelo más pequeño, pero pasa a discos más grandes: 20 discos de 51 cm de diámetro cada uno. Es la opción para quienes quieren un disco mayor sin una grada de discos más ancha y pesada detrás de un tractor de potencia media.",
+   "El peso es de 790 kg. El modelo puede usarse con tractores desde 40 CV, y se recomiendan 65 CV o más. Como el resto de la serie, tiene bujes de disco fabricados específicamente para las condiciones más duras, y su cilindro hidráulico se desliza 45 cm sobre cojinetes de teflón.",
+   "Elija esta versión si sus parcelas son estrechas o su tractor es de potencia media, pero el suelo es duro, con terrones o cubierto de abundantes restos de cosecha y quiere el disco de mayor diámetro."
+  ],
+  "features": [
+   "20 discos de 51 cm de diámetro",
+   "190 cm de anchura de trabajo",
+   "790 kg de peso",
+   "Desde 40 CV, se recomiendan 65 CV o más",
+   "Bujes fabricados para condiciones duras"
+  ],
+  "specs": [
+   [
+    "Anchura de trabajo",
+    "190 cm"
+   ],
+   [
+    "Discos",
+    "20 × 51 cm"
+   ],
+   [
+    "Peso",
+    "790 kg"
+   ],
+   [
+    "Tractor",
+    "Mín. 40 CV, se recomiendan 65 CV o más"
+   ]
+  ]
+ },
+ "BURSA2446": {
+  "name": "BURSA2446 Grada de discos profesional en X, 223 cm de anchura, discos de 24 × 46 cm, 810 kg",
+  "short": "Grada de discos profesional en X BURSA2446 que cubre 223 cm con 24 discos de 46 cm. 810 kg; trabaja con tractores desde 45 CV, se recomiendan 75 CV o más.",
+  "body": [
+   "Subiendo en anchura, la BURSA2446 cubre 223 cm por pasada con 24 discos de 46 cm de diámetro. Más anchura significa menos pasadas por parcela.",
+   "La grada pesa 810 kg. La potencia mínima del tractor es de 45 CV, y se recomiendan 75 CV o más. Sus bujes de disco están construidos expresamente para terrenos pesados, y el cilindro hidráulico trabaja deslizándose 45 cm sobre cojinetes de teflón.",
+   "Este modelo es adecuado para explotaciones que quieren una pasada de preparación del lecho de siembra o de rastrojo más ancha que la de los modelos estrechos, sin pasar al disco de mayor tamaño. Sirve tanto para labores primarias como secundarias."
+  ],
+  "features": [
+   "223 cm de anchura de trabajo",
+   "24 discos de 46 cm de diámetro",
+   "810 kg de peso",
+   "Desde 45 CV, se recomiendan 75 CV o más",
+   "Cilindro que se desliza 45 cm sobre cojinetes de teflón"
+  ],
+  "specs": [
+   [
+    "Anchura de trabajo",
+    "223 cm"
+   ],
+   [
+    "Discos",
+    "24 × 46 cm"
+   ],
+   [
+    "Peso",
+    "810 kg"
+   ],
+   [
+    "Tractor",
+    "Mín. 45 CV, se recomiendan 75 CV o más"
+   ]
+  ]
+ },
+ "BURSA2451": {
+  "name": "BURSA2451 Grada de discos profesional en X, 223 cm de anchura, discos de 24 × 51 cm, 820 kg",
+  "short": "Grada de discos profesional en X BURSA2451: 223 cm de anchura, 24 discos de 51 cm de diámetro, 820 kg. Para tractores desde 50 CV; se recomiendan 80 CV o más.",
+  "body": [
+   "La BURSA2451 combina el bastidor de 223 cm con los discos mayores de 51 cm, 24 en total, para quienes necesitan una grada de discos con anchura y capacidad de penetración. Está orientada a suelos más duros y a restos de cosecha más abundantes, donde ayuda un diámetro de disco mayor.",
+   "El peso total es de 820 kg. Pueden arrastrarla tractores desde 50 CV, pero se recomiendan 80 CV o más. Los bujes de los discos están fabricados específicamente para las condiciones de trabajo más duras, y el cilindro hidráulico se desliza 45 cm sobre cojinetes de teflón.",
+   "Si duda entre este modelo y la versión de discos más pequeños de la misma anchura, la elección suele depender del tipo de suelo y de la potencia del tractor que la va a arrastrar. Ambas comparten la misma construcción robusta y el mismo bastidor de 223 cm."
+  ],
+  "features": [
+   "223 cm de anchura de trabajo",
+   "24 discos de 51 cm de diámetro",
+   "820 kg de peso",
+   "Desde 50 CV, se recomiendan 80 CV o más",
+   "Bujes fabricados para condiciones duras"
+  ],
+  "specs": [
+   [
+    "Anchura de trabajo",
+    "223 cm"
+   ],
+   [
+    "Discos",
+    "24 × 51 cm"
+   ],
+   [
+    "Peso",
+    "820 kg"
+   ],
+   [
+    "Tractor",
+    "Mín. 50 CV, se recomiendan 80 CV o más"
+   ]
+  ]
+ },
+ "BURSA2851": {
+  "name": "BURSA2851 Grada de discos profesional en X, 246 cm de anchura, discos de 28 × 50 cm, 840 kg",
+  "short": "Grada de discos profesional en X BURSA2851, la más ancha de la serie con 246 cm, 28 discos y 840 kg de peso. Para tractores desde 60 CV; se aconsejan 80 CV.",
+  "body": [
+   "La BURSA2851 es el modelo más ancho de la serie de gradas de discos profesionales en X. Una anchura de trabajo de 246 cm con 28 discos cubre más terreno por pasada, lo que la convierte en la elección para parcelas grandes y tractores de mayor potencia.",
+   "La grada pesa 840 kg en total. La potencia mínima del tractor es de 60 CV, y se recomiendan 80 CV o más. Como en los demás modelos, los bujes de los discos están construidos especialmente para los terrenos más duros, y el cilindro hidráulico se desliza 45 cm sobre cojinetes de teflón.",
+   "En explotaciones con un tractor potente y grandes superficies que preparar, la anchura adicional reduce las pasadas y el tiempo en campo frente a los modelos más estrechos de la serie. Está construida para labores primarias y secundarias en parcelas grandes y abiertas."
+  ],
+  "features": [
+   "246 cm de anchura de trabajo",
+   "28 discos en toda la anchura de trabajo",
+   "840 kg de peso",
+   "Desde 60 CV, se recomiendan 80 CV o más",
+   "Cilindro que se desliza 45 cm sobre cojinetes de teflón"
+  ],
+  "specs": [
+   [
+    "Anchura de trabajo",
+    "246 cm"
+   ],
+   [
+    "Discos",
+    "28 × 50 cm"
+   ],
+   [
+    "Peso",
+    "840 kg"
+   ],
+   [
+    "Tractor",
+    "Mín. 60 CV, se recomiendan 80 CV o más"
+   ]
+  ]
+ },
+ "KS9000": {
+  "name": "KS9000 Arrancadora de árboles frutales y cepas",
+  "short": "Arrancadora de árboles frutales y cepas KS9000 para tractor. Extrae árboles y cepas viejos con sus raíces cuando se arranca un frutal o viñedo para replantar.",
+  "body": [
+   "Todo frutal y todo viñedo llega al momento en que las plantas viejas, improductivas o enfermas tienen que salir antes de hacer una nueva plantación. Sacarlas a mano es un trabajo lento y duro. La arrancadora de árboles frutales y cepas KS9000 es una máquina accionada por el tractor y construida para este trabajo de arranque.",
+   "Sujeta la planta y la extrae junto con sus raíces, de modo que el tocón y el cepellón salen del terreno en lugar de quedarse en él. Eliminar el sistema radicular facilita además el laboreo y la replantación de la parcela.",
+   "Como funciona con el tractor, el mismo operario que prepara el terreno puede también despejarlo, sin recurrir a maquinaria de movimiento de tierras aparte. Es adecuada para fruticultores, viticultores y empresas de servicios que renuevan plantaciones."
+  ],
+  "features": [
+   "Arranca árboles frutales y cepas",
+   "Extrae las plantas con sus raíces",
+   "Accionada por el tractor",
+   "Para la renovación de frutales y viñedos"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Tractor"
+   ]
+  ]
+ },
+ "SM1700": {
+  "name": "SM1700 Gubrematik Esparcidor de estiércol sólido y compost (doble sinfín)",
+  "short": "Esparcidor de estiércol y compost SM1700 Gubrematik de doble sinfín que carga y esparce 1,4–1,5 m³ de abono orgánico. Hidráulico, para tractores de 40–80 CV.",
+  "body": [
+   "Aplicar compost o estiércol suele requerir una máquina para cargar y otra para esparcir. El SM1700 Gubrematik hace ambas cosas: su cazo carga el material y después dos sinfines lo esparcen, todo con la hidráulica del tractor.",
+   "Maneja los abonos orgánicos que realmente se usan, como compost, estiércol, vermicompost y leonardita. El cazo admite unos 1,4–1,5 m³, una capacidad adecuada para frutales, viñedos y parcelas pequeñas.",
+   "Las dimensiones totales son 2100 × 1310 mm y la máquina pesa unos 470 kg. El tractor ideal está en la gama de 40–80 CV. El SM1700 se fabrica en Turquía."
+  ],
+  "features": [
+   "Carga y esparce con una sola máquina",
+   "Doble sinfín para el esparcido",
+   "Volumen del cazo de unos 1,4–1,5 m³",
+   "Para tractores de 40–80 CV",
+   "Unos 470 kg, 2100 × 1310 mm"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Volumen del cazo",
+    "Unos 1,4–1,5 m³"
+   ],
+   [
+    "Dimensiones totales",
+    "2100 × 1310 mm"
+   ],
+   [
+    "Peso",
+    "Unos 470 kg"
+   ],
+   [
+    "Tractor",
+    "40–80 CV"
+   ],
+   [
+    "Origen",
+    "Turquía"
+   ]
+  ]
+ },
+ "TR100X": {
+  "name": "Juego arrancador de plantones, arbustos y estacas (crampón incluido)",
+  "short": "Juego arrancador manual de plantones, arbustos y estacas con crampón incluido. Arranca tallos de 1 a 5 cm de grosor sin cavar; 130 cm de alto, 3 ángulos regulables.",
+  "body": [
+   "Los plantones no deseados, los arbustos y las estacas viejas son pesados de sacar cavando. Este arrancador de plantones sujeta el tallo y, por efecto palanca, lo extrae del suelo solo con la fuerza humana.",
+   "Admite tallos de 1 a 5 cm de grosor. La herramienta mide 130 cm de alto y tiene 3 posiciones de ángulo para adaptarse a la planta y al terreno, y el crampón incluido da un apoyo firme mientras tira. Útil en lindes de frutales, líneas de valla y para eliminar brotes espontáneos."
+  ],
+  "features": [
+   "Arranca tallos de 1 a 5 cm",
+   "3 posiciones de ángulo",
+   "130 cm de alto",
+   "Crampón incluido para mejor agarre",
+   "Manual, sin combustible ni electricidad"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Manual"
+   ],
+   [
+    "Altura",
+    "130 cm"
+   ],
+   [
+    "Grosor del tallo",
+    "1–5 cm"
+   ]
+  ]
+ },
+ "4JETDANSEKO": {
+  "name": "Elektrojet 4JET Eco Pulverizador de tipo cruz (4 chorros, 2 brazos)",
+  "short": "Cabezal pulverizador Elektrojet 4JET Eco de tipo cruz con 4 chorros en 2 brazos. Cabezal móvil con batería de 12 V del tractor, para equipos de 10–20 bar.",
+  "body": [
+   "Una boquilla fija pulveriza siempre la misma línea. El cabezal pulverizador Elektrojet, en cambio, se mueve sin parar, de forma parecida a una brocha de encalar: pasa sobre la misma zona dos o más veces, de modo que el caldo llega al objetivo desde más de una dirección.",
+   "El 4JET Eco tiene una disposición en cruz con 2 brazos que llevan 4 chorros. Su accionamiento toma la corriente de la batería de 12 V del tractor, y el líquido procede de la bomba de su pulverizador actual. Funciona con cualquier depósito de pulverización capaz de dar una presión estable de 10–20 bar.",
+   "Está construido en latón y acero inoxidable con acabado de pintura electrostática, y el cabezal pulverizador móvil tiene 2 años de garantía."
+  ],
+  "features": [
+   "Tipo cruz, 4 chorros en 2 brazos",
+   "El cabezal móvil pulveriza cada zona varias veces",
+   "Accionamiento por batería del tractor de 12 V",
+   "Para pulverizadores con 10–20 bar estables",
+   "2 años de garantía en el cabezal"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "2 brazos, 4 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "6JETDANSEKO": {
+  "name": "Elektrojet 6JET Eco Pulverizador de tipo cruz (6 chorros, 2 brazos)",
+  "short": "Cabezal pulverizador Elektrojet 6JET Eco de tipo cruz, 6 chorros en 2 brazos. Cabezal móvil accionado por batería para cualquier depósito con 10–20 bar estables.",
+  "body": [
+   "El 6JET Eco es el modelo de 6 chorros de la gama Eco de tipo cruz de Elektrojet. Con 6 chorros repartidos en 2 brazos, pone a trabajar más salidas en cada pasada que los cabezales Eco con menos chorros.",
+   "Como todos los cabezales pulverizadores Elektrojet, no se queda quieto. Se mueve continuamente mientras pulveriza y aplica el líquido sobre el mismo punto dos o más veces, igual que una brocha extiende la pintura en varias pasadas. Esa aplicación repetida es el principio de funcionamiento que hay detrás de su cobertura uniforme.",
+   "La energía para el movimiento procede de la batería de 12 V del tractor, y la presión, de la bomba de su pulverizador, que debe dar 10–20 bar estables. El cabezal está fabricado en latón y acero inoxidable con pintura electrostática y tiene 2 años de garantía."
+  ],
+  "features": [
+   "Tipo cruz, 6 chorros en 2 brazos",
+   "Aplicación repetida con un cabezal móvil",
+   "Funciona con la batería del tractor de 12 V",
+   "Necesita 10–20 bar estables en la bomba",
+   "Construcción en latón y acero inoxidable"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "2 brazos, 6 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "6JETDNS": {
+  "name": "Elektrojet 6JET Pulverizador de tipo cruz (6 chorros, 2 brazos) (antigoteo)",
+  "short": "Cabezal pulverizador Elektrojet 6JET de tipo cruz con antigoteo: 6 chorros en 2 brazos, accionado por batería de 12 V y alimentado por un equipo de 10–20 bar.",
+  "body": [
+   "Este Elektrojet de 6 chorros y tipo cruz está equipado con protección antigoteo. Cuando se detiene la pulverización, se evita el goteo por las salidas, lo que mantiene el producto donde debe ir y evita pérdidas en giros y paradas.",
+   "Los 2 brazos llevan 6 chorros, y el cabezal pulverizador se mueve mientras trabaja. Cada zona recibe el caldo dos o más veces, la misma idea que pintar con brocha en lugar de con un único salpicón, y así busca el Elektrojet una cobertura completa.",
+   "La conexión es sencilla: el accionamiento toma la corriente de la batería de 12 V del tractor, y el líquido lo suministra su pulverizador actual a una presión estable de 10–20 bar. Los materiales son latón, acero inoxidable y pintura electrostática, y el cabezal móvil tiene 2 años de garantía."
+  ],
+  "features": [
+   "Tipo cruz, 6 chorros en 2 brazos",
+   "Protección antigoteo en las paradas",
+   "Accionamiento por batería del tractor de 12 V",
+   "Funciona con pulverizadores de 10–20 bar",
+   "2 años de garantía en el cabezal"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "2 brazos, 6 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "APT1": {
+  "name": "APT1 Soporte frontal para tractor para Nano y Herba (altura regulable)",
+  "short": "Soporte frontal para tractor APT1, regulable en altura, para aplicadores de herbicida NANO y HERBA. Monta el aplicador delante del conductor; aplicador no incluido.",
+  "body": [
+   "El APT1 es un soporte de montaje que facilita colocar un aplicador de herbicida NANO o HERBA en la parte delantera del tractor, donde el conductor ve el patrón de pulverización mientras conduce.",
+   "La altura de trabajo es regulable, de modo que el aplicador puede ajustarse al cultivo y al terreno. Solo se suministra el soporte; el aplicador se vende por separado. Recuerde que los aplicadores NANO y HERBA deben usarse a un máximo de 5 bar."
+  ],
+  "features": [
+   "Montaje frontal en el tractor para aplicadores",
+   "Altura de trabajo regulable",
+   "Compatible con aplicadores NANO y HERBA",
+   "Solo el soporte, aplicador no incluido"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "Solo el soporte"
+   ]
+  ]
+ },
+ "KH100": {
+  "name": "Nano HERBA Aplicador de herbicida",
+  "short": "Aplicador de herbicida Nano HERBA para pulverizadores de tractor. Aplica a 2–5 bar sin niebla fina, con una anchura de trabajo de 2,5–10 m y baja deriva.",
+  "body": [
+   "El herbicida que deriva en forma de niebla fina desperdicia producto y puede dañar los cultivos junto a la franja tratada. El aplicador de herbicida Nano HERBA está diseñado para evitarlo. Alimentado por la bomba de un pulverizador de tractor corriente, trabaja a una baja presión de 2–5 bar y deposita el herbicida sin atomizarlo en una nube.",
+   "La anchura de trabajo puede ajustarse entre 2,5 y 10 m, lo que abarca tanto filas de árboles estrechas como márgenes de parcela amplios y zonas abiertas.",
+   "Para quien pasa de las boquillas de barra convencionales a un pulverizador de herbicida de baja presión, es una conversión sencilla: el depósito y la bomba existentes se mantienen y solo cambia el punto de aplicación."
+  ],
+  "features": [
+   "Aplicación de herbicida a baja presión, 2–5 bar",
+   "Pulveriza sin niebla fina",
+   "Anchura de trabajo de 2,5–10 m",
+   "Funciona con la bomba del pulverizador del tractor"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ]
+  ]
+ },
+ "KH100D": {
+  "name": "Nano HERBA 2 Aplicador de herbicida (antigoteo) (juego con 2 mangueras de 2 m)",
+  "short": "Aplicador de herbicida Nano HERBA 2 con válvula antigoteo y dos mangueras de 2 m. Aplicación de baja deriva a 2–5 bar en una anchura de trabajo de 2,5–10 m.",
+  "body": [
+   "El juego Nano HERBA 2 es el juego HERBA más completo de esta ficha: el aplicador de herbicida de baja presión, una válvula antigoteo y dos mangueras de 2 m para conectarlo al pulverizador.",
+   "La válvula antigoteo es importante al final de la fila. Cuando se detiene o gira, las boquillas no siguen goteando herbicida sobre un mismo punto, lo que ahorra producto y evita rodales quemados. El aplicador funciona a 2–5 bar con la bomba del pulverizador y deposita el herbicida sin convertirlo en niebla fina.",
+   "La anchura de trabajo se ajusta entre 2,5 y 10 m, desde franjas estrechas bajo los árboles hasta cabeceras amplias. Con las mangueras incluidas, el juego está listo para conectarse a un pulverizador de tractor existente y usarse de inmediato, sin buscar racores adicionales."
+  ],
+  "features": [
+   "Válvula antigoteo incluida",
+   "Dos mangueras de 2 m incluidas",
+   "Anchura de trabajo de 2,5–10 m",
+   "Funcionamiento a baja presión, 2–5 bar",
+   "Pulveriza sin niebla fina"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ],
+   [
+    "Antigoteo",
+    "Válvula regulable"
+   ],
+   [
+    "Mangueras",
+    "2 × 2 m incluidas"
+   ]
+  ]
+ },
+ "KH101": {
+  "name": "Nano HERBA Aplicador de herbicida (juego con 2 mangueras de 2 m)",
+  "short": "Aplicador de herbicida Nano HERBA con dos mangueras de 2 m. Aplicación a baja presión de 2–5 bar, 2,5–10 m de anchura, desde cualquier pulverizador de tractor.",
+  "body": [
+   "Este juego combina el aplicador de herbicida Nano HERBA con dos mangueras de 2 m, de modo que puede conectarse a su pulverizador nada más sacarlo de la caja, sin buscar mangueras por separado.",
+   "El aplicador está diseñado para trabajar con herbicida a baja presión. Funciona a 2–5 bar con la bomba del pulverizador y aplica el caldo sin niebla fina, lo que ayuda a mantener el herbicida sobre las malas hierbas en lugar de que derive hacia cultivos o filas vecinas.",
+   "La anchura de pulverización es regulable de 2,5 a 10 m, suficiente para márgenes de parcela y lo bastante estrecha para la franja bajo los frutales. Si además quiere protección contra el goteo en paradas y giros, existe la versión con válvula antigoteo. En cualquier caso, el depósito y la bomba existentes siguen en uso."
+  ],
+  "features": [
+   "Dos mangueras de 2 m incluidas",
+   "Funcionamiento a baja presión, 2–5 bar",
+   "Anchura de trabajo de 2,5–10 m",
+   "Pulverización de herbicida con baja deriva"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ],
+   [
+    "Mangueras",
+    "2 × 2 m incluidas"
+   ]
+  ]
+ },
+ "NANO1": {
+  "name": "NANO Juego de boquillas (2 juegos con recambios)",
+  "short": "Juego de boquillas NANO para pulverizadores de herbicida: 2 juegos completos con 2 puntas y 2 insertos de recambio. Trabaja a 2–5 bar y hasta 16 km/h.",
+  "body": [
+   "Dos juegos completos de boquillas NANO para pulverizar herbicida, suministrados con 2 puntas de recambio y 2 insertos de entrada estrecha de recambio. Úselos para sustituir boquillas desgastadas o para montar una barra de herbicida de baja presión.",
+   "Las boquillas trabajan a 2–5 bar y son adecuadas para velocidades de avance de hasta 16 km/h; por encima, el patrón de pulverización puede desplazarse. Una sola boquilla cubre una anchura máxima de 4,5–5 m, y una pareja puede llegar a 10 m."
+  ],
+  "features": [
+   "2 juegos de boquillas con recambios",
+   "Presión de trabajo de 2–5 bar",
+   "Adecuadas hasta 16 km/h",
+   "4,5–5 m de anchura por boquilla"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "2 juegos de boquillas, 2 puntas de recambio, 2 insertos de recambio"
+   ],
+   [
+    "Presión",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO2": {
+  "name": "NANO Juego de boquillas – Válvula de bola (2 juegos con recambios)",
+  "short": "Juego de boquillas NANO, versión con válvula de bola: 2 juegos con válvulas antigoteo regulables, 2 racores, puntas e insertos de recambio. 2–5 bar, hasta 16 km/h.",
+  "body": [
+   "Este juego de boquillas NANO añade válvulas y racores al paquete básico. Contiene 2 juegos de boquillas NANO, 2 válvulas antigoteo regulables, 2 racores, 2 puntas de recambio y 2 insertos de entrada estrecha de recambio.",
+   "Las boquillas están diseñadas para 2–5 bar y velocidades de avance de hasta 16 km/h. Una boquilla cubre hasta 4,5–5 m, y dos boquillas juntas alcanzan un máximo de 10 m. Las válvulas antigoteo cortan el goteo cuando se cierra el pulverizador al final de la fila."
+  ],
+  "features": [
+   "2 juegos de boquillas con válvulas antigoteo",
+   "Racores, puntas e insertos de recambio incluidos",
+   "2–5 bar, hasta 16 km/h",
+   "Hasta 10 m con dos boquillas"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "2 juegos de boquillas con válvulas antigoteo regulables y racores, 2 puntas de recambio, 2 insertos de recambio"
+   ],
+   [
+    "Presión",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO3": {
+  "name": "NANO Juego de boquillas – Antigoteo (2 juegos con recambios)",
+  "short": "Juego de boquillas antigoteo NANO: 2 juegos con 2 válvulas antigoteo regulables, 2 racores y puntas de recambio. Para barras de herbicida a 2–5 bar, hasta 16 km/h.",
+  "body": [
+   "El goteo al final de cada fila desperdicia herbicida y puede quemar el suelo. Este juego NANO se basa en la protección antigoteo: 2 juegos de boquillas NANO, cada uno con una válvula antigoteo regulable, más 2 racores, 2 puntas de recambio y 2 insertos de entrada estrecha de recambio.",
+   "Trabaje a 2–5 bar y mantenga la velocidad en 16 km/h o menos para un patrón estable. La anchura llega a 4,5–5 m con una boquilla y hasta 10 m con una pareja."
+  ],
+  "features": [
+   "2 válvulas antigoteo regulables",
+   "2 juegos de boquillas con racores",
+   "Puntas e insertos de recambio incluidos",
+   "2–5 bar, hasta 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "2 juegos de boquillas con válvulas antigoteo regulables y racores, 2 puntas de recambio, 2 insertos de recambio"
+   ],
+   [
+    "Presión",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO600": {
+  "name": "NANO600 Pulverizador de herbicida para frutales (600 L)",
+  "short": "Pulverizador de herbicida para frutales NANO600 con depósito de 600 L, bomba de pistón-membrana de 80 L/min y 50 bar y aplicador antigoteo NANO B, listo para usar.",
+  "body": [
+   "El NANO600 es un pulverizador de herbicida completo para frutales y viñedos, no un kit. Combina un pulverizador suspendido de 600 litros con el aplicador antigoteo para frutales NANO B, de modo que está listo para el tratamiento herbicida sin montar piezas de distintos proveedores.",
+   "La bomba es de membrana con 3 pistones, con un caudal máximo de 80 L/min y una presión máxima de 50 bar, y un calderín de 3–4 bar estabiliza la presión. El depósito tiene un agitador para mantener la mezcla homogénea durante la pulverización. La potencia indicada para el equipo es de 9,9 CV.",
+   "Junto con el pulverizador y el aplicador NANO B se suministran dos mangueras de pulverización de 2 m y el cardán de la toma de fuerza del tractor. Para quienes necesitan un pulverizador de herbicida específico para filas de árboles y cepas, es un único paquete que incluye depósito, bomba y aplicación de baja deriva."
+  ],
+  "features": [
+   "Depósito suspendido de 600 L con agitador",
+   "Bomba de membrana de 3 pistones, 80 L/min, 50 bar",
+   "Aplicador antigoteo NANO B incluido",
+   "Dos mangueras de 2 m y cardán incluidos",
+   "Calderín de 3–4 bar"
+  ],
+  "specs": [
+   [
+    "Depósito",
+    "600 L"
+   ],
+   [
+    "Bomba",
+    "Membrana de 3 pistones, 80 L/min, 50 bar"
+   ],
+   [
+    "Potencia necesaria",
+    "9,9 CV"
+   ],
+   [
+    "Incluye",
+    "Aplicador NANO B, mangueras de 2 × 2 m, cardán de toma de fuerza"
+   ]
+  ]
+ },
+ "NANOKB2": {
+  "name": "NANO Juego de boquillas (conexión rápida, válvula de bola)",
+  "short": "Juego de boquillas NANO, versión de conexión rápida y válvula de bola. Soportes impresos en 3D, izquierdo y derecho, fijan las boquillas a cualquier metal; 2–5 bar.",
+  "body": [
+   "Montar boquillas en una barra casera o ya existente suele ser la parte más engorrosa del trabajo. Este juego NANO incluye soportes de conexión rápida impresos en 3D, izquierdo y derecho, fabricados con material duradero y de alta calidad, para fijar las boquillas a cualquier superficie metálica de forma rápida y limpia.",
+   "El paquete contiene 2 juegos de boquillas NANO, 2 soportes, 1 punta de recambio, 2 insertos de entrada estrecha de recambio y los tornillos y tuercas para el montaje. La presión de trabajo es de 2–5 bar."
+  ],
+  "features": [
+   "Soportes de conexión rápida izquierdo y derecho",
+   "Se fijan a cualquier superficie metálica",
+   "2 juegos de boquillas con recambios",
+   "Presión de trabajo de 2–5 bar"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "2 juegos de boquillas, 2 soportes, punta de recambio, 2 insertos de recambio, tornillería"
+   ],
+   [
+    "Presión",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANOM2": {
+  "name": "NANO MASTER Pulverizador de herbicida bilateral de 3 pistones",
+  "short": "Pulverizador de herbicida bilateral NANO MASTER con 3 cilindros hidráulicos y palanca de mando. Boquillas antigoteo NANO para tratar bajo los árboles a ambos lados.",
+  "body": [
+   "El NANO MASTER es la barra pulverizadora de herbicida NANO bilateral. Trata la franja bajo los árboles o las cepas a ambos lados del tractor en la misma pasada, de modo que una parcela necesita menos viajes que con una barra unilateral.",
+   "Tres cilindros hidráulicos mueven la barra en 4 ejes, y todos los movimientos se manejan desde una sola palanca de mando. El operario puede seguir los cambios de anchura de la fila y del terreno sin detenerse. La barra lleva boquillas NANO con válvulas antigoteo regulables por presión, de modo que la pulverización se corta limpiamente al final de la fila.",
+   "Funciona con su tractor y su pulverizador actual. Como referencia del consumo de agua: a 4 bar y 6 km/h con una anchura de pulverización de 8 m, el gasto medio es de unos 137 litros por 10 decáreas."
+  ],
+  "features": [
+   "Pulveriza ambos lados en una pasada",
+   "3 cilindros, movimiento en 4 ejes",
+   "Una sola palanca de mando hidráulica",
+   "Boquillas NANO con válvulas antigoteo",
+   "Unos 137 L por 10 decáreas a 8 m"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Tractor y pulverizador"
+   ],
+   [
+    "Lados",
+    "2"
+   ],
+   [
+    "Cilindros",
+    "3"
+   ],
+   [
+    "Boquillas",
+    "Boquillas NANO con válvulas antigoteo regulables por presión"
+   ]
+  ]
+ },
+ "SPD1": {
+  "name": "SPD1 Pulverizador de herbicida unilateral de 2 pistones",
+  "short": "Pulverizador de herbicida SPD1 para tractor: barra con 2 cilindros hidráulicos, movimiento en 4 ejes y boquillas orientables para tratar bajo árboles y cepas.",
+  "body": [
+   "El SPD1 es una barra pulverizadora hidráulica de herbicida para tratar la franja bajo árboles y cepas. Se monta en el tractor y recibe el líquido de su pulverizador actual, de modo que añade una pulverización precisa en la fila sin comprar un depósito nuevo.",
+   "Dos cilindros hidráulicos mueven la barra en 4 ejes. Eso permite al operario ajustar el alcance y la posición a medida que cambia la fila, manteniendo la pulverización sobre la franja de malas hierbas y no sobre los troncos o la calle.",
+   "Las boquillas son de ángulo regulable, de modo que la dirección de la pulverización se ajusta a la altura de las malas hierbas y a la forma de la fila, y se mantiene lejos de los troncos. Dentro de la gama, el SPD1 se sitúa entre el SPDEKO de ajuste manual y el SPD2 con palanca de mando."
+  ],
+  "features": [
+   "Pulverización de herbicida bajo árboles y cepas",
+   "2 cilindros hidráulicos",
+   "Movimiento de la barra en 4 ejes",
+   "Boquillas con ángulo de pulverización regulable",
+   "Usa su tractor y su pulverizador actual"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Tractor y pulverizador"
+   ],
+   [
+    "Lados",
+    "1"
+   ],
+   [
+    "Cilindros",
+    "2"
+   ],
+   [
+    "Boquillas",
+    "Boquillas de ángulo regulable"
+   ]
+  ]
+ },
+ "SPD2": {
+  "name": "SPD2 Pulverizador de herbicida bilateral de 3 pistones",
+  "short": "Barra pulverizadora de herbicida bilateral SPD2 con 3 cilindros hidráulicos y palanca de mando. Trata bajo los árboles a ambos lados del tractor en una pasada.",
+  "body": [
+   "En frutales y viñedos grandes, pulverizar un lado cada vez duplica el trabajo. La barra pulverizadora de herbicida SPD2 trata la línea de árboles a ambos lados del tractor a la vez.",
+   "Tiene 3 cilindros hidráulicos que mueven la barra en 4 ejes y una palanca de mando que reúne todos los movimientos en una sola mano. El operario puede ajustar el alcance y el ángulo en marcha para seguir la fila.",
+   "Las boquillas de ángulo regulable permiten dirigir la pulverización a la franja de malas hierbas, lejos de los troncos. El SPD2 trabaja con su tractor y su pulverizador actual, por lo que la inversión se limita a la barra. Frente al NANO MASTER, utiliza boquillas de ángulo regulable en lugar de boquillas NANO con válvulas antigoteo, lo que conviene a quienes ya trabajan con boquillas de herbicida convencionales."
+  ],
+  "features": [
+   "Pulveriza ambos lados en una pasada",
+   "3 cilindros hidráulicos, movimiento en 4 ejes",
+   "Palanca de mando hidráulica",
+   "Boquillas con ángulo de pulverización regulable",
+   "Usa su tractor y su pulverizador actual"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Tractor y pulverizador"
+   ],
+   [
+    "Lados",
+    "2"
+   ],
+   [
+    "Cilindros",
+    "3"
+   ],
+   [
+    "Boquillas",
+    "Boquillas de ángulo regulable"
+   ]
+  ]
+ },
+ "SPDEKO": {
+  "name": "SPDEKO Pulverizador de herbicida unilateral (sin pistón)",
+  "short": "Barra pulverizadora de herbicida SPDEKO con brazo telescópico manual y sin cilindros hidráulicos. Boquillas de ángulo regulable para tratar bajo los árboles.",
+  "body": [
+   "No todas las explotaciones necesitan control hidráulico de la barra. El SPDEKO es la barra pulverizadora de herbicida más sencilla de la gama: sin cilindros y con una barra que se extiende y se recoge a mano para ajustarla a la fila antes de empezar.",
+   "Una vez ajustada, pulveriza herbicida sobre la franja bajo árboles y cepas con el líquido de su pulverizador actual. Las boquillas de ángulo regulable permiten dirigir la pulverización a la franja de malas hierbas y lejos de los troncos.",
+   "Al no tener conexiones hidráulicas con el tractor, es fácil de montar y conviene a quienes tienen una separación entre filas regular y quieren iniciarse de forma sencilla en la pulverización mecanizada de la fila. Si más adelante necesita ajustar la barra desde el asiento, el SPD1 y el SPD2 añaden cilindros hidráulicos para moverla mientras conduce."
+  ],
+  "features": [
+   "Sin cilindros hidráulicos",
+   "Barra telescópica manual",
+   "Boquillas con ángulo de pulverización regulable",
+   "Usa su tractor y su pulverizador actual"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Tractor y pulverizador"
+   ],
+   [
+    "Lados",
+    "1"
+   ],
+   [
+    "Cilindros",
+    "0"
+   ],
+   [
+    "Boquillas",
+    "Boquillas de ángulo regulable"
+   ]
+  ]
+ },
+ "XN1": {
+  "name": "Nano XN1 EXTRA Boquillas de extensión de barra (2 uds.) (boquilla de horquilla de nueva generación)",
+  "short": "Boquillas de extensión de barra Nano XN1 EXTRA, juego de 2. Boquillas de horquilla de nueva generación que amplían la anchura de un pulverizador de barras; 2–5 bar.",
+  "body": [
+   "La XN1 EXTRA es una boquilla de horquilla de nueva generación para los extremos de un pulverizador de barras de campo. Montada en cada extremo de la barra, amplía la anchura de pulverización que se cubre en cada pasada.",
+   "Las boquillas no producen las microgotas que causan deriva, y cada pieza puede sustituirse por separado. Trabajan a 2–5 bar y son adecuadas para velocidades de hasta 16 km/h. Se venden por parejas."
+  ],
+  "features": [
+   "Amplía la anchura de los pulverizadores de barras",
+   "Diseño de boquilla de horquilla de nueva generación",
+   "Sin microgotas propensas a la deriva",
+   "Todas las piezas se sustituyen por separado",
+   "Adecuadas hasta 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "2 boquillas"
+   ],
+   [
+    "Presión",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "YC101EKO": {
+  "name": "Elektrojet 2JET Eco Pulverizador (2 chorros, 1 brazo)",
+  "short": "Cabezal pulverizador Elektrojet 2JET Eco con 2 chorros en un solo brazo. Cabezal móvil con batería de 12 V del tractor, para equipos con 10–20 bar estables.",
+  "body": [
+   "El 2JET Eco es el cabezal pulverizador Elektrojet de un solo brazo, con 2 chorros. Es el que conviene considerar cuando un solo brazo con dos salidas basta para el trabajo.",
+   "El principio es el mismo en toda la gama. El cabezal se mueve mientras pulveriza y alcanza cada zona dos o más veces, como una brocha de encalar cubre una pared en varias pasadas, en lugar de una boquilla fija que la alcanza una sola vez. Es el mismo principio de funcionamiento que el de los cabezales de varios brazos, aplicado aquí a un solo brazo.",
+   "El movimiento se alimenta de la batería de 12 V del tractor, y el caldo procede de su propio pulverizador, que debe dar 10–20 bar estables. El cabezal está fabricado en latón y acero inoxidable con acabado de pintura electrostática y tiene 2 años de garantía."
+  ],
+  "features": [
+   "2 chorros en un solo brazo",
+   "Cabezal móvil para una cobertura repetida",
+   "Accionamiento por batería del tractor de 12 V",
+   "Necesita 10–20 bar estables en la bomba",
+   "2 años de garantía en el cabezal"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "1 brazo, 2 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "YC102": {
+  "name": "Elektrojet 4JET Pulverizador (4 chorros, 2 brazos) (antigoteo)",
+  "short": "Cabezal pulverizador Elektrojet 4JET con antigoteo, 4 chorros en 2 brazos. Cabezal móvil accionado por batería para cualquier depósito con 10–20 bar estables.",
+  "body": [
+   "El Elektrojet 4JET es un cabezal pulverizador de 4 chorros con antigoteo. Sus 2 brazos llevan 4 chorros, y la función antigoteo impide que el líquido salga por las salidas cuando se interrumpe la pulverización, por ejemplo en cabeceras y giros.",
+   "En lugar de una línea de pulverización fija, el cabezal Elektrojet se mueve sin parar. Como una brocha que pasa varias veces por el mismo punto, aplica el líquido a cada zona dos o más veces, que es la base de su cobertura eficaz.",
+   "Se conecta a la batería de 12 V del tractor para el movimiento y a su pulverizador para el líquido. Sirve cualquier depósito de pulverización capaz de dar 10–20 bar estables. El cabezal está fabricado en latón y acero inoxidable, con acabado de pintura electrostática, y tiene 2 años de garantía."
+  ],
+  "features": [
+   "4 chorros en 2 brazos",
+   "Función antigoteo en las salidas",
+   "Accionamiento por batería del tractor de 12 V",
+   "Funciona con pulverizadores de 10–20 bar",
+   "Construcción en latón y acero inoxidable"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "2 brazos, 4 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "YC102EKO": {
+  "name": "Elektrojet 4JET Eco Pulverizador (4 chorros, 2 brazos)",
+  "short": "Cabezal pulverizador Elektrojet 4JET Eco, 4 chorros en 2 brazos, sin antigoteo. Cabezal móvil con batería de 12 V del tractor, para equipos de 10–20 bar.",
+  "body": [
+   "El 4JET Eco tiene la misma disposición de 4 chorros en 2 brazos que el 4JET, pero sin la función antigoteo que figura en ese modelo. Es adecuado para quienes quieren el principio del cabezal móvil en un cabezal de dos brazos y no necesitan control del goteo.",
+   "Los cabezales Elektrojet se mueven continuamente mientras pulverizan. Cada zona recibe el líquido dos o más veces, como las pasadas sucesivas de una brocha de encalar, en lugar de una sola pasada de una boquilla fija orientada en una dirección.",
+   "La energía para el movimiento procede de la batería de 12 V del tractor. El caldo procede de su pulverizador actual, que debe suministrar 10–20 bar estables. Los materiales son latón, acero inoxidable y pintura electrostática, y el cabezal tiene 2 años de garantía."
+  ],
+  "features": [
+   "4 chorros en 2 brazos",
+   "Versión Eco sin antigoteo",
+   "Cabezal móvil para una cobertura repetida",
+   "Accionamiento por batería del tractor de 12 V",
+   "Para pulverizadores de 10–20 bar"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "2 brazos, 4 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "YC102LITE": {
+  "name": "Elektrojet 2JET LITE Pulverizador (2 chorros, 2 brazos)",
+  "short": "Cabezal pulverizador Elektrojet 2JET LITE: 2 chorros repartidos en 2 brazos, uno por brazo. Cabezal móvil con batería de 12 V, para equipos con 10–20 bar estables.",
+  "body": [
+   "El 2JET LITE reparte 2 chorros en 2 brazos, un chorro por brazo. Es la versión LITE del cabezal Elektrojet de dos brazos, con un solo chorro en cada brazo.",
+   "El cabezal se mueve mientras pulveriza, de modo que cada zona recibe el líquido dos o más veces, de forma parecida a pintar con brocha en pasadas que se solapan. Esa pasada repetida es el principio de funcionamiento del Elektrojet.",
+   "Móntelo en cualquier depósito de pulverización capaz de dar 10–20 bar estables; el movimiento se alimenta de la batería de 12 V del tractor. Se utilizan piezas de latón y acero inoxidable y acabado de pintura electrostática en todo el conjunto, y el cabezal móvil tiene 2 años de garantía."
+  ],
+  "features": [
+   "2 chorros en 2 brazos",
+   "Versión LITE del cabezal de dos brazos",
+   "Cabezal móvil para una cobertura repetida",
+   "Accionamiento por batería del tractor de 12 V",
+   "2 años de garantía en el cabezal"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Batería del tractor de 12 V + bomba del pulverizador"
+   ],
+   [
+    "Presión de la bomba",
+    "10–20 bar"
+   ],
+   [
+    "Salidas",
+    "2 brazos, 2 chorros"
+   ],
+   [
+    "Materiales",
+    "Latón, acero inoxidable, pintura electrostática"
+   ],
+   [
+    "Garantía",
+    "2 años"
+   ]
+  ]
+ },
+ "YC300": {
+  "name": "NANO Aplicador de herbicida (antigoteo)",
+  "short": "Aplicador de herbicida NANO con válvula antigoteo. Aplicación a baja presión de 2–5 bar sin niebla, con una anchura regulable de 2,5 a 10 m.",
+  "body": [
+   "El aplicador de herbicida NANO es el núcleo de un equipo de herbicida de baja deriva. Toma el líquido de la bomba de su pulverizador de tractor y lo aplica a 2–5 bar, sin fragmentarlo en la niebla fina que deriva hacia cultivos y terrenos vecinos.",
+   "La anchura de pulverización es regulable de 2,5 a 10 m, de modo que un solo aplicador puede tratar una franja estrecha bajo los árboles o un margen amplio de parcela.",
+   "Esta versión incluye una válvula antigoteo regulable. Cuando cierra al final de una fila o se detiene para girar, las boquillas se cortan limpiamente en lugar de gotear herbicida sobre un mismo punto."
+  ],
+  "features": [
+   "Válvula antigoteo regulable",
+   "Funcionamiento a baja presión, 2–5 bar",
+   "Anchura de trabajo de 2,5–10 m",
+   "Pulveriza sin niebla fina"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ],
+   [
+    "Antigoteo",
+    "Válvula regulable"
+   ]
+  ]
+ },
+ "YC300B": {
+  "name": "NANO B Aplicador de herbicida para frutales (antigoteo)",
+  "short": "Aplicador de herbicida para frutales NANO B con válvula antigoteo. Trata solo el pie de los árboles o toda la franja, con 2,5–11 m de anchura de trabajo a 2–5 bar.",
+  "body": [
+   "En los frutales, a menudo el herbicida solo hace falta cerca de los troncos. El aplicador de herbicida NANO B para frutales le da esa opción: puede pulverizar solo el pie de los árboles o pasar a una cobertura total como el aplicador NANO estándar.",
+   "En modo de cobertura total, la anchura de trabajo va de 2,5 hasta 11 m. El aplicador se alimenta de la bomba de su pulverizador a 2–5 bar y deposita el herbicida sin convertirlo en niebla fina, lo que mantiene baja la deriva.",
+   "Lleva montada una válvula antigoteo, de modo que las boquillas se cortan limpiamente en los finales de fila y en los giros."
+  ],
+  "features": [
+   "Pulverización al pie del árbol o cobertura total",
+   "Anchura de trabajo de 2,5–11 m",
+   "Válvula antigoteo montada",
+   "Funcionamiento a baja presión, 2–5 bar"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–11 m"
+   ]
+  ]
+ },
+ "YC300BEKO": {
+  "name": "NANO B Eco Aplicador de herbicida para frutales",
+  "short": "Aplicador de herbicida para frutales NANO B Eco. Elija tratar el pie de los árboles o toda la franja, hasta 11 m de anchura, a una baja presión de 2–5 bar.",
+  "body": [
+   "El NANO B Eco es la versión Eco del aplicador de herbicida NANO para frutales. Conserva los dos modos de trabajo que hacen útil al NANO B en cultivos leñosos: pulverizar solo el pie de los troncos o cubrir toda la franja como un aplicador NANO estándar.",
+   "Con cobertura total, la anchura de trabajo puede ajustarse de 2,5 a 11 m. El aplicador funciona a 2–5 bar con la bomba de un pulverizador de tractor existente y deposita el herbicida sin niebla.",
+   "Elija el Eco cuando quiera los modos de pulverización para frutales pero no necesite la válvula antigoteo del NANO B estándar."
+  ],
+  "features": [
+   "Pulverización al pie del árbol o cobertura total",
+   "Hasta 11 m de anchura de trabajo",
+   "Funcionamiento a baja presión, 2–5 bar",
+   "Versión Eco sin válvula antigoteo"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–11 m"
+   ]
+  ]
+ },
+ "YC300EKO": {
+  "name": "NANO Eco Aplicador de herbicida",
+  "short": "Aplicador de herbicida NANO Eco. Reparte el herbicida como una lluvia fina y uniforme a 2–5 bar, en 2,5–10 m de anchura; boquillas con 4 años de garantía.",
+  "body": [
+   "El aplicador de herbicida NANO Eco es una forma sencilla de iniciarse en la pulverización de herbicida a baja presión. Se conecta a la bomba de su pulverizador de tractor actual y trabaja a 2–5 bar.",
+   "En lugar de atomizar el herbicida, el aplicador lo reparte de forma uniforme, como una lluvia fina, de modo que el líquido cae sobre las malas hierbas en lugar de alejarse flotando como niebla. La anchura de trabajo se ajusta entre 2,5 y 10 m según filas de árboles, filas de viña o márgenes abiertos.",
+   "Las boquillas tienen 4 años de garantía y están fabricadas para un uso largo y fiable. Esta versión Eco se suministra sin válvula antigoteo ni mangueras."
+  ],
+  "features": [
+   "Reparto del herbicida uniforme, como lluvia",
+   "Anchura de trabajo de 2,5–10 m",
+   "Funcionamiento a baja presión, 2–5 bar",
+   "4 años de garantía en las boquillas"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ]
+  ]
+ },
+ "YC300EKOH": {
+  "name": "NANO Eco Aplicador de herbicida (juego con 2 mangueras de 2 m)",
+  "short": "Aplicador de herbicida NANO Eco con dos mangueras de 2 m. Aplicación con menor deriva a 2–5 bar desde cualquier pulverizador de tractor, 2,5–10 m de anchura.",
+  "body": [
+   "Este juego combina el aplicador de herbicida NANO Eco con dos mangueras de 2 m, de modo que todo lo necesario para conectarlo a un pulverizador de tractor viene en una sola caja.",
+   "El aplicador trabaja a baja presión, 2–5 bar, y pulveriza sin niebla, lo que ayuda a que el herbicida se quede sobre las malas hierbas en lugar de derivar. La anchura de trabajo es regulable de 2,5 a 10 m.",
+   "Como modelo Eco, no tiene válvula antigoteo, lo que lo mantiene sencillo. Quienes paran y giran a menudo en filas cortas quizá prefieran la versión antigoteo con mangueras; para filas largas y rectas, el juego Eco con mangueras cumple su función."
+  ],
+  "features": [
+   "Dos mangueras de 2 m incluidas",
+   "Funcionamiento a baja presión, 2–5 bar",
+   "Anchura de trabajo de 2,5–10 m",
+   "Versión Eco sin antigoteo"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ],
+   [
+    "Mangueras",
+    "2 × 2 m incluidas"
+   ]
+  ]
+ },
+ "YC300H": {
+  "name": "NANO Aplicador de herbicida (antigoteo) (juego con 2 mangueras de 2 m)",
+  "short": "Aplicador de herbicida NANO con válvula antigoteo y dos mangueras de 2 m, juego completo para pulverizar herbicida con baja deriva a 2–5 bar en 2,5–10 m de anchura.",
+  "body": [
+   "El YC300H es el juego completo del aplicador de herbicida NANO: el aplicador, una válvula antigoteo regulable y dos mangueras de 2 m para conectarlo al pulverizador del tractor.",
+   "Alimentado por la bomba del pulverizador, el aplicador trabaja a 2–5 bar y deposita el herbicida sin niebla fina, que es lo que suele derivar hacia los cultivos vecinos. La anchura de pulverización se ajusta entre 2,5 y 10 m.",
+   "La válvula antigoteo cierra limpiamente al detenerse o girar, de modo que no gotea herbicida en la cabecera. Para quienes quieren un único pedido que se conecta y pulveriza, este juego lo cubre todo."
+  ],
+  "features": [
+   "Válvula antigoteo incluida",
+   "Dos mangueras de 2 m incluidas",
+   "Anchura de trabajo de 2,5–10 m",
+   "Funcionamiento a baja presión, 2–5 bar"
+  ],
+  "specs": [
+   [
+    "Alimentación",
+    "Bomba del pulverizador"
+   ],
+   [
+    "Presión de trabajo",
+    "2–5 bar"
+   ],
+   [
+    "Anchura de trabajo",
+    "Aprox. 2,5–10 m"
+   ],
+   [
+    "Antigoteo",
+    "Válvula regulable"
+   ],
+   [
+    "Mangueras",
+    "2 × 2 m incluidas"
+   ]
+  ]
+ },
+ "YC300HER412": {
+  "name": "Conjunto de aplicador de herbicida NANO y pulverizador Micron Herbi (precio de ambos)",
+  "short": "Conjunto de herbicida: aplicador NANO para tractor con válvula antigoteo y pulverizador de disco Micron Herbi-412 CDA (12 L) para donde no llega el tractor.",
+  "body": [
+   "La pulverización con tractor resuelve las filas y los márgenes, pero siempre quedan rincones, troncos, líneas de valla y zonas empinadas a las que el tractor no llega. Este conjunto cubre ambos casos.",
+   "Contiene un aplicador de herbicida NANO con válvula antigoteo para el pulverizador del tractor y un Micron Herbi-412, un pulverizador de herbicida económico de disco con aplicación de gota controlada (CDA) y depósito de 12 L, que se usa a mano para tratamientos localizados.",
+   "Con ambos, se pueden tratar las zonas principales con el NANO y rematar los puntos de difícil acceso con el Herbi."
+  ],
+  "features": [
+   "Aplicador NANO con válvula antigoteo",
+   "Pulverizador manual CDA Micron Herbi-412",
+   "Depósito de 12 L en el pulverizador manual",
+   "Pulverización con tractor y manual en un conjunto"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "Aplicador NANO (antigoteo), Micron Herbi-412 con depósito de 12 L"
+   ]
+  ]
+ },
+ "YC301AUC2": {
+  "name": "NANO Puntas de plástico de recambio (2 uds.)",
+  "short": "Puntas de plástico de recambio para boquillas de aplicadores de herbicida NANO y HERBA, 2 uds. Cámbielas en juego para mantener uniforme la pulverización de todas.",
+  "body": [
+   "Son puntas de plástico de recambio para las boquillas de los aplicadores de herbicida NANO y HERBA, suministradas en un paquete de 2.",
+   "Las puntas se desgastan con el tiempo, y una punta desgastada cambia la pulverización. Como la punta en uso puede estar desgastada, se recomienda cambiarlas en juego para que todas las boquillas pulvericen igual. Tenga en cuenta que es solo un recambio y no funciona por sí solo."
+  ],
+  "features": [
+   "Paquete de 2 puntas de plástico",
+   "Compatibles con boquillas NANO y HERBA",
+   "Cambiar en juego para una pulverización uniforme",
+   "Solo recambio"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "2 puntas de plástico"
+   ]
+  ]
+ }
+}

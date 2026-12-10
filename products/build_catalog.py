@@ -38,8 +38,12 @@ def content(p, l):
     c = dict(TR[l][p["sku"]]); c["specs"] = [[a, b[:1].upper() + b[1:]] for a, b in c["specs"]]
     return c
 
+_WEAK = set("""a an and or of for with to the in on by from at as de del la el los las y e o con para por en a al du des le les et ou avec pour sur dans di da per il lo gli e ed o con su nel del della и или для с со в на по от к из ve ile veya için ve bir için و أو مع من في على إلى ل""".split())
 def cut(t, n):
-    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(" ,;:–-(")
+    if len(t) <= n: return t
+    w = t[:n].rsplit(" ", 1)[0].rstrip(" ,;:–-(").split(" ")
+    while len(w) > 2 and (w[-1].lower().strip(",;:") in _WEAK or w[-1] in ("–", "-", "/")): w.pop()
+    return " ".join(w).rstrip(" ,;:–-(")
 def meta_desc(s):
     if len(s) <= 156: return s
     a = s[:156].rsplit(". ", 1)[0] + "."

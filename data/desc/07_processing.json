@@ -1,1352 +1,1472 @@
 {
-"FSP12W": {
-"short": "12 L manual screw press for fruit, grapes and vegetables with a traditional wooden basket. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 12-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a traditional wooden basket, sized for hobby batches."
-],
-"features": [
-"12 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"12 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, wood"
-]
-]
-},
-"SSP-14S": {
-"short": "15 L manual screw press for fruit, grapes and vegetables with a stainless steel basket. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 15-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a stainless steel basket, sized for hobby batches."
-],
-"features": [
-"15 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"15 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, stainless steel"
-]
-]
-},
-"FB18W": {
-"short": "18 L manual screw press for fruit, grapes and vegetables with a traditional wooden basket. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 18-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a traditional wooden basket, sized for hobby batches."
-],
-"features": [
-"18 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"18 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, wood"
-]
-]
-},
-"SP18W": {
-"short": "18 L hand-turned screw press with a wooden slatted basket. A budget-friendly press for home wine, cider and fruit juice.",
-"body": [
-"Fill the 18-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"An economical version of the classic wooden-basket press, ideal for first-time home winemakers pressing a few crates at a time."
-],
-"features": [
-"18 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"18 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, wood"
-]
-]
-},
-"CR18W": {
-"short": "18 L manual screw press for fruit, grapes and vegetables with a wooden basket on a stainless steel base. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 18-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a wooden basket on a stainless steel base, sized for hobby batches."
-],
-"features": [
-"18 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"18 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, stainless steel"
-]
-]
-},
-"SSP-18S": {
-"short": "18 L manual screw press for fruit, grapes and vegetables with a stainless steel basket. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 18-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a stainless steel basket, sized for hobby batches."
-],
-"features": [
-"18 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"18 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, stainless steel"
-]
-]
-},
-"SP30S": {
-"short": "30 L manual screw press for fruit, grapes and vegetables with a stainless steel basket. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 30-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a stainless steel basket, sized for home wineries and small producers."
-],
-"features": [
-"30 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"30 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, stainless steel"
-]
-]
-},
-"BSP36S": {
-"short": "36 L manual screw press for fruit, grapes and vegetables with a stainless steel basket. Classic hand-turned pressing for juice, wine and cider.",
-"body": [
-"Fill the 36-litre basket with crushed grapes or milled fruit and turn the handle clockwise; the plate presses down and juice runs out of the tray spout. It is the same simple method winemakers have used for centuries.",
-"The press is finished in food-safe paint with a stainless steel basket, sized for home wineries and small producers."
-],
-"features": [
-"36 L basket",
-"Hand-operated screw",
-"For grapes, apples, berries, vegetables",
-"Food-safe finish"
-],
-"specs": [
-[
-"Basket volume",
-"36 L"
-],
-[
-"Operation",
-"Manual screw"
-],
-[
-"Materials",
-"Food-safe paint, stainless steel"
-]
-]
-},
-"FP45B": {
-"short": "4.5 L mini kitchen press in stainless steel. Presses 1–2 kg of fruit or vegetables per load for fresh juice at home.",
-"body": [
-"A compact press for the kitchen: fill the 4.5-litre basket (about the size of a 5 L water bottle) and press 1–2 kg of fruit, berries or vegetables per load."
-],
-"features": [
-"4.5 L basket",
-"1–2 kg per load",
-"Stainless steel"
-],
-"specs": [
-[
-"Basket volume",
-"4.5 L"
-],
-[
-"Load",
-"About 1–2 kg"
-],
-[
-"Materials",
-"Stainless steel, food-safe metal"
-]
-]
-},
-"TSP45F": {
-"short": "Tommy mini kitchen press, 24 × 24 × 35 cm. Presses 1.5–2.5 kg of fruit or vegetables per load.",
-"body": [
-"The Tommy is a small hand press with a stainless basket, ideal for pressing pomegranates, citrus, berries or vegetables at home."
-],
-"features": [
-"1.5–2.5 kg per load",
-"Stainless basket",
-"Compact"
-],
-"specs": [
-[
-"Load",
-"About 1.5–2.5 kg"
-],
-[
-"Dimensions",
-"24 × 24 × 35 cm"
-],
-[
-"Materials",
-"Stainless steel, food-safe paint"
-]
-]
-},
-"KE20": {
-"short": "20 L hydraulic-jack grape and fruit press with stainless steel food-contact parts. More pressure, higher juice yield than a screw press.",
-"body": [
-"A bottle jack under the plate presses the 20-litre basket with far more force than a hand screw, extracting more juice from grapes and fruit. The 3-tonne jack sits in a frame rated for 6 tonnes.",
-"All parts in contact with juice are stainless steel."
-],
-"features": [
-"20 L basket",
-"Jack-operated",
-"Stainless food-contact parts",
-"High juice yield"
-],
-"specs": [
-[
-"Basket volume",
-"20 L"
-],
-[
-"Operation",
-"Hydraulic jack"
-],
-[
-"Jack",
-"3 t (frame rated 6 t)"
-],
-[
-"Materials",
-"Stainless steel food-contact parts"
-]
-]
-},
-"SH50": {
-"short": "50 L hydraulic-jack grape and fruit press with stainless steel food-contact parts. More pressure, higher juice yield than a screw press.",
-"body": [
-"A bottle jack under the plate presses the 50-litre basket with far more force than a hand screw, extracting more juice from grapes and fruit.",
-"All parts in contact with juice are stainless steel."
-],
-"features": [
-"50 L basket",
-"Jack-operated",
-"Stainless food-contact parts",
-"High juice yield"
-],
-"specs": [
-[
-"Basket volume",
-"50 L"
-],
-[
-"Operation",
-"Hydraulic jack"
-],
-[
-"Materials",
-"Stainless steel food-contact parts"
-]
-]
-},
-"KP3000": {
-"short": "50 L vertical bladder press driven by a compressor. 3 tonnes of gentle, even pressure for clear juice and wine.",
-"body": [
-"An inflatable bladder inside the basket presses the fruit outwards against the walls. Powered by an air compressor, it applies about 3 tonnes of pressure with no effort and without crushing seeds."
-],
-"features": [
-"50 L basket",
-"Bladder pressing",
-"About 3 t pressure",
-"Runs from a compressor"
-],
-"specs": [
-[
-"Basket volume",
-"50 L"
-],
-[
-"Power",
-"Air compressor"
-],
-[
-"Pressure",
-"About 3 t"
-]
-]
-},
-"HW40INOX": {
-"short": "40 L stainless bladder press powered by tap-water pressure. Gentle pressing for clear, aromatic juice and wine.",
-"body": [
-"A rubber bladder fills with mains water (max. 3 bar) and presses the mash evenly against a stainless perforated cage. No motor, no electricity, and seeds stay intact, so the juice is clear and full of aroma."
-],
-"features": [
-"40 L",
-"Water-pressure bladder",
-"No electricity needed"
-],
-"specs": [
-[
-"Working volume",
-"40 L"
-],
-[
-"Power",
-"Mains water, max. 3 bar"
-],
-[
-"Materials",
-"Stainless steel"
-]
-]
-},
-"HA80INOX": {
-"short": "90 L stainless bladder press with tilting frame powered by tap-water pressure. Gentle pressing for clear, aromatic juice and wine.",
-"body": [
-"A rubber bladder fills with mains water (max. 3 bar) and presses the mash evenly against a stainless perforated cage. No motor, no electricity, and seeds stay intact, so the juice is clear and full of aroma. The frame tilts to empty the pomace easily."
-],
-"features": [
-"90 L",
-"Water-pressure bladder",
-"No electricity needed",
-"Tilting frame"
-],
-"specs": [
-[
-"Working volume",
-"90 L"
-],
-[
-"Power",
-"Mains water, max. 3 bar"
-],
-[
-"Materials",
-"Stainless steel"
-]
-]
-},
-"PT650E": {
-"short": "50 L electric hydraulic piston press, 1–6 tonnes adjustable. Highest juice yield in the range for grapes, fruit and vegetables.",
-"body": [
-"The PT650E uses an electro-hydraulic piston to press a 50-litre stainless basket at up to 6 tonnes. Adjust the force from 1 to 6 tonnes to suit the fruit, and extract far more juice than with manual presses."
-],
-"features": [
-"1–6 t adjustable",
-"50 L basket",
-"220 V electric",
-"Stainless food-contact parts"
-],
-"specs": [
-[
-"Basket volume",
-"50 L"
-],
-[
-"Press force",
-"1–6 t adjustable"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Materials",
-"Stainless steel food-contact parts"
-]
-]
-},
-"PT650": {
-"short": "Prestoo 50 L hydraulic press with built-in fruit mill (400–600 kg/h). Mill and press apples, pears and grapes in one machine.",
-"body": [
-"The Prestoo combines a fruit mill that grinds without crushing seeds (400–600 kg per hour) with a 1–6 tonne electro-hydraulic press. Milled fruit drops straight into the 50-litre basket."
-],
-"features": [
-"Mill + press in one",
-"Mill 400–600 kg/h",
-"1–6 t press force",
-"220 V"
-],
-"specs": [
-[
-"Mill capacity",
-"400–600 kg/h"
-],
-[
-"Basket volume",
-"50 L"
-],
-[
-"Press force",
-"1–6 t adjustable"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Materials",
-"Stainless steel food-contact parts"
-]
-]
-},
-"PRO2": {
-"short": "Professional grape pressing set: Grifo destemmer-crusher plus 6-tonne hydraulic press. About 250–500 kg of must per hour.",
-"body": [
-"Destem and crush the grapes with the Grifo DMCAV, then press them in the electro-hydraulic press at up to 6 tonnes. Together they produce about 250–500 kg of must per hour."
-],
-"features": [
-"Destemmer-crusher + press",
-"Up to 6 t",
-"250–500 kg must/h",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"About 250–500 kg must/h"
-],
-[
-"Press force",
-"1–6 t adjustable"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Materials",
-"Stainless steel food-contact parts"
-]
-]
-},
-"EFC1500": {
-"short": "Electric fruit mill, 500–800 kg per hour, 1.5 kW. Grinds apples, pears and quinces ready for pressing or fermentation.",
-"body": [
-"Hard fruit must be milled before pressing. The EFC1500 grinds apples, pears and quinces into an even mash at 500 to 800 kg per hour on 220 V."
-],
-"features": [
-"500–800 kg/h",
-"1.5 kW, 2,800 rpm",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"500–800 kg/h"
-],
-[
-"Motor",
-"1.5 kW, 2,800 rpm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"LM40W": {
-"short": "Electric grape destemmer and crusher, about 1,500–2,000 kg per hour, food-safe painted body. Separates stems and cracks berries for wine making.",
-"body": [
-"Grapes go into the hopper; a rotating shaft pulls the berries off the stems, and rollers crack them open, ready for fermentation or pressing. Stems are ejected separately.",
-"The food-safe painted body suits small and mid-size wineries and home winemakers, running on 220 V."
-],
-"features": [
-"About 1,500–2,000 kg/h",
-"Destems and crushes",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"About 1,500–2,000 kg/h fresh grapes"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Body",
-"Food-safe painted"
-]
-]
-},
-"LM50SS": {
-"short": "Electric grape destemmer and crusher, about 2,000 kg per hour, semi-stainless body. Separates stems and cracks berries for wine making.",
-"body": [
-"Grapes go into the hopper; a rotating shaft pulls the berries off the stems, and rollers crack them open, ready for fermentation or pressing. Stems are ejected separately.",
-"The semi-stainless body suits small and mid-size wineries and home winemakers, running on 220 V."
-],
-"features": [
-"About 2,000 kg/h",
-"Destems and crushes",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"About 2,000 kg/h fresh grapes"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Body",
-"Semi-stainless"
-]
-]
-},
-"LM50SS1": {
-"short": "Electric grape destemmer and crusher, about 2,000 kg per hour, full stainless steel body. Separates stems and cracks berries for wine making.",
-"body": [
-"Grapes go into the hopper; a rotating shaft pulls the berries off the stems, and rollers crack them open, ready for fermentation or pressing. Stems are ejected separately.",
-"The full stainless steel body suits small and mid-size wineries and home winemakers, running on 220 V."
-],
-"features": [
-"About 2,000 kg/h",
-"Destems and crushes",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"About 2,000 kg/h fresh grapes"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Body",
-"Full stainless steel"
-]
-]
-},
-"LM50CAV": {
-"short": "Electric grape destemmer and crusher, about 2,000 kg per hour, semi-stainless body with stainless hopper stand. Separates stems and cracks berries for wine making.",
-"body": [
-"Grapes go into the hopper; a rotating shaft pulls the berries off the stems, and rollers crack them open, ready for fermentation or pressing. Stems are ejected separately.",
-"The semi-stainless body suits small and mid-size wineries and home winemakers, running on 220 V. Supplied with the KSP1 stainless hopper stand."
-],
-"features": [
-"About 2,000 kg/h",
-"Destems and crushes",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"About 2,000 kg/h fresh grapes"
-],
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Body",
-"Semi-stainless"
-]
-]
-},
-"UT05": {
-"short": "Manual grape crusher and destemmer, 400–700 kg per hour. Hand-cranked stem removal and crushing for home winemakers.",
-"body": [
-"Turn the crank and the UT05 strips berries from the stems and crushes them, ready for fermentation or pressing. No electricity needed."
-],
-"features": [
-"400–700 kg/h",
-"Hand-cranked",
-"Destems and crushes"
-],
-"specs": [
-[
-"Capacity",
-"400–700 kg/h"
-],
-[
-"Power",
-"Manual"
-]
-]
-},
-"LM30W": {
-"short": "Manual grape crusher with mixer, 600–1,300 kg per hour. Aluminium rollers, food-safe finish.",
-"body": [
-"A hand-cranked crusher with aluminium rollers that crack the berries, plus a mixer that keeps the hopper flowing."
-],
-"features": [
-"600–1,300 kg/h",
-"Aluminium rollers",
-"Mixer"
-],
-"specs": [
-[
-"Capacity",
-"600–1,300 kg/h"
-],
-[
-"Power",
-"Manual"
-],
-[
-"Rollers",
-"Aluminium"
-]
-]
-},
-"GCS": {
-"short": "Manual grape crusher, 500–1,000 kg per hour, aluminium rollers.",
-"body": [
-"A simple, robust hand-cranked crusher for cracking grapes before fermentation."
-],
-"features": [
-"500–1,000 kg/h",
-"Aluminium rollers",
-"Manual"
-],
-"specs": [
-[
-"Capacity",
-"500–1,000 kg/h"
-],
-[
-"Power",
-"Manual"
-],
-[
-"Rollers",
-"Aluminium"
-]
-]
-},
-"C50": {
-"short": "Home olive cracker and slitter, 2 in 1, stainless steel. Cracks 50–80 kg or slits 90–130 kg of olives per hour for curing.",
-"body": [
-"Preparing table olives at home means cracking or slitting each one so brine can enter. The C50 does both: 50–80 kg per hour cracking, or 90–130 kg per hour slitting."
-],
-"features": [
-"Cracks and slits",
-"Up to 130 kg/h",
-"Stainless steel",
-"Household power"
-],
-"specs": [
-[
-"Cracking",
-"50–80 kg/h"
-],
-[
-"Slitting",
-"90–130 kg/h"
-],
-[
-"Material",
-"Stainless steel"
-],
-[
-"Power supply",
-"Household electricity"
-]
-]
-},
-"C2": {
-"short": "Hand olive cracker with adjustable crack depth for different olive sizes.",
-"body": [
-"A small, economical tool for cracking table olives before curing. Adjust it to the size of your olives."
-],
-"features": [
-"Adjustable",
-"Manual",
-"Economical"
-],
-"specs": [
-[
-"Power",
-"Manual"
-]
-]
-},
-"ZY100": {
-"short": "Petrol-powered olive leaf separator. Removes leaves from olives on the harvest net, right in the grove.",
-"body": [
-"After shaking, olives fall onto the nets with plenty of leaves. The ZY100 blows the leaves out with a four-stroke petrol engine, so clean olives go into the crates."
-],
-"features": [
-"Removes leaves in the field",
-"4-stroke petrol engine"
-],
-"specs": [
-[
-"Power",
-"4-stroke petrol engine"
-]
-]
-},
-"S90": {
-"short": "Stainless tomato paste mixer with 166 L cauldron and fire pit. 1 hp motor stirs while the paste cooks, so it never burns.",
-"body": [
-"Traditional tomato and pepper paste needs hours of stirring. The S90 does it for you: a 1 hp motor turns the paddle in a 90 × 30 cm, 166-litre cauldron of 304 stainless steel over its own fire pit."
-],
-"features": [
-"166 L 304 stainless cauldron",
-"Fire pit included",
-"1 hp motor",
-"220 V"
-],
-"specs": [
-[
-"Cauldron",
-"90 × 30 cm, 166 L, 304 stainless"
-],
-[
-"Motor",
-"1 hp"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"BG300": {
-"short": "Bone crusher and grinder, 110–200 kg per hour, 5.5 kW. Grinds fresh or dry bones of cattle, poultry, fish and sheep.",
-"body": [
-"The BG300 breaks down animal bones, fresh or dry, into meal for animal feed or pet food. A 5.5 kW three-phase motor handles cattle, sheep, poultry and fish bones."
-],
-"features": [
-"110–200 kg/h",
-"5.5 kW",
-"Fresh or dry bones",
-"380 V"
-],
-"specs": [
-[
-"Capacity",
-"110–200 kg/h"
-],
-[
-"Motor",
-"5.5 kW"
-],
-[
-"Power supply",
-"380 V three-phase"
-]
-]
-},
-"EMC": {
-"short": "Euromill Compact grain and pulse mill without hopper, 1.0 kW. Two screens for coarse feed or fine corn meal, up to 300 kg/h.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (2 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; no hopper."
-],
-"features": [
-"300 kg/h coarse, 100 kg/h fine",
-"1.0 kW, 19,000 rpm",
-"2 screens",
-"No hopper"
-],
-"specs": [
-[
-"Motor",
-"1.0 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"300 kg/h coarse, 100 kg/h fine"
-],
-[
-"Hopper",
-"no hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"EM25WL": {
-"short": "Euromill 25WL hopperless grain mill, 1.0 kW, 19,000 rpm. Mills 300 kg/h coarse or 100 kg/h fine; feed it straight from a sack or bucket.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (4 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; no hopper."
-],
-"features": [
-"300 kg/h coarse, 100 kg/h fine",
-"1.0 kW, 19,000 rpm",
-"4 screens",
-"No hopper"
-],
-"specs": [
-[
-"Motor",
-"1.0 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"300 kg/h coarse, 100 kg/h fine"
-],
-[
-"Hopper",
-"no hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"EM25": {
-"short": "Euromill high-speed grain and pulse mill, 1.0 kW, up to 300 kg/h coarse or 100 kg/h fine, 25 L hopper. Grinds corn, wheat, barley and legumes.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (4 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; 25 L hopper."
-],
-"features": [
-"300 kg/h coarse, 100 kg/h fine",
-"1.0 kW, 19,000 rpm",
-"4 screens",
-"25 l hopper"
-],
-"specs": [
-[
-"Motor",
-"1.0 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"300 kg/h coarse, 100 kg/h fine"
-],
-[
-"Hopper",
-"25 L hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"EM25P": {
-"short": "Euromill high-speed grain and pulse mill, 1.0 kW, up to 300 kg/h coarse or 100 kg/h fine, 25 L plastic hopper. Grinds corn, wheat, barley and legumes.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (4 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; 25 L plastic hopper."
-],
-"features": [
-"300 kg/h coarse, 100 kg/h fine",
-"1.0 kW, 19,000 rpm",
-"4 screens",
-"25 l plastic hopper"
-],
-"specs": [
-[
-"Motor",
-"1.0 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"300 kg/h coarse, 100 kg/h fine"
-],
-[
-"Hopper",
-"25 L plastic hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"EM50": {
-"short": "Euromill high-speed grain and pulse mill, 1.3 kW, up to 350 kg/h coarse or 120 kg/h fine, 50 L hopper. Grinds corn, wheat, barley and legumes.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (4 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; 50 L hopper."
-],
-"features": [
-"350 kg/h coarse, 120 kg/h fine",
-"1.3 kW, 19,000 rpm",
-"4 screens",
-"50 l hopper"
-],
-"specs": [
-[
-"Motor",
-"1.3 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"350 kg/h coarse, 120 kg/h fine"
-],
-[
-"Hopper",
-"50 L hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"EM50P": {
-"short": "Euromill high-speed grain and pulse mill, 1.3 kW, up to 350 kg/h coarse or 120 kg/h fine, 50 L plastic hopper. Grinds corn, wheat, barley and legumes.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (4 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; 50 L plastic hopper."
-],
-"features": [
-"350 kg/h coarse, 120 kg/h fine",
-"1.3 kW, 19,000 rpm",
-"4 screens",
-"50 l plastic hopper"
-],
-"specs": [
-[
-"Motor",
-"1.3 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"350 kg/h coarse, 120 kg/h fine"
-],
-[
-"Hopper",
-"50 L plastic hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"EM60": {
-"short": "Euromill high-speed grain and pulse mill, 1.3 kW, up to 350 kg/h coarse or 120 kg/h fine, 60 L hopper. Grinds corn, wheat, barley and legumes.",
-"body": [
-"A 19,000 rpm motor and interchangeable screens (4 screens) let you choose the grind, from cracked feed to fine flour. Use it for corn meal, grinding wheat, barley or oats for animals, or milling sugar and spices.",
-"Runs on 220 V; 60 L hopper."
-],
-"features": [
-"350 kg/h coarse, 120 kg/h fine",
-"1.3 kW, 19,000 rpm",
-"4 screens",
-"60 l hopper"
-],
-"specs": [
-[
-"Motor",
-"1.3 kW, 19,000 rpm"
-],
-[
-"Capacity",
-"350 kg/h coarse, 120 kg/h fine"
-],
-[
-"Hopper",
-"60 L hopper"
-],
-[
-"Inlet",
-"3 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"DFC9": {
-"short": "Cyclone feed grinder, 3 kW, 400–600 kg per hour. Two screens (2 and 3 mm) for animal feed grinding on 220 V.",
-"body": [
-"The cyclone collector separates the ground feed from the air stream and drops it straight into a sack. Two screens give a fine or coarse grind."
-],
-"features": [
-"400–600 kg/h",
-"3 kW, 220 V",
-"Cyclone collector",
-"2 screens"
-],
-"specs": [
-[
-"Motor",
-"3 kW"
-],
-[
-"Capacity",
-"400–600 kg/h"
-],
-[
-"Screens",
-"2 mm and 3 mm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"GM100": {
-"short": "Home stone flour mill, 370 W, about 5–6 kg of flour per hour. Fresh wholegrain flour from wheat, rye, corn, rice and pulses.",
-"body": [
-"Natural millstones turn grain into fresh flour on demand, keeping more flavour and nutrients than shop-bought flour. The 370 W motor runs at 1,400 rpm; the hopper holds 1 kg."
-],
-"features": [
-"About 5–6 kg/h",
-"Stone grinding",
-"370 W",
-"1 kg hopper"
-],
-"specs": [
-[
-"Motor",
-"370 W, 1,400 rpm"
-],
-[
-"Capacity",
-"About 5–6 kg/h"
-],
-[
-"Hopper",
-"1 kg"
-],
-[
-"Dimensions",
-"26 × 20 × 42 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"GM200": {
-"short": "Home stone flour mill, 550 W, about 9–10 kg of flour per hour. Fresh wholegrain flour from wheat, rye, corn, rice and pulses.",
-"body": [
-"Natural millstones turn grain into fresh flour on demand, keeping more flavour and nutrients than shop-bought flour. The 550 W motor runs at 1,400 rpm; the hopper holds 1 kg."
-],
-"features": [
-"About 9–10 kg/h",
-"Stone grinding",
-"550 W",
-"1 kg hopper"
-],
-"specs": [
-[
-"Motor",
-"550 W, 1,400 rpm"
-],
-[
-"Capacity",
-"About 9–10 kg/h"
-],
-[
-"Hopper",
-"1 kg"
-],
-[
-"Dimensions",
-"26 × 20 × 42 cm"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"DM1509": {
-"short": "Home flour mill with stone and steel discs, 0.9 kW, 40–60 kg per hour. Mills wheat, corn, rice, buckwheat, chickpeas and soy.",
-"body": [
-"Switch between stone discs for fine flour and steel discs for feed. 14 cm stones, 0.9 kW motor on 220 V."
-],
-"features": [
-"40–60 kg/h",
-"Stone and steel discs",
-"0.9 kW, 220 V"
-],
-"specs": [
-[
-"Motor",
-"0.9 kW"
-],
-[
-"Discs",
-"Stone and steel"
-],
-[
-"Stones",
-"14 cm × 2 cm"
-],
-[
-"Capacity",
-"40–60 kg/h"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"OHFP150": {
-"short": "OH-FP150 feed pellet machine, 4.5 kW. Compact pellet mill for small and mid-size livestock and poultry farms.",
-"body": [
-"Turn ground grain and mash into firm feed pellets on the farm. The OH-FP150 is compact and runs on 380 V."
-],
-"features": [
-"4.5 kW",
-"Compact",
-"380 V"
-],
-"specs": [
-[
-"Motor",
-"4.5 kW"
-],
-[
-"Power supply",
-"380 V three-phase"
-]
-]
-},
-"KPM55": {
-"short": "Pelletmaster pellet machine, 5.5 kW, 70–80 kg per hour. For feed pellets on the farm.",
-"body": [
-"A sturdy 5.5 kW pellet press producing 70–80 kg of pellets per hour. Footprint 85 × 70 cm."
-],
-"features": [
-"70–80 kg/h",
-"5.5 kW",
-"380 V"
-],
-"specs": [
-[
-"Motor",
-"5.5 kW"
-],
-[
-"Capacity",
-"70–80 kg/h"
-],
-[
-"Dimensions",
-"85 × 70 × 112 cm"
-],
-[
-"Power supply",
-"380 V"
-]
-]
-},
-"MT50": {
-"short": "Hand corn sheller. Strips kernels from dry cobs for corn meal or poultry feed.",
-"body": [
-"A simple hand tool for twisting dry corn kernels off the cob, ideal for small poultry keepers and home corn meal."
-],
-"features": [
-"Manual",
-"For dry cobs"
-],
-"specs": [
-[
-"Power",
-"Manual"
-]
-]
-},
-"MT100": {
-"short": "Cast-iron hand-cranked corn sheller, 300–400 cobs per hour.",
-"body": [
-"Clamp it to a bench, feed the cobs and turn the crank. The cast body handles 300–400 cobs per hour."
-],
-"features": [
-"300–400 cobs/h",
-"Cast iron",
-"Hand crank"
-],
-"specs": [
-[
-"Power",
-"Manual"
-],
-[
-"Capacity",
-"300–400 cobs/h"
-],
-[
-"Body",
-"Cast iron"
-]
-]
-},
-"CTA1500": {
-"short": "Electric corn sheller, 1.5 kW, up to 2,500 kg of kernels per hour. For fully dry cob corn.",
-"body": [
-"A high-throughput sheller for farms: 2,500 kg of kernels per hour from completely dry cobs, on 220 V."
-],
-"features": [
-"Up to 2,500 kg/h",
-"1.5 kW, 220 V",
-"Dry cobs only"
-],
-"specs": [
-[
-"Motor",
-"1.5 kW"
-],
-[
-"Capacity",
-"Up to 2,500 kg/h"
-],
-[
-"Power supply",
-"220 V single-phase"
-]
-]
-},
-"ROCKET1": {
-"short": "Rocket big-bag discharge spout, 45 cm tall, 14 cm diameter. Controlled flow of 150–400 kg per minute from bulk bags.",
-"body": [
-"Fit it to a big bag to fill sacks, hoppers or machines in a controlled stream."
-],
-"features": [
-"150–400 kg/min",
-"14 cm diameter"
-],
-"specs": [
-[
-"Height",
-"45 cm"
-],
-[
-"Diameter",
-"14 cm"
-],
-[
-"Flow",
-"150–400 kg/min (depends on material)"
-]
-]
-},
-"ROCKET1B": {
-"short": "Rocket big-bag discharge spout, 48 cm tall, 14 cm diameter. Controlled flow of 150–400 kg per minute from bulk bags.",
-"body": [
-"Fit it to a big bag to fill sacks, hoppers or machines in a controlled stream."
-],
-"features": [
-"150–400 kg/min",
-"14 cm diameter"
-],
-"specs": [
-[
-"Height",
-"48 cm"
-],
-[
-"Diameter",
-"14 cm"
-],
-[
-"Flow",
-"150–400 kg/min (depends on material)"
-]
-]
-}
+ "FSP12W": {
+  "short": "FSP12W manual fruit and grape press with a 12 L wooden basket. A traditional screw press for pressing juice from grapes, fruit and vegetables at home.",
+  "body": [
+   "Wooden slat baskets are the classic look of a grape press, and the FSP12W keeps that tradition in a 12-litre size. It suits households and hobby growers who press modest amounts of grapes, apples or other fruit.",
+   "Operation takes three steps. Fill the wooden basket with chopped fruit and vegetables, or with grapes whose berries have been crushed. Turn the handle on top clockwise so the pressing plate bears down on the mash. When the juice stops running, take out the basket, tip the pomace into a separate container and get it ready for another pressing.",
+   "Wood and food-safe paint are the main materials. This manual fruit press needs no electricity, and its capacity sits between the mini kitchen press and the larger manual screw presses in the range."
+  ],
+  "features": [
+   "12 L traditional wooden basket",
+   "Hand-turned screw press",
+   "Pomace can be re-pressed",
+   "Food-safe paint and wood construction"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "12 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, wood"
+   ]
+  ]
+ },
+ "SSP-14S": {
+  "short": "SSP-14S compact manual fruit press for grapes, fruit and vegetables. A hand-turned screw press with a stainless steel basket for fresh juice at home.",
+  "body": [
+   "Households and hobby growers who want fresh juice from grapes, apples, berries or vegetables do not need a large press to get started. The SSP-14S is a compact manual fruit press built around a stainless steel basket and a frame in food-safe paint.",
+   "Its routine is simple. Chopped fruit or vegetables, or grapes with crushed berries, go into the basket; a clockwise turn of the handle on top brings the pressing plate down; and once the juice stops, the basket comes out so the pomace can be tipped into a separate container and pressed again.",
+   "The stainless steel basket is the part in contact with the fruit, which keeps cleaning quick after each session. Because it is hand-operated, this small grape press can be used anywhere, from the kitchen table to the garden shed."
+  ],
+  "features": [
+   "Stainless steel basket",
+   "Compact hand-turned screw press",
+   "For grapes, fruit and vegetables",
+   "Food-safe paint finish"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "15 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "FB18W": {
+  "short": "FB18W 18 L manual fruit press for grapes, fruit and vegetables. A traditional hand-turned screw press for home juice making in garden-sized batches.",
+  "body": [
+   "The FB18W is built on the traditional pressing method that has been used for many years to get juice from fruit and vegetables. With an 18-litre basket, this manual fruit press fits a home kitchen, garden or small farm.",
+   "Fill the basket with chopped fruit or vegetables, or with grapes that have been crushed first. As you turn the handle on top of the press clockwise, the pressing plate pushes down on the load and the juice flows out. A batch of grapes or apples can be worked through in stages, emptying the pomace between loads.",
+   "Pressing is done entirely by hand, so the press can be set up wherever it is needed, with no power connection, and the frame is finished with food-safe paint. If you prefer the same capacity on a stainless steel base, the CR18W is its sibling model."
+  ],
+  "features": [
+   "18 L basket for home batches",
+   "Hand-turned screw mechanism",
+   "Presses grapes, fruit and vegetables",
+   "Food-safe paint finish"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "18 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, wood"
+   ]
+  ]
+ },
+ "SP18W": {
+  "short": "SP18W 18 L manual fruit press with a wooden basket for grapes, fruit and vegetables. A hand-turned screw press for small batches of fresh juice at home.",
+  "body": [
+   "For a few crates of grapes or a crop of garden apples, a simple screw press is often all you need. The SP18W is an 18-litre manual fruit press with a traditional wooden basket and a frame finished in food-safe paint.",
+   "Each pressing starts with prepared fruit: chopped fruit and vegetables, or grapes crushed beforehand, go into the wooden chamber. A clockwise turn of the handle lowers the plate onto the load. When the juice stops, the basket comes out and the pomace can be loosened in a separate container and pressed a second time for a little extra juice.",
+   "There is no motor or power cable, so this grape press can be used in the garden, the cellar or on a farm without any setup."
+  ],
+  "features": [
+   "18 L traditional wooden basket",
+   "Hand-turned screw mechanism",
+   "Pomace can be pressed a second time",
+   "Food-safe paint finish"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "18 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, wood"
+   ]
+  ]
+ },
+ "CR18W": {
+  "short": "CR18W 18 L manual fruit and grape press on a stainless steel base. Hand-turned screw pressing for juice from grapes, fruit and vegetables in small batches.",
+  "body": [
+   "Small harvests from a garden vineyard or a few fruit trees do not need a big machine. The CR18W is an 18-litre manual fruit press that works on the classic pressing principle and stands on a stainless steel base.",
+   "Place chopped fruit, vegetables or grapes with their berries already crushed into the basket. Turning the press handle clockwise lowers the pressing plate onto the mash, and the juice is squeezed out through the basket. When a load is pressed, the pomace can be removed and the basket refilled.",
+   "Food-safe paint protects the frame, and the stainless steel base stands up to the acidic juice of grapes and fruit and is easy to wipe clean. Compared with the FB18W of the same size, the stainless steel base is what sets this grape press apart."
+  ],
+  "features": [
+   "18 L basket for small batches",
+   "Stainless steel base",
+   "Manual screw, no electricity needed",
+   "Food-safe paint finish"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "18 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "SSP-18S": {
+  "short": "SSP-18S manual grape press with an 18 L stainless steel basket. Turn the screw to press fresh juice from crushed grapes, fruit and vegetables by hand.",
+  "body": [
+   "If you want a stainless steel basket in the popular 18-litre size, the SSP-18S is a straightforward choice. This manual grape press works on the classic screw principle and handles grapes, fruit and vegetables.",
+   "Most of the result is decided before pressing starts: grapes give far more juice when the berries are crushed, and fruit or vegetables should be chopped. With the basket loaded, turning the handle clockwise brings the plate down on the mash, and the pomace can be pressed again once loosened.",
+   "The frame is coated in food-safe paint, and the stainless steel basket is easy to wash after the season. As a manual fruit press, it needs no power supply and suits home juice making, small orchards and garden vineyards."
+  ],
+  "features": [
+   "18 L stainless steel basket",
+   "Classic hand-turned screw",
+   "Pomace can be pressed again",
+   "Food-safe paint finish"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "18 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "SP30S": {
+  "short": "SP30S manual fruit and grape press with a 30 L basket. A hand-turned screw press for pressing juice from crushed grapes, fruit and vegetables.",
+  "body": [
+   "A 30-litre basket gives the SP30S enough room for serious home batches while keeping the simplicity of a hand-turned press. It is a manual fruit press for grapes, fruit and vegetables that works on the long-established screw principle.",
+   "The process has three steps. Fill the basket with chopped fruit or vegetables, or with grapes whose berries have been crushed. Turn the handle on top clockwise so the pressing plate pushes down on the mash and the juice runs out. When the flow stops, lift out the basket, transfer the pomace to another container and prepare it for a second pressing if needed.",
+   "The press is finished in food-safe paint and needs no electricity. Its 30-litre capacity makes this grape press a good fit for families and small growers who press a steady volume every harvest."
+  ],
+  "features": [
+   "30 L basket",
+   "Manual screw, no electricity needed",
+   "Pomace can be re-pressed",
+   "Food-safe paint finish"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "30 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "BSP36S": {
+  "short": "BSP36S manual fruit press with a 36 L stainless steel basket for grapes, fruit and vegetables. Traditional hand-turned screw pressing for fresh juice.",
+  "body": [
+   "The BSP36S follows the pressing method people have relied on for hundreds of years to get juice from fruit and vegetables. Its 36-litre basket suits growers who press grapes or fruit in bigger batches than a kitchen press can handle.",
+   "Using this manual fruit press is simple. First, load the stainless steel basket with chopped fruit or vegetables, or with grapes whose berries have already been crushed. Then turn the handle on top clockwise: the pressing plate moves down onto the mash and squeezes out the juice.",
+   "The frame is coated in food-safe paint, and the basket that holds the fruit is stainless steel, so it is easy to rinse after each pressing session. No electricity is needed, which also makes it a practical grape press for a farm shed or outdoor work area."
+  ],
+  "features": [
+   "36 L stainless steel basket",
+   "Hand-turned screw, no power needed",
+   "For grapes, fruit and vegetables",
+   "Food-safe painted frame"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "36 L"
+   ],
+   [
+    "Operation",
+    "Manual screw"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "FP45B": {
+  "short": "FP45B mini kitchen press with a 4.5 L stainless steel basket. A compact manual fruit press that squeezes about 1–2 kg of fruit or vegetables per load.",
+  "body": [
+   "Not every pressing job involves crates of grapes. The FP45B is a compact manual fruit press for the kitchen, with a 4.5-litre basket roughly the size of a 5-litre water bottle. Each load takes on average 1–2 kg of chopped or sliced fruit and vegetables.",
+   "Put the prepared fruit into the stainless steel chamber and turn the press handle clockwise. The pressing plate comes down onto the fruit and squeezes out the juice, which makes it handy for small quantities of fresh juice at home.",
+   "It is made from stainless steel and food-grade metal and works entirely by hand, so it needs no power socket. For larger quantities, one of the bigger manual screw presses in the range is the better choice."
+  ],
+  "features": [
+   "4.5 L stainless steel basket",
+   "About 1–2 kg per load",
+   "Compact size for kitchen use",
+   "Manual operation, no electricity"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "4.5 L"
+   ],
+   [
+    "Load",
+    "About 1–2 kg"
+   ],
+   [
+    "Materials",
+    "Stainless steel, food-safe metal"
+   ]
+  ]
+ },
+ "TSP45F": {
+  "short": "TSP45F Tommy mini kitchen press, 24 x 24 x 35 cm, with a stainless steel basket. This manual fruit press squeezes about 1.5–2.5 kg of fruit per load.",
+  "body": [
+   "The Tommy is a small manual fruit press that fits on a kitchen worktop, measuring 24 x 24 x 35 cm. Each load takes on average 1.5–2.5 kg of chopped or sliced fruit or vegetables.",
+   "Use is the same as on a full-size screw press, just at worktop scale: prepared fruit goes into the stainless steel basket, the handle on top turns clockwise, and the pressing plate squeezes out the juice. The pomace can then be pressed again.",
+   "With a stainless steel basket and a frame in food-safe paint, it is a practical kitchen press for anyone who prefers to make fresh juice by hand in small quantities. It needs no electricity, and its small footprint makes it easy to put away between uses."
+  ],
+  "features": [
+   "About 1.5–2.5 kg per load",
+   "Compact 24 x 24 x 35 cm footprint",
+   "Stainless steel basket",
+   "Manual operation, no electricity"
+  ],
+  "specs": [
+   [
+    "Load",
+    "About 1.5–2.5 kg"
+   ],
+   [
+    "Dimensions",
+    "24 × 24 × 35 cm"
+   ],
+   [
+    "Materials",
+    "Stainless steel, food-safe paint"
+   ]
+  ]
+ },
+ "KE20": {
+  "short": "Kriko20 grape press with a 20 L basket, driven by a 3-tonne jack in a frame built for 6 tonnes. Stainless steel food-contact parts for fruit and grape juice.",
+  "body": [
+   "Instead of a long screw and handle, the Kriko20 uses a 3-tonne jack to drive the pressing plate. It is an economical way to put real force on a 20-litre basket of grapes or fruit, and the frame is made from strong parts rated for a 6-tonne load.",
+   "Load the basket with prepared fruit, place the plate on top and pump the jack to press. Preparation matters: if you press grapes without crushing the berries and removing the stems first, 2–3 separate pressings of the same grapes may be needed to get the juice out. Running them through a crusher-destemmer beforehand saves that work.",
+   "All parts that come into contact with the juice are stainless steel. For a small winery or fruit grower who wants more pressing force than a manual screw press without moving to an electric unit, this jack-operated grape press is a practical middle step."
+  ],
+  "features": [
+   "20 L basket",
+   "Pressed with a 3-tonne jack",
+   "Frame rated for 6-tonne loads",
+   "Stainless steel food-contact parts"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "20 L"
+   ],
+   [
+    "Operation",
+    "Hydraulic jack"
+   ],
+   [
+    "Jack",
+    "3 t (frame rated 6 t)"
+   ],
+   [
+    "Materials",
+    "Stainless steel food-contact parts"
+   ]
+  ]
+ },
+ "SH50": {
+  "short": "SH50 jack-operated grape press with a 50 L basket and stainless steel food-contact parts. Comes with a wooden block and filter bag for high-pressure pressing.",
+  "body": [
+   "Some fruit simply needs more force than a hand screw can deliver. The SH50 is a jack-operated grape press built for pressing jobs that call for high pressure, with a hydraulic jack driving the plate down into a 50-litre basket.",
+   "It comes ready to work, with a wooden block and a filter bag included as standard equipment, so you can start pressing as soon as the grapes or fruit are prepared. The jack takes the place of a long screw, so high pressure is reached without heavy turning at a handle.",
+   "Every part that comes into contact with juice is stainless steel, which keeps cleaning simple during a busy harvest. With its 50-litre basket, the SH50 gives small wineries and cider makers jack-driven pressing on a larger volume than the Kriko20."
+  ],
+  "features": [
+   "50 L basket",
+   "Hydraulic jack pressing for high pressure",
+   "Wooden block and filter bag included",
+   "Stainless steel food-contact parts"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "50 L"
+   ],
+   [
+    "Operation",
+    "Hydraulic jack"
+   ],
+   [
+    "Materials",
+    "Stainless steel food-contact parts"
+   ]
+  ]
+ },
+ "KP3000": {
+  "short": "KP3000 vertical pneumatic grape press with a 50 L basket. A compressor inflates the bladder to press fruit and grapes with about 3 tonnes of force.",
+  "body": [
+   "The KP3000 is a vertical pneumatic grape press built around an inflatable bladder. Air from a compressor expands the bladder inside the 50-litre basket, and the mash is pressed against the basket walls with a force of about 3 tonnes, without the user having to turn a screw or pump a jack.",
+   "This method takes the physical effort out of pressing. Once the basket is loaded with crushed grapes or milled fruit, the compressor does the work and the juice drains out as the bladder expands, with even pressure all around the basket.",
+   "Because the power source is compressed air, you will need a compressor on site. For growers who already have one in the workshop, this bladder press is a convenient way to handle 50-litre batches of fruit and grapes."
+  ],
+  "features": [
+   "50 L basket",
+   "Pneumatic bladder pressing",
+   "About 3 tonnes of pressing force",
+   "Powered by an air compressor"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "50 L"
+   ],
+   [
+    "Power",
+    "Air compressor"
+   ],
+   [
+    "Pressure",
+    "About 3 t"
+   ]
+  ]
+ },
+ "HW40INOX": {
+  "short": "HW40INOX 40 L bladder press driven by mains water pressure up to 3 bar. All food-contact parts in SS304 stainless steel for clear, aromatic fruit juice.",
+  "body": [
+   "The HW40INOX brings bladder pressing to smaller producers. Inside the 40-litre cage, a bladder filled with mains water presses the fruit mash outwards with even pressure, which helps give clear, aromatic juice from grapes and fruit.",
+   "Water pressure from an ordinary supply line does the work, up to a maximum of 3 bar. There is no screw to turn and no heavy lifting: as the bladder fills, the pressure builds evenly on all sides of the mash and the juice drains from the cage.",
+   "Every part that touches the juice is made from SS304 stainless steel, which makes cleaning between batches straightforward. If you need more capacity and a tilting frame for emptying, the range also includes a larger tilting bladder press."
+  ],
+  "features": [
+   "40 L working volume",
+   "Mains water drive, max. 3 bar",
+   "SS304 stainless steel food-contact parts",
+   "Even pressure for clear juice"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "40 L"
+   ],
+   [
+    "Power",
+    "Mains water, max. 3 bar"
+   ],
+   [
+    "Materials",
+    "Stainless steel"
+   ]
+  ]
+ },
+ "HA80INOX": {
+  "short": "HA80INOX 90 L bladder press with tilting frame, powered by mains water at max. 3 bar. SS304 stainless steel build for clear, aromatic fruit and grape juice.",
+  "body": [
+   "A bladder press squeezes fruit with even pressure from an expanding bladder rather than a plate pushing down from above. The HA80INOX uses this water-powered method to give clear, aromatic juice from grapes and fruit, with a working volume of 90 litres.",
+   "The bladder is filled from the mains water supply, with a maximum water pressure of 3 bar. As it expands, it presses the mash outwards against the cage and the juice runs off. When pressing is finished, the tilting chassis lets you tip the press to empty the pomace instead of digging it out by hand.",
+   "The base plate, cage, pressing plate and tilting chassis are made of SS304 stainless steel. For wineries, cider makers and fruit growers who have outgrown a smaller bladder press, this tilting hydropress is the step up."
+  ],
+  "features": [
+   "90 L working volume",
+   "Runs on mains water, max. 3 bar",
+   "Tilting chassis for easy emptying",
+   "SS304 stainless steel cage and plates"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "90 L"
+   ],
+   [
+    "Power",
+    "Mains water, max. 3 bar"
+   ],
+   [
+    "Materials",
+    "Stainless steel"
+   ]
+  ]
+ },
+ "PT650E": {
+  "short": "PT650E hydraulic piston grape press with a 50 L basket and 1–6 tonne adjustable force. Electric 220 V press for high juice yield from fruit and vegetables.",
+  "body": [
+   "Grapes, apples, berries and vegetables all need different pressure to give up their juice. The PT650E is a hydraulic piston press designed for fruit, vegetables and especially grapes, and its piston force can be set between 1 and 6 tonnes to match whatever is in the basket.",
+   "The 50-litre basket is loaded with crushed grapes or milled fruit, and the electrically driven piston does the pressing. Compared with a manual screw press, this hydraulic grape press applies much more force with no physical effort, which raises the amount of juice you get from each batch.",
+   "It works on 220 V household electricity, and every part that touches the food is stainless steel. The PT650E is the press-only version of the PT650 Prestoo, so it suits growers who already have a fruit mill or a crusher-destemmer."
+  ],
+  "features": [
+   "Hydraulic piston, 1–6 tonnes adjustable",
+   "50 L basket",
+   "Runs on 220 V household power",
+   "Designed especially for grape pressing",
+   "Stainless steel food-contact parts"
+  ],
+  "specs": [
+   [
+    "Basket volume",
+    "50 L"
+   ],
+   [
+    "Press force",
+    "1–6 t adjustable"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Stainless steel food-contact parts"
+   ]
+  ]
+ },
+ "PT650": {
+  "short": "PT650 Prestoo hydraulic fruit press with a built-in fruit mill (400–600 kg per hour) and 50 L basket. Adjustable 1–6 tonne piston, runs on 220 V.",
+  "body": [
+   "Milling and pressing usually means two machines and a lot of carrying between them. The PT650 Prestoo puts both steps into one unit: a fruit mill that grinds fruit and vegetables without losing aroma or breaking the seeds, and a hydraulic fruit press that extracts the juice.",
+   "The mill handles 400–600 kg per hour, and the milled fruit goes into a 50-litre basket. Pressing is done by a hydraulic piston whose force can be set anywhere from 1 to 6 tonnes, so you can press soft fruit gently and give firmer fruit more pressure for a high juice yield.",
+   "The machine runs on 220 V household electricity, which makes it easy to install in a farm building or small processing room. All parts in contact with the food are stainless steel. If you already own a separate fruit mill, the PT650E offers the same press without the built-in mill."
+  ],
+  "features": [
+   "Fruit mill and hydraulic press in one",
+   "Mill capacity 400–600 kg per hour",
+   "Adjustable 1–6 tonne piston force",
+   "50 L basket",
+   "Runs on 220 V household power",
+   "Stainless steel food-contact parts"
+  ],
+  "specs": [
+   [
+    "Mill capacity",
+    "400–600 kg/h"
+   ],
+   [
+    "Basket volume",
+    "50 L"
+   ],
+   [
+    "Press force",
+    "1–6 t adjustable"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Stainless steel food-contact parts"
+   ]
+  ]
+ },
+ "PRO2": {
+  "short": "PRO2 grape pressing set: a DMCAV destemmer-crusher plus PT650E hydraulic press with 1–6 tonne force. About 250–500 kg of must per hour on 220 V power.",
+  "body": [
+   "The PRO2 pairs the two machines at the heart of small-scale wine pressing. The DMCAV destemmer-crusher separates the berries from the clusters and breaks them open, and the PT650E piston press then extracts the must with up to 6 tonnes of pressure, giving a very high juice yield.",
+   "Working as a pair, the set can produce on average 250–500 kg of must per hour, though the actual figure varies with how the machines are used. The press force is adjustable between 1 and 6 tonnes, so you can work gently or push for maximum extraction.",
+   "Both machines run on 220 V household electricity, and all parts in contact with the grapes and must are stainless steel. For growers moving from manual equipment to a mechanised grape crusher and press line, this set covers the whole process from cluster to must."
+  ],
+  "features": [
+   "DMCAV destemmer-crusher plus PT650E press",
+   "About 250–500 kg of must per hour",
+   "Press force adjustable from 1 to 6 tonnes",
+   "Runs on 220 V household power",
+   "Stainless steel food-contact parts"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 250–500 kg must/h"
+   ],
+   [
+    "Press force",
+    "1–6 t adjustable"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Stainless steel food-contact parts"
+   ]
+  ]
+ },
+ "EFC1500": {
+  "short": "EFC1500 electric fruit mill with a 1.5 kW, 2800 rpm motor on 220 V. Grinds 500–800 kg of fruit and vegetables per hour for pressing or fermentation.",
+  "body": [
+   "Whole fruit gives up very little juice in a press. It first needs to be milled into a pulp, and that is the job of the EFC1500, an industrial-type fruit mill made for preparing fruit and vegetables either for pressing or for going straight into fermentation.",
+   "A 1.5 kW motor running at 2800 rpm drives the mill, and hourly capacity is 500–800 kg depending on the fruit. Because it runs on 220 V household electricity, it can be set up in a farm building, a cider shed or a small processing room without a three-phase supply.",
+   "The machine has a food-safe painted finish. Placed in front of a screw, jack or hydraulic press, this fruit grinder turns a slow manual job into a steady flow of mash that is ready for the basket."
+  ],
+  "features": [
+   "500–800 kg per hour capacity",
+   "1.5 kW motor at 2800 rpm",
+   "Runs on 220 V household power",
+   "Prepares fruit for pressing or fermentation",
+   "Food-safe painted finish"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "500–800 kg/h"
+   ],
+   [
+    "Motor",
+    "1.5 kW, 2,800 rpm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "LM40W": {
+  "short": "LM40W electric grape destemmer and crusher with a 750 W, 1400 rpm motor. Handles about 1500–2000 kg of fresh grapes per hour on 220 V household power.",
+  "body": [
+   "Separating stems by hand slows down any harvest. The LM40W grape destemmer and crusher removes the berries from the stems and breaks them open in a single pass, designed to meet the production needs of small and medium-sized operations.",
+   "A 750 W motor running at 1400 rpm gives the machine stable, steady power, and average capacity is 1500–2000 kg of fresh grapes per hour. It runs on 220 V household electricity, so no special power connection is needed in the cellar or farm building.",
+   "The body has a food-safe painted finish. With stems removed and berries already broken, the grapes go straight to the press or the fermentation tank, which takes a slow manual job out of the busiest days of the season."
+  ],
+  "features": [
+   "Destems and crushes in one pass",
+   "About 1500–2000 kg of grapes per hour",
+   "750 W motor at 1400 rpm",
+   "Runs on 220 V household power",
+   "Food-safe painted body"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 1,500–2,000 kg/h fresh grapes"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Body",
+    "Food-safe painted"
+   ]
+  ]
+ },
+ "LM50SS": {
+  "short": "LM50SS grape destemmer and crusher with a semi-stainless body and 750 W, 1400 rpm motor. Processes about 2000 kg of fresh grapes per hour on 220 V.",
+  "body": [
+   "Destemming and crushing are the first steps after picking, and the LM50SS handles both at an average of 2000 kg of fresh grapes per hour. The stems are separated from the clusters and the berries are broken open, ready for the press or the fermentation tank.",
+   "Durability comes from a semi-stainless construction: many of the parts that touch the grapes are stainless steel, and the rest of the body is finished in food-safe plastic paint. The 750 W motor at 1400 rpm runs the mechanism steadily without strain.",
+   "The machine plugs into 220 V household electricity. If you also want an unloading stand with a stainless hopper, the same grape destemmer is available as the LM50CAV set, and a version with a full stainless steel body is offered as well."
+  ],
+  "features": [
+   "About 2000 kg of fresh grapes per hour",
+   "Semi-stainless body construction",
+   "Many food-contact parts in stainless steel",
+   "750 W motor at 1400 rpm",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 2,000 kg/h fresh grapes"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Body",
+    "Semi-stainless"
+   ]
+  ]
+ },
+ "LM50SS1": {
+  "short": "LM50SS1 full stainless steel grape destemmer and crusher with a 750 W, 1400 rpm motor. About 2000 kg of fresh grapes per hour on 220 V household power.",
+  "body": [
+   "Hygiene matters when grapes go straight from the machine into must. On the LM50SS1, both the body and all parts in contact with the grapes are made from stainless steel, which means high hygiene standards and a long working life.",
+   "This grape destemmer and crusher separates the berries from the stems and breaks them open at an average rate of 2000 kg of fresh grapes per hour. A 750 W motor running at 1400 rpm drives every part of the mechanism without strain, and the machine works on 220 V household electricity.",
+   "It is the professional, full stainless member of the LM50 family. Wineries that clean down equipment after every batch will appreciate surfaces that are easy to wash and resist corrosion."
+  ],
+  "features": [
+   "Full stainless steel body",
+   "All food-contact parts stainless steel",
+   "About 2000 kg of fresh grapes per hour",
+   "750 W motor at 1400 rpm",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 2,000 kg/h fresh grapes"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Body",
+    "Full stainless steel"
+   ]
+  ]
+ },
+ "LM50CAV": {
+  "short": "LM50CAV grape destemmer and crusher set: the LM50SS machine on a KSP1 stainless hopper stand. About 2000 kg of fresh grapes per hour, 750 W motor on 220 V.",
+  "body": [
+   "The LM50CAV is a complete package: an LM50SS grape destemmer and crusher together with a KSP1 grape unloading stand with a stainless steel hopper. Grapes can be emptied into the hopper rather than fed into the machine by hand, which makes feeding at harvest faster.",
+   "The machine itself has a semi-stainless body, with many of its food-contact parts made from stainless steel. A 750 W motor at 1400 rpm drives the whole mechanism smoothly, and average capacity is 2000 kg of fresh grapes per hour.",
+   "It runs on 220 V household electricity and is finished in stainless steel and food-safe plastic paint. For small wineries that already know they want the stand, ordering this grape crusher destemmer as a set saves sourcing the two parts separately."
+  ],
+  "features": [
+   "LM50SS machine plus KSP1 hopper stand",
+   "About 2000 kg of fresh grapes per hour",
+   "750 W motor at 1400 rpm",
+   "Semi-stainless body construction",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 2,000 kg/h fresh grapes"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Body",
+    "Semi-stainless"
+   ]
+  ]
+ },
+ "UT05": {
+  "short": "UT05 manual grape crusher and destemmer that separates berries from the stems and crushes them. Handles 400–700 kg of fresh grapes per hour by hand.",
+  "body": [
+   "The UT05 does two jobs without a motor: it removes the grape berries from the clusters and crushes them, so they are ready for pressing or for fermentation.",
+   "With a capacity of 400–700 kg of fresh grapes per hour, this manual grape crusher destemmer suits home winemakers and small vineyards that want to leave the stems out of the must but have no need for an electric machine. Because it works by hand, it can be set up anywhere, even far from a power socket.",
+   "The body has a food-safe painted finish. If you only need to crush the grapes and do not mind keeping the stems, one of the simpler manual crushers will do; if you want the stems out of the must, the UT05 is the manual option that handles both steps."
+  ],
+  "features": [
+   "Destems and crushes grapes",
+   "400–700 kg of fresh grapes per hour",
+   "Hand-operated, no electricity",
+   "Food-safe painted body"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "400–700 kg/h"
+   ],
+   [
+    "Power",
+    "Manual"
+   ]
+  ]
+ },
+ "LM30W": {
+  "short": "LM30W manual grape crusher with mixer and aluminium rollers. Crushes an average of 600–1300 kg of fresh grapes per hour for small wineries and hobbyists.",
+  "body": [
+   "The LM30W is a compact manual grape crusher designed for small and medium-sized operations as well as hobby winemakers. Turning the crank drives aluminium crushing rollers that break the grape berries open so the juice can be released in the press or during fermentation.",
+   "As its name says, this model is fitted with a mixer in addition to the crushing rollers. Average capacity is 600–1300 kg of fresh grapes per hour, more than the basic GCS crusher, which makes it a sensible choice when the harvest is a little bigger.",
+   "The machine has a food-safe painted body and runs entirely by hand, so you can take it wherever the harvest is being processed, with no cable or socket to worry about. Like other crushers in this group, it breaks the berries but is not a destemmer."
+  ],
+  "features": [
+   "600–1300 kg of fresh grapes per hour",
+   "Fitted with a mixer",
+   "Aluminium crushing rollers",
+   "Manual operation, no electricity"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "600–1,300 kg/h"
+   ],
+   [
+    "Power",
+    "Manual"
+   ],
+   [
+    "Rollers",
+    "Aluminium"
+   ]
+  ]
+ },
+ "GCS": {
+  "short": "GCS manual grape crusher with aluminium rollers that breaks an average of 500–1000 kg of fresh grapes per hour. Hand-operated and needs no electricity.",
+  "body": [
+   "Before grapes go into a press or a fermentation tank, the berries need to be broken open. The GCS is a manual grape crusher that does this with aluminium crushing rollers turned by hand.",
+   "Capacity averages 500–1000 kg of fresh grapes per hour, which is plenty for a home winery or a small vineyard at harvest time. Because it works by hand, the GCS can be used wherever the grapes are, in the yard, the cellar or next to the press, with no power supply.",
+   "The body has a food-safe painted finish, and the rollers are aluminium. Note that this machine crushes the grapes but does not remove the stems; if you want to keep stems out of the must, choose one of the destemmer-crusher models instead."
+  ],
+  "features": [
+   "500–1000 kg of fresh grapes per hour",
+   "Aluminium grape crushing rollers",
+   "Hand-operated, no power needed",
+   "Food-safe painted body"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "500–1,000 kg/h"
+   ],
+   [
+    "Power",
+    "Manual"
+   ],
+   [
+    "Rollers",
+    "Aluminium"
+   ]
+  ]
+ },
+ "C50": {
+  "short": "C50 electric olive cracker and slitter for home use, stainless steel. Cracks 50–80 kg or slits 90–130 kg of olives per hour in one 2-in-1 machine.",
+  "body": [
+   "Preparing table olives at home usually means cracking or slitting every olive by hand. The C50 is an olive cracking machine that combines both functions in one unit, made for people who want to prepare their own olives.",
+   "In cracking mode it handles 50–80 kg of olives per hour; in slitting mode, 90–130 kg per hour. Results depend on sorting. With ungraded olives the cracking success rate is around 60–80%, while with olives that have been graded by size and are suitable for cracking it reaches 95% and above. Grading the olives first is therefore well worth the effort.",
+   "The machine is made from stainless steel and runs on ordinary household electricity, so it can be used in a kitchen, garage or farm shop."
+  ],
+  "features": [
+   "Olive cracking and slitting in one machine",
+   "Cracks 50–80 kg per hour",
+   "Slits 90–130 kg per hour",
+   "95% and above success with graded olives",
+   "Stainless steel construction",
+   "Runs on household electricity"
+  ],
+  "specs": [
+   [
+    "Cracking",
+    "50–80 kg/h"
+   ],
+   [
+    "Slitting",
+    "90–130 kg/h"
+   ],
+   [
+    "Material",
+    "Stainless steel"
+   ],
+   [
+    "Power supply",
+    "Household electricity"
+   ]
+  ]
+ },
+ "C2": {
+  "short": "C2 olive cracker hand tool with cracking adjustable to the size of the olives. It also works as a walnut and hazelnut cracker for home kitchens.",
+  "body": [
+   "The C2 is a handy, economical olive cracker for anyone curing olives at home. The amount of cracking can be adjusted according to the size of the olives, so small and large fruit can both be handled with the same tool.",
+   "The same tool doubles as a walnut and hazelnut cracker, which makes it useful well beyond olive season. It is fully manual and needs no power, so it can be used at the kitchen table or out in the grove."
+  ],
+  "features": [
+   "Adjustable for different olive sizes",
+   "Also cracks walnuts and hazelnuts",
+   "Manual hand tool",
+   "Economical choice for home use"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Manual"
+   ]
+  ]
+ },
+ "ZY100": {
+  "short": "ZY100 olive leaf separator with a 4-stroke petrol engine. Separates leaves from olives collected on harvest nets, right in the grove without mains power.",
+  "body": [
+   "When olives are brought down onto a harvest net, a lot of leaves come down with them. The ZY100 olive leaf separator is built to do that sorting job: it separates the leaves from the olives that have been gathered on the net during harvest.",
+   "Clean olives matter whether the crop is going to the mill for oil or being prepared as table olives, and picking leaves out by hand takes a crew a long time. Doing it with a machine at the edge of the grove means the crates leave the field cleaner and the harvest moves on faster.",
+   "The machine is powered by a 4-stroke petrol engine, so it does not depend on a mains connection. That makes this olive cleaning machine easy to use wherever the nets are being emptied."
+  ],
+  "features": [
+   "Separates leaves from harvested olives",
+   "Works with olives gathered on harvest nets",
+   "4-stroke petrol engine",
+   "No mains electricity required in the field"
+  ],
+  "specs": [
+   [
+    "Power",
+    "4-stroke petrol engine"
+   ]
+  ]
+ },
+ "S90": {
+  "short": "S90 stainless steel tomato paste mixer set with fire pit and 166 L cauldron in 304 stainless steel, 90 x 30 cm. Driven by a 1.0 hp motor on 220 V power.",
+  "body": [
+   "Cooking tomato paste in a large cauldron means hours of stirring over an open fire. The S90 tomato paste mixer takes over that work with a motor-driven stirrer, and it is designed for small and medium-sized businesses as well as families who make their own paste at home.",
+   "It is supplied as a complete set: the mixing machine, a fire pit and a steel cauldron. The cauldron measures 90 cm in diameter and 30 cm in depth, holds 166 litres and is made from 304 stainless steel. The stirrer is driven by a 1.0 hp motor that runs on 220 V household electricity.",
+   "Because paste is cooked at high temperatures for a long time, the S90 is built from industrial materials that resist heat. With the stirring done by the machine, the cook can concentrate on the fire and the consistency of the paste instead of standing at the pot."
+  ],
+  "features": [
+   "Set with fire pit and steel cauldron",
+   "166 L cauldron, 90 x 30 cm",
+   "304 stainless steel cauldron",
+   "1.0 hp motor on 220 V",
+   "Heat-resistant industrial materials"
+  ],
+  "specs": [
+   [
+    "Cauldron",
+    "90 × 30 cm, 166 L, 304 stainless"
+   ],
+   [
+    "Motor",
+    "1 hp"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "BG300": {
+  "short": "BG300 bone crusher and grinder with a 5.5 kW motor on 380 V three-phase power. Grinds fresh or dry animal bones at 110–200 kg per hour to 5–60 mm.",
+  "body": [
+   "The BG300 is a bone grinder machine designed specifically for crushing animal bones, whether they are fresh or dry. Beef, poultry, fish and sheep bones can all be processed, along with other animal bones.",
+   "A 5.5 kW motor powers the crushing mechanism, and capacity is 110–200 kg per hour depending on the type and condition of the bones. The ground size ranges from 5 to 60 mm, so the output can be matched to the next step of your process.",
+   "This bone crusher runs on 380 V three-phase power, so it belongs in a workshop, farm processing unit or butchery with an industrial supply. For producers handling bones in regular volumes, it replaces slow manual breaking with a steady, controlled grinding process."
+  ],
+  "features": [
+   "Crushes fresh or dry animal bones",
+   "110–200 kg per hour capacity",
+   "Ground size between 5 and 60 mm",
+   "5.5 kW motor",
+   "Runs on 380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "110–200 kg/h"
+   ],
+   [
+    "Motor",
+    "5.5 kW"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ]
+  ]
+ },
+ "EMC": {
+  "short": "Euromill Compact hopperless grain mill with a 1.0 kW, 19000 rpm motor on 220 V. Grinds 300 kg/h coarse or 100 kg/h fine, with 2 screens included.",
+  "body": [
+   "The Euromill Compact strips the grain mill down to the essentials. There is no hopper, and it comes with 2 screens for 2 grinding sizes, which keeps it simple for users who only need a coarse and a fine setting.",
+   "Inside is a 1.0 kW motor running at 19000 rpm, giving 300 kg per hour of coarse grinding and 100 kg per hour of fine grinding on 220 V household electricity. Material is fed through a 3 cm inlet, from a container or chute of your choice.",
+   "Uses include making corn flour, grinding or cracking wheat, barley and oats for animal feed, and grinding sugar, salt, black pepper or red pepper, as long as the peppers are of a suitable size."
+  ],
+  "features": [
+   "Hopperless compact design",
+   "300 kg/h coarse, 100 kg/h fine",
+   "1.0 kW motor at 19000 rpm",
+   "2 screens for 2 grinding sizes",
+   "3 cm inlet"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.0 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "300 kg/h coarse, 100 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "No hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "EM25WL": {
+  "short": "Euromill 25WL hopperless grain mill with a 1.0 kW, 19000 rpm motor and 3 cm inlet. Grinds 300 kg/h coarse or 100 kg/h fine, with 4 screens included.",
+  "body": [
+   "Not every setup needs a hopper on the mill. The Euromill 25WL is the hopperless version of the Euromill 25 grain mill, for users who feed it from their own hopper, chute or container, or who simply want a more compact machine.",
+   "Performance is unchanged: a 1.0 kW motor at 19000 rpm on 220 V household electricity, with 300 kg per hour of coarse grinding and 100 kg per hour of fine grinding. Material enters through a 3 cm inlet.",
+   "Four screens of 2, 4, 6 and 8 mm give you four grinding sizes. Use this hopperless grain mill to make corn flour, to grind or crack wheat, barley and oats for feed, or to grind sugar, salt and black pepper."
+  ],
+  "features": [
+   "Hopperless design with 3 cm inlet",
+   "300 kg/h coarse, 100 kg/h fine",
+   "1.0 kW motor at 19000 rpm",
+   "4 screens: 2, 4, 6 and 8 mm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.0 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "300 kg/h coarse, 100 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "No hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "EM25": {
+  "short": "Euromill 25 grain mill with a 25 L hopper and 1.0 kW, 19000 rpm motor. Grinds 300 kg per hour coarse or 100 kg per hour fine, with 4 screens.",
+  "body": [
+   "The Euromill 25 is a modern grain mill for cereals and pulses that runs on ordinary 220 V household electricity. Its 1.0 kW motor turns at 19000 rpm, giving a capacity of 300 kg per hour for coarse grinding and 100 kg per hour for fine grinding.",
+   "Four screens come with the mill, with sizes of 2, 4, 6 and 8 mm, so the same machine can produce fine flour or a coarse kibble. Typical uses include making corn flour, grinding or cracking wheat, barley and oats for animal feed, and grinding sugar, salt or black pepper.",
+   "Grain is fed through a 25-litre hopper into a 3 cm inlet. For farms and small food businesses that need a versatile grain grinder without three-phase power, the Euromill 25 is a practical starting point in the series."
+  ],
+  "features": [
+   "25 L hopper",
+   "300 kg/h coarse, 100 kg/h fine",
+   "1.0 kW motor at 19000 rpm",
+   "4 screens: 2, 4, 6 and 8 mm",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.0 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "300 kg/h coarse, 100 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "25 L hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "EM25P": {
+  "short": "Euromill 25P grain mill with a 25 L plastic hopper. 1.0 kW, 19000 rpm motor on 220 V grinds 300 kg/h coarse or 100 kg/h fine through 4 screens.",
+  "body": [
+   "The 25P is the Euromill 25 grain mill fitted with a plastic hopper. Mechanically it is the same machine: a 1.0 kW motor at 19000 rpm, running on 220 V household electricity, with a capacity of 300 kg per hour for coarse grinding and 100 kg per hour for fine grinding.",
+   "Material is loaded into a 25-litre plastic hopper and enters the mill through a 3 cm inlet. Four screens of 2, 4, 6 and 8 mm let you choose how fine or coarse the output should be.",
+   "On the farm it grinds or cracks wheat, barley and oats for feed and turns maize into corn flour. In a food workshop it can also grind sugar, salt or black pepper. If you prefer a hopper in a different material or no hopper at all, other versions of the Euromill 25 are available."
+  ],
+  "features": [
+   "25 L plastic hopper",
+   "300 kg/h coarse, 100 kg/h fine",
+   "1.0 kW motor at 19000 rpm",
+   "4 screens from 2 to 8 mm",
+   "Grinds grain, pulses, sugar, salt and pepper"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.0 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "300 kg/h coarse, 100 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "25 L plastic hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "EM50": {
+  "short": "Euromill 50 grain and pulse mill with a 50 L hopper and 1.3 kW, 19000 rpm motor. Grinds 350 kg per hour coarse or 120 kg per hour fine on 220 V.",
+  "body": [
+   "Where a farm grinds larger amounts of grain at once, a bigger hopper and a stronger motor save time. The Euromill 50 holds 50 litres in its hopper and uses a 1.3 kW motor turning at 19000 rpm, for 350 kg per hour of coarse grinding or 120 kg per hour of fine grinding.",
+   "Four screens of 2, 4, 6 and 8 mm are included, so one grain mill can handle very different jobs: corn flour, ground or cracked wheat, barley and oats for animal feed, as well as sugar, salt and black pepper.",
+   "The mill runs on 220 V household electricity and is fed through a 3 cm inlet. It suits poultry and livestock keepers, small mills and food producers who grind larger batches and want a bigger hopper than the smaller Euromill models."
+  ],
+  "features": [
+   "50 L hopper",
+   "350 kg/h coarse, 120 kg/h fine",
+   "1.3 kW motor at 19000 rpm",
+   "4 screens: 2, 4, 6 and 8 mm",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.3 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "350 kg/h coarse, 120 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "50 L hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "EM50P": {
+  "short": "Euromill 50P grain mill with a 50 L plastic hopper and 1.3 kW motor at 19000 rpm. Grinds 350 kg/h coarse or 120 kg/h fine through 4 screens on 220 V.",
+  "body": [
+   "The Euromill 50P combines the 1.3 kW drive of the Euromill 50 with a 50-litre plastic hopper. The motor turns at 19000 rpm and delivers 350 kg per hour when grinding coarse and 120 kg per hour when grinding fine.",
+   "What you grind is up to you. Maize becomes corn flour; wheat, barley and oats can be ground or cracked for animal feed; sugar, salt and black pepper can be milled for the kitchen or a small food business. Four screens of 2, 4, 6 and 8 mm set the particle size.",
+   "Material enters through a 3 cm inlet, and the whole grain grinder runs on 220 V household electricity, so no special power connection is needed in the barn or workshop."
+  ],
+  "features": [
+   "50 L plastic hopper",
+   "350 kg/h coarse, 120 kg/h fine",
+   "1.3 kW motor at 19000 rpm",
+   "4 screens from 2 to 8 mm",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.3 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "350 kg/h coarse, 120 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "50 L plastic hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "EM60": {
+  "short": "Euromill 60 grain and pulse mill with a 60 L hopper and 1.3 kW, 19000 rpm motor. Grinds 350 kg/h coarse or 120 kg/h fine, including pepper, on 220 V.",
+  "body": [
+   "Fewer refills mean less standing at the machine. The Euromill 60 has a 60-litre hopper paired with a 1.3 kW motor turning at 19000 rpm. Output is 350 kg per hour for coarse grinding and 120 kg per hour for fine grinding.",
+   "Four screens give four different grinding sizes. Typical uses for this grain mill are making corn flour, grinding or cracking wheat, barley and oats for feed, grinding sugar and salt, and grinding black pepper or red pepper, provided the peppers are a suitable size for the inlet.",
+   "Material is fed through a 3 cm inlet, and the mill runs on 220 V household electricity. It is a good match for farms and small producers who grind in long sessions and want to load the hopper less often."
+  ],
+  "features": [
+   "60 L hopper",
+   "350 kg/h coarse, 120 kg/h fine",
+   "1.3 kW motor at 19000 rpm",
+   "4 screens for 4 grinding sizes",
+   "Also grinds black and red pepper"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.3 kW, 19,000 rpm"
+   ],
+   [
+    "Capacity",
+    "350 kg/h coarse, 120 kg/h fine"
+   ],
+   [
+    "Hopper",
+    "60 L hopper"
+   ],
+   [
+    "Inlet",
+    "3 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "DFC9": {
+  "short": "DFC9 cyclone feed grinder with a 3.0 kW motor on 220 V household power. Grinds 400–600 kg of feed per hour, with 2 screens for 2 grinding sizes.",
+  "body": [
+   "The DFC9 is a feed grinder with a cyclone, made for farms that crush and grind their own animal feed from grain and other crops instead of buying ready-ground feed.",
+   "Two separate screens are supplied, so you can grind to 2 different sizes: a fine 2 mm screen and a coarser 3 mm screen. Switching screens lets the same machine produce a finer meal or a coarser grind, depending on the animals you feed and how the feed will be used.",
+   "A 3.0 kW motor running on 220 V household electricity drives the mill, so no three-phase connection is required. Capacity is on average 400–600 kg per hour; the actual output varies with the type and condition of the crop being ground."
+  ],
+  "features": [
+   "400–600 kg per hour on average",
+   "3.0 kW motor on 220 V",
+   "Cyclone collection of ground feed",
+   "2 screens: 2 mm and 3 mm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "3 kW"
+   ],
+   [
+    "Capacity",
+    "400–600 kg/h"
+   ],
+   [
+    "Screens",
+    "2 mm and 3 mm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "GM100": {
+  "short": "GM100 home stone flour mill with a 370 W, 1400 rpm motor. Grinds about 100 grams of flour per minute (5–6 kg per hour) from a 1000 gram hopper.",
+  "body": [
+   "Freshly milled flour tastes different, and the GM100 lets you grind grains and dry foods at home in just the amounts you need. This home stone flour mill takes wheat, corn, rice, rye and many other products and grinds them to the fineness you choose.",
+   "A 370 W electric motor turning at 1400 rpm drives the stones. Output is about 100 grams of flour per minute, or 5–6 kg per hour, and the top hopper holds 1000 grams, so small batches can be ground as they are needed.",
+   "At 26 x 20 x 42 cm, the mill fits on a kitchen worktop and runs on 220 V household electricity. It is a practical choice for occasional baking; for daily milling, the GM200 offers a stronger motor."
+  ],
+  "features": [
+   "Stone grinding at home",
+   "370 W motor at 1400 rpm",
+   "About 5–6 kg of flour per hour",
+   "1000 gram top hopper",
+   "Compact 26 x 20 x 42 cm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "370 W, 1,400 rpm"
+   ],
+   [
+    "Capacity",
+    "About 5–6 kg/h"
+   ],
+   [
+    "Hopper",
+    "1 kg"
+   ],
+   [
+    "Dimensions",
+    "26 × 20 × 42 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "GM200": {
+  "short": "GM200 home stone flour mill with a 550 W, 1400 rpm motor for daily use. Grinds 150–180 grams of flour per minute, about 9–10 kg per hour, on 220 V.",
+  "body": [
+   "For households that bake every day, the GM200 is the stronger of the two home stone mills. Its 550 W motor gives more power than the GM100, which makes grinding more comfortable and stable, while the footprint stays the same at 26 x 20 x 42 cm.",
+   "The motor turns at 1400 rpm and produces 150–180 grams of flour per minute, around 9–10 kg per hour. The top hopper holds 1000 grams, and you can grind different grains and dry foods fresh, in exactly the quantity you need, without storing flour for weeks.",
+   "This home flour mill runs on 220 V household electricity and is suited to daily use in the kitchen, a small bakery or a farm shop that sells freshly milled flour."
+  ],
+  "features": [
+   "550 W motor at 1400 rpm",
+   "150–180 grams of flour per minute",
+   "About 9–10 kg per hour",
+   "1000 gram top hopper",
+   "Stone grinding for daily use"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "550 W, 1,400 rpm"
+   ],
+   [
+    "Capacity",
+    "About 9–10 kg/h"
+   ],
+   [
+    "Hopper",
+    "1 kg"
+   ],
+   [
+    "Dimensions",
+    "26 × 20 × 42 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "DM1509": {
+  "short": "DM1509 flour mill with stone and steel discs and a 0.9 kW motor on 220 V. Grinds 40–60 kg per hour of wheat, corn, rice and other grains, and feed.",
+  "body": [
+   "The DM1509 is a home-type flour mill for turning granular crops into flour. Wheat, corn, rice, buckwheat, chickpeas, soy, barley and rye can all be milled, which suits households, bakers and small farms that want fresh flour from their own grain.",
+   "It is fitted with both stone and steel discs, and the stones measure 14 cm in diameter and 2 cm in thickness. As the name indicates, the machine is not limited to flour: it can also be used for grinding feed.",
+   "A 0.9 kW motor drives the mill on 220 V household electricity. Capacity is 40–60 kg per hour and depends on the crop being ground. For larger volumes of feed, a dedicated feed grinder is the better fit, but for a farm kitchen this flour mill covers both jobs in one compact machine."
+  ],
+  "features": [
+   "Stone and steel grinding discs",
+   "Stones 14 cm diameter, 2 cm thick",
+   "40–60 kg per hour",
+   "0.9 kW motor on 220 V",
+   "Mills wheat, corn, rice, barley, rye and more"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "0.9 kW"
+   ],
+   [
+    "Discs",
+    "Stone and steel"
+   ],
+   [
+    "Stones",
+    "14 cm × 2 cm"
+   ],
+   [
+    "Capacity",
+    "40–60 kg/h"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "OHFP150": {
+  "short": "OH-FP150 feed pellet machine on 380 V three-phase power with gearbox drive. Makes up to 150 kg of feed pellets per hour through a 150 mm, 3.8 mm-hole die.",
+  "body": [
+   "Making your own feed pellets lets a farm turn ground grain and other ingredients into a compact, easy-to-handle feed. The OH-FP150 is a compact feed pellet machine designed for small and medium-sized operations that want to produce pellets on site.",
+   "Power comes from a 380 V three-phase supply, and the drive is transmitted through a gearbox. Maximum capacity is 150 kg of pellets per hour. The standard die is 150 mm with 3.8 mm holes, which sets the diameter of the finished pellets.",
+   "Operation is kept simple with start and stop button control. For a complete feed line, place the pellet mill after a feed grinder so the ground material can go straight into the machine, and make sure a three-phase connection is available where it will be installed."
+  ],
+  "features": [
+   "Up to 150 kg of pellets per hour",
+   "Runs on 380 V three-phase power",
+   "Gearbox transmission for the drive",
+   "150 mm die with 3.8 mm holes",
+   "Start and stop button control"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "4.5 kW"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ]
+  ]
+ },
+ "KPM55": {
+  "short": "Pelletmaster pellet machine with a 5.5 kW motor on 380 V industrial power. Produces 70–80 kg of pellets per hour in an 85 x 70 x 112 cm frame.",
+  "body": [
+   "The Pelletmaster is a pellet machine for farms and workshops that want to make their own pellets on site instead of buying them in.",
+   "A 5.5 kW motor drives the machine, and output is 70–80 kg per hour. It requires a 380 V industrial power supply, so check that a three-phase connection is available where you plan to install it; a workshop or farm building with an industrial supply is the natural home for it.",
+   "The machine measures 85 x 70 x 112 cm, which is worth allowing for when you lay out the work area. Placing it close to where the raw material is prepared keeps handling to a minimum, both when feeding the machine and when collecting the finished pellets."
+  ],
+  "features": [
+   "70–80 kg of pellets per hour",
+   "5.5 kW motor",
+   "Runs on 380 V industrial power",
+   "Footprint 85 x 70 x 112 cm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "5.5 kW"
+   ],
+   [
+    "Capacity",
+    "70–80 kg/h"
+   ],
+   [
+    "Dimensions",
+    "85 × 70 × 112 cm"
+   ],
+   [
+    "Power supply",
+    "380 V"
+   ]
+  ]
+ },
+ "MT50": {
+  "short": "MT50 manual corn sheller that separates kernels from the cob. A handy hand-operated tool for making corn flour or feeding poultry from your own maize.",
+  "body": [
+   "The MT50 is a simple manual corn sheller that separates the kernels from the cob. It is a useful tool for anyone who makes corn flour at home, needs to strip maize from the cob, or keeps poultry and feeds them their own corn.",
+   "Because it is hand-operated, the MT50 needs no electricity and can be used wherever the corn is stored, in the barn, the shed or the yard. For larger amounts of maize, a higher-capacity or electric corn sheller will get through the crop faster."
+  ],
+  "features": [
+   "Separates corn kernels from the cob",
+   "Hand-operated, no electricity",
+   "For corn flour or poultry feed",
+   "Usable anywhere the corn is stored"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Manual"
+   ]
+  ]
+ },
+ "MT100": {
+  "short": "MT100 hand-operated corn sheller with a cast body that separates kernels from the cob. Processes an average of 300–400 corn cobs per hour by hand.",
+  "body": [
+   "The MT100 is a manual corn sheller for separating maize kernels from the cob without a motor. It has a cast body and handles an average of 300–400 cobs per hour.",
+   "It suits poultry keepers, smallholders and anyone who shells corn for feed or flour in modest amounts. With no power needed, it can be used in the barn, the yard or the field. For larger daily volumes, an electric corn sheller is the next step."
+  ],
+  "features": [
+   "300–400 corn cobs per hour",
+   "Cast body construction",
+   "Hand-operated, no power needed",
+   "Separates kernels from the cob"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Manual"
+   ],
+   [
+    "Capacity",
+    "300–400 cobs/h"
+   ],
+   [
+    "Body",
+    "Cast iron"
+   ]
+  ]
+ },
+ "CTA1500": {
+  "short": "CTA1500 electric corn sheller that strips kernels from fully dry cobs at 2500 kg per hour. A 1.5 kW motor running on 220 V household electricity.",
+  "body": [
+   "Shelling a season's maize by hand is slow, tiring work. The CTA1500 corn sheller separates the kernels from the cob at a rate of 2500 kg of corn per hour, which makes it well suited to busy periods when large amounts of maize need to be processed.",
+   "Its 1.5 kW motor provides efficient, continuous operation, and because it runs on 220 V household electricity it can be used on farms without a three-phase supply. Plug it in where the dried cobs are stored and the shelling can be done on the spot.",
+   "One condition is important: the machine is suitable only for completely dry corn on the cob. Make sure the cobs are fully dried before shelling to get clean separation; damp cobs are outside what this sheller is made for."
+  ],
+  "features": [
+   "2500 kg of corn per hour",
+   "1.5 kW motor",
+   "Runs on 220 V household power",
+   "For fully dry corn cobs only"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1.5 kW"
+   ],
+   [
+    "Capacity",
+    "Up to 2,500 kg/h"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "ROCKET1": {
+  "short": "ROCKET1 big bag discharge spout, 45 cm high and 14 cm in diameter. Empties bulk bags at 150–400 kg per minute, depending on the material's density.",
+  "body": [
+   "Emptying a big bag by cutting it open is messy and hard to control. The ROCKET1 is a big bag discharge spout that lets bulk material run out of the bag in a steady, controlled stream instead.",
+   "It is 45 cm high with a diameter of 14 cm. Flow rate is 150–400 kg per minute, depending on the density of the material being discharged, so light materials will run at the lower end of the range and dense materials at the higher end. A slightly taller version, the ROCKET1B, is also available."
+  ],
+  "features": [
+   "Height 45 cm, diameter 14 cm",
+   "Flow of 150–400 kg per minute",
+   "Flow depends on material density",
+   "For emptying big bags in a controlled stream"
+  ],
+  "specs": [
+   [
+    "Height",
+    "45 cm"
+   ],
+   [
+    "Diameter",
+    "14 cm"
+   ],
+   [
+    "Flow",
+    "150–400 kg/min (depends on material)"
+   ]
+  ]
+ },
+ "ROCKET1B": {
+  "short": "ROCKET1B big bag discharge spout, 48 cm high with a 14 cm diameter. Discharges bulk material at 150–400 kg per minute, depending on its density.",
+  "body": [
+   "The ROCKET1B is a big bag discharge spout for emptying bulk bags without cutting them open. It measures 48 cm in height and 14 cm in diameter, a little taller than the ROCKET1.",
+   "Material flows through the spout at 150–400 kg per minute. The exact rate depends on the density of what you are discharging: lighter material runs towards the lower figure, denser material towards the higher one. It works whether you are filling smaller containers or feeding the next step of your process."
+  ],
+  "features": [
+   "Height 48 cm, diameter 14 cm",
+   "Flow of 150–400 kg per minute",
+   "Rate depends on material density",
+   "Controlled discharge from big bags"
+  ],
+  "specs": [
+   [
+    "Height",
+    "48 cm"
+   ],
+   [
+    "Diameter",
+    "14 cm"
+   ],
+   [
+    "Flow",
+    "150–400 kg/min (depends on material)"
+   ]
+  ]
+ }
 }

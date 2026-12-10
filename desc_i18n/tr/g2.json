@@ -1,0 +1,2501 @@
+{
+ "MX25K": {
+  "name": "MX25K Katlı Kurutma Makinesi Besleme Konveyörü",
+  "short": "MX25E ve MX25P katlı ceviz kurutma makineleri için besleme konveyörü: 6,5 m PVC bant, hız ayarı ve tercihinize göre 220 V ya da 380 V elektrik.",
+  "body": [
+   "MX25K, katlı ceviz kurutma makinesinin yükleme halkasıdır. Özellikle MX25E ve MX25P için üretilen bu kurutma besleme konveyörü, cevizi 6,5 m uzunluğundaki PVC bant üzerinde yukarı taşıyıp kurutma makinesine boşaltır; böylece kurutmanın başında kimse kasa kaldırmak ya da kürekle ürün atmak zorunda kalmaz.",
+   "EKO modelden temel farkı hız ayarıdır. Bant hızını kurutma makinesinin ürünü alabildiği hıza göre ayarlamak, girişte beslemenin düzenli kalmasına yardımcı olur. Farklı bir ceviz iriliği ya da nem seviyesi akışı değiştirdiğinde hattı durdurmak yerine bandı hızlandırır veya yavaşlatırsınız.",
+   "Elektrik bağlantısı size kalmış: kurutma alanınızdaki tesisata göre 220 V ya da 380 V seçebilirsiniz."
+  ],
+  "features": [
+   "MX25E ve MX25P kurutma makinelerini beslemek için tasarlandı",
+   "6,5 m PVC konveyör bant",
+   "Ayarlanabilir bant hızı",
+   "Tercihe göre 220 V veya 380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "6,5 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Hız",
+    "Ayarlanabilir"
+   ],
+   [
+    "Uyumlu makineler",
+    "MX25E, MX25P"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V"
+   ]
+  ]
+ },
+ "MX25KEKO": {
+  "name": "MX25K EKO Katlı Kurutma Makinesi Besleme Konveyörü",
+  "short": "MX25E ve MX25P katlı kurutma makineleri için MX25K EKO ceviz besleme konveyörü: MX25K ile aynı 6,5 m PVC bant, hız ayarı yok. 220 V veya 380 V.",
+  "body": [
+   "Her kurutma alanında değişken bant hızına ihtiyaç yoktur. MX25K EKO, standart MX25K’nın temel özelliklerini korur: MX25E ve MX25P katlı kurutma makinelerini yüklemeye göre ölçülendirilmiş 6,5 m PVC bant. Hız ayarı ise bu modelde yoktur.",
+   "Bu yüzden bu ceviz kurutma besleme konveyörü, her sezon aynı ürünün kurutulduğu ve besleme hızının pek değişmediği işletmeler için pratik bir seçimdir. Ceviz, bant üzerinde zemin seviyesinden kurutma makinesinin girişine tek ve sabit bir hızla çıkar; olağan bir kurutma döngüsü için gereken de budur.",
+   "Elektriği işletmenize göre 220 V ya da 380 V olarak seçin. Farklı kuruyemişler arasında geçiş yapmayı düşünüyor ya da besleme hızını ince ayarlamak istiyorsanız, hız ayarlı standart MX25K daha uygun olur."
+  ],
+  "features": [
+   "MX25E ve MX25P kurutma makinelerini beslemek için üretildi",
+   "6,5 m PVC konveyör bant",
+   "Hız ayarı olmayan sade tasarım",
+   "Tercihe göre 220 V veya 380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "6,5 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Uyumlu makineler",
+    "MX25E, MX25P"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V"
+   ]
+  ]
+ },
+ "NUTMEC1": {
+  "name": "NUTMEC1 İkili Silo Altı Boşaltma Konveyörü",
+  "short": "İki adet 5200 veya 6500 serisi kuruyemiş kurutma makinesini tek bir 6,5 m modüler banda boşaltan ve Boost 1900Z ayırıcıyı doğrudan besleyen silo altı konveyörü.",
+  "body": [
+   "Silo tipi kurutma makinelerini çift olarak çalıştıran tesislerde boşaltma çoğu zaman bütün iş gününü aksatır. NUTMEC1 silo altı boşaltma konveyörü, iki adet 5200 veya 6500 serisi kurutma makinesinin altına yerleşir ve her ikisinden çıkan kurumuş ürünü tek bir 6,5 m modüler bant üzerinde toplar.",
+   "Yerleşim, boşaltılan ürünün arada başka bir elleçleme olmadan doğrudan Boost 1900Z boş ve çürük ceviz ayırma makinesine yüklenebileceği şekilde tasarlandı. Konveyör standart olarak sabit hızda çalışır; akışı bir sonraki makineye uydurmak isterseniz hız ayarı opsiyonel olarak sunulur.",
+   "Frenli tekerlekler üzerinde durur; boşaltma için yerine sürülüp orada sabitlenebilir. Elektrik, işletmenize göre 220 V veya 380 V olarak seçilir."
+  ],
+  "features": [
+   "İki adet 5200 veya 6500 serisi kurutma makinesini boşaltır",
+   "6,5 m modüler bant",
+   "Doğrudan Boost 1900Z’ye yükler",
+   "Konumlandırma için frenli tekerlekler",
+   "Sabit hız, opsiyonel hız ayarı",
+   "220 V veya 380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "6,5 m"
+   ],
+   [
+    "Bant",
+    "Modüler"
+   ],
+   [
+    "Uyumlu makineler",
+    "5200 ve 6500 serisi kurutma makineleri"
+   ],
+   [
+    "Hareket",
+    "Frenli tekerlekler"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V"
+   ]
+  ]
+ },
+ "NUTMEC2": {
+  "name": "NUTMEC2 Silo Altı Boşaltma Konveyörü",
+  "short": "Tek bir 5200 veya 6500 serisi kuruyemiş kurutma makinesi için kompakt 2,5 m silo altı boşaltma konveyörü. Modüler bant, frenli tekerlek; Boost 1900Z’yi besler.",
+  "body": [
+   "NUTMEC2, NUTMEC1 silo altı boşaltma konveyörünün tek kurutma makinesine yönelik versiyonudur. 2,5 m uzunluğuyla tek bir 5200 veya 6500 serisi silo tipi kurutma makinesinin altına sığar, boşaltılan kuru ürünü toplar ve modüler bant üzerinde bir sonraki aşamaya taşır.",
+   "Bu aşama genellikle temizliktir: konveyör, Boost 1900Z boş ve çürük ceviz ayırma makinesini doğrudan besleyebilecek şekilde tasarlandı. Tek silo kurutma makinesi olan bir üretici için boşaltma ve ayırma, iki ayrı elleçleme işi olmaktan çıkıp tek ve kesintisiz bir akışa dönüşür.",
+   "Frenli tekerlekleri sayesinde kurutma makinesi doldurulurken kenara çekilir, boşaltma sırasında yerinde sabitlenir. Standart olarak sabit hızda çalışır, hız ayarı opsiyoneldir; 220 V veya 380 V elektrikle çalışır."
+  ],
+  "features": [
+   "Tek bir 5200 veya 6500 serisi kurutma makinesini boşaltır",
+   "2,5 m modüler bant",
+   "Doğrudan Boost 1900Z’ye yükler",
+   "Konumlandırma için frenli tekerlekler",
+   "Opsiyonel hız ayarı",
+   "220 V veya 380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "2,5 m"
+   ],
+   [
+    "Bant",
+    "Modüler"
+   ],
+   [
+    "Uyumlu makineler",
+    "5200 ve 6500 serisi kurutma makineleri"
+   ],
+   [
+    "Hareket",
+    "Frenli tekerlekler"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V"
+   ]
+  ]
+ },
+ "NUTMEC5": {
+  "name": "NUTMEC5 4 m Açılı Kurutma Makinesi Yükleme Konveyörü",
+  "short": "Ceviz, badem ve fındık için açılı kurutma makinesi yükleme konveyörü. 2600, 5200 ve 5500 serisi silo kurutma makinelerini 220 V ev elektriğiyle doldurur ve boşaltır.",
+  "body": [
+   "NUTMEC5, her silo tipi kurutma makinesinin ihtiyaç duyduğu iki iş için yapılmış açılı bir konveyör banttır: makineyi taze ürünle doldurmak ve kurutma bitince boşaltmak. Ceviz, badem, fındık ve benzeri kuruyemişler için tasarlanmıştır; 2600, 5200 ve 5500 serisi kurutma makineleriyle uyumludur.",
+   "Normal 220 V ev elektriğiyle çalışır, bu nedenle kurutma alanında trifaze bağlantıya gerek yoktur. Motor koruması tahriki korur; bant bir sezon boyunca kullanılıp esnediğinde bant gerginliği kolayca ayarlanır.",
+   "Endüstriyel kalitede malzemeden üretilmiştir ve uzun yıllar kullanılmak üzere tasarlanmıştır. Kurutma makinesi yükleme konveyörü olarak kullanıldığında, makinenin tepesindeki kova ve kasa işini düzenli bir ürün akışıyla değiştirir; aynı ünite kurumuş ürünü de geri çıkarır."
+  ],
+  "features": [
+   "Silo tipi kurutma makinelerini doldurur ve boşaltır",
+   "2600, 5200 ve 5500 serisi kurutma makinelerine uygun",
+   "220 V ev elektriğiyle çalışır",
+   "Tahrikte motor koruması",
+   "Kolay bant gerginliği ayarı"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "2600, 5200, 5500 serisi kurutma makineleri"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor koruması"
+   ]
+  ]
+ },
+ "NUTMEC7K": {
+  "name": "NUTMEC7K 5 m Yükseklik Ayarlı PVC Konveyör Bant",
+  "short": "2600, 5200, 5500 ve 6500 serisi kuruyemiş kurutma makinelerini yüklemek ve boşaltmak için 5 m yükseklik ayarlı PVC konveyör bant. 220 V ev elektriğiyle çalışır.",
+  "body": [
+   "Büyüyen bir işletmede kurutma makinelerinin hepsi nadiren aynı yüksekliktedir. NUTMEC7K bunu kolay yükseklik ayarıyla çözer; böylece tek bir 5 m PVC konveyör bant hem doldurma hem boşaltma için 2600, 5200, 5500 ve 6500 serisi kurutma makinelerine hizmet edebilir.",
+   "Ceviz, badem, fındık ve diğer kuruyemişler için tasarlanmıştır. Yüksek bir silo kurutma makinesinin tepesini beslemek için yukarı kaldırır, aynı konveyör kuru ürünü dışarı taşırken aşağı indirirsiniz. Bant gerginliği de kolayca ayarlanır; sık sık yeri ve açısı değiştirilen bir konveyörde bu önemlidir.",
+   "Standart 220 V ev elektriğiyle çalışır. Uzun yıllar çalışacak şekilde endüstriyel malzemeden üretilen NUTMEC7K, birden fazla kurutma makinesi modeli kullanan işletmeler için esnek bir kuruyemiş kurutma yükleme konveyörüdür."
+  ],
+  "features": [
+   "Kolay yükseklik ayarı",
+   "5 m PVC konveyör bant",
+   "2600, 5200, 5500 ve 6500 serisi kurutma makinelerine uygun",
+   "Basit bant gerginliği ayarı",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "5 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Yükseklik",
+    "Kolayca ayarlanabilir"
+   ],
+   [
+    "Uyumlu makineler",
+    "2600, 5200, 5500, 6500 serisi kurutma makineleri"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "NutmecS24": {
+  "name": "NutmecS24 2600 Litrelik Kuruyemiş Bekletme Kasası",
+  "short": "İşleme aşamaları arasında 2.600 litre ceviz veya badem alan NutmecS24 kuruyemiş bekletme kasası. Delikli metal gövdesi suyu süzer, tekerlekli yapısıyla taşınır.",
+  "body": [
+   "Soyma, yıkama, ayırma ve kurutma arasında ürünün bekleyeceği bir yere ihtiyaç vardır. NutmecS24, tam bu iş için 2.600 litrelik metal bir kuruyemiş bekletme kasasıdır: işleme sırasında ara tampon ya da işleme bittikten sonra ürünü taşımak için bir kap.",
+   "Delikli duvarları, yeni yıkanmış cevizin suyunun dipte birikmek yerine süzülmesini sağlar. Kasa tekerlekler üzerinde durur; bu sayede tesis içinde, örneğin yıkama makinesinin çıkışından kurutma makinesinin yükleme alanına kolayca taşınabilir.",
+   "Ceviz, badem ve benzeri kuruyemişlere uygundur. Hattaki bir makine durduğunda ürün yere yığılmak yerine kasada birikir; küçük işletmelere de ayrı partileri bir sonraki aşamaya kadar birbirinden ayrı tutmanın basit bir yolunu sunar."
+  ],
+  "features": [
+   "2.600 litre kuruyemiş kapasitesi",
+   "Su tahliyesi için delikli duvarlar",
+   "Kolay taşıma için tekerlekli taban",
+   "Aşamalar arasında bekletme ve taşıma için",
+   "Sağlam metal kasa yapısı"
+  ],
+  "specs": [
+   [
+    "Hacim",
+    "2.600 L"
+   ],
+   [
+    "Duvarlar",
+    "Delikli, suyu tahliye eder"
+   ],
+   [
+    "Hareket",
+    "Tekerlekli"
+   ]
+  ]
+ },
+ "NutmecS54": {
+  "name": "NutmecS54 7200 Litrelik Kuruyemiş Bekletme Kasası",
+  "short": "Ceviz ve badem tesisleri için 7.200 L büyük kuruyemiş bekletme kasası. Delikli metal duvarları ve tabanı ıslak cevizin suyunu süzer, kuru cevizi havalandırır.",
+  "body": [
+   "NutmecS54, 7.200 litre ceviz, badem veya benzeri kuruyemiş alan yüksek hacimli metal bir bekletme kasasıdır. Tesisler bu kasayı işleme makineleri arasında ara tampon olarak ya da işleme bittikten sonra ürünü sevkiyata kadar bekletmek için kullanır.",
+   "Yan duvarlardaki ve tabandaki delikler iki işe yarar. Yeni yıkanmış cevizde suyun en alt katmanın çevresinde birikmek yerine akıp gitmesini sağlar. Kurutulmuş cevizde ise aynı delikler havanın yığının içinden geçmesine izin verir.",
+   "Boyutu, soyma makinelerinin, ayırıcıların ve kurutma makinelerinin farklı hızlarda çalıştığı işleme tesislerine uygundur. Aralarındaki büyük bir tampon her makinenin kendi temposunda çalışmasını sağlar; dolu bir kasa hattı meşgul etmeden sevkiyat için kenara alınabilir."
+  ],
+  "features": [
+   "7.200 litre kuruyemiş kapasitesi",
+   "Delikli yan duvarlar ve taban",
+   "Yıkanmış cevizin suyunu süzer",
+   "Kurutulmuş cevizin havalanmasını sağlar",
+   "Tesis kullanımına uygun metal yapı"
+  ],
+  "specs": [
+   [
+    "Hacim",
+    "7.200 L"
+   ],
+   [
+    "Duvarlar",
+    "Delikli, suyu tahliye eder"
+   ]
+  ]
+ },
+ "SBK2": {
+  "name": "SBK2 İkili Silo Tipi Kurutma Dağıtım Konveyörü",
+  "short": "Birden fazla silo tipi kuruyemiş kurutma makinesini veya bekletme kasasını sırayla dolduran SBK2 dağıtım konveyörü. 5 m PVC bant, elektrikli kapaklar, 220/380 V.",
+  "body": [
+   "Bir tesiste birden fazla silo tipi kurutma makinesi olduğunda ürünü doğru makineye ulaştırmak başlı başına bir iş hâline gelir. SBK2 ikili silo dağıtım konveyörü, tek bir besleme noktasından birden fazla kurutma makinesini ve/veya birden fazla bekletme kasasını yüklemek için tasarlanmıştır.",
+   "Kuruyemiş 5 m uzunluğundaki PVC bant boyunca ilerler; çıkış kapakları elektrikli aktüatörlerle açılıp kapanır. Böylece operatör olukları elle taşımadan ürünü istediği kurutma makinesine veya kasaya yönlendirebilir.",
+   "5200 ve 6500 modellerinin E, M ve P versiyonları dahil olmak üzere 2600, 5200 ve 6500 serisi ceviz, badem ve fındık kurutma makineleriyle uyumludur. Elektrik, tesisinize göre 220 V veya 380 V olarak seçilir."
+  ],
+  "features": [
+   "Birden fazla kurutma makinesini veya bekletme kasasını yükler",
+   "Elektrikli aktüatörle açılan kapaklar",
+   "5 m PVC bant",
+   "2600, 5200 ve 6500 serisi kurutma makineleri için",
+   "220 V veya 380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "5 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Kapaklar",
+    "Elektrikli aktüatör"
+   ],
+   [
+    "Uyumlu makineler",
+    "2600, 5200, 6500 serisi kurutma makineleri"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V"
+   ]
+  ]
+ },
+ "TBK300": {
+  "name": "TBK300 Yatay Konveyörlü Ceviz Kabul Bunkeri",
+  "short": "Yatay konveyörlü TBK300 ceviz kabul bunkeri. Tam doluyken yaklaşık iki römork ceviz alır ve işleme hattını 380 V trifaze elektrikle düzenli olarak besler.",
+  "body": [
+   "Hasat günlerinde ceviz, hiçbir hattın işleyemeyeceği hızda gelir. TBK300 ceviz kabul bunkeri ürünün teslim alındığı noktadır: römorklar ürünü buraya boşaltır, yatay konveyör de cevizi düzenli bir hızla bir sonraki makineye doğru çeker.",
+   "Tam doluyken ortalama yaklaşık iki römork ceviz alır. Bu, bir sonraki römork bahçedeyken hatta çalışacak bir yedek sağlar; ceviz yere dökülüp tekrar kürekle toplanmak yerine römorktan bunkere, oradan işleme hattına gider.",
+   "Hattın başına yerleştirildiğinde sonraki makineler için dengeli bir tempo belirler. Ünite 380 V trifaze sanayi elektriğiyle çalışır; bu yüzden kabul noktasına trifaze bağlantı planlayın."
+  ],
+  "features": [
+   "Yaklaşık 2 römork ceviz kapasitesi",
+   "Yatay boşaltma konveyörü",
+   "Gelen ceviz için kabul noktası",
+   "İşleme hattına düzenli besleme",
+   "380 V trifaze elektrik"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 2 römork"
+   ],
+   [
+    "Besleme",
+    "Yatay konveyör"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ]
+  ]
+ },
+ "B130": {
+  "name": "B130 2+1 Ceviz Boylama Makinesi",
+  "short": "B130 2+1 ceviz boylama makinesi: kabuklu cevizi saatte 200–300 kg kapasiteyle küçük, orta ve jumbo olarak üç boya ayırır. Üç toplama kasası dahildir.",
+  "body": [
+   "Cevizi boyuna göre ayırmak, paketleme ve satış için homojen partiler elde etmenizi sağlar; B130 bu işi çiftlik ölçeğinde kolaylaştırır. Bu ceviz boylama makinesi, kabuklu cevizi biri 30 mm, diğeri 35 mm delikli iki eleme bölümü bulunan 130 cm’lik bir tamburda üç boya ayırır.",
+   "30 mm’ye kadar olan cevizler ilk bölümden ilk kasaya küçük boy olarak düşer. 30–35 mm arası cevizler orta boy olarak toplanır, daha iri olanlar ise tamburun sonuna kadar ilerleyip jumbo boy olarak çıkar. Makineyle birlikte her boy için bir tane olmak üzere üç plastik toplama kasası verilir.",
+   "220 V ev elektriğiyle saatte 200–300 kg kapasiteye sahiptir; üreticilere, çiftlik satış noktalarına ve kendi hasadını boylayan herkese uygundur."
+  ],
+  "features": [
+   "Üç boy: küçük, orta, jumbo",
+   "30 mm ve 35 mm tambur delikleri",
+   "130 cm boylama tamburu",
+   "Saatte 200–300 kg",
+   "220 V ev elektriği",
+   "3 plastik toplama kasası dahil"
+  ],
+  "specs": [
+   [
+    "Boy sayısı",
+    "3"
+   ],
+   [
+    "Delik çapları",
+    "30 mm ve 35 mm"
+   ],
+   [
+    "Tambur uzunluğu",
+    "130 cm"
+   ],
+   [
+    "Kapasite",
+    "200–300 kg/saat"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Paket içeriği",
+    "Boylama makinesi ve 3 plastik kasa"
+   ]
+  ]
+ },
+ "B130E": {
+  "name": "B130E 2+1 Ceviz Boylama Makinesi (Kasa Hariç)",
+  "short": "B130E ceviz boylama makinesi: kasasız gönderilen B130 2+1 makinesi. 130 cm tambur, 30 ve 35 mm delikler, 220 V ile saatte 200–300 kg cevizi üç boya ayırır.",
+  "body": [
+   "Kendi kasalarınız, çuvallarınız ya da kaplarınız varsa B130E size B130 ile aynı ceviz boylama makinesini, fotoğraflarda görülen plastik toplama kasaları olmadan sunar.",
+   "İçinde iki eleme bölgesine sahip aynı 130 cm’lik tambur bulunur. 30 mm’lik bölüm önce küçük cevizleri ayırır, 35 mm’lik bölüm orta boyu ayırır, en iri cevizler ise tamburun sonundan jumbo boy olarak çıkar. Sonuçta çuvallamaya veya satışa hazır, üç homojen boy grubunda kabuklu ceviz elde edersiniz.",
+   "Çalışma kapasitesi standart 220 V ev elektriğiyle saatte 200–300 kg’dır. Üç çıkışın altına kendi kaplarınızı yerleştirin; bu ceviz boylama makinesi kalibreye başlamaya hazırdır."
+  ],
+  "features": [
+   "B130 ile aynı boylama makinesi",
+   "Toplama kasaları dahil değildir",
+   "Üç boy çıkışı",
+   "30 mm ve 35 mm delikli bölümler",
+   "Saatte 200–300 kg",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Boy sayısı",
+    "3"
+   ],
+   [
+    "Delik çapları",
+    "30 mm ve 35 mm"
+   ],
+   [
+    "Tambur uzunluğu",
+    "130 cm"
+   ],
+   [
+    "Kapasite",
+    "200–300 kg/saat"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "B130F": {
+  "name": "B130F 2+1 Fındık Boylama ve Kalibre Makinesi",
+  "short": "B130F 2+1 fındık boylama makinesi: kabuklu fındığı 16 mm ve 18 mm deliklerden geçirerek saatte 300–400 kg kapasiteyle küçük, orta ve iri olarak kalibre eder.",
+  "body": [
+   "B130F, B130’un tambur prensibini fındığa uygular. Bu fındık boylama makinesi, 16 mm ve 18 mm eleme delikleriyle donatılmış 130 cm’lik bir tamburla kabuklu fındığı üç boy grubuna ayırır.",
+   "16 mm’ye kadar olan fındıklar ilk toplama kasasına düşer, 16–18 mm arası fındıklar sonra toplanır, en iri fındıklar ise tamburun sonundan çıkar. Kalibre edilmiş partileri boyuna göre pazarlamak daha kolaydır; ürününüzü kendiniz işlemeye devam ediyorsanız homojen fındık kırmada da daha düzgün sonuç verir.",
+   "Kapasite saatte 300–400 kg fındıktır ve her boy için bir tane olmak üzere üç plastik toplama kasası makineyle birlikte gelir; böylece makine kurulup bağlandığı anda fındık kalibresine başlanabilir."
+  ],
+  "features": [
+   "Kabuklu fındık için",
+   "16 mm ve 18 mm tambur delikleri",
+   "Üç boy: küçük, orta, iri",
+   "Saatte 300–400 kg",
+   "130 cm boylama tamburu",
+   "3 plastik toplama kasası dahil"
+  ],
+  "specs": [
+   [
+    "Boy sayısı",
+    "3"
+   ],
+   [
+    "Delik çapları",
+    "16 mm ve 18 mm"
+   ],
+   [
+    "Tambur uzunluğu",
+    "130 cm"
+   ],
+   [
+    "Kapasite",
+    "300–400 kg/saat"
+   ],
+   [
+    "Paket içeriği",
+    "Boylama makinesi ve 3 plastik kasa"
+   ]
+  ]
+ },
+ "BOOST1900E": {
+  "name": "Boost 1900E Boş ve Çürük Ceviz Ayırma Makinesi (Sürücülü, Dengeli Besleme)",
+  "short": "Dengeli fırçalı besleme ve elektronik kontrollü hava akışına sahip Boost 1900E boş ve çürük ceviz ayırma makinesi. 220 V ev elektriğiyle çalışır.",
+  "body": [
+   "Boş, iç doluluğu az ve çürük cevizler sağlam olanlardan daha hafiftir; Boost 1900E bu farktan yararlanır. Cevizler kontrollü bir hava akımından geçer; hava hafif cevizleri ve serbest kabuk parçalarını alıp götürürken dolu cevizler yoluna devam eder.",
+   "Bu modeli iki özellik tanımlar. Dengeleme fırçası gelen cevizi düzgün bir akışa yayar, böylece hava dalgalı yığınlarla değil sabit bir katmanla karşılaşır. Hava akışı ise elektronik sürücüyle ayarlanır ve hassas kontrol sağlar: kötü cevizi kaldıracak kadar hava, sağlam cevizi kaybettirecek kadar değil.",
+   "Motor korumalıdır ve makine 220 V ev elektriğiyle çalışır; bu sayede trifaze elektrik olmayan bir çiftlik binasına kurulabilir. Halk arasında ceviz üfleme makinesi olarak da bilinen bu boş ve çürük ceviz ayırma makinesi, üreticiler için pratik bir temizleme aşamasıdır."
+  ],
+  "features": [
+   "Boş ve çürük cevizleri ayırır",
+   "Serbest kabuk parçalarını temizler",
+   "Dengeli fırçalı besleme",
+   "Elektronik hava akışı ayarı",
+   "Tahrikte motor koruması",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Ayırma prensibi",
+    "Hava akımı, ağırlık farkıyla"
+   ],
+   [
+    "Besleme",
+    "Dengeli fırçalı besleyici"
+   ],
+   [
+    "Hava akışı ayarı",
+    "Elektronik sürücü"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor koruması"
+   ]
+  ]
+ },
+ "BOOST1900Z": {
+  "name": "Boost 1900Z Boş ve Çürük Ceviz Ayırma Makinesi (Yüksek İsabet Oranı)",
+  "short": "Dahili bant beslemeli ve hassas hava ayarlı Boost 1900Z boş ve çürük ceviz ayırma makinesi. 220 V ile saatte 500–700 kg, yüksek isabet oranıyla ayırma.",
+  "body": [
+   "Boost 1900Z’nin odak noktası isabettir. Diğer Boost hava ayırıcıları gibi ağırlık farkından yararlanır: iç doluluğu az, çürük ve boş cevizler ile kırık kabuk parçaları sağlam cevizden hafiftir ve akıştan üflenerek atılır.",
+   "Burada değişen besleme sistemidir. Dahili konveyör bant, cevizi hava kanalına düzenli bir hızla verir ve ayırma havası hassas biçimde ayarlanabilir; böylece makineyi ürününüze göre ayarlayıp sağlam cevizi ürün akışında tutabilirsiniz. Kapasite, yüksek isabetli ayırmayla saatte 500–700 kg’dır.",
+   "Kötü cevizi erken ayırmak, sonraki aşamaların yalnızca saklamaya değer cevizle uğraşması demektir. Motor koruması ve 220 V ev elektriğiyle bu boş ve çürük ceviz ayırma makinesi hem üreticilere hem küçük tesislere uygundur."
+  ],
+  "features": [
+   "Saatte 500–700 kg",
+   "Yüksek isabetli boş ceviz ayırma",
+   "Dahili besleme konveyör bandı",
+   "Hassas hava akışı ayarı",
+   "Tahrikte motor koruması",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "500–700 kg/saat"
+   ],
+   [
+    "Ayırma prensibi",
+    "Hava akımı, ağırlık farkıyla"
+   ],
+   [
+    "Besleme",
+    "Dahili konveyör bant"
+   ],
+   [
+    "Hava akışı ayarı",
+    "Hassas ayar"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor koruması"
+   ]
+  ]
+ },
+ "BOOST3200Z": {
+  "name": "Boost 3200Z Profesyonel Boş ve Çürük Ceviz Ayırma Makinesi",
+  "short": "İşleme hatları için Boost 3200Z profesyonel boş ve çürük ceviz ayırma makinesi: dahili konveyör besleme, hassas hava ayarı ve 380 V trifaze elektrik.",
+  "body": [
+   "Boost 3200Z, Boost ailesinin profesyonel ve trifaze üyesidir. İç doluluğu az, boş ve çürük cevizleri kırık kabuk parçalarıyla birlikte ağırlık farkına göre ayırır: hassas ayarlanmış hava akımı hafif malzemeyi kaldırırken sağlam ceviz yoluna devam eder.",
+   "Dahili konveyör bant ayırma bölgesini düzgün şekilde besler; makine çuvaldan elle beslenmek yerine bir işleme hattının içinde çalıştığında bu önemlidir. Ayırma havası çeşide ve ürünün durumuna göre hassas biçimde ayarlanabilir, böylece sağlam ceviz kaybı düşük tutulur.",
+   "Motor korumalı ve 380 V trifaze sanayi elektriğiyle çalışan bu boş ve çürük ceviz ayırma makinesi, ceviz hattında ayrı bir temizleme aşaması isteyen tesislere ve büyük üreticilere yöneliktir."
+  ],
+  "features": [
+   "Boş ve çürük cevizleri ayırır",
+   "Kırık kabuk parçalarını temizler",
+   "Dahili konveyör bant besleme",
+   "Hassas ayırma havası ayarı",
+   "Tahrikte motor koruması",
+   "380 V trifaze elektrik"
+  ],
+  "specs": [
+   [
+    "Ayırma prensibi",
+    "Hava akımı, ağırlık farkıyla"
+   ],
+   [
+    "Besleme",
+    "Dahili konveyör bant"
+   ],
+   [
+    "Hava akışı ayarı",
+    "Hassas ayar"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Koruma",
+    "Motor koruması"
+   ]
+  ]
+ },
+ "BOOST500Z": {
+  "name": "Boost 500Z Ceviz, Badem ve Fındık Kabuk Ayırma Makinesi",
+  "short": "Kırılmış ceviz, badem ve fındık için Boost 500Z kabuk ayırma makinesi. Hava akımı boş kabukları ayırır; 0,14 kW, 220 V, 125 × 50 × 60 cm.",
+  "body": [
+   "Kırma işleminden sonra iç ve kabuk, kırma makinesinden karışık hâlde çıkar. Boost 500Z kabuk ayırma makinesi, kontrollü bir hava akımıyla hafif ve boş kabuk parçalarını kaldırır; daha ağır içleri ve iç taşıyan kabukları bir sonraki aşama için geride bırakır.",
+   "Belirtilen ayırma oranı ürüne göre değişir: fındıkta %70–95, bademde %60–90. Cevizde bu oran %20–40’tır, çünkü kırmadan sonra ürünün daha büyük kısmı ceviz kabuğunun içinde kalma eğilimindedir.",
+   "Makinede 0,14 kW motor bulunur, 220 V ev elektriğiyle çalışır ve 125 × 50 × 60 cm ölçülerindedir; bir çiftlik atölyesinde ya da küçük bir işleme odasında kırma makinesinin yanına sığacak kadar küçüktür."
+  ],
+  "features": [
+   "Kırma sonrası kabuğu hava ile ayırma",
+   "Ceviz, badem ve fındık için",
+   "Fındıkta %70–95, bademde %60–90 ayırma",
+   "220 V ile 0,14 kW motor",
+   "Kompakt 125 × 50 × 60 cm gövde"
+  ],
+  "specs": [
+   [
+    "Ayırma oranı",
+    "Fındık %70–95, badem %60–90, ceviz %20–40"
+   ],
+   [
+    "Motor gücü",
+    "0,14 kW"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Ölçüler",
+    "125 × 50 × 60 cm"
+   ]
+  ]
+ },
+ "BOOST5100Z": {
+  "name": "Boost 5100Z Yüksek Kapasiteli Boş ve Çürük Ceviz Ayırma Makinesi",
+  "short": "İşleme tesisleri için Boost 5100Z yüksek kapasiteli boş ve çürük ceviz ayırma makinesi: saatte 2.000–3.000 kg, 5,5 kW, elektronik fan kontrolü, 380 V.",
+  "body": [
+   "Büyük ceviz tesisleri, kesintisiz bir hatta ayak uydurabilen bir ayırıcıya ihtiyaç duyar. Boost 5100Z, yüksek kapasiteli işleme tesisleri için geliştirilmiş, saatte 2.000–3.000 kg çalışma kapasitesine sahip profesyonel bir boş ve çürük ceviz ayırma makinesidir.",
+   "Fanı 5,5 kW’lık bir motor çalıştırır, fan ise hassas ayar için elektronik sürücüyle kontrol edilir. Operatörler hava akımını o günkü ürüne göre ince ayarlayabilir; böylece sezon boyunca nem ve ceviz iriliği değişse bile boş ve çürük cevizler ayrılırken sağlam ceviz akışta kalır.",
+   "380 V trifaze sanayi elektriğiyle çalışır ve temizleme aşamasının çevresindeki soyma makineleri, konveyörler ve kurutma makineleriyle aynı tempoda ilerlemesi gereken sürekli çalışan ceviz işleme hatlarına uyacak şekilde tasarlanmıştır."
+  ],
+  "features": [
+   "Saatte 2.000–3.000 kg",
+   "5,5 kW fan motoru",
+   "Hassas fan ayarı için elektronik sürücü",
+   "Sürekli işleme hatları için tasarlandı",
+   "380 V trifaze elektrik"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "2.000–3.000 kg/saat"
+   ],
+   [
+    "Motor gücü",
+    "5,5 kW"
+   ],
+   [
+    "Fan kontrolü",
+    "Elektronik sürücü"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kullanım alanı",
+    "Ceviz işleme tesisleri"
+   ]
+  ]
+ },
+ "C200E": {
+  "name": "C200E 2+1 Tamburlu, Devir Ayarlı Ceviz Boylama Makinesi",
+  "short": "Elektronik hız kontrollü C200E 2+1 tamburlu ceviz boylama makinesi. Kabuklu cevizi 220 V ile saatte 800–1.000 kg kapasiteyle üç boya ayırır.",
+  "body": [
+   "C200E, küçük çiftlik tipi boylama makinelerini aşan üreticiler ve işleyiciler için tamburlu bir ceviz boylama makinesidir. Kabuklu ceviz, 65 cm çapında ve 190 cm uzunluğunda bir tambura girer ve saatte ortalama 800–1.000 kg kapasiteyle üç boya ayrılarak çıkar.",
+   "Tambur devri elektronik sürücüyle ayarlanır. Tamburu yavaşlatmak her cevize delikler üzerinde daha fazla zaman tanır ve daha temiz kalibre sağlar; parti homojense hızlandırmak kapasiteyi artırır. Tambur tam yüklüyken motor koruması ve tork kontrolü tahriki korur.",
+   "Standart eleklerle en küçük cevizler, yani 0–28 mm arası olanlar, ayrı bir boy oluşturur; pazarınıza uygun başka delik ölçüleri sipariş edilebilir. Makinenin toplam uzunluğu 230 cm’dir ve 220 V ev elektriğiyle çalışır."
+  ],
+  "features": [
+   "Saatte 800–1.000 kg",
+   "Üç ceviz boyu",
+   "65 × 190 cm tambur",
+   "Elektronik tambur hız kontrolü",
+   "Motor koruması ve tork kontrolü",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "800–1.000 kg/saat"
+   ],
+   [
+    "Boy sayısı",
+    "3"
+   ],
+   [
+    "Tambur",
+    "65 cm çap × 190 cm"
+   ],
+   [
+    "Makine uzunluğu",
+    "230 cm"
+   ],
+   [
+    "Hız kontrolü",
+    "Elektronik sürücü"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "C200EXL": {
+  "name": "C200E XL 2+1 Tamburlu, Devir Ayarlı Ceviz Boylama Makinesi",
+  "short": "C200E XL ceviz boylama makinesi: daha büyük 80 × 250 cm tambur, üç boy ve elektronik hız kontrolüyle saatte 1.500–1.800 kg kabuklu ceviz.",
+  "body": [
+   "C200E hasadınıza yetişemez hâle geldiğinde XL versiyonu devreye girer. Bu ceviz boylama makinesi, C200E’nin 80 cm çapında ve 250 cm uzunluğunda daha büyük bir tambur etrafında kurulan yüksek kapasiteli sürümüdür.",
+   "Ortalama kapasite saatte 1.500–1.800 kg’a çıkarken boylama hassasiyeti C200E ile aynı kalır. Kabuklu ceviz, paketlemeye veya ileri işlemeye hazır şekilde üç boya kalibre edilir.",
+   "Tambur devri elektronik sürücüyle hassas biçimde ayarlanır; motor koruması ve tork kontrolü tam yükte tahriki güvende tutar. Makine 280 cm uzunluğundadır ve yine 220 V ev elektriğiyle çalışır; bu sayede trifaze elektrik olmayan mevcut bir çiftlik binasına kurulabilir."
+  ],
+  "features": [
+   "Saatte 1.500–1.800 kg",
+   "80 cm × 250 cm tambur",
+   "Üç boy, C200E ile aynı hassasiyet",
+   "Elektronik tambur hız kontrolü",
+   "Motor koruması ve tork kontrolü",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "1.500–1.800 kg/saat"
+   ],
+   [
+    "Boy sayısı",
+    "3"
+   ],
+   [
+    "Tambur",
+    "80 cm çap × 250 cm"
+   ],
+   [
+    "Makine uzunluğu",
+    "280 cm"
+   ],
+   [
+    "Hız kontrolü",
+    "Elektronik sürücü"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "C300E": {
+  "name": "C300E 3+1 Tamburlu Ceviz Boylama Makinesi",
+  "short": "C300E 3+1 tamburlu ceviz boylama makinesi: kabuklu cevizi 28, 32 ve 36 mm kademelerle dört boya ayırır. 220 V elektrikle saatte 750–1.000 kg.",
+  "body": [
+   "Bazı alıcılar ve ihracat pazarları cevizi küçük, orta ve iriden daha ince kademelerde ister. C300E ceviz boylama makinesi bu talebi, kabuklu cevizi üç yerine dört boya ayırarak karşılar.",
+   "Standart eleklerle boylar 0–28 mm, 28–32 mm ve 32–36 mm’dir; 36 mm’nin üzerindeki her şey tamburun sonundan çıkar. Pazarınız farklı kalibrelerle çalışıyorsa başka delik ölçüleri sipariş edilebilir. Ortalama kapasite saatte 750–1.000 kg’dır.",
+   "Makine 340 cm uzunluğundadır ve 220 V ev elektriğiyle çalışır. Bir işleme hattında opsiyonel KB150 konveyörüyle beslenebilir; böylece ceviz tambura elle dökülmeden ulaşır."
+  ],
+  "features": [
+   "Dört ceviz boyu",
+   "28, 32 ve 36 mm kademeli standart boylar",
+   "Saatte 750–1.000 kg",
+   "340 cm makine uzunluğu",
+   "Opsiyonel KB150 besleme konveyörü",
+   "220 V ev elektriği"
+  ],
+  "specs": [
+   [
+    "Boy sayısı",
+    "4"
+   ],
+   [
+    "Kapasite",
+    "750–1.000 kg/saat"
+   ],
+   [
+    "Makine uzunluğu",
+    "340 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Besleme konveyörü",
+    "KB150 (opsiyonel)"
+   ]
+  ]
+ },
+ "CBFSET1": {
+  "name": "CBFSET1 Ceviz, Badem ve Fındık Kırma ve Kabuk Ayırma Seti",
+  "short": "CBFSET1 kuruyemiş kırma ve kabuk ayırma seti: C25 PRO diskli kırma makinesi, TE1 titreşimli elek ve Boost 500Z kabuk ayırıcı. 220 V, opsiyonel 380 V.",
+  "body": [
+   "CBFSET1, sert kabuklu kuruyemişleri kıran ve kabuğunu ayıran üç makineyi bir araya getirir. Ceviz, badem, fındık ve benzeri kuruyemişleri işler; küçük ve orta ölçekli işletmelerin yanı sıra ev kullanımına da uygundur.",
+   "Kırma işini diskli sisteme sahip C25 PRO elektrikli kırma makinesi yapar. Kırılan karışım daha sonra TE1 titreşimli kabuk ayırma yolundan geçer ve ardından kabuğu üründen hava ile ayıran Boost 500Z’ye ulaşır.",
+   "İki makineli bir düzene göre eklenen elek aşaması sayesinde kabuk ayırıcıya daha temiz ürün gelir ve elle ayıklamaya daha az iş kalır. Komple kuruyemiş kırma makinesi seti 220 V ev elektriğiyle çalışır, 380 V opsiyoneldir ve 66 × 214 × 172 cm yer kaplar."
+  ],
+  "features": [
+   "Diskli sistemli C25 PRO elektrikli kırma makinesi",
+   "TE1 titreşimli kabuk ayırma yolu",
+   "Boost 500Z kabuk ayırma makinesi",
+   "Ceviz, badem ve fındık için",
+   "220 V, opsiyonel 380 V",
+   "Set ölçüleri 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Kırma makinesi",
+    "C25 PRO"
+   ],
+   [
+    "Elek",
+    "TE1 titreşimli yol"
+   ],
+   [
+    "Ayırıcı",
+    "Boost 500Z"
+   ],
+   [
+    "Elektrik",
+    "220 V (380 V opsiyonel)"
+   ],
+   [
+    "Gereken alan",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CFSET": {
+  "name": "CFSET Ceviz, Badem ve Fındık Kırma ve Kabuk Ayırma Fanı Seti",
+  "short": "Ceviz, badem ve fındık için C25 PRO diskli kırma makinesi ve Boost 500Z kabuk ayırma fanından oluşan CFSET kırma seti. 220 V, opsiyonel 380 V.",
+  "body": [
+   "Kendi cevizini, bademini ya da fındığını kıran küçük işletmeler ve ev kullanıcıları için CFSET, kırma ve kabuk ayırma işini birbiriyle uyumlu tek bir sette toplar.",
+   "C25 PRO elektrikli kuruyemiş kırma makinesi, kuruyemişi diskli bir sistemle kırar; kapasitesi saatte 40–70 kg olarak belirtilmiştir. Kırılan karışım ardından Boost 500Z’ye gider; bu kabuk ayırma fanı hafif ve boş kabuk parçalarını daha ağır içlerden ve iç taşıyan kabuklardan üfleyerek ayırır.",
+   "Set 220 V ev elektriğiyle çalışır, 380 V opsiyonel olarak sunulur ve 66 × 214 × 172 cm alana ihtiyaç duyar. İki aşama arasında titreşimli bir elek de istiyorsanız CBFSET1’e göz atın."
+  ],
+  "features": [
+   "Diskli sistemli C25 PRO kırma makinesi",
+   "Boost 500Z kabuk ayırma fanı",
+   "Ceviz, badem ve fındık kırar",
+   "220 V, opsiyonel 380 V",
+   "Set ölçüleri 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Kırma makinesi",
+    "C25 PRO, diskli sistem, 40–70 kg/saat"
+   ],
+   [
+    "Ayırıcı",
+    "Boost 500Z"
+   ],
+   [
+    "Elektrik",
+    "220 V (380 V opsiyonel)"
+   ],
+   [
+    "Gereken alan",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CKA300": {
+  "name": "CKA300 Ceviz İçi ve Kabuğu Ayırma Makinesi (Titreşimli, Fanlı)",
+  "short": "Titreşimli elekli ve fanlı CKA300 ceviz içi ve kabuk ayırma makinesi. Kırılmış cevizi üç fraksiyona ayırır ve tozu alır; 380 V trifaze elektrik.",
+  "body": [
+   "Kırma işin sadece yarısıdır; ceviz içinin kabuktan ve tozdan ayrılması gerekir. CKA300, sert kabuğu önceden kırılmış ceviz üzerinde çalışan, bu aşama için üretilmiş profesyonel bir ceviz içi ayırma makinesidir.",
+   "Kırılmış karışım titreşimli bir elek sisteminin üzerinden geçerek üç boy fraksiyonuna ayrılır, bu sırada fan kabuk parçalarını ve tozu uzaklaştırır. Sonuçta son ayıklama ve paketlemeye hazır, boyuna göre ayrılmış ceviz içi elde edilir.",
+   "CKK300 veya C25 PRO ceviz kırma makinelerinden sonra kullanılması önerilir ve 380 V trifaze sanayi elektriğiyle çalışır. Bunlardan biriyle birlikte kullanıldığında, kırılmış cevizi tek bir istasyonda boyuna göre ayrılmış ceviz içine dönüştürür."
+  ],
+  "features": [
+   "Ceviz içini kabuktan ayırır",
+   "Titreşimli elekler 3 boya ayırır",
+   "Fan kabuk parçalarını ve tozu alır",
+   "CKK300 veya C25 PRO sonrasında önerilir",
+   "380 V trifaze elektrik"
+  ],
+  "specs": [
+   [
+    "Ayırma",
+    "Titreşimli elekler ve fan"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Önerilen makineler",
+    "CKK300, C25 PRO"
+   ]
+  ]
+ },
+ "CKAPRO1": {
+  "name": "CKAPRO1 Ceviz Kırma ve Kabuk Ayırma Hattı",
+  "short": "CKAPRO1 ceviz kırma hattı: CKK300 vurmalı kırma makinesi, Boost 500Z kabuk ayırıcı ve CKA300 iç ayırıcı birlikte saatte yaklaşık 100 kg işler.",
+  "body": [
+   "CKAPRO1, birbiriyle uyumlu üç makineyi tek bir ceviz kırma ve kabuk ayırma hattında birleştirir. Hat, vurmalı sistemle çalışan üç yollu ceviz kırma makinesi CKK300 ile başlar; bu makine cevizi önceden boylamaya gerek kalmadan kontrollü şekilde kırar ve iç verimini korumaya yardımcı olur.",
+   "Ardından Boost 500Z, iç ayırma aşamasından önce artık hiç iç taşımayan kabukları ayırır. Son olarak titreşimli elek ve fanlı CKA300 ünitesi, ceviz içini kalan kabuktan ve tozdan ayırır ve boyuna göre sınıflandırır.",
+   "Saatlik kapasite yaklaşık 100 kg’dır ve hat 380 V trifaze elektrikle çalışır. Elle kırmadan makineli ceviz içi üretimine geçen işletmeler için her makinenin bir sonrakiyle uyumlu seçildiği komple bir düzen sunar."
+  ],
+  "features": [
+   "Tek hatta üç makine",
+   "Ön boylama gerektirmeyen CKK300 vurmalı kırma makinesi",
+   "Boost 500Z boş kabukları ayırır",
+   "CKA300 ceviz içini ayırır ve boylar",
+   "Saatte yaklaşık 100 kg",
+   "380 V trifaze elektrik"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 100 kg/saat"
+   ],
+   [
+    "Makineler",
+    "CKK300, Boost 500Z, CKA300"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ]
+  ]
+ },
+ "CKAPRO2": {
+  "name": "CKAPRO2 Ceviz Kırma ve Kabuk Ayırma Hattı",
+  "short": "CKK300 ve C25 PRO olmak üzere iki kırma makinesi, Boost 500Z kabuk ayırıcı ve CKA300 iç ayırıcıdan oluşan CKAPRO2 ceviz kırma hattı. Saatte yaklaşık 100 kg.",
+  "body": [
+   "CKAPRO2, cevizi kırmak, boş kabukları ayırmak ve ceviz içini sınıflandırmak için tek bir ceviz kırma hattı olarak tasarlanmıştır. Üç makineli CKAPRO1 düzenini temel alır ve buna diskli sistemli ikinci bir kırma makinesi, C25 PRO’yu ekler.",
+   "Vurmalı sistemli üç yollu CKK300 kırma makinesi cevizi önceden boylamadan işler. C25 PRO hatta ikinci bir kırma ünitesi kazandırır; bu, ikinci bir geçişe ihtiyaç duyan cevizler için kullanışlıdır. Ardından Boost 500Z boş kabukları ayırır, CKA300 ise titreşimli elekler ve fanla ceviz içini kabuktan ve tozdan ayırıp boyuna göre sınıflandırır.",
+   "Belirtilen kapasite 380 V trifaze elektrikle saatte yaklaşık 100 kg’dır. Sırayla çalışan dört makine sayesinde bütün ceviz ile boylanmış ceviz içi arasında daha az elle yapılan iş kalır."
+  ],
+  "features": [
+   "Dört makineli ceviz kırma hattı",
+   "CKK300 ve C25 PRO kırma makineleri",
+   "Boost 500Z ile boş kabuk ayırma",
+   "CKA300 ile ceviz içi ayırma ve boylama",
+   "Saatte yaklaşık 100 kg",
+   "380 V trifaze elektrik"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 100 kg/saat"
+   ],
+   [
+    "Makineler",
+    "CKK300, C25 PRO, Boost 500Z, CKA300"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ]
+  ]
+ },
+ "SET002": {
+  "name": "SET002 Profesyonel Boş ve Çürük Ceviz Ayırma (Üflemeli) ve Boylama Makinesi Seti",
+  "short": "SET002 ceviz temizleme seti: Boost 3200Z profesyonel boş ve çürük ceviz ayırma makinesi ile C200E 2+1 tamburlu ceviz boylama makinesi bir arada.",
+  "body": [
+   "SET002, hasat sonrası ceviz temizliğini üstlenen iki makineyi bir araya getirir. Önce, bant beslemeli ve invertörlü Boost 3200Z profesyonel boş ve çürük ceviz ayırma makinesi, iç doluluğu az ve çürük cevizleri kırık kabuklarla birlikte üfleyerek ayırır. Ardından C200E 2+1 tamburlu boylama makinesi sağlam cevizi boyuna göre kalibre eder.",
+   "Ayırıcıda dahili konveyör bant hava kanalını besler ve ayırma havası hassas biçimde ayarlanabilir. Boylama makinesinde ise tambur devrini elektronik sürücü belirler. Setteki her makinede motor koruması bulunur.",
+   "Profesyonel hava ile ayırmanın ardından kalibre yapmak isteyen üreticilere ve işleyicilere uygundur; böylece kötü cevizler sağlam cevizler boylama tamburuna ulaşmadan ayıklanır ve bitmiş parti boyuna göre ayrılmış olur."
+  ],
+  "features": [
+   "Boost 3200Z profesyonel ceviz ayırma makinesi",
+   "C200E 2+1 tamburlu ceviz boylama makinesi",
+   "Ayırıcıda dahili konveyör besleme",
+   "Boylama makinesinde elektronik tambur hızı",
+   "Tüm makinelerde motor koruması",
+   "Sağlam ceviz üç boya ayrılır"
+  ],
+  "specs": [
+   [
+    "Ayırıcı",
+    "Boost 3200Z, bant beslemeli, hassas hava ayarı"
+   ],
+   [
+    "Boylama makinesi",
+    "C200E, 3 kalibre, elektronik hız"
+   ],
+   [
+    "Elektrik",
+    "220 V (380 V opsiyonel)"
+   ]
+  ]
+ },
+ "SET003": {
+  "name": "SET003 Boş ve Çürük Ceviz Ayırma (Üflemeli), Ara Konveyör ve Boylama Makinesi Seti",
+  "short": "SET003 ceviz ayırma ve boylama hattı: Boost 1900Z boş ve çürük ceviz ayırıcı, KB150 besleme konveyörü ve C200E tamburlu boylama. 220 V, opsiyonel 380 V.",
+  "body": [
+   "SET003, ceviz temizliğini tek ve kesintisiz bir akışa dönüştürür. Hat, iç doluluğu az ve çürük cevizleri hava ile ayıran, bant beslemeli ve invertörlü boş ve çürük ceviz ayırma makinesi Boost 1900Z ile başlar.",
+   "Ayırıcıdan çıkan sağlam cevizler, yüksekliği ayarlanabilen bir ara taşıyıcı olan KB150 kalibre besleme konveyörü tarafından alınır ve C200E 2+1 tamburlu ceviz boylama makinesine iletilir. İki makine arasında kimsenin kasa taşıması gerekmez ve boylama makinesi elle yüklemeye göre daha düzenli beslenir.",
+   "Boost 1900Z hassas ayırma havası ve dahili konveyör bant sunar, C200E’de tambur devri elektronik olarak kontrol edilir ve tüm makinelerde motor koruması bulunur. Elektrik 220 V ev elektriğidir, 380 V opsiyoneldir."
+  ],
+  "features": [
+   "Boost 1900Z boş ve çürük ceviz ayırma makinesi",
+   "KB150 yükseklik ayarlı besleme konveyörü",
+   "C200E 2+1 tamburlu ceviz boylama makinesi",
+   "Makineler arasında elle aktarma gerekmez",
+   "Tüm makinelerde motor koruması",
+   "220 V, opsiyonel 380 V"
+  ],
+  "specs": [
+   [
+    "Ayırıcı",
+    "Boost 1900Z"
+   ],
+   [
+    "Konveyör",
+    "KB150, yükseklik ayarlı"
+   ],
+   [
+    "Boylama makinesi",
+    "C200E, 3 kalibre"
+   ],
+   [
+    "Elektrik",
+    "220 V (380 V opsiyonel)"
+   ]
+  ]
+ },
+ "SET1900Z": {
+  "name": "SET1900Z Ceviz Ayıklama ve Boylama Makinesi Seti",
+  "short": "SET1900Z ceviz ayıklama ve boylama seti: Boost 1900Z boş ve çürük ceviz ayırma makinesi ile üç boylu C200E tamburlu boylama makinesi. 220 V, opsiyonel 380 V.",
+  "body": [
+   "Bir ceviz partisinin alıcıya nasıl görüneceğini iki aşama belirler: kötü cevizleri ayıklamak ve iyileri boyuna göre ayırmak. SET1900Z her biri için bir makineyi bir araya getirir.",
+   "Bant beslemeli ve invertör kontrollü boş ve çürük ceviz ayırma makinesi Boost 1900Z, ayarlanabilir bir hava akımıyla iç doluluğu az ve çürük cevizleri ayırır. Dahili konveyör bandı beslemeyi düzenli tutar, ayırma havası da hassas biçimde ayarlanabilir. Ardından C200E 2+1 tamburlu ceviz boylama makinesi, tambur devrini hassas ayarlayan elektronik sürücüsüyle sağlam cevizi üç boya kalibre eder.",
+   "Her iki makine de motor korumalıdır ve 220 V ev elektriğiyle çalışır, 380 V opsiyonel olarak sunulur. Sette ara konveyör bulunmaz; cevizin ayırıcıdan boylama makinesine nasıl aktarılacağına siz karar verirsiniz."
+  ],
+  "features": [
+   "Boost 1900Z boş ve çürük ceviz ayırma makinesi",
+   "C200E 2+1 tamburlu ceviz boylama makinesi",
+   "Dahili konveyör besleme ve hassas hava ayarı",
+   "Elektronik tambur hız kontrolü",
+   "Her iki makinede motor koruması",
+   "220 V, opsiyonel 380 V"
+  ],
+  "specs": [
+   [
+    "Ayırıcı",
+    "Boost 1900Z, bant beslemeli, ayarlı hava akışı"
+   ],
+   [
+    "Boylama makinesi",
+    "C200E, 3 kalibre, elektronik hız"
+   ],
+   [
+    "Elektrik",
+    "220 V (380 V opsiyonel)"
+   ]
+  ]
+ },
+ "TE1": {
+  "name": "TE1 Titreşimli Kabuk Ayırma Yolu (Tek Yollu Elek)",
+  "short": "TE1 titreşimli kabuk ayırma yolu: kırma sonrası içi kabuktan ayırmaya yardımcı olan, 12 V titreşim motorlu tek yollu elek. 220 V elektrikle çalışır.",
+  "body": [
+   "Ceviz, badem veya fındık kırıldıktan sonra iç ve kabuk birlikte çıkar. TE1, ikisini birbirinden ayırmaya yardımcı olan bir ayırma makinesidir: kırılmış karışımı yolu boyunca sarsarak ilerleten tek yollu titreşimli bir elek.",
+   "12 V titreşim motoruyla çalışır ve 220 V elektriğe bağlanır. Ayırma başarısı kırılan kuruyemişin türüne bağlıdır; bu nedenle fındık ve bademde alınan sonucun cevizden farklı olmasını bekleyin.",
+   "TE1; CKK45, CKK50 ve CKK300 kırma makineleri, C10 ve Boost 500Z kabuk ayırma makinesiyle uyumludur. Bu sayede mevcut bir düzene, kırma ile son ayıklama arasında ek bir temizleme aşaması olarak kolayca eklenir ve elle ayıklamaya kalan kabuk miktarını azaltır."
+  ],
+  "features": [
+   "Tek yollu titreşimli elek",
+   "12 V titreşim motoru",
+   "220 V elektrik",
+   "Kırılmış ceviz, badem ve fındık için",
+   "CKK45, CKK50, CKK300, C10 ve Boost 500Z ile çalışır"
+  ],
+  "specs": [
+   [
+    "Tip",
+    "Tek yollu titreşimli elek"
+   ],
+   [
+    "Motor",
+    "12 V titreşim motoru"
+   ],
+   [
+    "Elektrik",
+    "220 V"
+   ],
+   [
+    "Uyumlu makineler",
+    "CKK45, CKK50, CKK300, C10, Boost 500Z"
+   ]
+  ]
+ },
+ "cikcik": {
+  "name": "Cikcik Ceviz İçi Çıkarma Aleti",
+  "short": "Cikcik ceviz içi çıkarma aleti: kırılmış kabuktan ceviz içini çıkarmak için küçük bir el aleti; evde, ayıklama masasında ya da kırma makinesinden sonra kullanışlı.",
+  "body": [
+   "Ne kadar dikkatli kırılsa da bazı ceviz içi parçaları kabuğun içinde sıkışıp kalır. Cikcik, bu parçaları ezmeden çıkarmaya yarayan basit bir el aleti, yani bir ceviz içi çıkarma aletidir.",
+   "Kırma makinesinin başlattığı işi tamamlamak için ayıklama masasında bir tane bulundurun ya da cevizi elle kırdığınızda evde kullanın. Elektrik ya da kurulum gerektirmez."
+  ],
+  "features": [
+   "Ceviz içi çıkarmak için el aleti",
+   "İçi kırılmış kabuktan çıkarır",
+   "Elektrik ya da kurulum gerektirmez",
+   "Ev kullanımı veya ayıklama masası için"
+  ],
+  "specs": [
+   [
+    "Kullanım alanı",
+    "Ceviz içi çıkarma"
+   ]
+  ]
+ },
+ "PRO8000": {
+  "name": "PRO8000 Yaprak Ayırmalı Hasat Treyleri, Tek Yönlü",
+  "short": "PRO8000 yaprak ayırmalı hasat treyleri: iki ağacın ürününü aynı anda toplayan 8 × 16 m tek yönlü yaygı çerçevesi. Gücünü traktörden alır.",
+  "body": [
+   "Ağacı silkelemek hızlıdır; hasat süresini asıl alan, düşeni toplamaktır. PRO8000 hasat treyleri 8 × 16 m’lik bir yaygı çerçevesi açar ve tek kurulumda iki ağacı hasat edecek şekilde tasarlanmıştır.",
+   "Tek bir açılma sistemine sahiptir ve tek yönde çalışır; bu da sıra boyunca ilerlerken konumlandırmayı kolaylaştırır. Yapraklar üründen ayrılır, böylece hasat edilen ürüne daha az döküntü karışır. Treyler gücünü traktörden alır.",
+   "PRO8000, mekanik bir ağaç silkeleme makinesiyle birlikte çalışacak şekilde tasarlanmıştır; uyumlu silkeleme makinesi modelleri teknik özelliklerde belirtilmiştir. Ağaçların mekanik olarak silkelendiği ve ürünün daha az işçiyle temiz toplanmasının hedeflendiği bahçelere uygundur."
+  ],
+  "features": [
+   "8 × 16 m yaygı çerçevesi",
+   "Tek kurulumda iki ağaç hasadı",
+   "Yaprakları üründen ayırır",
+   "Tek taraflı, tek yönlü çalışma",
+   "Gücünü traktörden alır"
+  ],
+  "specs": [
+   [
+    "Yaygı çerçevesi",
+    "8 × 16 m, tek taraflı"
+   ],
+   [
+    "Kurulum başına ağaç",
+    "2"
+   ],
+   [
+    "Güç kaynağı",
+    "Traktör"
+   ],
+   [
+    "Uyumlu makineler",
+    "Spedo Fruipick silkeleme makineleri"
+   ]
+  ]
+ },
+ "HMXS1": {
+  "name": "HMX (EMR400) Kanca ve Lastik Seti (1 Kanca, 2 Lastik)",
+  "short": "HMX ve EMR400 zeytin hasat makineleri için yedek kanca ve lastik seti: tek pakette bir hasat kancası, iki kauçuk kanca kılıfı ve iki bağlantı cıvatası.",
+  "body": [
+   "Kanca, zeytin hasat makinesinin ağacın tacı içinde çalışan parçasıdır ve her sezon aşınır. HMX ve EMR400 zeytin hasat makineleri için hazırlanan bu yedek sette bir hasat kancası, iki kauçuk kanca kılıfı ve iki bağlantı cıvatası bulunur.",
+   "Komple set elinizin altında olduğunda, aşınmış veya hasar görmüş bir kanca hasadın ortasında makineyi devre dışı bırakmak yerine bahçede değiştirilebilir."
+  ],
+  "features": [
+   "Bir adet HMX zeytin hasat kancası",
+   "İki kauçuk kanca kılıfı",
+   "İki bağlantı cıvatası",
+   "HMX ve EMR400 hasat makinelerine uygun"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "1 kanca, 2 kauçuk kılıf, 2 cıvata"
+   ],
+   [
+    "Uyumlu makineler",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "HMXS2": {
+  "name": "HMX Zeytin Hasat Makinesi (EMR400) Yedek Kanca Lastikleri (4’lü Paket)",
+  "short": "HMX ve EMR400 zeytin hasat makineleri için esnek ve dayanıklı kauçuktan 4’lü yedek kanca lastiği paketi. Hasat sezonu boyunca yedeğiniz hazır olsun.",
+  "body": [
+   "Zeytin hasat makinesi kancasındaki kauçuk kılıflar dallarla sürekli temas hâlindedir, bu yüzden ilk aşınan parçalar arasındadır. Bu pakette HMX ve EMR400 zeytin hasat makineleri için dört adet yedek kanca lastiği bulunur.",
+   "Esnek ve aşınmaya dayanıklı kauçuktan üretilmiştir. Pakette dört adet olması, aşınan lastikleri değiştirdikten sonra sezonun geri kalanı için yine de yedeğiniz olması demektir."
+  ],
+  "features": [
+   "Pakette dört kanca lastiği",
+   "Dayanıklı, esnek kauçuk",
+   "HMX ve EMR400 hasat makinelerine uygun",
+   "Aşınmış kanca lastiklerinin yerine"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "4 kanca lastiği"
+   ],
+   [
+    "Uyumlu makineler",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "KHMY6H": {
+  "name": "Vibrope Serisi Halatlı Silkeleme Makinesi Çelik Halat Takımı",
+  "short": "Vibrope halatlı ağaç silkeleme makineleri için çelik halat takımı: 10 m 8 mm çelik halat, dört halat klipsi ve iki halat koruyucu. Vibrope, X, Master ve EKO’ya uyar.",
+  "body": [
+   "Halatlı ağaç silkeleme makinesi titreşimi ağaca çelik halatı üzerinden iletir; aşınmış bir halat daha verimsiz silkeleme demektir. Bu takımda 10 m 8 mm çelik halat, dört çelik halat klipsi ve iki halat koruyucu bulunur.",
+   "8 mm kalınlık, mekanik silkeleme makinelerinde titreşimi iletmek için seçilen ölçüdür. Takım Vibrope, Vibrope X, Vibrope Master ve Vibrope EKO’ya uyar; böylece tek bir yedek takım karışık bir makine parkını karşılar."
+  ],
+  "features": [
+   "10 m 8 mm çelik halat",
+   "Dört çelik halat klipsi",
+   "İki halat koruyucu",
+   "Dört Vibrope modelinin tamamına uyar"
+  ],
+  "specs": [
+   [
+    "Halat",
+    "8 mm çelik, 10 m"
+   ],
+   [
+    "İçerik",
+    "Halat, 4 klips, 2 koruyucu"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope, Vibrope X, Vibrope Master, Vibrope EKO"
+   ]
+  ]
+ },
+ "KHMY6HM": {
+  "name": "Vibrope Master Halatlı Silkeleme Makinesi Çelik Halat Takımı",
+  "short": "Vibrope Master ağaç silkeleme makinesi için çelik halat takımı: tek pakette 10 m 8 mm çelik halat, dört halat klipsi, iki halat koruyucu ve halat U-bağlantısı.",
+  "body": [
+   "Bu halat takımı Vibrope Master için hazırlanmıştır. 10 m 8 mm çelik halat, dört halat klipsi ve iki halat koruyucunun yanında bir halat U-bağlantısı da içerir; böylece tüm halat bağlantısı tek seferde yenilenebilir.",
+   "8 mm, titreşimi mekanik silkeleme makinesinden ağaca iletmek için seçilen halat kalınlığıdır. Vinç kancası ve polyester sapana da ihtiyacınız varsa Master için hazırlanan tam takım daha iyi bir seçimdir."
+  ],
+  "features": [
+   "10 m 8 mm çelik halat",
+   "Dört klips ve iki halat koruyucu",
+   "Halat U-bağlantısı dahil",
+   "Vibrope Master için"
+  ],
+  "specs": [
+   [
+    "Halat",
+    "8 mm çelik, 10 m"
+   ],
+   [
+    "İçerik",
+    "Halat, 4 klips, 2 koruyucu, U-bağlantı"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMS": {
+  "name": "Vibrope Master Halatlı Silkeleme Makinesi Çelik Halat Takımı – Tam Takım",
+  "short": "Vibrope Master için tam halat takımı: tek sette 10 m 8 mm çelik halat, dört klips, iki koruyucu, U-bağlantı, vinç kancası ve polyester sapan.",
+  "body": [
+   "Vibrope Master ağaç silkeleme makinesinin bağlantısını kurmak için gereken her şey bu tam takımda: 10 m 8 mm çelik halat, dört halat klipsi, iki halat koruyucu, bir halat U-bağlantısı, bir vinç kancası ve bir polyester sapan.",
+   "8 mm halat, titreşimi ağaca iletmek için seçilen kalınlıktır. Kanca ve sapan da dahil olduğundan, parçaları tek tek sipariş etmek yerine sezon başlamadan tüm bağlantı donanımını bir kerede yenileyebilirsiniz."
+  ],
+  "features": [
+   "10 m 8 mm çelik halat",
+   "Dört klips ve iki koruyucu",
+   "U-bağlantı ve vinç kancası",
+   "Polyester sapan dahil",
+   "Vibrope Master için"
+  ],
+  "specs": [
+   [
+    "Halat",
+    "8 mm çelik, 10 m"
+   ],
+   [
+    "İçerik",
+    "Halat, 4 klips, 2 koruyucu, U-bağlantı, vinç kancası, polyester sapan"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMSA": {
+  "name": "Vibrope Master Hasat Sapanı Tam Set – 3 t 5 m – Çift Sapan Tam Takım",
+  "short": "Vibrope Master için çift hasat sapanı takımı: 3 t × 5 m ve 3 t × 2 m sapan, iki klips ve bir kanca; çelik halata sapanlı bir alternatif.",
+  "body": [
+   "Bazı üreticiler ağaç silkeleme makinelerini çelik halat yerine sapanla bağlamayı tercih eder. Vibrope Master için hazırlanan bu tam sette, biri 3 t × 5 m, diğeri 3 t × 2 m olmak üzere iki hasat sapanı ile iki klips ve bir kanca bulunur.",
+   "3 tonluk, 5 m’lik sapan, titreşimi ağaca aktarmak için seçilen ölçüdür. Klipsler ve kanca Master’a uygun olanlardır; böylece set takılmaya hazırdır."
+  ],
+  "features": [
+   "3 t × 5 m hasat sapanı",
+   "3 t × 2 m hasat sapanı",
+   "İki klips ve bir kanca",
+   "Vibrope Master için"
+  ],
+  "specs": [
+   [
+    "Sapanlar",
+    "3 t × 5 m ve 3 t × 2 m"
+   ],
+   [
+    "İçerik",
+    "2 sapan, 2 klips, 1 kanca"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HS": {
+  "name": "Vibrope Halatlı Silkeleme Makinesi Çelik Halat Takımı – Tam Takım",
+  "short": "Vibrope ağaç silkeleme makinesi için tam çelik halat takımı: 10 m 8 mm halat, dört klips, iki koruyucu, Vibrope bağlantı parçası, vinç kancası ve polyester sapan.",
+  "body": [
+   "Bu, standart Vibrope halatlı ağaç silkeleme makinesi için tam bağlantı takımıdır. 10 m 8 mm çelik halat, dört halat klipsi ve iki halat koruyucuyu bir Vibrope bağlantı parçası, bir vinç kancası ve bir polyester sapanla bir araya getirir.",
+   "8 mm halat, titreşimi silkeleme makinesinden ağaca taşımak için seçilen kalınlıktır. Mevcut bağlantı donanımınızda aşınma varsa, tüm takımı bir kerede yenilemek sezona akıllıca bir başlangıçtır."
+  ],
+  "features": [
+   "10 m 8 mm çelik halat",
+   "Dört klips ve iki halat koruyucu",
+   "Vibrope bağlantı parçası",
+   "Vinç kancası ve polyester sapan",
+   "Standart Vibrope için"
+  ],
+  "specs": [
+   [
+    "Halat",
+    "8 mm çelik, 10 m"
+   ],
+   [
+    "İçerik",
+    "Halat, 4 klips, 2 koruyucu, Vibrope bağlantı parçası, vinç kancası, polyester sapan"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HSV": {
+  "name": "Vibrope Hasat Sapanı Tam Set – 3 t 5 m – Çift Sapan Tam Takım",
+  "short": "Vibrope ağaç silkeleme makinesi için çift hasat sapanı seti: klips ve kancalı 3 t × 5 m ve 3 t × 2 m sapan; çelik halat bağlantısının yerine kullanılır.",
+  "body": [
+   "Vibrope’unuzu çelik halat yerine sapanla bağlamayı tercih ediyorsanız bu sette ihtiyacınız olan her şey var: 3 t × 5 m ve 3 t × 2 m değerinde iki hasat sapanı, ayrıca Vibrope’a uygun bir klips ve bir kanca.",
+   "3 tonluk, 5 m’lik sapan, titreşimi ağaca iletmek için seçilen ölçüdür. Her şey tek pakette gelir ve hasat başlamadan makineye takılmaya hazırdır."
+  ],
+  "features": [
+   "3 t × 5 m hasat sapanı",
+   "3 t × 2 m hasat sapanı",
+   "Bir klips ve bir kanca",
+   "Standart Vibrope için"
+  ],
+  "specs": [
+   [
+    "Sapanlar",
+    "3 t × 5 m ve 3 t × 2 m"
+   ],
+   [
+    "İçerik",
+    "2 sapan, 1 klips, 1 kanca"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HX": {
+  "name": "Vibrope X ve EKO Halatlı Silkeleme Makinesi Çelik Halat Takımı – Tam Takım",
+  "short": "Vibrope X ve Vibrope EKO ağaç silkeleme makineleri için tam çelik halat takımı: 10 m 8 mm halat, dört klips, iki koruyucu, vinç kancası ve polyester sapan.",
+  "body": [
+   "Vibrope X ve Vibrope EKO bu tam bağlantı takımını ortak kullanır. Takımda 10 m 8 mm çelik halat, dört halat klipsi, iki halat koruyucu, bir vinç kancası ve bir polyester sapan bulunur; iki makineden birinin bağlantısını yeniden kurmak için gereken her şey.",
+   "8 mm, mekanik silkeleme makinelerinde titreşimi iletmek için seçilen halat kalınlığıdır. Hasattan önce yeni halat, klips ve sapan takmak, sezonun ortasında yaşanabilecek duruşların önüne geçmeye yardımcı olur."
+  ],
+  "features": [
+   "10 m 8 mm çelik halat",
+   "Dört klips ve iki halat koruyucu",
+   "Vinç kancası ve polyester sapan",
+   "Vibrope X ve Vibrope EKO için"
+  ],
+  "specs": [
+   [
+    "Halat",
+    "8 mm çelik, 10 m"
+   ],
+   [
+    "İçerik",
+    "Halat, 4 klips, 2 koruyucu, vinç kancası, polyester sapan"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope X, Vibrope EKO"
+   ]
+  ]
+ },
+ "KVS23": {
+  "name": "Halatlı Silkeleme Makineleri İçin Vinç Sapanı – 2 m – 3 t",
+  "short": "Halatlı ağaç silkeleme makineleri için 2 m uzunluğunda, 3 t taşıma kapasiteli vinç sapanı. Vibrope, Vibrope X, Vibrope Master ve VEGA’ya yedek parça olarak uyar.",
+  "body": [
+   "3 ton taşıma kapasiteli bu 2 m’lik vinç sapanı, halatlı ağaç silkeleme makineleri için bir yedek parçadır. Vibrope, Vibrope X, Vibrope Master ve VEGA ile uyumludur; böylece tek bir yedek birden fazla makineyi karşılar.",
+   "Sapanlar, halatlı silkeleme makinesini ağaca bağlayan donanımın bir parçasıdır ve kullandıkça aşınır. Traktörün yanında bir yedek bulundurmak, hasar gören bir sapanın hasadı durdurmasını önler."
+  ],
+  "features": [
+   "2 m vinç sapanı",
+   "3 ton taşıma kapasitesi",
+   "Vibrope, Vibrope X ve Vibrope Master’a uyar",
+   "VEGA hasat makinesine de uyar"
+  ],
+  "specs": [
+   [
+    "Ölçü",
+    "2 m, 3 t"
+   ],
+   [
+    "Uyumlu makineler",
+    "Vibrope, Vibrope X, VEGA, Vibrope Master"
+   ]
+  ]
+ },
+ "HM110A": {
+  "name": "HMX4 Yüksek Devirli Dal (Zeytin) Silkeleme Aparatı (Çin Üretimi Tırpanlarla Uyumlu)",
+  "short": "BG520 tipi sırt tırpanları için HMX4 zeytin silkeleme aparatı. Yüksek devirli şanzıman ve 220 cm kol, 2 zamanlı tırpanınızı zeytin silkeleme makinesine çevirir.",
+  "body": [
+   "Zaten bir sırt tipi tırpanınız varsa HMX4 ile onu zeytin hasadında kullanabilirsiniz. Bu dal silkeleme aparatı motoru sırtta taşınan tırpanların çoğuna uyar; bu versiyon Çin üretimi BG520 tipi modellere göre uyarlanmıştır.",
+   "Zeytin silkeleme aparatı, yüksek devirli bir şanzıman ve ağacın tacına uzanarak zeytinleri dallardan silkeleyen 220 cm’lik bir kol kullanır. Gücünü, pakete dahil olmayan 2 zamanlı benzinli tırpan motorunuzdan alır.",
+   "HMX4, CE ve TSE belgelerine sahiptir ve Uludağ Üniversitesi test raporuyla desteklenir. Uygun versiyonun gönderilebilmesi için lütfen sipariş notunuzda tırpanınızın marka ve modelini belirtin."
+  ],
+  "features": [
+   "BG520 tipi sırt tırpanlarına uyar",
+   "Hızlı silkeleme için yüksek devirli şanzıman",
+   "220 cm hasat kolu",
+   "2 zamanlı benzinli motorla çalışır, motor dahil değildir",
+   "CE ve TSE belgeli"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "BG520 tipi tırpanlar (Secho, Hyundai, Datsu, Palmera vb.)"
+   ],
+   [
+    "Kol uzunluğu",
+    "220 cm"
+   ],
+   [
+    "Güç kaynağı",
+    "2 zamanlı benzinli tırpan (dahil değildir)"
+   ],
+   [
+    "Belgeler",
+    "CE, TSE, Uludağ Üniversitesi test raporu"
+   ]
+  ]
+ },
+ "HM110AO": {
+  "name": "HMX4 Yüksek Devirli Dal (Zeytin) Silkeleme Aparatı (Oleo-Mac 453BP Ergo ile Uyumlu)",
+  "short": "Oleo-Mac 453BP Ergo sırt tırpanına uyacak şekilde üretilen HMX4 yüksek devirli zeytin silkeleme aparatı. 220 cm kol, CE ve TSE belgeli, zeytin hasadı için.",
+  "body": [
+   "Oleo-Mac 453BP Ergo sahipleri, bu HMX4 dal silkeleme aparatıyla sırt tırpanlarını zeytin hasat makinesine dönüştürebilir. Bu, HMX4’ün söz konusu motora göre uyarlanmış versiyonudur.",
+   "Yüksek devirli şanzıman 220 cm’lik kolu çalıştırır ve dalı silkeleyerek zeytinlerin alttaki yaygılara düşmesini sağlar. Güç, tırpanın kendi 2 zamanlı benzinli motorundan gelir; bu yüzden ikinci bir motor alıp bakımını yapmanız gerekmez.",
+   "HMX4, CE ve TSE belgelerine sahiptir ve Uludağ Üniversitesi test raporuyla desteklenir. Bir zeytin silkeleme aparatı olarak, zaten kullandığınız tırpana hasat zamanı bahçede ikinci bir görev kazandırır. HMX4 motoru sırtta taşınan tırpanlar için tasarlanmıştır ve bu versiyon özellikle 453BP Ergo’ya göre hazırlanmıştır."
+  ],
+  "features": [
+   "Oleo-Mac 453BP Ergo’ya uyar",
+   "Kolu yüksek devirli şanzıman çalıştırır",
+   "220 cm hasat kolu",
+   "2 zamanlı tırpan motorunuzla çalışır",
+   "CE ve TSE belgeli, Uludağ Üniversitesi testli"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Oleo-Mac 453BP Ergo"
+   ],
+   [
+    "Kol uzunluğu",
+    "220 cm"
+   ],
+   [
+    "Güç kaynağı",
+    "Tırpan motoru (dahil değildir)"
+   ],
+   [
+    "Belgeler",
+    "CE, TSE, Uludağ Üniversitesi test raporu"
+   ]
+  ]
+ },
+ "HM110AS": {
+  "name": "HMX4 Yüksek Devirli Dal (Zeytin) Silkeleme Aparatı (Stihl FR450 ile Uyumlu)",
+  "short": "Stihl FR450 sırt tırpanı için HMX4 zeytin silkeleme aparatı. Yüksek devirli şanzıman ve 220 cm kol, motorunuzu bir zeytin hasat makinesine dönüştürür.",
+  "body": [
+   "Bu HMX4, Stihl FR450’ye uyacak şekilde üretilmiştir. Zaten sahip olduğunuz sırt tırpanına takın; ayrı bir motor satın almadan sezon boyunca kullanacağınız bir zeytin hasat makineniz olsun.",
+   "Kol 220 cm uzunluğundadır ve ağacın tacının içinde çalışmanızı sağlar; yüksek devirli şanzıman da dalı silkeleyerek zeytinleri düşürür. Gücü FR450’nizin 2 zamanlı benzinli motoru sağlar; kol işi yaparken motor sırtınızda kalır.",
+   "HMX4, CE ve TSE belgelerine ve Uludağ Üniversitesi test raporuna sahiptir. Bu zeytin silkeleme aparatını sipariş etmeden önce tırpanınızın FR450 modeli olduğundan emin olun; diğer sırt tırpanları için HMX4 versiyonları ayrıca sunulmaktadır."
+  ],
+  "features": [
+   "Stihl FR450’ye uyar",
+   "Yüksek devirli silkeleme şanzımanı",
+   "220 cm hasat kolu",
+   "2 zamanlı tırpan motorunuzla çalışır",
+   "CE ve TSE belgeli"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Stihl FR450"
+   ],
+   [
+    "Kol uzunluğu",
+    "220 cm"
+   ],
+   [
+    "Güç kaynağı",
+    "Tırpan motoru (dahil değildir)"
+   ],
+   [
+    "Belgeler",
+    "CE, TSE, Uludağ Üniversitesi test raporu"
+   ]
+  ]
+ },
+ "HM115BG": {
+  "name": "HMX4 63 cc (3,1 BG) Güçlü Motorlu Zeytin Hasat Makinesi",
+  "short": "63 cc (3,1 BG) motorlu ve 220 cm HMX4 silkeleme kollu sırt tipi zeytin hasat makinesi. Dakikada 3.500 vuruş, toplam 13,5 kg, CE ve TSE belgeli.",
+  "body": [
+   "HMX4 63 cc zeytin hasat makinesi, çalışmaya hazır komple bir makinedir: sırtta taşınan 63 cc, 3,1 BG iki zamanlı benzinli motor, 220 cm’lik HMX4 silkeleme koluna bağlıdır. Yüksek devirli sistemi dalı dakikada 3.500 kez silkeler ve zeytini dala ya da meyveye zarar vermeden hızla düşürür.",
+   "Motor sırtınızda ergonomik bir askıda taşındığı için yükü kollarınıza binmez; ellerinizde hissettiğiniz esas olarak dalın titreşimidir. Kolun ucundaki şanzıman 1,56 kg, makinenin tamamı ise 13,5 kg ağırlığındadır.",
+   "Bu zeytin hasat makinesi CE ve TSE belgelerine sahiptir ve Uludağ Üniversitesi test raporuyla desteklenir. Tırpana takılan bir aparat yerine kendi motoru olan bir hasat makinesi isteyen üreticilere uygundur."
+  ],
+  "features": [
+   "63 cc, 3,1 BG 2 zamanlı motor",
+   "Dakikada 3.500 vuruş",
+   "220 cm HMX4 silkeleme kolu",
+   "Kol ucunda 1,56 kg şanzıman",
+   "Toplam ağırlık 13,5 kg",
+   "CE ve TSE belgeli"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "BG630, 63 cc, 3,1 BG, 2 zamanlı benzinli"
+   ],
+   [
+    "Kol",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Şanzıman (kafa) ağırlığı",
+    "1,56 kg"
+   ],
+   [
+    "Toplam ağırlık",
+    "13,5 kg"
+   ],
+   [
+    "Belgeler",
+    "CE, TSE, Uludağ Üniversitesi test raporu"
+   ]
+  ]
+ },
+ "HM130P": {
+  "name": "HMX4 Kawasaki Motorlu Dal (Zeytin) Silkeleme Makinesi",
+  "short": "Kawasaki TJ53E sırt motoruyla çalışan HMX4 zeytin hasat makinesi. Yüksek devirli 220 cm silkeleme kolu, dakikada 3.500 vuruş ve toplam 13 kg ağırlık.",
+  "body": [
+   "HMX4 zeytin hasat makinesinin bu versiyonu, yüksek devirli silkeleme kolunu yeni nesil Kawasaki TJ53E iki zamanlı benzinli motorla birleştirir. Motor sırtta taşınır, geriye dallar arasında rahatça hareket eden pratik bir kol kalır.",
+   "HMX4 dalı dakikada 3.500 kez silkeler ve sofralık zeytin dahil zeytini ağaca ya da meyveye zarar vermeden hasat etmek için tasarlanmıştır. Hızlı vuruş, ürün ister yağhaneye ister sofraya gitsin, işin bir ağaçtan diğerine hızla ilerlemesini sağlar.",
+   "Kol 220 cm uzunluğundadır, ucunda 1,56 kg’lık bir şanzıman bulunur ve makinenin tamamı 13 kg ağırlığındadır. CE ve TSE belgelerine sahiptir ve Uludağ Üniversitesi test raporuyla desteklenir."
+  ],
+  "features": [
+   "Kawasaki TJ53E 2 zamanlı motor",
+   "Dakikada 3.500 vuruş",
+   "220 cm HMX4 silkeleme kolu",
+   "1,56 kg şanzıman kafası",
+   "Toplam ağırlık 13 kg",
+   "CE ve TSE belgeli"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "Kawasaki TJ53E, 2 zamanlı benzinli"
+   ],
+   [
+    "Kol",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Şanzıman (kafa) ağırlığı",
+    "1,56 kg"
+   ],
+   [
+    "Toplam ağırlık",
+    "13 kg"
+   ],
+   [
+    "Belgeler",
+    "CE, TSE, Uludağ Üniversitesi test raporu"
+   ]
+  ]
+ },
+ "HMA100": {
+  "name": "HMA100 Salıncak Askı (İskelet Profili Düz Modeller İçin) – HMX Zeytin Hasat Makinesi Taşıma Askısı",
+  "short": "Metal sırt iskeletinin yanları düz olan HMX zeytin hasat makineleri için HMA100 taşıma askısı. Bahçedeki uzun günler için ayarlanabilir taşıma desteği.",
+  "body": [
+   "HMA100, metal sırt iskeletli HMX zeytin hasat makineleri için salıncak tipi bir taşıma askısıdır. Taşıma desteği ayarlanabilir; böylece askı operatöre ve yüke göre ayarlanabilir.",
+   "Bu model, yan profili düz olan iskeletler içindir. Sipariş vermeden önce iskeletinizi kontrol edin: sırt iskeletinin yanları kavisliyse bunun yerine HMA100K’yı seçin."
+  ],
+  "features": [
+   "Yanları düz HMX sırt iskeletleri için",
+   "Ayarlanabilir taşıma desteği",
+   "Metal iskeletli HMX zeytin hasat makinelerine uyar",
+   "Kavisli iskeletler için HMA100K gerekir"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Metal sırt iskeletli HMX zeytin hasat makineleri (yanları düz)"
+   ],
+   [
+    "Ayar",
+    "Taşıma desteği ayarlanabilir"
+   ]
+  ]
+ },
+ "HMA100K": {
+  "name": "HMA100K Salıncak Askı (İskelet Profili Kavisli Modeller İçin) – HMX Zeytin Hasat Makinesi Taşıma Askısı",
+  "short": "Metal sırt iskeletinin yanları kavisli olan HMX zeytin hasat makineleri için HMA100K taşıma askısı. Her operatöre göre ayarlanabilen taşıma desteği.",
+  "body": [
+   "Sipariş vermeden önce HMX zeytin hasat makinenizin metal sırt iskeletinin yan tarafına bir göz atın. Profil kavisliyse uygun salıncak tipi taşıma askısı HMA100K’dır.",
+   "Metal sırt iskeletli HMX zeytin hasat makinelerine uyar ve taşıma desteği operatöre göre ayarlanabilir. İskeletinizin yanları düzse bunun yerine HMA100 sipariş edin."
+  ],
+  "features": [
+   "Yanları kavisli HMX sırt iskeletleri için",
+   "Ayarlanabilir taşıma desteği",
+   "Metal iskeletli HMX zeytin hasat makinelerine uyar",
+   "Düz iskeletler için HMA100 gerekir"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Metal sırt iskeletli HMX zeytin hasat makineleri (yanları kavisli)"
+   ],
+   [
+    "Ayar",
+    "Taşıma desteği ayarlanabilir"
+   ]
+  ]
+ },
+ "HM600": {
+  "name": "Vibrope Halatlı Ağaç Silkeleme ve Hasat Makinesi",
+  "short": "Kuyruk milinden çalışan, ceviz, badem, zeytin ve fıstık ağaçları için 10 cm çekme-bırakma mesafeli Vibrope halatlı ağaç silkeleme makinesi. 10.000+ kullanıcı.",
+  "body": [
+   "Vibrope halatlı ağaç silkeleme makinesi, sağlam şasisi ve basit kullanımı sayesinde 10.000’den fazla kullanıcı tarafından tercih ediliyor. Traktör kuyruk milinden çalışır: makineden çıkan halat ağaca bağlanır, makine bu noktayı hızla çekip bırakarak ürünü silkeler.",
+   "Standart Vibrope’ta çekme-bırakma mesafesi 10 cm’dir ve makine ceviz, badem, zeytin ve fıstık ağaçlarında kullanılır. Kullanılan halat uzunluğu ağaca göre değişir: genç ağaçlarda 4–6 m civarında, yaşlı ağaçlarda 8–10 m’ye kadar.",
+   "Basit kurulumu sayesinde tek bir traktör bahçede ağaçtan ağaca ilerleyerek çalışabilir; bu da Vibrope’u hem aile bahçeleri hem büyük işletmeler için mekanik hasada pratik bir geçiş adımı yapar."
+  ],
+  "features": [
+   "Traktör kuyruk milinden tahrik",
+   "10 cm çekme-bırakma mesafesi",
+   "Ceviz, badem, zeytin ve fıstık için",
+   "Halat uzunluğu genç ağaçta 4–6 m, yaşlı ağaçta 8–10 m",
+   "Sağlam şasi, basit kullanım"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "10 cm"
+   ],
+   [
+    "Kullanılan halat uzunluğu",
+    "Genç ağaçlarda 4–6 m, yaşlı ağaçlarda 8–10 m"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, zeytin, fıstık"
+   ]
+  ]
+ },
+ "HM600EKO": {
+  "name": "Vibrope EKO Halatlı Ağaç Silkeleme Makinesi (Olive S)",
+  "short": "Traktör kuyruk milinden çalışan, 6 cm silkeleme mesafeli Vibrope EKO (Olive S) halatlı ağaç silkeleme makinesi. Zeytin hasadı düşünülerek sadeleştirilmiş model.",
+  "body": [
+   "Olive S olarak da bilinen Vibrope EKO, Vibrope halatlı silkeleme makinesi ailesinin sade üyesidir. Diğerleri gibi traktör kuyruk milinden çalışır: halat ağaca bağlanır, makine halatı çekip bırakarak ürünü silkeler.",
+   "Çekme-bırakma mesafesi 6 cm’dir. Bu halatlı silkeleme makineleri modele göre ağacın bağlandığı noktayı 5–12 cm hareket ettirir; bu da EKO’yu, zeytine yönelik adına uygun olarak ölçeğin kısa ucuna yakın konumlandırır.",
+   "Genç ağaçlarda çalışma halatı uzunluğu genellikle 4–6 m’dir; daha yaşlı ve uzun ağaçlarda 8–10 m’ye çıkabilir. Ek ayar özellikleri olmadan kuyruk milinden çalışan bir halatlı ağaç silkeleme makinesi isteyen üreticiler için EKO işi basit tutar."
+  ],
+  "features": [
+   "Traktör kuyruk milinden tahrik",
+   "6 cm çekme-bırakma mesafesi",
+   "Zeytin bahçeleri için Olive S versiyonu",
+   "Halat uzunluğu genç ağaçta 4–6 m, yaşlı ağaçta 8–10 m"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "6 cm"
+   ],
+   [
+    "Kullanılan halat uzunluğu",
+    "Genç ağaçlarda 4–6 m, yaşlı ağaçlarda 8–10 m"
+   ]
+  ]
+ },
+ "HM600M": {
+  "name": "Vibrope Master Halatlı Ağaç Silkeleme Makinesi (Silkeleme Ayarlı, Ağır Model)",
+  "short": "6, 8 veya 12 cm ayarlı silkeleme mesafeli Vibrope Master ağır halatlı ağaç silkeleme makinesi. Farklı boyda ağaçlara uyarlanır; 76 kg, kuyruk mili tahrikli.",
+  "body": [
+   "Vibrope Master, Vibrope halatlı ağaç silkeleme makinesi serisinin 76 kg ağırlığındaki, traktör kuyruk milinden tahrikli ağır modelidir. En önemli özelliği ayarlanabilir silkeleme mesafesidir: çekme-bırakma mesafesi 6, 8 veya 12 cm olarak ayarlanabilir.",
+   "Bu ayar sayesinde tek makine farklı ağaç parsellerinde çalışabilir. Hafif işler için kısa ayarı, ürünü düşürmek için daha fazla hareket gereken yerlerde 12 cm’lik mesafeyi seçin.",
+   "Halat genç ağaçlarda yaklaşık 4–6 m, yaşlı ağaçlarda 8–10 m uzunlukta kullanılır. Daha ağır yapısı ve ayarlanabilir silkeleme mesafesiyle Master, sezonda çok sayıda ağaç hasat eden ve makineyi her ağaca göre ayarlamak isteyen üreticilere yöneliktir."
+  ],
+  "features": [
+   "Ayarlanabilir silkeleme mesafesi: 6, 8 veya 12 cm",
+   "76 kg ağır model",
+   "Traktör kuyruk milinden tahrik",
+   "Halat uzunluğu genç ağaçta 4–6 m, yaşlı ağaçta 8–10 m"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "6 / 8 / 12 cm ayarlı"
+   ],
+   [
+    "Ağırlık",
+    "76 kg"
+   ],
+   [
+    "Kullanılan halat uzunluğu",
+    "Genç ağaçlarda 4–6 m, yaşlı ağaçlarda 8–10 m"
+   ]
+  ]
+ },
+ "HM600MS": {
+  "name": "Vibrope Master Vinç Sapanlı Ağaç Silkeleme Makinesi (Silkeleme Ayarlı)",
+  "short": "Çelik halat yerine 3 t, 5 m polyester vinç sapanıyla bağlanan Vibrope Master ağaç silkeleme makinesi. 10, 12 veya 14 cm ayarlı mesafe, kuyruk mili tahriki.",
+  "body": [
+   "Vibrope Master’ın bu versiyonunda çelik halatın yerini 5 m uzunluğunda, 3 ton taşıma kapasiteli bir polyester vinç sapanı alır. Makine bu standart sapanla birlikte, makine ile ağaç arasına bağlanmaya hazır şekilde teslim edilir.",
+   "Silkeleme mesafesi ayarlanabilir; çekme-bırakma mesafesi 10, 12 veya 14 cm olarak ayarlanır, böylece silkeleme önünüzdeki ağacın boyutuna göre uyarlanabilir. Tahrik traktör kuyruk milinden gelir.",
+   "Ağaca sapanla bağlanmayı tercih eden üreticiler için bu halatlı ağaç silkeleme makinesi, ayarlanabilir Master mekanizmasını baştan sapan bağlantısıyla birleştirir. Sezon için ikinci bir takım isterseniz, Master için yedek sapanlar ve tam sapan takımları ayrıca sunulur."
+  ],
+  "features": [
+   "3 t, 5 m polyester vinç sapanı",
+   "Ayarlanabilir silkeleme mesafesi: 10, 12 veya 14 cm",
+   "Traktör kuyruk milinden tahrik",
+   "Sapan bağlantılı Master mekanizması"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "10 / 12 / 14 cm ayarlı"
+   ],
+   [
+    "Sapan",
+    "Polyester, 3 t, 5 m"
+   ]
+  ]
+ },
+ "HM600V": {
+  "name": "VEGA Dört Ayaklı Ceviz Hasat Makinesi",
+  "short": "Ağırlık eklenebilen sehpalı ve 10, 12 veya 14 cm ayarlı silkeleme mesafeli VEGA dört ayaklı ceviz hasat makinesi. Kuyruk mili tahrikli, halat ve sapan takımlı.",
+  "body": [
+   "VEGA, dört ayak üzerinde duran halatlı tip bir ceviz hasat makinesidir. Sabitleme sehpası ek ağırlık eklenebilecek şekilde tasarlanmıştır; bu da makinenin çalışırken sabit kalmasına yardımcı olur.",
+   "Silkeleme mesafesi ayarlanabilir: çekme-bırakma mesafesi 10, 12 veya 14 cm olarak ayarlanabilir. Güç traktör kuyruk milinden gelir.",
+   "Standart donanım iki bağlantı seçeneğini de kapsar. VEGA, 10 m’lik bir çelik halat takımı ve 3 ton taşıma kapasiteli 5 m’lik bir polyester vinç sapanıyla gelir; böylece ek parça almadan her ağaca nasıl bağlanacağınızı seçebilirsiniz. Ceviz üreticileri için sağlam dört ayaklı taban ve ayarlanabilir silkeleme mesafesi, VEGA’yı farklı boyutlarda ağaçların bulunduğu bahçelerde esnek bir ağaç silkeleme makinesi yapar."
+  ],
+  "features": [
+   "Dört ayaklı sabitleme sehpası",
+   "Sehpaya ek ağırlık eklenebilir",
+   "Ayarlanabilir silkeleme mesafesi: 10, 12 veya 14 cm",
+   "10 m çelik halat takımı dahil",
+   "5 m, 3 t polyester sapan dahil",
+   "Traktör kuyruk milinden tahrik"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "10 / 12 / 14 cm ayarlı"
+   ],
+   [
+    "Sehpa",
+    "Dört ayaklı, ağırlık eklenebilir"
+   ],
+   [
+    "Dahil olanlar",
+    "10 m çelik halat, 5 m 3 t polyester sapan"
+   ]
+  ]
+ },
+ "HM600X": {
+  "name": "Vibrope X Şanzımanlı (Pistonlu) Halatlı Ağaç Silkeleme Makinesi",
+  "short": "Piston tipi şanzımanlı ve 6 cm çekme-bırakma mesafeli Vibrope X halatlı ağaç silkeleme makinesi. Mekanik ağaç hasadı için traktör kuyruk milinden çalışır.",
+  "body": [
+   "Vibrope X, Vibrope halatlı silkeleme prensibini pistonlu mekanizmaya sahip bir şanzıman üzerinden çalıştırır. Makineden ağaca bir halat uzanır, makine bu halatı çekip bırakarak ürünü silkeler.",
+   "Her vuruşta ağacın bağlandığı nokta 6 cm çekilip bırakılır; bu, serinin 5–12 cm aralığında kısa bir mesafedir. Şanzıman tahrikini traktör kuyruk milinden alır.",
+   "Ne kadar halat salacağınız ağaca bağlıdır: genç ağaçlar için 4–6 m, yaşlı ağaçlar için 8–10 m hesaplayın. Kısa ve hızlı vuruşlu, şanzıman tahrikli bir halatlı ağaç silkeleme makinesi isteyen üreticiler için bakılacak model X’tir."
+  ],
+  "features": [
+   "Piston tipi şanzıman tahriki",
+   "6 cm çekme-bırakma mesafesi",
+   "Traktör kuyruk milinden tahrik",
+   "Halat uzunluğu genç ağaçta 4–6 m, yaşlı ağaçta 8–10 m"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Şanzıman",
+    "Piston tipi"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "6 cm"
+   ],
+   [
+    "Kullanılan halat uzunluğu",
+    "Genç ağaçlarda 4–6 m, yaşlı ağaçlarda 8–10 m"
+   ]
+  ]
+ },
+ "HM600Z": {
+  "name": "Master Halatlı Zeytin Hasat Makinesi (Kısa Halat, Silkeleme Ayarlı, Ağır Model)",
+  "short": "6 m kısa halatlı, 6, 8 veya 12 cm ayarlı silkeleme mesafeli Master halatlı zeytin hasat makinesi. Zeytinlik için hazırlanmış 76 kg kuyruk mili tahrikli model.",
+  "body": [
+   "Zeytin ağaçlarında halat ne kadar kısa olursa hasat sonucu o kadar iyi olur. Bu yüzden Master halatlı zeytin hasat makinesi, zeytin hasadına uygun uzunluk olan 6 m’lik halatla teslim edilir; genç ağaçlarda halat 3–4 m’ye kadar kısaltılabilir.",
+   "76 kg ağırlığındaki ağır Master yapısını ve 6, 8 veya 12 cm ayarlanabilir silkeleme mesafesini paylaşır. Bu ailedeki halatlı silkeleme makineleri modele göre bağlantı noktasını 5–12 cm çeker; bu modelde ayarı kendiniz seçersiniz. Tahrik traktör kuyruk milinden gelir.",
+   "Baştan kendi ürününe göre hazırlanmış bir ağaç silkeleme makinesi isteyen zeytin üreticileri için bu model, zeytin ağaçlarına göre ölçülendirilmiş bağlantı donanımıyla gelir."
+  ],
+  "features": [
+   "Zeytin hasadı için 6 m halat",
+   "Genç ağaçlar için halat 3–4 m’ye kısaltılabilir",
+   "Ayarlanabilir silkeleme mesafesi: 6, 8 veya 12 cm",
+   "76 kg ağır model",
+   "Traktör kuyruk milinden tahrik"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "6 / 8 / 12 cm ayarlı"
+   ],
+   [
+    "Halat",
+    "6 m (genç ağaçlar için 3–4 m’ye kısaltılabilir)"
+   ],
+   [
+    "Ağırlık",
+    "76 kg"
+   ],
+   [
+    "Ürün",
+    "Zeytin"
+   ]
+  ]
+ },
+ "E5500": {
+  "name": "Smart Benzinli Çapa Makinesi",
+  "short": "6,5 BG motorlu ve 90 cm çalışma genişliğine sahip Smart benzinli çapa makinesi. Eğimli ve sert arazi için dört vites artı kayış tahrik; 62 kg, ileri ve geri vites.",
+  "body": [
+   "Smart E5500, küçük araziler, meyve bahçeleri ve traktörün giremediği yerler için benzinli bir çapa makinesidir. 6,5 BG motor, çapa bıçaklarını kayışlı aktarmayla birleşen dört vitesli bir sistem üzerinden çalıştırır; bu da eğimli arazilerde ve işlenmesi zor topraklarda güçlü çapalama sağlar.",
+   "90 cm genişliğinde bir şerit işler ve bir ileri, bir geri vitese sahiptir; bu da ağaçların arasındaki dar köşelerden geri çıkmayı kolaylaştırır. 62 kg ağırlığıyla tek kişinin kullanabileceği kompakt bir makine olarak kalır.",
+   "Küçük çapa makineleri genellikle ağaçlara ve fidanlara yakın kullanıldığından, E5500’de sırada çalışırken makine çarpsa bile ağaca ya da fidana zarar vermeyecek şekilde tasarlanmış yan koruyucular bulunur."
+  ],
+  "features": [
+   "6,5 BG benzinli motor",
+   "90 cm çalışma genişliği",
+   "Dört vites artı kayışlı aktarma",
+   "1 ileri ve 1 geri vites",
+   "Toplam ağırlık 62 kg",
+   "Ağaçları ve fidanları koruyan yan koruyucular"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "6,5 BG benzinli"
+   ],
+   [
+    "Çalışma genişliği",
+    "90 cm"
+   ],
+   [
+    "Vitesler",
+    "1 ileri, 1 geri"
+   ],
+   [
+    "Ağırlık",
+    "62 kg"
+   ]
+  ]
+ },
+ "KCP80F": {
+  "name": "KCP80F – Yol Süpürme Fırçası Ataşmanı (Hidromotor Dahil)",
+  "short": "Hidromotoru dahil KCP80F yol süpürme fırçası ataşmanı. Traktör hidroliğinden ya da hidrolik distribütörlü bir taşıyıcı şasiden çalışır.",
+  "body": [
+   "KCP80F, işletme çevresindeki yolları ve beton zeminleri temizlemek için bir süpürme fırçası ataşmanıdır. Fırçayı çalıştıran hidromotor dahildir; ayrıca temin etmenize gerek yoktur.",
+   "Gücünü ya traktörün hidroliğinden ya da hidrolik distribütörle donatılmış bir ataşman taşıyıcı şasiden alır. Bu da onu, zaten hidrolik ekipman kullanan ve avluları ile giriş yollarını temiz tutmak isteyen üreticiler için pratik bir ek yapar."
+  ],
+  "features": [
+   "Yol süpürme fırçası ataşmanı",
+   "Hidromotor dahil",
+   "Traktör hidroliğiyle çalışır",
+   "Hidrolik distribütörlü taşıyıcı şasiye uyar"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği veya hidrolik distribütörlü taşıyıcı şasi"
+   ],
+   [
+    "Motor",
+    "Hidrolik, dahil"
+   ]
+  ]
+ },
+ "KDM1": {
+  "name": "EKO KDM1 – Duyargalı Çapa Makinesi Duyargalı Şasisi (Ataşmansız)",
+  "short": "Ataşmansız gönderilen EKO KDM1 duyargalı çapa makinesi şasisi. 20 L/dk traktör hidroliği gerekir; traktör merkezinden 160–260 cm’ye uzanır.",
+  "body": [
+   "KDM1, EKO duyargalı çapa makinesinin ana ünitesidir: hidrolik duyarga sistemine sahip, traktöre takılan bir şasi. Tek başına satılır; böylece bahçenizin ya da bağınızın ihtiyaç duyduğu ataşmanlarla kendi makinenizi oluşturabilirsiniz.",
+   "Kol, traktörün merkez hattının sağına doğru 160–260 cm uzanır. Duyarga kolu gövdeleri ve direkleri algılar ve çalışan aleti bunların etrafından dolaştırır; böylece sıra üzerindeki bitkilerin arasındaki toprak, bitkilere zarar vermeden işlenebilir. Hidrolik ihtiyacı düşüktür: 20 L/dk yağ debisi ve en az iki hidrolik çıkış; piston işlevini kullanmak için dört çıkış önerilir.",
+   "Duyarga sistemi 4 yıl garantilidir. Diskaro, kapama gövdeleri, çapa bıçakları ve pulluk ataşman olarak sunulur; hiçbiri şasiyle birlikte verilmez."
+  ],
+  "features": [
+   "Hidrolik duyarga gövde ve direklerin etrafında çalışır",
+   "20 L/dk hidrolik yağ debisi",
+   "160–260 cm kol erişimi",
+   "En az 2 hidrolik çıkış, 4 önerilir",
+   "Duyarga sisteminde 4 yıl garanti",
+   "Ataşmansız gönderilir"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkışlar",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin sağına 160–260 cm"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik aksam 1 yıl"
+   ],
+   [
+    "Ataşmanlar",
+    "Dahil değildir"
+   ]
+  ]
+ },
+ "KDM100": {
+  "name": "EKO Duyargalı Çapa Makinesi 4’lü Diskaro",
+  "short": "KDM203 4’lü diskarolu, çalışmaya hazır EKO duyargalı çapa makinesi. Hidrolik duyarga gövdelerin etrafını çapalar; 20 L/dk yağ debisi, 160–260 cm kol erişimi.",
+  "body": [
+   "Bu, EKO duyargalı çapa makinesinin çalışmaya hazır hâlidir: KDM203 4’lü diskaro ataşmanı takılmış KDM1 standart duyargalı şasi. Normal bir kültivatörün dokunmadan bıraktığı, ağaçların ya da asmaların arasındaki toprak şeridini işler.",
+   "Kol, traktörün merkez hattının sağına doğru 160–260 cm uzanır ve duyarga disk grubunu her gövdenin ya da direğin etrafından dolaştırır. Makine 20 L/dk hidrolik yağ debisine ve en az iki hidrolik çıkışa ihtiyaç duyar; piston işlevi için dört çıkış önerilir.",
+   "Hidrolik duyarga sistemi 4 yıl, mekanik parçalar 1 yıl garantilidir. 3’lü, 4’lü ve 5’li diskarolar, kapama gövdeleri, çapa bıçakları ve pulluk seti gibi diğer ataşmanlar daha sonra eklenebilir."
+  ],
+  "features": [
+   "KDM203 4’lü diskarolu KDM1 şasi",
+   "Hidrolik duyarga diskleri gövdelerin etrafından dolaştırır",
+   "20 L/dk hidrolik yağ debisi",
+   "160–260 cm kol erişimi",
+   "Duyargada 4 yıl, mekanikte 1 yıl garanti",
+   "Diğer EKO ataşmanlarını kabul eder"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkışlar",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin sağına 160–260 cm"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik aksam 1 yıl"
+   ],
+   [
+    "Dahil olanlar",
+    "KDM1 şasi, KDM203 4’lü diskaro"
+   ]
+  ]
+ },
+ "KDM103": {
+  "name": "EKO Duyargalı Çapa Makinesi 4’lü Diskaro + 2’li Kapama Ataşmanı Seti",
+  "short": "4’lü diskaro ve 2’li kapama ataşmanlı EKO duyargalı çapa makinesi seti: önce sırayı kabartın, sonra ağaç ve fidanların dibine toprak doldurun. 20 L/dk.",
+  "body": [
+   "İki iş, tek duyargalı şasi. Bu EKO duyargalı çapa makinesi seti, KDM1 standart duyargalı makineyi sıradaki toprağı işleyen KDM203 4’lü diskaro ve ağaçların ve fidanların dibinde toprak seddi oluşturan KDM201 kapama ataşmanıyla bir araya getirir.",
+   "Her iki alet de hidrolik duyarga tarafından yönlendirilir; duyarga onları her gövdenin etrafından dolaştırır, böylece bitkilere yakın çalışabilirsiniz. Kol, traktörün merkez hattının sağına doğru 160–260 cm alanı kapsar; sistem 20 L/dk hidrolik yağ debisine ve en az iki çıkışa ihtiyaç duyar, piston işlevi için dört çıkış önerilir.",
+   "Duyarga sistemi 4 yıl, mekanik aksam 1 yıl garantilidir. Ek diskarolar, çapa bıçakları ve pulluk seti opsiyonel olarak eklenebilir."
+  ],
+  "features": [
+   "KDM1 şasi, KDM203 4’lü diskaro, KDM201 kapama",
+   "Ağaç ve fidanların dibinde toprak seddi oluşturur",
+   "Hidrolik duyarga aletleri gövdelerin etrafından dolaştırır",
+   "20 L/dk hidrolik yağ debisi",
+   "160–260 cm kol erişimi",
+   "Duyargada 4 yıl, mekanikte 1 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkışlar",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin sağına 160–260 cm"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik aksam 1 yıl"
+   ],
+   [
+    "Dahil olanlar",
+    "KDM1 şasi, KDM203 4’lü diskaro, KDM201 kapama"
+   ]
+  ]
+ },
+ "KDM104U6": {
+  "name": "EXTRA – Klasik Dikim Bahçe, Zeytinlik ve Fıstıklık İçin Duyargalı Çapa Makinesi 3 Ataşmanlı Set",
+  "short": "Klasik dikim bahçe, zeytinlik ve fıstıklık için EXTRA duyargalı çapa makinesi seti: 6’lı diskaro, uzun çapa bıçağı ve 4’lü kapama; 210–320 cm erişim.",
+  "body": [
+   "Klasik dikim meyve bahçeleri, zeytinlikler ve fıstık bahçelerindeki geniş taçlı ağaçlar traktörü gövdeden epey uzakta tutar. EXTRA duyargalı çapa makinesi, bu taçların altında çalışmak için özel ölçülerle üretilmiştir; kolu traktörün merkez hattının sağına doğru 210–320 cm uzanır.",
+   "Bu set tek makineye üç ataşman kazandırır: toprağı kabartmak için KDM207 6’lı diskaro, yabani ot köklerini kesmek için KDM205U uzun çapa bıçağı ve gövdelerin dibine toprak doldurmak için KDM2014 4’lü kapama ataşmanı. Hidrolik duyarga her aleti ağaçların etrafından dolaştırır.",
+   "Hidrolik ihtiyacı 20 L/dk yağ debisi ve en az iki çıkıştır; piston işlevi için dört çıkış önerilir. Duyarga sistemi 4 yıl, mekanik parçalar 1 yıl garantilidir."
+  ],
+  "features": [
+   "210–320 cm kol erişimi",
+   "KDM207 6’lı diskaro dahil",
+   "KDM205U uzun çapa bıçağı dahil",
+   "KDM2014 4’lü kapama dahil",
+   "20 L/dk hidrolik yağ debisi",
+   "Duyargada 4 yıl, mekanikte 1 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkışlar",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin sağına 210–320 cm"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik aksam 1 yıl"
+   ],
+   [
+    "Dahil olanlar",
+    "EXTRA şasi, KDM207 6’lı diskaro, KDM205U uzun bıçak, KDM2014 4’lü kapama"
+   ]
+  ]
+ },
+ "KDM105U6": {
+  "name": "EXTRA – Klasik Dikim Bahçe, Zeytinlik ve Fıstıklık İçin 6’lı Diskaro Ataşmanlı Duyargalı Çapa Makinesi",
+  "short": "Klasik dikim bahçe, zeytinlik ve fıstıklık için 6’lı diskarolu EXTRA duyargalı çapa makinesi. Geniş taçların altına 210–320 cm uzanır; 20 L/dk hidrolik.",
+  "body": [
+   "Geniş bir zeytin ya da fıstık tacının altında traktör gövdeye yaklaşamaz. Duyargalı çapa makinesinin EXTRA versiyonu buna, traktörün merkez hattının sağına doğru 210–320 cm uzanan daha uzun bir kolla çözüm getirir; bu yapılandırmada KDM207 6’lı diskaroyla gelir.",
+   "Hidrolik duyarga disk grubunu her gövdenin etrafından dolaştırır, böylece toprak sıranın tamamı boyunca kabartılabilir. Traktör tarafında 20 L/dk yağ beslemesi ve en az iki hidrolik çıkış, piston işlevini kullanmak istiyorsanız dört çıkış planlayın.",
+   "Aynı makineye opsiyonel olarak başka ataşmanlar da takılabilir: 3’lü, 4’lü ve 5’li diskarolar, 2’li, 3’lü ve 4’lü kapamalar, kısa ve uzun çapa bıçakları ve pulluk seti. Duyarga sistemi 4 yıl, mekanik aksam 1 yıl garantilidir."
+  ],
+  "features": [
+   "210–320 cm kol erişimi",
+   "KDM207 6’lı diskaro dahil",
+   "Klasik dikim bahçe, zeytinlik ve fıstıklık için",
+   "Hidrolik duyarga diskleri gövdelerin etrafından dolaştırır",
+   "20 L/dk hidrolik yağ debisi",
+   "Duyargada 4 yıl, mekanikte 1 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkışlar",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin sağına 210–320 cm"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik aksam 1 yıl"
+   ],
+   [
+    "Dahil olanlar",
+    "EXTRA EKO şasi, KDM207 6’lı diskaro"
+   ]
+  ]
+ },
+ "KDM201": {
+  "name": "KDM201 – EKO Duyargalı Çapa Makinesi ile Uyumlu 2’li Kapama Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM201 2’li kapama ataşmanı. Toprağı sıraya doğru çekerek ağaç ve fidan diplerinde toprak seddi oluşturur.",
+  "body": [
+   "Kapama gövdeleri toprağı sıraya doğru çeker ve her ağacın ya da asmanın çevresinde yükseltilmiş bir toprak seddi oluşturur. KDM201 bu gövdelerden iki tane taşır ve onu çalıştırıp gövdelerin ve direklerin etrafından dolaştıran EKO duyargalı çapa makinesine takılır.",
+   "İki gövdesiyle kapama ataşmanları arasında kompakt seçenektir. Toprak kabartıldıktan sonra sıraya toprak doldurmak istediğinizde diskaronun yerine takın."
+  ],
+  "features": [
+   "İki kapama gövdesi",
+   "Sırada toprak seddi oluşturur",
+   "EKO duyargalı çapa makinesine takılır",
+   "Duyarga ile gövdelerin etrafından dolaştırılır"
+  ],
+  "specs": [
+   [
+    "Gövde sayısı",
+    "2"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KDM2013": {
+  "name": "KDM2013 – EKO Duyargalı Çapa Makinesi ile Uyumlu 3’lü Kapama Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM2013 3’lü kapama ataşmanı. Üç gövde toprağı sıraya çeker ve gövde ile asma diplerine toprak doldurur.",
+  "body": [
+   "KDM2013, EKO duyargalı çapa makinesinin üç gövdeli kapama ataşmanıdır. Çapa makinesine bağlanır ve onun üzerinden çalışır; böylece duyarga kapama gövdelerini her gövdenin ya da direğin etrafından dolaştırır.",
+   "Üç gövde toprağı sıraya doğru taşır ve tek geçişte ağaçların ya da asmaların çevresinde yükseltilmiş bir sed oluşturur. 2’li seçenekten biraz daha fazla toprak hareketi isteyen üreticiler için 2’li ve 4’lü versiyonların arasında yer alır."
+  ],
+  "features": [
+   "Üç kapama gövdesi",
+   "Gövdelerin çevresinde yükseltilmiş sed oluşturur",
+   "EKO duyargalı çapa makinesine bağlanır",
+   "Duyarga ile gövdelerin etrafından dolaştırılır"
+  ],
+  "specs": [
+   [
+    "Gövde sayısı",
+    "3"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KDM2014": {
+  "name": "KDM2014 – EKO Duyargalı Çapa Makinesi ile Uyumlu 4’lü Kapama Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM2014 4’lü kapama ataşmanı; ağaç sırası boyunca geniş bir toprak seddi oluşturmak için dört gövdeye sahiptir.",
+  "body": [
+   "KDM2014 dört kapama gövdesi taşır ve onu çalıştırıp her gövdenin etrafından dolaştıran EKO duyargalı çapa makinesine bağlanır. Toprağı sıraya doğru çeker ve ağaçların ve asmaların çevresinde yükseltilmiş bir sed oluşturur.",
+   "Tek geçişte daha geniş bir sed istediğinizde dört gövdeyi seçin. Daha küçük bir sed yeterliyse 2’li ve 3’lü versiyonlar aynı işi daha az gövdeyle yapar."
+  ],
+  "features": [
+   "Dört kapama gövdesi",
+   "Tek geçişte geniş toprak seddi",
+   "EKO duyargalı çapa makinesine bağlanır",
+   "Duyarga ile gövdelerin etrafından dolaştırılır"
+  ],
+  "specs": [
+   [
+    "Gövde sayısı",
+    "4"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KDM202": {
+  "name": "KDM202 – EKO Duyargalı Çapa Makinesi ile Uyumlu 3’lü Diskaro Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM202 3’lü diskaro ataşmanı. Sıradaki toprağı kabartır ve sık dikimli bağlarda yaygın olarak kullanılır.",
+  "body": [
+   "KDM202, EKO duyargalı çapa makinesiyle çalışan üç diskli bir diskarodur. Asmalar ya da ağaçlar arasındaki şeritte toprağı kabartırken çapa makinesinin duyargası onu her gövdenin ya da direğin etrafından dolaştırır.",
+   "Üç disk, daha büyük disk gruplarına göre daha dar bir şerit işler; bu toprak işleme ataşmanının sık dikimli bağlarda tercih edilmesinin ve yaygın kullanılmasının nedeni budur."
+  ],
+  "features": [
+   "Üç diskli diskaro grubu",
+   "Sıradaki toprağı kabartır",
+   "Sık dikimli bağlarda yaygın kullanılır",
+   "EKO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "3"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Sık dikimli bağlar"
+   ]
+  ]
+ },
+ "KDM203": {
+  "name": "KDM203 – EKO Duyargalı Çapa Makinesi ile Uyumlu 4’lü Diskaro Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM203 4’lü diskaro ataşmanı. Klasik ve yarı bodur meyve bahçeleri ile geniş aralıklı bağlar için önerilir.",
+  "body": [
+   "Dört diski, KDM203’ü klasik ve yarı bodur meyve bahçeleri ile geniş sıra aralıklı bağlar için önerilen diskaro yapar. EKO duyargalı çapa makinesine takılır ve ağaç sırasındaki toprağı kabartır.",
+   "Çapa makinesinin hidrolik duyargası disk grubunu gövdelerin ve direklerin etrafından dolaştırır; böylece diskaro bitkilere yakın çalışabilir. 3’lü versiyona göre her geçişte daha geniş bir şerit işler."
+  ],
+  "features": [
+   "Dört diskli diskaro grubu",
+   "Klasik ve yarı bodur bahçeler için",
+   "Geniş aralıklı bağlara uygun",
+   "EKO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "4"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Klasik ve yarı bodur bahçeler, geniş aralıklı bağlar"
+   ]
+  ]
+ },
+ "KDM204": {
+  "name": "KDM204 – EKO Duyargalı Çapa Makinesi ile Uyumlu Pulluk Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM204 pulluk ataşmanı. 3’lü diskaroya benzer bir iş yapar ancak sıradaki toprağı çok daha derin işler.",
+  "body": [
+   "Ağaç sırasındaki toprağın disklerin sağladığından daha derin işlenmesi gerektiğinde takılacak alet KDM204 pulluk ataşmanıdır. 3’lü diskaroya benzer bir iş yapar, ancak toprağa çok daha derin girebilir.",
+   "Duyargası onu gövdelerin ve direklerin etrafından dolaştıran EKO duyargalı çapa makinesine bağlanır ve yıl içinde toprak koşulları değiştikçe disk ataşmanlarıyla değiştirilebilir."
+  ],
+  "features": [
+   "Sıra içi toprak işleme için pulluk gövdesi",
+   "3’lü diskarodan çok daha derin işler",
+   "EKO duyargalı çapa makinesine uyar",
+   "Duyarga ile gövdelerin etrafından dolaştırılır"
+  ],
+  "specs": [
+   [
+    "Tip",
+    "Pulluk gövdesi"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KDM205": {
+  "name": "KDM205 – EKO Duyargalı Çapa Makinesi ile Uyumlu Bıçak Ataşmanı Seti",
+  "short": "EKO duyargalı çapa makinesi için KDM205 çapa bıçağı ataşmanı seti. Yabani otları toprak yüzeyinin hemen altından kesen standart boy bıçak.",
+  "body": [
+   "Her geçişte toprağı devirmek gerekmez. KDM205 bıçak seti EKO duyargalı çapa makinesine takılır ve yabani ot köklerini yüzeyin hemen altından keser, toprağı büyük ölçüde bozmadan bırakır.",
+   "Daha derin toprak işlemeleri arasında sırayı temiz tutmak için pratik bir alettir; duyarga bıçağı her gövdenin ya da direğin etrafından dolaştırır. Daha geniş şeritler için uzun versiyon KDM205U de mevcuttur."
+  ],
+  "features": [
+   "Standart boy çapa bıçağı",
+   "Yabani otları yüzeyin altından keser",
+   "Toprağı az bozar",
+   "EKO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Tip",
+    "Çapa bıçağı, standart boy"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KDM205U": {
+  "name": "KDM205U – EKO Duyargalı Çapa Makinesi ile Uyumlu Uzun Bıçak Ataşmanı Seti",
+  "short": "EKO ve EXTRA duyargalı çapa makineleri için KDM205U uzun çapa bıçağı ataşmanı seti. Büyük ağaçların altında daha geniş şeritte yabani otları keser.",
+  "body": [
+   "KDM205U, EKO duyargalı çapa makinesi için çapa bıçağının uzun versiyonudur ve EXTRA şasiye de uyar. Daha uzun bıçak her geçişte daha geniş bir şerit kapsar; bu da klasik dikim ağaçların geniş taçları altında işe yarar.",
+   "Standart bıçak gibi toprağı devirmek yerine yabani ot köklerini toprak yüzeyinin hemen altından keser; bu yüzden daha derin toprak işlemeleri arasında sıraları temiz tutmaya uygundur."
+  ],
+  "features": [
+   "Uzun çapa bıçağı",
+   "Her geçişte daha geniş şerit",
+   "EKO ve EXTRA şasiye uyar",
+   "Yabani otları toprağı az bozarak keser"
+  ],
+  "specs": [
+   [
+    "Tip",
+    "Çapa bıçağı, uzun"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) ve EXTRA duyargalı çapa makineleri"
+   ]
+  ]
+ },
+ "KDM206": {
+  "name": "KDM206 – EKO Duyargalı Çapa Makinesi ile Uyumlu 5’li Diskaro Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM206 5’li diskaro ataşmanı. Beş disk, her geçişte ağaç sırasında daha geniş bir toprak şeridini kabartır.",
+  "body": [
+   "KDM206, her geçişte daha geniş bir toprak şeridi işlemek isteyen üreticiler için disk grubuna beşinci bir disk ekler. Hidrolik duyargasıyla onu gövdelerin ve direklerin etrafından dolaştıran EKO duyargalı çapa makinesine takılır.",
+   "EKO serisindeki diğer disk grupları gibi aynı çapa makinesine uyar; böylece tek makine her parsele uygun disk sayısını taşıyabilir."
+  ],
+  "features": [
+   "Beş diskli diskaro grubu",
+   "Her geçişte geniş şerit işler",
+   "Hidrolik duyarga ile gövdelerin etrafından dolaştırılır",
+   "EKO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "5"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Klasik bahçeler ve geniş aralıklı bağlar"
+   ]
+  ]
+ },
+ "KDM207": {
+  "name": "KDM207 – EKO Duyargalı Çapa Makinesi ile Uyumlu 6’lı Diskaro Ataşmanı",
+  "short": "EKO duyargalı çapa makinesi için KDM207 6’lı diskaro ataşmanı. Klasik meyve bahçeleri, zeytinlikler ve geniş aralıklı bağlar için önerilir.",
+  "body": [
+   "KDM207 altı disk taşır ve EKO duyargalı çapa makinesiyle çalışır; hidrolik duyarga onu her gövdenin ya da direğin etrafından dolaştırırken sıradaki geniş bir toprak şeridini kabartır.",
+   "Klasik ve yarı bodur meyve bahçeleri, geniş aralıklı bağlar ve klasik dikim bahçeler ile zeytinlikler için önerilir; geniş taçlı fıstık bahçelerine de uygundur."
+  ],
+  "features": [
+   "Altı diskli diskaro grubu",
+   "Klasik bahçeler ve zeytinlikler için",
+   "Geniş taçlı fıstık bahçelerine uygun",
+   "EKO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "6"
+   ],
+   [
+    "Uyumlu makineler",
+    "EKO (KDM) duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Klasik bahçeler, geniş taçlı zeytinlik ve fıstıklıklar"
+   ]
+  ]
+ },
+ "KDM300": {
+  "name": "KDM300 – ROTO ve KM1 ile Uyumlu Dal Süpürgesi Ataşmanı",
+  "short": "ROTO ve KM1 taşıyıcılar için KDM300 dal süpürgesi ataşmanı. Budama dallarını ağaç sırasından temizler; traktör hidroliği ya da taşıyıcı şasiyle çalışır.",
+  "body": [
+   "Budamadan sonra kesilen dallar ağaçların altında, ulaşılması zor yerlerde kalır. KDM300 dal süpürgesi ataşmanı bu dalları sıradan dışarı süpürür; böylece sıra arasında toplanabilir ya da parçalanabilir.",
+   "ROTO ve KM1 ile uyumludur; gücünü ya traktör hidroliğinden ya da hidrolik distribütörlü bir ataşman taşıyıcı şasiden alır."
+  ],
+  "features": [
+   "Budama dalları için dal süpürgesi",
+   "ROTO ve KM1 ile uyumlu",
+   "Traktör hidroliğiyle çalışır",
+   "Hidrolik distribütörlü taşıyıcı şasiye uyar"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği veya taşıyıcı şasi"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM300EKO": {
+  "name": "KDM300EKO – ROTO ve KM1 ile Uyumlu Dal Süpürgesi Ataşmanı",
+  "short": "ROTO ve KM1 için EKO versiyonu KDM300EKO dal süpürgesi ataşmanı. Budama dallarını traktör ya da şasi hidroliğiyle ağaçların altından süpürür.",
+  "body": [
+   "KDM300EKO, KDM300 dal süpürgesinin EKO versiyonudur. Aynı işi yapar: budanan dalları ağaçların altından süpürerek sıra arasında toplanmalarını ya da parçalanmalarını sağlar.",
+   "ROTO ve KM1 ile uyumludur; gücünü traktör hidroliğinden ya da hidrolik distribütörle donatılmış bir ataşman taşıyıcı şasiden alır."
+  ],
+  "features": [
+   "KDM300’ün EKO versiyonu",
+   "Budama dallarını sıradan süpürür",
+   "ROTO ve KM1 ile uyumlu",
+   "Traktör veya taşıyıcı şasi hidroliği"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği veya taşıyıcı şasi"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM500": {
+  "name": "EKO Duyargalı Çapa Makinesi Bıçak Tipi Çapa ile Set",
+  "short": "Bıçak tipi çapalı EKO duyargalı çapa makinesi seti. Duyarga bıçağı gövdelerin etrafından dolaştırarak sıradaki otları keser; 20 L/dk, 160–260 cm kol erişimi.",
+  "body": [
+   "Bazı sıralar tam toprak işleme değil, yalnızca ot temizliği ister. Bu EKO duyargalı çapa makinesi seti, KDM1 duyargalı şasiyi ağaç ya da asma sırasındaki otları toprağı az bozarak kesen bıçak tipi bir çapayla birleştirir.",
+   "Hidrolik duyarga bıçağı her gövdenin ya da direğin etrafından dolaştırır; böylece sıranın tamamı bitkilere yakın şekilde temizlenebilir. Kol, traktörün merkez hattının sağına doğru 160–260 cm uzanır. Traktörünüz en az iki hidrolik çıkıştan 20 L/dk yağ sağlamalıdır; piston işlevinin kullanılabilmesi için dört çıkış önerilir.",
+   "Daha sonra başka ataşmanlar eklenebilir: 3’lü, 4’lü ve 5’li diskarolar, 2’li ve 3’lü kapamalar, kısa ve uzun çapa bıçakları ve pulluk seti. Duyarga sistemi 4 yıl, mekanik aksam 1 yıl garantilidir."
+  ],
+  "features": [
+   "Bıçak tipi çapalı KDM1 şasi",
+   "Otları toprağı az bozarak keser",
+   "Hidrolik duyarga bıçağı gövdelerin etrafından dolaştırır",
+   "20 L/dk hidrolik yağ debisi",
+   "160–260 cm kol erişimi",
+   "Duyargada 4 yıl, mekanikte 1 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkışlar",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin sağına 160–260 cm"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik aksam 1 yıl"
+   ],
+   [
+    "Dahil olanlar",
+    "KDM1 şasi, bıçak ataşmanı"
+   ]
+  ]
+ },
+ "KDM505": {
+  "name": "KDM505 – Hafif Tip Traktör Tırpanı ve Dal Süpürme Şasisi",
+  "short": "Tırpan ve süpürge ataşmanları için tek pistonlu KDM505 hafif taşıyıcı şasi. Traktörün yanına takılan bahçe aletleri için sade bir taban.",
+  "body": [
+   "KDM505, tırpan ve süpürge ataşmanlarını taşımak için tasarlanmış hafif tip bir şasidir. Tek pistonla çalışır; kullanılacak ve bakımı yapılacak yalnızca bir piston vardır.",
+   "Bahçenizdeki iş toprak işlemekten çok biçme ve süpürme ise ve bu ataşmanlar için traktörün yanında sade, hafif bir taşıyıcı istiyorsanız bu şasiyi seçin."
+  ],
+  "features": [
+   "Hafif tip taşıyıcı şasi",
+   "Tırpan ve süpürge ataşmanları için",
+   "Tek pistonlu",
+   "Sade, hafif yapı"
+  ],
+  "specs": [
+   [
+    "Piston sayısı",
+    "1"
+   ]
+  ]
+ }
+}

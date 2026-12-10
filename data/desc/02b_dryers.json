@@ -1,67 +1,506 @@
 {
-"K500": {"short": "Four-tier walnut, almond and hazelnut drying box, 500 L. Dries 200–300 kg per load with a fan heater or portable diesel heater you already own.",
- "body": ["The K500 is the most affordable way to dry nuts properly. Four stacked trays spread 450–500 litres of nuts in thin layers, and warm air from a separate heater rises through all four levels.",
-  "The heater is not included: use a household electric fan heater of at least 2,000 W or a portable diesel air heater. The box measures 58 × 58 × 178 cm, so it fits in a garage or storeroom."],
- "features": ["4 trays, about 450–500 L of nuts", "200–300 kg per load", "Works with a 2 kW fan heater or diesel air heater", "Small footprint: 58 × 58 cm"],
- "specs": [["Drying volume", "About 450–500 L (600 L total)"], ["Load per batch", "About 200–300 kg, depending on moisture and crop"], ["Tiers", "4"], ["External size", "58 × 58 × 178 cm"], ["Heater", "Not included; min. 2,000 W fan heater or portable diesel heater"], ["Crops", "Walnut, almond, hazelnut"]]},
-"K500M": {"short": "Complete 500 L nut dryer: four-tier drying box plus 5 kW portable diesel heater with remote control. Dries 200–300 kg of walnuts or hazelnuts per load.",
- "body": ["The K500M pairs the four-tier K500 drying box with a Tecnopoint TC18-08 portable diesel heater, so it is ready to work out of the box, even where there is no mains power.",
-  "The 5 kW heater burns only 0.11–0.28 litres of diesel per hour, runs on 12 V, 24 V or 220 V and is set from a digital panel or a remote control up to about 15 metres away."],
- "features": ["Drying box and 5 kW diesel heater included", "0.11–0.28 L/h diesel use", "Runs on 12 V, 24 V or 220 V", "Digital panel and remote control"],
- "specs": [["Drying volume", "About 450–500 L"], ["Load per batch", "About 200–300 kg"], ["Tiers", "4"], ["External size", "58 × 58 × 178 cm"], ["Heater", "Tecnopoint TC18-08, 5 kW portable diesel"], ["Fuel use", "0.11–0.28 L/h"], ["Heater voltage", "12 V / 24 V / 220 V"], ["Control", "Digital panel and remote control (about 15 m)"], ["In the box", "K500 drying box, diesel heater, remote, 220 V adapter, fittings"]]},
-"1300E": {"short": "1,300 L cabinet nut dryer on 220 V. Dries 600–800 kg of fresh walnuts in about 30–50 hours with a precise temperature sensor.",
- "body": ["The 1300E brings controlled drying to farms with ordinary household power. Its cabinet holds 600–800 kg of wet walnuts and dries them in roughly 30 to 50 hours, depending on the crop and outdoor conditions.",
-  "A precise temperature sensor keeps the air at the level you set, protecting kernel colour and flavour. The interior is finished in food-safe paint."],
- "features": ["600–800 kg per load", "Runs on 220 V household power", "Precise temperature sensor", "Food-safe painted interior"],
- "specs": [["Cabinet volume", "1,300 L (about 600–800 kg depending on crop and moisture)"], ["Drying time", "About 30–50 h for walnuts"], ["Power supply", "220 V single-phase"], ["Energy use", "Average 3.4 kWh, max 6.5 kWh"], ["Finish", "Food-safe paint"], ["Crops", "Walnut, hazelnut, almond"]]},
-"1300EG": {"short": "Galvanized 1,300 L cabinet nut dryer on 220 V. Weather-resistant body, 600–800 kg of walnuts per load in about 30–50 hours.",
- "body": ["The 1300EG has the same drying performance as the 1300E, built from galvanized sheet steel for extra corrosion resistance in damp barns and outdoor yards.",
-  "It dries 600–800 kg of fresh walnuts per load on 220 V household power, with a precise sensor holding the temperature you set."],
- "features": ["Galvanized steel body", "600–800 kg per load", "Runs on 220 V", "Precise temperature sensor"],
- "specs": [["Cabinet volume", "1,300 L (about 600–800 kg)"], ["Drying time", "About 30–50 h for walnuts"], ["Body", "Galvanized sheet steel"], ["Power supply", "220 V single-phase"], ["Energy use", "Average 3.4 kWh, max 6.5 kWh"], ["Crops", "Walnut, hazelnut, almond"]]},
-"1300KE": {"short": "1,300 L cabinet nut dryer with mixer attachment. Keeps 600–800 kg of walnuts moving for more even drying on 220 V power.",
- "body": ["This set combines the 1300E cabinet dryer with the KA1300 mixer attachment. The mixer turns the load during drying, so nuts at the top and bottom finish at the same moisture.",
-  "It runs on 220 V household power and dries 600–800 kg of fresh walnuts per load in about 30 to 50 hours."],
- "features": ["Mixer attachment included", "More even drying across the load", "600–800 kg per load", "Runs on 220 V"],
- "specs": [["Cabinet volume", "1,300 L (about 600–800 kg)"], ["Drying time", "About 30–50 h for walnuts"], ["Mixer", "KA1300 attachment included"], ["Power supply", "220 V single-phase"], ["Energy use", "Average 3.4 kWh, max 6.5 kWh"], ["Finish", "Food-safe paint"]]},
-"MX15EKO": {"short": "Three-tier programmable walnut and hazelnut dryer, 5,000 L. Dries 2,000–2,500 kg per load with electric heating on 380 V.",
- "body": ["Multi-layer dryers spread the crop over several floors, so air passes through shallow beds instead of one deep pile. The MX15EKO has three floors with 5,000 litres of working volume, enough for 2,000–2,500 kg of walnuts.",
-  "Heaters and fans run on 380 V. Average consumption is 7.4 kWh, rising to 14 kWh with every heater, fan and mixer running."],
- "features": ["3 floors, 5,000 L working volume", "2,000–2,500 kg of walnuts per load", "Programmable electric heating", "380 V three-phase"],
- "specs": [["Working volume", "5,000 L on 3 floors (2,000–2,500 kg walnuts)"], ["Heating", "Electric"], ["Power supply", "380 V three-phase"], ["Energy use", "Average 7.4 kWh, max 14 kWh"], ["Crops", "Walnut, hazelnut, almond"]]},
-"MX15E": {"short": "5,000 L three-tier programmable nut dryer with automatic transfer between floors. 2,000–2,500 kg of walnuts per load, electric, 380 V.",
- "body": ["The MX15E has the same capacity and drying times as the MX15EKO and adds automatic transfer of the crop between the three floors. Nuts move down as they dry, so the operator does not have to shift them by hand.",
-  "Heaters and fans run on 380 V three-phase power, drawing up to 15 kW with every heater, fan and mixer active."],
- "features": ["Automatic transfer between floors", "3 floors, 5,000 L", "2,000–2,500 kg per load", "380 V three-phase"],
- "specs": [["Working volume", "5,000 L on 3 floors (2,000–2,500 kg walnuts)"], ["Heating", "Electric"], ["Transfer", "Automatic between floors"], ["Power supply", "380 V three-phase"], ["Energy use", "Max 15 kW with all heaters, fan and mixer on"]]},
-"MX20E": {"short": "9,500 L three-tier walnut dryer for processing plants. Dries 3,000–4,500 kg per load with programmable electric heating on 380 V.",
- "body": ["The MX20E is sized for professional growers and processing plants. Three floors give 9,500 litres of working volume, enough for 3,000 to 4,500 kg of walnuts in one load.",
-  "Electric heaters and fans run on 380 V, using about 17.5 kWh on average and up to 33 kWh with every heater, fan and mixer running. Programmable control keeps drying consistent from batch to batch."],
- "features": ["9,500 L on 3 floors", "3,000–4,500 kg of walnuts per load", "Programmable electric heating", "Plant-scale, 380 V"],
- "specs": [["Working volume", "9,500 L on 3 floors (3,000–4,500 kg walnuts)"], ["Heating", "Electric"], ["Power supply", "380 V three-phase"], ["Energy use", "Average 17.5 kWh, max 33 kWh"], ["Crops", "Walnut, hazelnut, almond"]]},
-"MX20P": {"short": "9,000 L three-tier nut dryer heated with pellets or your own walnut and hazelnut shells. 3,000–4,500 kg per load.",
- "body": ["The MX20P burns pellets, walnut shells or hazelnut shells, so the waste from cracking can heat the next drying batch. For plants that crack their own crop, that cuts fuel costs sharply.",
-  "Three floors hold 9,000 litres, about 3,000 to 4,500 kg of walnuts. Fans and controls run on 380 V."],
- "features": ["Burns pellets or nut shells", "9,000 L on 3 floors", "3,000–4,500 kg per load", "Programmable control, 380 V"],
- "specs": [["Working volume", "9,000 L on 3 floors (3,000–4,500 kg walnuts)"], ["Heating", "Pellet burner"], ["Fuel", "Pellets, walnut shells, hazelnut shells"], ["Power supply", "380 V three-phase"], ["Crops", "Walnut, hazelnut, almond"]]},
-"MX25E": {"short": "Largest electric multi-layer walnut dryer: 25,000 L, 8,000–10,000 kg per load. For industrial walnut processing plants.",
- "body": ["The MX25E dries a full day's harvest of a large plant in one load: 8,000 to 10,000 kg of walnuts across three floors with 25,000 litres of working volume.",
-  "Electric heating runs on 380 V, averaging 22.1 kWh and peaking at 42 kWh with every heater, fan and mixer on. The MX25K and KB800 conveyors feed it automatically."],
- "features": ["25,000 L on 3 floors", "8,000–10,000 kg per load", "Electric heating, 380 V", "Fed by MX25K / KB800 conveyors"],
- "specs": [["Working volume", "25,000 L on 3 floors (8,000–10,000 kg walnuts)"], ["Heating", "Electric"], ["Power supply", "380 V three-phase"], ["Energy use", "Average 22.1 kWh, max 42 kWh"], ["Compatible feeders", "MX25K, KB800"]]},
-"MX25P": {"short": "25,000 L multi-layer walnut dryer heated with pellets or nut shells. 8,000–10,000 kg per load for industrial plants.",
- "body": ["The pellet version of the MX25 burns pellets or dried walnut and hazelnut shells. In a plant that cracks its own walnuts, the shells from yesterday's run heat today's drying.",
-  "Three floors with 25,000 litres of working volume take 8,000 to 10,000 kg of walnuts. Fans and controls run on 380 V."],
- "features": ["Burns pellets or nut shells", "25,000 L on 3 floors", "8,000–10,000 kg per load", "Fed by MX25K / KB800 conveyors"],
- "specs": [["Working volume", "25,000 L on 3 floors (8,000–10,000 kg walnuts)"], ["Heating", "Pellet burner"], ["Fuel", "Pellets, walnut shells, hazelnut shells"], ["Power supply", "380 V three-phase"], ["Compatible feeders", "MX25K, KB800"]]},
-"2600E-SET": {"short": "Nut drying set: 2600E programmable 2,800 L dryer plus Nutmec5 4-metre inclined conveyor for filling and emptying.",
- "body": ["Loading a silo dryer by hand is slow and heavy work. This set adds the Nutmec5 inclined conveyor, which fills the 2600E and also carries dried nuts back out to sacks or the next machine.",
-  "The conveyor is balanced so one person can move it. The dryer runs on 380 V and the conveyor on 220 V."],
- "features": ["2600E dryer, 2,800 L", "Nutmec5 4 m inclined conveyor", "Conveyor fills and empties the dryer", "Set price below single prices"],
- "specs": [["Dryer", "2600E, 2,800 L, electric, programmable"], ["Conveyor", "Nutmec5, 4 m inclined"], ["Power supply", "Dryer 380 V three-phase; conveyor 220 V single-phase"], ["Dryer energy use", "Average 9.5 kWh, max 18.5 kWh"]]},
-"5200E-SET": {"short": "Nut drying set: 5200E programmable 5,200 L dryer plus Nutmec5 4-metre inclined conveyor to load and unload it.",
- "body": ["The set pairs the 5200E silo dryer, which takes about 2 to 3 tonnes of nuts, with the Nutmec5 conveyor that fills it and carries the dried crop out again.",
-  "One person can reposition the balanced conveyor. The dryer runs on 380 V, the conveyor on 220 V."],
- "features": ["5200E dryer, 5,200 L", "Nutmec5 4 m inclined conveyor", "Fill and empty with one conveyor", "Set price below single prices"],
- "specs": [["Dryer", "5200E, 5,200 L, electric, programmable"], ["Conveyor", "Nutmec5, 4 m inclined"], ["Power supply", "Dryer 380 V three-phase; conveyor 220 V single-phase"], ["Dryer energy use", "Average 9.5 kWh, max 18.5 kWh"]]}
+ "K500": {
+  "short": "Four-tier nut drying box with about 450–500 L of drying space for 200–300 kg of walnuts, almonds or hazelnuts. Use with your own fan or diesel heater.",
+  "body": [
+   "The K500 dries more nuts in less floor space. It is a four-tier nut drying box for walnuts, almonds and hazelnuts, measuring 58 × 58 × 178 cm, with a total volume of about 600 litres. Around 450 to 500 litres of that is effective drying space; the lower section houses the heater.",
+   "One load is about 200 to 300 kg, depending on the crop and its moisture. A heater is not included. You can use an electric fan heater of at least 2,000 W, or a portable diesel air heater.",
+   "This makes the K500 a simple nut dryer for small growers who already have a heater, or who want to choose their own heat source to suit the power available on site."
+  ],
+  "features": [
+   "Four tiers, about 450–500 L drying space",
+   "About 200–300 kg per load",
+   "58 × 58 × 178 cm footprint",
+   "Heater not included",
+   "Electric fan heater min. 2,000 W or diesel heater"
+  ],
+  "specs": [
+   [
+    "Drying volume",
+    "About 450–500 L (600 L total)"
+   ],
+   [
+    "Load per batch",
+    "About 200–300 kg, depending on moisture and crop"
+   ],
+   [
+    "Tiers",
+    "4"
+   ],
+   [
+    "External size",
+    "58 × 58 × 178 cm"
+   ],
+   [
+    "Heater",
+    "Not included; min. 2,000 W fan heater or portable diesel heater"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, hazelnut"
+   ]
+  ]
+ },
+ "K500M": {
+  "short": "Four-tier walnut and hazelnut dryer, 500 L, with a 5 kW portable diesel heater. Dries about 200–300 kg per load; heater runs on 12 V, 24 V or 220 V.",
+  "body": [
+   "The K500M is the complete version of the K500 drying box: the four-tier cabinet comes with a 5 kW portable diesel air heater, a remote control and a 220 V power adapter, ready to dry walnuts, almonds, hazelnuts and similar nuts in a small space.",
+   "The box measures 58 × 58 × 178 cm and has about 450 to 500 litres of effective drying space, enough for about 200 to 300 kg per load depending on moisture and crop. The heater is a Tecnopoint TC18-08 with an internal fuel tank. It uses 0.11 to 0.28 litres of diesel per hour and can run on 12 V, 24 V or 220 V power.",
+   "A digital control panel and a remote control with a range of about 15 metres make adjustments simple. Because the heater can run on 12 V or 24 V as well as 220 V, this nut dryer is not tied to a household socket."
+  ],
+  "features": [
+   "5 kW portable diesel heater included",
+   "Four tiers, about 450–500 L drying space",
+   "Diesel use 0.11–0.28 L per hour",
+   "Heater runs on 12 V, 24 V or 220 V",
+   "Digital panel and remote, about 15 m range"
+  ],
+  "specs": [
+   [
+    "Drying volume",
+    "About 450–500 L"
+   ],
+   [
+    "Load per batch",
+    "About 200–300 kg"
+   ],
+   [
+    "Tiers",
+    "4"
+   ],
+   [
+    "External size",
+    "58 × 58 × 178 cm"
+   ],
+   [
+    "Heater",
+    "Tecnopoint TC18-08, 5 kW portable diesel"
+   ],
+   [
+    "Fuel use",
+    "0.11–0.28 L/h"
+   ],
+   [
+    "Heater voltage",
+    "12 V / 24 V / 220 V"
+   ],
+   [
+    "Control",
+    "Digital panel and remote control (about 15 m)"
+   ],
+   [
+    "In the box",
+    "K500 drying box, diesel heater, remote, 220 V adapter, fittings"
+   ]
+  ]
+ },
+ "1300E": {
+  "short": "Cabinet-type walnut dryer, 1,300 L, for about 600–800 kg of wet walnuts per load. Dries walnuts in about 30–50 hours on 220 V household power.",
+  "body": [
+   "Small walnut orchards rarely need a silo. The 1300E is a cabinet-type walnut dryer designed to be safe and simple to use, with a 1,300-litre box that holds about 600 to 800 kg of fresh nuts, depending on the crop and its moisture.",
+   "Drying wet walnuts takes about 30 to 50 hours on average. Because the machine runs on 220 V household electricity, it can be set up in a garage or farm building without industrial wiring. Average consumption is 3.4 kWh, with a maximum of 6.5 kWh at full load, and a precision temperature sensor keeps the drying air under control.",
+   "The interior is finished in food-safe paint. Besides walnuts, it can dry hazelnuts and almonds, making it a practical nut dryer for small orchards."
+  ],
+  "features": [
+   "1,300 L cabinet, about 600–800 kg per load",
+   "About 30–50 hours for walnuts",
+   "220 V single-phase household power",
+   "Average 3.4 kWh, maximum 6.5 kWh",
+   "Food-safe painted finish"
+  ],
+  "specs": [
+   [
+    "Cabinet volume",
+    "1,300 L (about 600–800 kg depending on crop and moisture)"
+   ],
+   [
+    "Drying time",
+    "About 30–50 h for walnuts"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Energy use",
+    "Average 3.4 kWh, max 6.5 kWh"
+   ],
+   [
+    "Finish",
+    "Food-safe paint"
+   ],
+   [
+    "Crops",
+    "Walnut, hazelnut, almond"
+   ]
+  ]
+ },
+ "1300EG": {
+  "short": "Galvanized cabinet walnut dryer, 1,300 L, for about 600–800 kg of wet walnuts per load. Dries in about 30–50 hours on 220 V household power.",
+  "body": [
+   "The 1300EG is the galvanized version of the 1,300-litre cabinet dryer. Its body is made of galvanized sheet steel, while volume, capacity and electrical supply stay the same as the painted model.",
+   "It takes about 600 to 800 kg of wet walnuts and dries them in about 30 to 50 hours on average. Actual time depends on the crop and on the humidity of the surrounding air, so a damp autumn will mean longer cycles. The walnut dryer runs on 220 V household electricity and uses a precision temperature sensor to control the drying air.",
+   "Average consumption is 3.4 kWh, with a maximum of 6.5 kWh at full load. Hazelnuts and almonds can be dried as well, so a small orchard can cover several crops with one compact nut dryer."
+  ],
+  "features": [
+   "Galvanized sheet steel body",
+   "1,300 L cabinet, about 600–800 kg per load",
+   "About 30–50 hours for walnuts",
+   "Average 3.4 kWh, maximum 6.5 kWh",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Cabinet volume",
+    "1,300 L (about 600–800 kg)"
+   ],
+   [
+    "Drying time",
+    "About 30–50 h for walnuts"
+   ],
+   [
+    "Body",
+    "Galvanized sheet steel"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Energy use",
+    "Average 3.4 kWh, max 6.5 kWh"
+   ],
+   [
+    "Crops",
+    "Walnut, hazelnut, almond"
+   ]
+  ]
+ },
+ "1300KE": {
+  "short": "1,300 L cabinet walnut dryer supplied with a mixer attachment. Dries about 600–800 kg of wet walnuts in roughly 30–50 hours on 220 V household power.",
+  "body": [
+   "This set combines the 1,300-litre cabinet-type walnut dryer with a mixing attachment. The dryer is designed to be professional yet easy to use, and the attachment adds mixing to the cabinet so the load can be turned during drying.",
+   "The cabinet holds about 600 to 800 kg of wet walnuts, depending on the crop and its moisture, and dries them safely in about 30 to 50 hours. It runs on 220 V household electricity and uses a precision temperature sensor to control the drying air.",
+   "Average consumption is 3.4 kWh, with a maximum of 6.5 kWh when all heaters, the fan and the mixer are running. The cabinet is finished in food-safe paint. For small growers who want a nut dryer with mixing from day one, buying the set saves fitting the attachment later."
+  ],
+  "features": [
+   "1,300 L cabinet, about 600–800 kg per load",
+   "Mixer attachment included",
+   "About 30–50 hours for walnuts",
+   "Average 3.4 kWh, maximum 6.5 kWh",
+   "220 V single-phase, food-safe paint"
+  ],
+  "specs": [
+   [
+    "Cabinet volume",
+    "1,300 L (about 600–800 kg)"
+   ],
+   [
+    "Drying time",
+    "About 30–50 h for walnuts"
+   ],
+   [
+    "Mixer",
+    "KA1300 attachment included"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Energy use",
+    "Average 3.4 kWh, max 6.5 kWh"
+   ],
+   [
+    "Finish",
+    "Food-safe paint"
+   ]
+  ]
+ },
+ "MX15EKO": {
+  "short": "Economy multi-layer walnut dryer with 5,000 L on 3 floors. Dries about 2,000–2,500 kg of walnuts per load on 380 V power, averaging 7.4 kWh.",
+  "body": [
+   "The MX15EKO is a multi-layer walnut dryer designed for efficiency. Its three-floor structure provides 5,000 litres of working volume and dries about 2,000 to 2,500 kg of walnuts at once, while heaters and fan on 380 V industrial power give homogeneous, controlled drying.",
+   "Energy figures help with planning: average consumption is 7.4 kWh, rising to a maximum of 14 kWh when all heaters, the fan and the mixer are active. Besides walnuts, the dryer handles hazelnuts and almonds.",
+   "Electric heating on 380 V means there is no burner to set up and no fuel to store during the season. The three-floor layout suits growers who want to move a large walnut harvest through one machine in batches of around two tonnes, rather than spreading it across several smaller dryers or a drying yard."
+  ],
+  "features": [
+   "5,000 L working volume on 3 floors",
+   "About 2,000–2,500 kg of walnuts per load",
+   "Average 7.4 kWh, maximum 14 kWh",
+   "Electric heating, 380 V three-phase",
+   "Dries walnuts, hazelnuts and almonds"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "5,000 L on 3 floors (2,000–2,500 kg walnuts)"
+   ],
+   [
+    "Heating",
+    "Electric"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Energy use",
+    "Average 7.4 kWh, max 14 kWh"
+   ],
+   [
+    "Crops",
+    "Walnut, hazelnut, almond"
+   ]
+  ]
+ },
+ "MX15E": {
+  "short": "Multi-layer walnut dryer with 5,000 L on 3 floors and automatic transfer between floors. Dries about 2,000–2,500 kg of walnuts per load on 380 V power.",
+  "body": [
+   "The MX15E is a multi-layer walnut dryer built on three floors with a total working volume of 5,000 litres. It dries about 2,000 to 2,500 kg of walnuts in a single load, with heaters and fan running on 380 V industrial power.",
+   "What makes it different is how the crop moves. Transfer between floors is done by pneumatic pistons, so when the nuts on the lower floor are dry the next layer can move down without anyone shovelling. The capacity and drying times are the same as the economy model; the automatic transfer is the added feature.",
+   "Maximum consumption is 15 kW with all heaters, the fan and the mixer active. For growers and small processors who dry large volumes every season, this multi-layer nut dryer reduces manual handling between floors."
+  ],
+  "features": [
+   "5,000 L working volume on 3 floors",
+   "About 2,000–2,500 kg of walnuts per load",
+   "Pneumatic transfer between floors",
+   "Electric heating, 380 V three-phase",
+   "Maximum 15 kW with everything running"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "5,000 L on 3 floors (2,000–2,500 kg walnuts)"
+   ],
+   [
+    "Heating",
+    "Electric"
+   ],
+   [
+    "Transfer",
+    "Automatic between floors"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Energy use",
+    "Max 15 kW with all heaters, fan and mixer on"
+   ]
+  ]
+ },
+ "MX20E": {
+  "short": "Electric multi-layer walnut dryer with 9,500 L on 3 floors. Dries about 3,000–4,500 kg of walnuts per load; average 17.5 kWh on 380 V three-phase.",
+  "body": [
+   "For high-volume drying of walnuts, hazelnuts, almonds and other nuts, the MX20E offers a three-floor structure with a total working volume of 9,500 litres. In walnuts that means about 3,000 to 4,500 kg in a single load.",
+   "Heat comes from electric heaters on 380 V industrial power. Average consumption is 17.5 kWh and the maximum is 33 kWh, reached when all heaters, the fan and the mixer are active. Those figures make it straightforward to check the load against your electrical connection before installation, and to estimate running costs per load from your own tariff.",
+   "It is a professional nut dryer aimed at larger farms, cooperatives and processors. Electric heating means no burner to service and no fuel to store, and the three-floor layout keeps a large volume of nuts within a compact footprint."
+  ],
+  "features": [
+   "9,500 L working volume on 3 floors",
+   "About 3,000–4,500 kg of walnuts per load",
+   "Average 17.5 kWh, maximum 33 kWh",
+   "Electric heating, 380 V three-phase",
+   "Dries walnuts, hazelnuts and almonds"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "9,500 L on 3 floors (3,000–4,500 kg walnuts)"
+   ],
+   [
+    "Heating",
+    "Electric"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Energy use",
+    "Average 17.5 kWh, max 33 kWh"
+   ],
+   [
+    "Crops",
+    "Walnut, hazelnut, almond"
+   ]
+  ]
+ },
+ "MX20P": {
+  "short": "Pellet-heated multi-layer walnut dryer, 9,000 L on 3 floors. Burns pellets or nut shells and dries about 3,000–4,500 kg of walnuts per load.",
+  "body": [
+   "The MX20P is designed for high-volume, homogeneous drying of walnuts, hazelnuts, almonds and other nuts. Its heater can burn pellet fuel, hazelnut shells or walnut shells, so a processor can feed it with material produced on site.",
+   "Three floors give a total working volume of 9,000 litres, enough for about 3,000 to 4,500 kg of walnuts in one load. Fan and controls run on 380 V industrial power, and the three floors stack a large volume of nuts on a compact footprint instead of spreading it across a drying yard.",
+   "For growers who crack and sell kernels, every season leaves shells behind. Using them as fuel in a large multi-layer nut dryer is a practical way to put that material to work while drying tonnes of walnuts at a time."
+  ],
+  "features": [
+   "Burns pellets, walnut shells or hazelnut shells",
+   "9,000 L working volume on 3 floors",
+   "About 3,000–4,500 kg of walnuts per load",
+   "380 V three-phase for fan and controls"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "9,000 L on 3 floors (3,000–4,500 kg walnuts)"
+   ],
+   [
+    "Heating",
+    "Pellet burner"
+   ],
+   [
+    "Fuel",
+    "Pellets, walnut shells, hazelnut shells"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Crops",
+    "Walnut, hazelnut, almond"
+   ]
+  ]
+ },
+ "MX25E": {
+  "short": "Industrial multi-layer walnut dryer: 25,000 L on 3 floors for about 8,000–10,000 kg of walnuts per load. Electric heating on 380 V three-phase power.",
+  "body": [
+   "The MX25E is the largest electric multi-layer walnut dryer in the range and is meant for high-volume drying of walnuts, hazelnuts, almonds and other nuts. Three floors provide a total working volume of 25,000 litres, which takes about 8,000 to 10,000 kg of walnuts in one load.",
+   "Heaters and fan run on 380 V industrial power. Average consumption is 22.1 kWh, with a maximum of 42 kWh when all heaters, the fan and the mixer are active.",
+   "At this scale, loading matters as much as drying. The MX25E is compatible with the MX25K and KB800 feeders, so it can be built into a processing line with mechanical loading instead of relying on manual filling of the floors. Electric heating also means no fuel supply or burner to manage during the season."
+  ],
+  "features": [
+   "25,000 L working volume on 3 floors",
+   "About 8,000–10,000 kg of walnuts per load",
+   "Average 22.1 kWh, maximum 42 kWh",
+   "Compatible with MX25K and KB800 feeders",
+   "Electric heating, 380 V three-phase"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "25,000 L on 3 floors (8,000–10,000 kg walnuts)"
+   ],
+   [
+    "Heating",
+    "Electric"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Energy use",
+    "Average 22.1 kWh, max 42 kWh"
+   ],
+   [
+    "Compatible feeders",
+    "MX25K, KB800"
+   ]
+  ]
+ },
+ "MX25P": {
+  "short": "Pellet-heated multi-layer walnut dryer with 25,000 L on 3 floors for about 8,000–10,000 kg of walnuts per load. Burns pellets or walnut and hazelnut shells.",
+  "body": [
+   "The MX25P matches the MX25E in size but swaps electric heat for a pellet burner. It can burn pellet fuel, hazelnut shells or walnut shells, while fan and controls run on 380 V industrial power.",
+   "Three floors give 25,000 litres of working volume, about 8,000 to 10,000 kg of walnuts per load. It is built for high-volume drying of walnuts, hazelnuts, almonds and other nuts in processing plants.",
+   "For loading, it works with the MX25K and KB800 feeders, so the floors can be filled mechanically. Combined with shell fuel from your own cracking line, this nut dryer gives a large plant a way to reuse its by-products for heat. It is the choice for plants where fuel from shells or pellets is easier to secure than a large electrical supply for heating."
+  ],
+  "features": [
+   "Burns pellets, walnut shells or hazelnut shells",
+   "25,000 L working volume on 3 floors",
+   "About 8,000–10,000 kg of walnuts per load",
+   "Compatible with MX25K and KB800 feeders",
+   "380 V three-phase for fan and controls"
+  ],
+  "specs": [
+   [
+    "Working volume",
+    "25,000 L on 3 floors (8,000–10,000 kg walnuts)"
+   ],
+   [
+    "Heating",
+    "Pellet burner"
+   ],
+   [
+    "Fuel",
+    "Pellets, walnut shells, hazelnut shells"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Compatible feeders",
+    "MX25K, KB800"
+   ]
+  ]
+ },
+ "2600E-SET": {
+  "short": "Nut dryer set: 2600E programmable 2,800 L electric walnut and hazelnut dryer plus Nutmec5 4 m inclined conveyor for filling and emptying the silo.",
+  "body": [
+   "Loading a silo dryer by hand is slow, heavy work. This set pairs the 2600E electric dryer with the Nutmec5 inclined loading conveyor, so walnuts, hazelnuts and almonds can be moved into the silo by belt rather than by bucket.",
+   "The 2600E has a 2,800-litre silo with electric heating on 380 V three-phase power. Fan, temperature and auger are controlled independently, mixer run time is programmable, and precision temperature sensors keep the drying controlled and even.",
+   "The Nutmec5 is a 4-metre inclined conveyor that runs on 220 V single-phase power. It can be used both to fill and to empty compatible machines, and its balanced construction lets one person move it easily. Together they turn a standalone walnut dryer into a small, efficient drying station."
+  ],
+  "features": [
+   "2600E dryer, 2,800 L silo, electric heating",
+   "Nutmec5 inclined conveyor, 4 m",
+   "Conveyor fills and empties compatible machines",
+   "Balanced conveyor, movable by one person",
+   "Dryer 380 V, conveyor 220 V"
+  ],
+  "specs": [
+   [
+    "Dryer",
+    "2600E, 2,800 L, electric, programmable"
+   ],
+   [
+    "Conveyor",
+    "Nutmec5, 4 m inclined"
+   ],
+   [
+    "Power supply",
+    "Dryer 380 V three-phase; conveyor 220 V single-phase"
+   ],
+   [
+    "Dryer energy use",
+    "Average 9.5 kWh, max 18.5 kWh"
+   ]
+  ]
+ },
+ "5200E-SET": {
+  "short": "Dryer and conveyor set: 5200E 5,200 L programmable electric nut dryer with Nutmec5 4 m inclined conveyor. Average 9.5 kWh, dryer on 380 V three-phase.",
+  "body": [
+   "Two separate machines, one drying workflow. This set combines the 5200E programmable electric nut dryer with the Nutmec5 4-metre inclined conveyor, so the silo can be filled and emptied without lifting crates.",
+   "The 5200E has a 5,200-litre silo for walnuts, hazelnuts and almonds. Fan, temperature and auger are controlled independently, mixer run time is programmable, and precision temperature sensors watch the drying air. Average energy use is 9.5 kWh, rising to a maximum of 18.5 kWh when all heaters, the fan and the mixer are active. The dryer needs 380 V three-phase power.",
+   "The Nutmec5 conveyor works on 220 V single-phase power and can be used for both loading and unloading compatible machines. Its balanced build means one person can reposition it easily when the work moves to another machine."
+  ],
+  "features": [
+   "5200E dryer, 5,200 L silo, electric heating",
+   "Average 9.5 kWh, maximum 18.5 kWh",
+   "Nutmec5 inclined conveyor, 4 m",
+   "Conveyor loads and unloads compatible machines",
+   "Dryer 380 V, conveyor 220 V"
+  ],
+  "specs": [
+   [
+    "Dryer",
+    "5200E, 5,200 L, electric, programmable"
+   ],
+   [
+    "Conveyor",
+    "Nutmec5, 4 m inclined"
+   ],
+   [
+    "Power supply",
+    "Dryer 380 V three-phase; conveyor 220 V single-phase"
+   ],
+   [
+    "Dryer energy use",
+    "Average 9.5 kWh, max 18.5 kWh"
+   ]
+  ]
+ }
 }

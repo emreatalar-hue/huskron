@@ -1,0 +1,2829 @@
+{
+ "BKS130E": {
+  "name": "BKS130E Badem Soyma Makinesi",
+  "short": "Saatte 400–800 kg kapasiteli elektrikli badem soyma makinesi. Kauçuk ve metal sıyırıcılar, yerli ve yabancı bademlerin yeşil kabuğunu ayırır.",
+  "body": [
+   "Taze badem ağaçtan yeşil bir kabukla gelir ve kurutmadan önce bu kabuğun alınması gerekir. BKS130E badem soyma makinesi bu işi normal 220 V ev elektriğiyle yapar; bu sayede trifaze tesisata gerek kalmadan ahırda, paketleme deposunda ya da avluda çalışabilir.",
+   "Makinenin soyma sisteminde kauçuk ve metal sıyırıcılar birlikte çalışır ve yeşil kabuğu bademden hızlı ve güvenilir şekilde ayırır. Kauçuk daha yumuşak, metal daha sert temas sağlar; böylece kabuk alınırken bademin kendisi özenle işlenir.",
+   "Ortalama kapasite, mahsule bağlı olarak saatte 400 ila 800 kg’dır. Bu aralık küçük ve orta ölçekli üreticilere olduğu kadar, yerli ve yabancı çeşitler için prize takıp çalıştırabileceği bir makine arayan profesyonel üreticilere de uygundur."
+  ],
+  "features": [
+   "Saatte ortalama 400–800 kg kapasite",
+   "Birlikte çalışan kauçuk ve metal sıyırıcılar",
+   "Yerli ve yabancı badem çeşitlerine uygun",
+   "220 V monofaze ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "400–800 kg/saat"
+   ],
+   [
+    "Soyma sistemi",
+    "Kauçuk ve metal sıyırıcılar"
+   ],
+   [
+    "Çeşitler",
+    "Yerli ve yabancı badem çeşitleri"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "BKS130T": {
+  "name": "BKS130T Traktör Tahrikli Badem Soyma Makinesi",
+  "short": "Traktör kuyruk milinden çalışan, saatte 600–900 kg bademin yeşil kabuğunu soyan badem soyma makinesi. Elektrik bağlantısı gerektirmez.",
+  "body": [
+   "Birçok badem bahçesinde elektrik hattından çok önce bir traktör bulunur. BKS130T tahrikini traktör kuyruk milinden alır; yani bu badem soyma makinesi traktörün ulaşabildiği her yerde, hasat günü bahçe kenarında bile çalışabilir.",
+   "Ortalama kapasite saatte 600 ila 900 kg yeşil bademdir. Her soyma makinesinde olduğu gibi gerçek değer mahsulün durumuna bağlıdır: olgunluk ve kabuğun sert kabuğa ne kadar sıkı oturduğu sonucu etkiler.",
+   "Kompakt ve mekanik olarak basit yapısı, kısa ve yoğun soyma sezonunda günlük kullanımı ve bakımı kolaylaştırır. Elektrik altyapısına yatırım yapmadan yeşil kabuğu makineyle almak isteyen üreticiler için el emeğinden makineye geçmenin pratik bir yoludur."
+  ],
+  "features": [
+   "Mahsule göre saatte 600–900 kg",
+   "Traktör kuyruk milinden tahrik",
+   "Kompakt gövde, kolay bakım",
+   "Şebeke elektriği gerektirmez"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "600–900 kg/saat (mahsule göre değişir)"
+   ],
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ]
+  ]
+ },
+ "BKS3000": {
+  "name": "BKS3000 Çift Tamburlu Badem Soyma Makinesi",
+  "short": "Saatte 2.500–3.500 kg yeşil bademi soyan çift tamburlu badem soyma makinesi. 5,5 kW motorlu, 380 V trifaze sanayi elektriğiyle çalışır.",
+  "body": [
+   "BKS3000 yüksek hacim için üretilmiştir. İki soyma tamburu aynı anda çalışır ve içlerindeki esnek kauçuk parmaklar yeşil kabuğu bademden soyar. Sonuç, mahsule bağlı olarak saatte ortalama 2.500 ila 3.500 kg kapasiteli bir badem soyma makinesidir.",
+   "Yerli ve yabancı pek çok badem çeşidini işler; bu da sezon boyunca birçok üreticiden ürün alan işletmeler için önemlidir. Güç, 380 V trifaze beslemeli 5,5 kW motordan gelir; bu nedenle sanayi elektriği bulunan işleme tesisleri, kooperatifler ve büyük çiftlikler için uygundur.",
+   "İşleme hattında BKS3000 en başta yer alır: yeşil badem girer, kurutma ve sonraki işlemlere hazır soyulmuş badem çıkar. Çift tamburlu yapısı, serideki monofaze ve traktör tahrikli modellerden temel farkıdır."
+  ],
+  "features": [
+   "Saatte ortalama 2.500–3.500 kg kapasite",
+   "Aynı anda çalışan iki soyma tamburu",
+   "Kabuk soyan esnek kauçuk parmaklar",
+   "5,5 kW motor, 380 V trifaze"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "2.500–3.500 kg/saat (mahsule göre değişir)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çift tambur"
+   ],
+   [
+    "Motor gücü",
+    "5,5 kW"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ]
+  ]
+ },
+ "FAM350": {
+  "name": "FAM350 Elektrikli Fındık Patoz Makinesi (Fındık Temizleme Makinesi)",
+  "short": "Saatte 150–350 kg kapasiteli elektrikli fındık patoz ve temizleme makinesi. Fındığı zuruftan, taştan ve tozdan ayırır, boş fındıkları çıkarır.",
+  "body": [
+   "Hasat edilen fındık çoğu zaman zuruf, küçük taşlar ve tozla karışık gelir, bir kısmı da boştur. FAM350 fındık temizleme makinesi bunların hepsini ayırır ve kurutmaya ya da satışa hazır temiz fındık bırakır.",
+   "Ortalama çalışma kapasitesi saatte 150 ila 350 kg’dır. 220 V ev elektriğiyle çalıştığından üretici, sanayi bağlantısı olmadan makineyi bir depoya ya da avluya kurabilir.",
+   "Makine kompakttır: 140 cm yükseklik, 93 cm genişlik ve 80 cm uzunluğa sahiptir, ağırlığı 140 kg’dır. Az yer kapladığı için elle ayıklamayı bırakıp boş fındıkları da güvenilir şekilde ayıran bir makineye geçmek isteyen aile bahçeleri ve küçük üreticiler için mantıklı bir fındık patoz makinesidir."
+  ],
+  "features": [
+   "Saatte ortalama 150–350 kg kapasite",
+   "Zurufu, taşı ve tozu ayırır",
+   "Boş fındıkları ayırır",
+   "220 V monofaze ev elektriği",
+   "140 × 93 × 80 cm, 140 kg"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "150–350 kg/saat"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Ölçüler (Y × G × U)",
+    "140 × 93 × 80 cm"
+   ],
+   [
+    "Ağırlık",
+    "140 kg"
+   ]
+  ]
+ },
+ "FKS100": {
+  "name": "FKS100 Fıstık Soyma Makinesi (Antep Fıstığı, Siirt Fıstığı vb.)",
+  "short": "Çelik rendeli 80 litrelik kazana sahip kompakt fıstık soyma makinesi. Antep ve Siirt fıstığının kırmızı dış kabuğunu 220 V elektrikle soyar.",
+  "body": [
+   "Fıstığın yumuşak kırmızı dış kabuğu hasattan kısa süre sonra alınmalıdır. FKS100 fıstık soyma makinesi bu işi çelik rendelerle kaplı 80 litrelik kazanında yapar; kırmızı kabuklu fıstıkların yanı sıra salkımdaki fıstıkları ve boz fıstıkları da işler.",
+   "220 V ev elektriğiyle çalışır ve motor koruması standarttır; bu sayede özel tesisat gerekmeden bir çiftlik binasında ya da küçük bir işleme odasında kullanılabilir. Kompakt tasarımı az yer kaplar ve makinenin kullanımını kolaylaştırır.",
+   "Bu özellikleriyle, fıstığını hâlâ elle soyan ya da hizmet alan, mahsulünü kendi takvimine göre işlemek için kendi soyma makinesini isteyen Antep ve Siirt tipi fıstık üreticilerine çok uygundur."
+  ],
+  "features": [
+   "Çelik rendeli 80 L kazan",
+   "Kırmızı, salkım ve boz fıstık için",
+   "Motor aşırı yük koruması",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "80 L"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik rende"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS100": {
+  "name": "CKS100 Karıştırıcılı Rendeli Ceviz Soyma Makinesi 100 L",
+  "short": "Karıştırıcılı ve 1,2 mm çelik rendeli 100 litrelik ceviz soyma makinesi. Dolu bir kazanı 220 V ev elektriğiyle yaklaşık 3–9 dakikada soyar.",
+  "body": [
+   "CKS100, rendeli kazana önemli bir parça ekler: karıştırıcı. Kazan dönerken karıştırıcı cevizleri 1,2 mm ST37 çelik rendeler üzerinde hareket ettirir; böylece yükün tamamı eşit işlenir ve üzerinde yeşil kabuk lekesi kalan ceviz sayısı azalır.",
+   "Kabuğun durumuna göre dolu bir 100 litrelik kazan yaklaşık 3 ila 9 dakikada soyulur ve makine yerli ve yabancı ceviz çeşitlerini nazikçe işler.",
+   "Bu ceviz soyma makinesi, kompakt 80 litrelik modellerle büyük kazanlar arasında yer alır. Yine de 220 V ev prizine takılır, yani yeni tesisat çekmeden ahıra ya da avluya kurulabilir; motor koruması da kazan tam doluyken aşırı yüke karşı korur."
+  ],
+  "features": [
+   "Dolu kazan başına 3–9 dakika",
+   "Eşit soyma için dahili karıştırıcı",
+   "1,2 mm ST37 çelik rende",
+   "Motor koruması, 220 V monofaze"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "100 L (yaklaşık 70–75 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Karıştırıcılı 1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS130180": {
+  "name": "CKS130180 Sehpalı Rendeli Ceviz Soyma Makinesi 180 L",
+  "short": "Eleme sehpalı 180 litrelik rendeli ceviz soyma makinesi. Parti başına 100–120 kg yaş ceviz soyar, kazandan çıkarken gevşek kabuğu eler.",
+  "body": [
+   "Soyma işin sadece yarısıdır; diğer yarısı temiz cevizi ıslak kabuğun içinden çıkarmaktır. CKS130180 eleme sehpasıyla gelir: soyulan cevizler bir eleğin üzerine düşer, gevşek kabuk ve küçük artıklar aşağı geçer, cevizler de yıkama ve kurutmaya devam eder.",
+   "180 litrelik kazan 1,2 mm ST37 çelik rendelerle kaplıdır ve parti başına yaklaşık 100 ila 120 kg ceviz alır. Kazan devri genel olarak cevize uygun şekilde ayarlanmıştır; rendeler ince kabuklu yerli ve yabancı çeşitlerde bile yeşil kabuğu nazikçe alır.",
+   "Bu ceviz soyma makinesi 220 V ev elektriğiyle çalışır ve motor aşırı yük korumasına sahiptir. Zaten yüksek miktarda soyan ve kazanla kurutma alanı arasındaki taşıma adımlarını azaltmak isteyen üreticilere uygundur."
+  ],
+  "features": [
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "Eleme sehpası dahil",
+   "1,2 mm ST37 çelik rende",
+   "220 V monofaze, motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Sehpa",
+    "Eleme sehpası dahil"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS130180D": {
+  "name": "CKS130180D Devir Ayarlı Sehpalı Rendeli Ceviz Soyma Makinesi 180 L",
+  "short": "Elektronik devir ayarı, zamanlayıcı ve eleme sehpası olan 180 litrelik ceviz soyma makinesi. 220 V ile parti başına 100–120 kg ceviz soyar.",
+  "body": [
+   "CKS130180D, 180 litrelik rendeli serinin başlıca seçeneklerini bir araya getirir. Elektronik sürücü kazan devrini hassas şekilde ayarlamanızı sağlar, zamanlayıcı her çevrimi kendiliğinden bitirir, eleme sehpası da cevizler kazandan çıkarken gevşek kabuğu ayırır.",
+   "Devir ayarı neden önemli? Sezon başında kabuk sıkıdır, sonlarına doğru yumuşar; ince kabuklu çeşitler de kolay iz alır. Devir ayarıyla ceviz soyma makinesini her partiyi aynı şekilde çalıştırmak yerine elinizdeki mahsule göre ayarlayabilirsiniz. Tork kontrolü ve motor koruması, kazan doluyken tahrik sistemini korur.",
+   "Kazan parti başına yaklaşık 100 ila 120 kg ceviz alır ve 1,2 mm ST37 çelik rendelerle kaplıdır. Her şey 220 V ev elektriğiyle çalışır; bu da makineyi trifaze elektriği olmayan çiftlikler için eksiksiz bir soyma istasyonu yapar."
+  ],
+  "features": [
+   "Elektronik devir ayarı",
+   "Her partiyi kendiliğinden bitiren zamanlayıcı",
+   "Eleme sehpası dahil",
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "Tork kontrolü ve motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Kumanda",
+    "Elektronik hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Sehpa",
+    "Eleme sehpası dahil"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "CKS130180EKO": {
+  "name": "CKS130180EKO Rendeli Ceviz Soyma Makinesi 180 L",
+  "short": "Parti başına 100–120 kg yaş ceviz soyan ekonomik 180 litrelik rendeli ceviz soyma makinesi. Çelik rende, motor koruması, 220 V ev elektriği.",
+  "body": [
+   "Her üreticinin elektronik kumandaya ya da sehpaya ihtiyacı yoktur. CKS130180EKO büyük 180 litrelik kazanı korur, ek donanımları çıkarır; önceliği parti kapasitesi olan çiftlikler için sade bir ceviz soyma makinesidir.",
+   "Kazan 1,2 mm ST37 çelik rendelerle kaplıdır ve bir seferde yaklaşık 100 ila 120 kg taze ceviz alır. Kazan devri genel olarak cevize uygun sabit bir değerdedir; rendeler ince kabuklu yerli ve yabancı çeşitler dahil yeşil kabuğu nazikçe kaldırır.",
+   "Standart 220 V ev prizine takılır ve motor aşırı yük korumasına sahiptir; ahırda, avluda ya da bahçe kenarında çalışabilir. İleride devir ayarı ya da eleme sehpası isteyen üreticiler aynı kazanın D ve sehpalı versiyonlarına bakabilir."
+  ],
+  "features": [
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "1,2 mm ST37 çelik rende",
+   "Motor aşırı yük koruması",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS130180EKOD": {
+  "name": "CKS130180EKOD Devir Ayarlı Rendeli Ceviz Soyma Makinesi 180 L",
+  "short": "Elektronik devir ayarlı ve zamanlayıcılı 180 litrelik ceviz soyma makinesi. 220 V ile parti başına 100–120 kg soyar, tork kontrolü standarttır.",
+  "body": [
+   "EKOD versiyonu, ekonomik 180 litrelik kazana hassas devir ayarlı elektronik sürücü ve çevrim zamanlayıcısı ekler. Devri çeşide ve kabuğun durumuna göre, süreyi de ihtiyaca göre ayarlayın; makine başında kimse beklemeden çevrimi tamamlar.",
+   "Uygulamada işçilikten tasarruf ettiren zamanlayıcıdır: tek kişi kazanı doldurup çevrimi başlatabilir, makine çalışırken bir önceki partiyi yıkayabilir ya da ayıklayabilir. Tork kontrolü ve motor koruması, kazan tam doluyken tahrik sistemini güvende tutar.",
+   "180 litrelik kazan 1,2 mm ST37 çelik rendelerle kaplıdır ve parti başına yaklaşık 100 ila 120 kg ceviz alır. Serinin diğer modelleri gibi bu ceviz soyma makinesi de 220 V ev elektriğiyle çalışır. Eleme sehpası yoktur; sehpalı model isterseniz CKS130180D’ye bakın."
+  ],
+  "features": [
+   "Elektronik devir ayarlı sürücü",
+   "Her partiyi kendiliğinden bitiren zamanlayıcı",
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "Tork kontrolü ve motor koruması",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Kumanda",
+    "Elektronik hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "CKS130180EKODF": {
+  "name": "CKS130180EKODF Fuji Devir Ayarlı Rendeli Ceviz Soyma Makinesi 180 L",
+  "short": "Fuji elektronik sürücülü, devir ayarlı ve zamanlayıcılı 180 litrelik ceviz soyma makinesi. 220 V ile parti başına 100–120 kg yaş ceviz soyar.",
+  "body": [
+   "CKS130180EKODF’yi kardeş modellerinden ayıran tahrik sistemidir: devir, Fuji elektronik sürücüyle kontrol edilir. Hassas devir ayarı ve çevrim zamanlayıcısı burada da vardır; her parti kabuğun gerektirdiği devirde ve tam seçtiğiniz süre boyunca çalışır.",
+   "Kazan 180 litre, yani parti başına yaklaşık 100 ila 120 kg ceviz alır ve yerli ve yabancı çeşitlerin yeşil kabuğunu nazikçe alan 1,2 mm ST37 çelik rendelerle kaplıdır. Tork kontrolü ve motor koruması tam yükte tahrik sistemini korur.",
+   "Modelleri karşılaştıran üreticiler için: bu ceviz soyma makinesi EKOD ile aynı kazana ve kapasiteye sahiptir, farkı Fuji sürücüdür. 220 V ev elektriğiyle çalışır, eleme sehpası dahil değildir."
+  ],
+  "features": [
+   "Fuji elektronik devir sürücüsü",
+   "Devir ayarı ve çevrim zamanlayıcısı",
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "1,2 mm ST37 çelik rende",
+   "Tork kontrolü ve motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Kumanda",
+    "Fuji elektronik sürücü, hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "CKS40": {
+  "name": "CKS40 Rendeli Hobi Tipi Ceviz Soyma Makinesi 40 L (Pratiko 40)",
+  "short": "Hobi üreticileri için kompakt 40 litrelik ceviz soyma makinesi (Pratiko 40). Normal 220 V ev elektriğiyle parti başına 20–25 kg yaş ceviz soyar.",
+  "body": [
+   "Pratiko 40 adıyla da satılan CKS40, serinin en küçük rendeli ceviz soyma makinesidir ve cevizi makineyle soymaya başlamanın en kolay yoludur. Bahçedeki birkaç ağaç, küçük aile bahçeleri ve yeşil kabuğu elle soymaktan bıkan herkes için tasarlanmıştır.",
+   "40 litrelik kazanı 1,2 mm ST37 çelik rendelerle kaplıdır ve parti başına yaklaşık 20 ila 25 kg ceviz alır. Kazan devri genel olarak cevize uygun ayarlanmıştır; rendeler ince kabuklu yerli ve yabancı çeşitlerde bile yeşil kabuğu nazikçe alır.",
+   "Makine normal 220 V prize takılır ve aşırı yüke karşı motor korumasına sahiptir. Mahsulünüz büyüdüğünde aynı rende sistemi daha büyük kazanlarda da mevcuttur; böylece çalışma şekliniz değişmez."
+  ],
+  "features": [
+   "40 L kazan, parti başına yaklaşık 20–25 kg",
+   "1,2 mm ST37 çelik rende",
+   "220 V ev prizine takılır",
+   "Motor aşırı yük koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "40 L (yaklaşık 20–25 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS80": {
+  "name": "CKS80 Rendeli Ceviz Soyma Makinesi 80 L",
+  "short": "Parti başına yaklaşık 50–60 kg yaş ceviz soyan 80 litrelik rendeli ceviz soyma makinesi. 220 V ev elektriğiyle çalışır, motor koruması vardır.",
+  "body": [
+   "CKS80’in aile bahçelerinde sık tercih edilmesinin basit bir nedeni var: gerçek bir hasat için yeterince büyüktür ve yine de ev prizine takılır.",
+   "Taze cevizler parti başına yaklaşık 50 ila 60 kg alan 80 litrelik kazana girer. Kazanı kaplayan 1,2 mm ST37 çelik rendeler yeşil kabuğu gevşetir; kazan genel olarak cevize uygun bir devirde döner, böylece yerli ve yabancı çeşitler hırpalanmadan soyulur.",
+   "Bu ceviz soyma makinesi 220 V ev elektriğiyle çalışır, motor koruması aşırı yüke karşı korur. Hobi tipi makineden büyüyen üreticiler için parti kapasitesini iki katından fazla artırırken basit tak-çalıştır kullanımını korur. Yeşil kabuk soymada daha fazla kontrol ya da hacim gerektiğinde devir ayarlı ve daha büyük versiyonlar mevcuttur."
+  ],
+  "features": [
+   "80 L kazan, parti başına yaklaşık 50–60 kg",
+   "1,2 mm ST37 çelik rende",
+   "220 V monofaze ev elektriği",
+   "Motor aşırı yük koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "80 L (yaklaşık 50–60 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS80D": {
+  "name": "CKS80D Devir Ayarlı Rendeli Ceviz Soyma Makinesi 80 L",
+  "short": "Elektronik devir ayarlı 80 litrelik ceviz soyma makinesi. Parti başına 50–60 kg cevizi 5–13 dakikada soyar, ince kabuklu çeşitlere naziktir.",
+  "body": [
+   "Ceviz kabuğu sezon boyunca değişir. Erken hasatta sıkı, geç hasatta yumuşaktır; ince kabuklu çeşitler de kolay çizilir. CKS80D buna elektronik sürücü ve hassas devir ayarıyla cevap verir: inatçı kabuklarda kazanı hızlı, hassas cevizlerde yavaş çalıştırabilirsiniz.",
+   "80 litrelik kazan parti başına yaklaşık 50 ila 60 kg ceviz alır ve 1,2 mm ST37 çelik rendelerle kaplıdır. Bir çevrim, yeşil kabuğun durumuna göre genellikle 5 ila 13 dakika sürer.",
+   "Tork kontrolü ve motor koruması tam yükte tahrik sistemini güvende tutar. 220 V ev elektriğiyle çalışan bu ceviz soyma makinesi, küçük üreticilere elektrik tesisatını değiştirmeden devir ayarı imkânı verir."
+  ],
+  "features": [
+   "Elektronik devir ayarı",
+   "80 L kazan, parti başına yaklaşık 50–60 kg",
+   "Parti başına 5–13 dakika",
+   "Tork kontrolü ve motor koruması",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "80 L (yaklaşık 50–60 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Hız kontrolü",
+    "Elektronik hız ayarlı sürücü"
+   ],
+   [
+    "Çevrim süresi",
+    "5–13 dk/parti, kabuğa göre değişir"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "CKS90160": {
+  "name": "CKS90160 Çelik Bıçaklı Ceviz Soyma Makinesi 180 L",
+  "short": "Parti başına 100–120 kg yaş ceviz soyan 180 litrelik çelik bıçaklı ceviz soyma makinesi. 220 V ev elektriğiyle çevrim genelde 6–15 dakika.",
+  "body": [
+   "CKS90160 yeşil kabuğu almak için rende yerine çelik bıçaklar kullanır. Kazan devri genel olarak cevize uygun ayarlanmış profesyonel bir ceviz soyma makinesidir ve uzun ömür için endüstriyel kalitede malzemelerden üretilmiştir.",
+   "180 litrelik kazan parti başına yaklaşık 100 ila 120 kg ceviz alır. Bir çevrim, kabuğun durumuna göre genellikle 6 ila 15 dakika sürer; böylece üretici gün boyunca doldurma, soyma ve boşaltma için düzenli bir tempo planlayabilir.",
+   "220 V ev elektriğiyle çalışır ve motor aşırı yük korumasına sahiptir; trifaze elektriği olmayan çiftliklerde kurulumu basittir. Bıçaklı tip bir makine tercih ediyorsanız rendeli modeller yerine bunu seçin; devir ayarı ve zamanlayıcı da istiyorsanız D versiyonunu seçin."
+  ],
+  "features": [
+   "Çelik bıçaklı soyma sistemi",
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "Parti başına 6–15 dakika",
+   "220 V monofaze, motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik bıçaklar"
+   ],
+   [
+    "Çevrim süresi",
+    "6–15 dk/parti, kabuğa göre değişir"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "CKS90160D": {
+  "name": "CKS90160D Devir Ayarlı Çelik Bıçaklı Ceviz Soyma Makinesi 180 L",
+  "short": "Fuji devir ayarlı sürücü ve zamanlayıcılı 180 litrelik çelik bıçaklı ceviz soyma makinesi. 220 V ile parti başına 100–120 kg kontrollü soyma.",
+  "body": [
+   "CKS90160D, tam elektronik kumandalı 180 litrelik bıçaklı soyma makinesidir. Fuji elektronik sürücü kazan devrinin hassas ayarını sağlar, zamanlayıcı da her çevrimin süresini sabitlemenize izin verir; böylece günün ilk partisinden sonuncusuna kadar sonuç aynı kalır.",
+   "Çelik bıçaklar yeşil kabuğu hızlı ve güvenli şekilde alır. Bıçaklar kabuğa rendeden daha doğrudan etki ettiği için, partide ince kabuklu cevizler olduğunda devri düşürebilmek işe yarar. Tork kontrolü ve motor koruması tam yükte tahrik sistemini korur.",
+   "Kazan parti başına yaklaşık 100 ila 120 kg ceviz alır. Bu ceviz soyma makinesi 220 V ev elektriğiyle çalıştığı için trifaze bağlantıya gerek kalmadan küçük ve orta ölçekli üreticilere uyar. Bu modelde eleme sehpası yoktur."
+  ],
+  "features": [
+   "Fuji elektronik devir ayarlı sürücü",
+   "Tekrarlanabilir çevrim süresi için zamanlayıcı",
+   "Yeşil kabuğu alan çelik bıçaklar",
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "Tork kontrolü ve motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik bıçaklar"
+   ],
+   [
+    "Kumanda",
+    "Fuji elektronik sürücü, hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "CKS90161": {
+  "name": "CKS90161 Sehpalı Çelik Bıçaklı Ceviz Soyma Makinesi 180 L",
+  "short": "Eleme sehpalı 180 litrelik çelik bıçaklı ceviz soyma makinesi. Parti başına 100–120 kg yaş ceviz soyar, bir çevrim genellikle 6–15 dakika sürer.",
+  "body": [
+   "CKS90161’i, cevizlerin düşeceği bir yeri olan 180 litrelik bıçaklı soyma makinesi olarak düşünebilirsiniz. Eleme sehpasının üzerinde durur; soyulan cevizler kazandan bir eleğe düşer, gevşek kabuk ve küçük artıklar yıkamadan önce ayrılır.",
+   "Yeşil kabuğu çelik bıçaklar alır, kazan da genel olarak cevize uygun bir devirde döner. Her parti yaklaşık 100 ila 120 kg cevizdir ve bir çevrim, kabuğun olgunluğuna ve sertliğine göre 6 ila 15 dakika sürer.",
+   "Makine 220 V ev elektriğiyle çalışır. Bıçaklı sistem isteyen ve soyma ile kurutma arasında daha az taşıma yapmak isteyen üreticiler için bu ceviz soyma makinesi, sehpasız versiyona göre pratik bir adım öndedir. Devir ayarı ve zamanlayıcı da gerekiyorsa CKS90161D’ye bakın."
+  ],
+  "features": [
+   "Çelik bıçaklı soyma sistemi",
+   "Eleme sehpası dahil",
+   "180 L kazan, parti başına yaklaşık 100–120 kg",
+   "Parti başına 6–15 dakika",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik bıçaklar"
+   ],
+   [
+    "Sehpa",
+    "Eleme sehpası dahil"
+   ],
+   [
+    "Çevrim süresi",
+    "6–15 dk/parti"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "CKS90161D": {
+  "name": "CKS90161D Devir Ayarlı Sehpalı Çelik Bıçaklı Ceviz Soyma Makinesi 180 L",
+  "short": "Fuji devir ayarlı sürücü, zamanlayıcı ve eleme sehpalı 180 litrelik bıçaklı ceviz soyma makinesi. Parti başına 100–120 kg soyar ve ön ayıklar.",
+  "body": [
+   "CKS90161D, 180 litrelik bıçaklı soyma makinesinde sunulan tüm seçeneklere sahiptir. Fuji elektronik sürücü hassas devir ayarı sağlar, zamanlayıcı çevrim süresini kontrol eder, eleme sehpası da cevizler kazandan çıkarken gevşek kabuğu ayırır.",
+   "Çelik bıçaklar yeşil kabuğu hızla soyar. Kazan sehpanın üzerine boşaldığı için operatör, devrin ve sürenin partiye uyup uymadığını hemen görür ve sonraki partiyi buna göre ayarlar. Tork kontrolü ve motor koruması kazan doluyken tahrik sistemini güvende tutar.",
+   "Her parti yaklaşık 100 ila 120 kg cevizdir. 220 V ev elektriğiyle çalıştığından çiftliğin hemen her yerine kurulabilir. Tek istasyonda soyan, süre tutan ve ön ayıklama yapan bir ceviz soyma makinesi isteyen üretici için bu üç seçeneği tek makinede toplar."
+  ],
+  "features": [
+   "Fuji elektronik devir ayarlı sürücü",
+   "Tekrarlanabilir çevrim süresi için zamanlayıcı",
+   "Eleme sehpası dahil",
+   "Çelik bıçaklı soyma, parti başına yaklaşık 100–120 kg",
+   "Tork kontrolü ve motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "180 L (yaklaşık 100–120 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik bıçaklar"
+   ],
+   [
+    "Kumanda",
+    "Fuji elektronik sürücü, hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Sehpa",
+    "Eleme sehpası dahil"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "CKS90D": {
+  "name": "CKS90D Devir Ayarlı Rendeli Ceviz Soyma Makinesi 90 L",
+  "short": "Elektronik sürücülü ve 0,75 kW motorlu devir ayarlı ceviz soyma makinesi. 1,2 mm çelik rendeler, 220 V ev elektriğiyle yeşil kabuğu nazikçe alır.",
+  "body": [
+   "CKS90D, elektronik sürücüye sahip orta boy bir rendeli makinedir. Hassas devir ayarı kazanı mahsule göre çalıştırmanızı sağlar; bu da kolay iz alan ince kabuklu çeşitlerde ve sezon başında hâlâ sıkı olan kabuklarda işe yarar.",
+   "Kazanı, yerli ve yabancı ceviz çeşitlerinin yeşil kabuğunu nazikçe alan 1,2 mm ST37 çelik rendelerle kaplıdır. Gücü 0,75 kW motordan alır; tork kontrolü ve motor koruması, kazan doluyken tahrik sistemini korur.",
+   "220 V ev elektriğiyle çalışan bu ceviz soyma makinesi, daha büyük bir kazana ya da trifaze elektriğe geçmeden devir ayarı isteyen aile bahçelerine uygundur. Elektronik sürücü sayesinde 0,75 kW motor, ilk toplamadan son toplamaya kadar elinizdeki ceviz partisinin gerektirdiği her devirde çalıştırılabilir."
+  ],
+  "features": [
+   "1,2 mm ST37 çelik rende",
+   "Elektronik devir ayarı",
+   "0,75 kW motor",
+   "Tork kontrolü ve motor koruması",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "90 L"
+   ],
+   [
+    "Motor gücü",
+    "0,75 kW"
+   ],
+   [
+    "Soyma sistemi",
+    "1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Hız kontrolü",
+    "Elektronik hız ayarlı sürücü"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "MAGNUM2": {
+  "name": "MAGNUM 2 Yatay Ceviz Soyma Makinesi",
+  "short": "950 L dış tamburlu, Fuji devir ayarlı sürücülü ve dahili kontrol masalı çift tamburlu yatay ceviz soyma makinesi. 220 V ev elektriğiyle çalışır.",
+  "body": [
+   "MAGNUM 2, ceviz soymayı parti usulü çalışmadan yatay ve sürekli bir işleme taşır. Soyma işini iki tamburla yapar: dış tambur soyarken ikinci bir tambur onun içinde döner.",
+   "Dış tamburun hacmi 950 litredir. Fuji elektronik kontrol sürücüsü hassas devir ayarı sağlar; motor ve tork koruması tahrik sistemini korur. Dahili kontrol masası, operatörün makineden çıkan cevizleri gözle kontrol etmesine ve ilgilenilmesi gerekenleri ayırmasına imkân verir.",
+   "Tek başına bir ceviz soyma makinesi olarak ya da bir ceviz işleme hattının parçası olarak, örneğin önünde besleme konveyörü, arkasında kontrol bandıyla kullanılabilir. Büyüklüğüne rağmen 220 V ev elektriğiyle çalışır."
+  ],
+  "features": [
+   "Çift tamburlu yatay sürekli soyma",
+   "950 L dış tambur",
+   "Fuji elektronik sürücü, devir ayarı",
+   "Dahili kontrol masası",
+   "Motor ve tork koruması, 220 V"
+  ],
+  "specs": [
+   [
+    "Dış kazan hacmi",
+    "950 L"
+   ],
+   [
+    "Soyma sistemi",
+    "Çift yatay tambur, sürekli çalışma"
+   ],
+   [
+    "Kumanda",
+    "Fuji elektronik sürücü, hız ayarı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Motor ve tork koruması"
+   ]
+  ]
+ },
+ "MAGNUM3": {
+  "name": "MAGNUM 3 Yatay Ceviz Soyma Makinesi",
+  "short": "1.350 L çift tamburlu endüstriyel yatay ceviz soyma makinesi. Yaklaşık 600–700 kg ceviz alır, 380 V trifaze elektrikle sürekli soyma yapar.",
+  "body": [
+   "MAGNUM 3, iki yatay ceviz soyma makinesinin büyüğüdür ve işleme tesisleri ile yüksek hacimli üreticilere yöneliktir. MAGNUM 2 gibi çift tamburla soyar: dış tambur yeşil kabuğu alırken ikinci bir tambur onun içinde döner.",
+   "Dış tambur 1.350 litre alır; bu, tamamen dolu olduğunda yaklaşık 600 ila 700 kg ceviz demektir. İşlem süresi kabuğun durumuna ve seçtiğiniz çalışma devrine bağlıdır; devir mahsule göre ayarlanabilir.",
+   "Motor ve tork koruması tahrik sistemini korur; makine 380 V trifaze sanayi elektriğiyle çalışır. Bir ceviz işleme hattında, kabuğu yumuşatmak ve yaprak ile taşları ayırmak için önüne PRE 3 ön yıkama makinesi konabilir; MAGNUM 3 de tesis ölçeğinde sürekli yeşil kabuk soymayı üstlenir."
+  ],
+  "features": [
+   "1.350 L dış tambur, yaklaşık 600–700 kg",
+   "Çift yatay tambur, sürekli soyma",
+   "Devir ayarı",
+   "Motor ve tork koruması",
+   "380 V trifaze sanayi elektriği"
+  ],
+  "specs": [
+   [
+    "Dış kazan hacmi",
+    "1.350 L (yaklaşık 600–700 kg ceviz)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çift yatay tambur, sürekli çalışma"
+   ],
+   [
+    "Kumanda",
+    "Hız ayarlı"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Koruma",
+    "Motor ve tork koruması"
+   ]
+  ]
+ },
+ "Master350": {
+  "name": "Master350 Karıştırıcılı Profesyonel Rendeli Ceviz Soyma Makinesi 350 L",
+  "short": "Karıştırıcılı profesyonel 350 litrelik ceviz soyma makinesi. 380 V trifaze sanayi elektriğiyle parti başına yaklaşık 200–250 kg yaş ceviz soyar.",
+  "body": [
+   "Master350, küçük kazanların artık yetişemediği orta ölçekli çiftlikler ve işletmeler için üretilmiştir. 350 litrelik kazanı parti başına yaklaşık 200 ila 250 kg ceviz alır; bu da yoğun bir hasat gününde doldurma sayısını azaltır.",
+   "Kazanın içi 1,2 mm ST37 çelik rendelerle kaplıdır; karıştırıcı yükü sürekli çevirir, böylece ağır bir partinin dibindeki cevizler de üsttekiler kadar eşit soyulur. Parti ağırlığı arttıkça bu daha da önem kazanır.",
+   "Makine 380 V trifaze sanayi elektriğiyle çalışır ve motor aşırı yük korumasına sahiptir. Trifaze elektriği olan ve dayanıklı, profesyonel bir ceviz soyma makinesi isteyen üreticiler için sağlam bir seçimdir. Eleme sehpalı versiyonu Master350S de mevcuttur."
+  ],
+  "features": [
+   "350 L kazan, parti başına yaklaşık 200–250 kg",
+   "Eşit soyma için iç karıştırıcı",
+   "1,2 mm ST37 çelik rende",
+   "Motor aşırı yük koruması",
+   "380 V trifaze sanayi elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "350 L (yaklaşık 200–250 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Karıştırıcılı 1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "Master350S": {
+  "name": "Master350S Karıştırıcılı Sehpalı Profesyonel Rendeli Ceviz Soyma Makinesi 350 L",
+  "short": "Karıştırıcılı ve eleme sehpalı 350 litrelik profesyonel ceviz soyma makinesi. 380 V trifaze ile parti başına 200–250 kg cevizi 6–15 dakikada soyar.",
+  "body": [
+   "Hızlı, nazik ve verimli: Master350S, orta ölçekli üreticilere 350 litrelik kazanı eleme sehpasıyla birlikte sunar. Soyulan cevizler eleğe düşer, gevşek kabuk ayrılır; böylece yıkamaya giden cevizler zaten daha temizdir.",
+   "Her parti yaklaşık 200 ila 250 kg ceviz alır. Kabuğa bağlı olarak bir çevrim genellikle 6 ila 15 dakikada tamamlanır. Karıştırıcı yükü 1,2 mm ST37 çelik rendelere karşı çevirerek tüm kazanda eşit sonuç verir.",
+   "Güç, motor aşırı yük korumalı 380 V trifaze sanayi elektriğinden gelir. Kendi mahsulünü işleyen ve komşularından da ceviz alan çiftlikler için bu ceviz soyma makinesi yüksek parti kapasitesini kazandan kurutucuya daha kolay bir geçişle birleştirir."
+  ],
+  "features": [
+   "350 L kazan, parti başına yaklaşık 200–250 kg",
+   "Parti başına 6–15 dakika",
+   "Karıştırıcı ve eleme sehpası",
+   "1,2 mm ST37 çelik rende",
+   "380 V trifaze, motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "350 L (yaklaşık 200–250 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Karıştırıcılı 1,2 mm çelik rende, ST37 çelik"
+   ],
+   [
+    "Sehpa",
+    "Eleme sehpası dahil"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Koruma",
+    "Motor aşırı yük koruması"
+   ]
+  ]
+ },
+ "Nutmec180": {
+  "name": "Nutmec180 Traktör Tahrikli Profesyonel Ceviz Soyma Makinesi 190 L",
+  "short": "Kuyruk milinden çalışan 190 litrelik traktör tahrikli ceviz soyma makinesi. Parti başına 110–130 kg yaş cevizi 3–10 dakikada soyar, elektrik istemez.",
+  "body": [
+   "Güvenilir elektriği olmayan bahçelerde de ceviz makineyle soyulabilir. Nutmec180 gücünü traktör kuyruk milinden alır; bu sayede ceviz soyma makinesi ağaçların yanına park edilip traktörün gittiği her yerde çalıştırılabilir.",
+   "190 litrelik kazan parti başına yaklaşık 110 ila 130 kg ceviz alır ve yeşil kabuğu çelik bıçaklarla soyar. Kabuğun durumuna göre bir çevrim 3 ila 10 dakika sürer.",
+   "Soyma bahçede yapılabildiği için cevizler, yeşil meyveyi önce ahıra taşımaya gerek kalmadan ağaçtan kazana hızla ulaşır. Zaten traktörü olan üreticiler için elektrik işine girmeden profesyonel bir soyma makinesi edinmenin kolay bir yoludur."
+  ],
+  "features": [
+   "Traktör kuyruk milinden tahrik",
+   "190 L kazan, parti başına yaklaşık 110–130 kg",
+   "Yeşil kabuğu alan çelik bıçaklar",
+   "Parti başına 3–10 dakika",
+   "Şebeke elektriği gerektirmez"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "190 L (yaklaşık 110–130 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik bıçaklar"
+   ],
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Çevrim süresi",
+    "3–10 dk/parti"
+   ]
+  ]
+ },
+ "Nutmec180ED": {
+  "name": "Nutmec180ED 2 Kat Hızlı Ceviz Soyma Makinesi 190 L",
+  "short": "2 kat hızlı, devir ayarlı ve zamanlayıcılı 190 litrelik elektrikli ceviz soyma makinesi. 220 V ile parti başına 110–130 kg soyar, 380 V opsiyonel.",
+  "body": [
+   "Nutmec180ED, traktör tahrikli 190 litrelik soyma makinesinin elektrikli ve iki kat hızlı karşılığıdır. Kazanı kuyruk mili yerine elektronik bir sürücü döndürür; hassas devir ayarı ve zamanlayıcı sayesinde her parti doğru devirde ve doğru süre boyunca çalışır.",
+   "Soyma işini çelik bıçaklar yapar; 190 litrelik kazan parti başına yaklaşık 110 ila 130 kg ceviz alır. Devri ayarlayabilmek, sıkı erken kabuklardan yumuşak geç kabuklara kadar her ceviz çeşidini özenle temizlemenizi sağlar. Tork kontrolü ve motor koruması yük altında tahrik sistemini korur.",
+   "Standart besleme 220 V ev elektriğidir; trifaze bağlantısı olan çiftlikler için 380 V versiyonu opsiyonel olarak sunulur. Traktör yerine çiftliğin kendi elektriğiyle çalışan hızlı bir ceviz soyma makinesi isteyen üreticilere uygundur."
+  ],
+  "features": [
+   "2 kat hızlı bıçaklı soyma",
+   "Elektronik devir ayarı ve zamanlayıcı",
+   "190 L kazan, parti başına yaklaşık 110–130 kg",
+   "220 V standart, 380 V opsiyonel",
+   "Tork kontrolü ve motor koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "190 L (yaklaşık 110–130 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Çelik bıçaklar"
+   ],
+   [
+    "Kumanda",
+    "Elektronik hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze, 380 V opsiyonel"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "Nutmec280": {
+  "name": "Nutmec280 Karıştırıcılı Traktör Tahrikli Profesyonel Ceviz Soyma Makinesi 280 L",
+  "short": "Karıştırıcılı 280 litrelik traktör tahrikli ceviz soyma makinesi. Kuyruk milinden çalışır, parti başına 110–130 kg cevizi 3 ila 10 dakikada soyar.",
+  "body": [
+   "Nutmec280, daha büyük 280 litrelik kazanı traktör kuyruk mili tahrikiyle birleştirir. İçteki karıştırıcı cevizleri çelik bıçaklara karşı sürekli çevirir; böylece kazanın dibindeki cevizler işlenmeden kalmaz, yükün tamamı eşit soyulur.",
+   "Belirtilen parti yaklaşık 110 ila 130 kg cevizdir; bir çevrim yeşil kabuğun durumuna göre 3 ila 10 dakika sürer. Güç traktörden geldiği için makine bahçe kenarında ya da hiç elektrik olmayan bir avluda çalışabilir.",
+   "Traktörle hasat eden ve yeşil kabuğu yerinde soymak isteyen üreticiler için bu ceviz soyma makinesi işi ağaçların yakınında tutar ve ağır, ıslak meyvenin fazladan taşınmasını önler."
+  ],
+  "features": [
+   "Traktör kuyruk milinden tahrik",
+   "Karıştırıcılı 280 L kazan",
+   "Yeşil kabuğu alan çelik bıçaklar",
+   "Parti başına 3–10 dakika"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "280 L (yaklaşık 110–130 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Karıştırıcılı çelik bıçaklar"
+   ],
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Çevrim süresi",
+    "3–10 dk/parti"
+   ]
+  ]
+ },
+ "Nutmec280ED2": {
+  "name": "Nutmec280ED2 Karıştırıcılı Çelik Bıçaklı Ceviz Soyma Makinesi, 2 Kat Hız, 280 L",
+  "short": "Karıştırıcılı, çelik bıçaklı, 2 kat hızlı 280 litrelik ceviz soyma makinesi. Fuji sürücü, devir ayarı, zamanlayıcı; 220 V ile partide 160–200 kg soyar.",
+  "body": [
+   "Nutmec280ED2, karıştırıcılı ve çelik bıçaklı profesyonel bir ceviz soyma makinesidir ve yine de 220 V ev elektriğiyle çalışır; böylece yüksek hacimli üreticiler trifaze bağlantı olmadan büyük partilerle çalışabilir.",
+   "280 litrelik kazanı parti başına yaklaşık 160 ila 200 kg ceviz soyar. Karıştırıcı yükü bıçaklara karşı hareket ettirir; Fuji elektronik kontrol sürücüsü hassas devir ayarı ve zamanlayıcı sunar, böylece her partiyi kabuğun durumuna ve çeşide göre ayarlayabilirsiniz.",
+   "Tork kontrolü ve motor koruması, kazan doluyken tahrik sistemini korur. Zamanlayıcı sayesinde tek operatör, mevcut çevrim sürerken sonraki yükü hazırlayabilir; bu da uzun bir hasatta kazanın düzenli çalışmasını sağlar. Çelik bıçaklar, rende yerine bıçaklı tip soyma makinesi tercih eden üreticilere uygundur."
+  ],
+  "features": [
+   "280 L kazan, parti başına yaklaşık 160–200 kg",
+   "Karıştırıcılı çelik bıçaklı soyma, 2 kat hız",
+   "Fuji sürücü, devir ayarı ve zamanlayıcı",
+   "Tork kontrolü ve motor koruması",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "280 L (yaklaşık 160–200 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Karıştırıcılı çelik bıçaklar"
+   ],
+   [
+    "Kumanda",
+    "Fuji elektronik sürücü, hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "Nutmec280ED3": {
+  "name": "Nutmec280ED3 Karıştırıcılı Çelik Bıçaklı Ceviz Soyma Makinesi, 2 Kat Hız, 280 L (380 V)",
+  "short": "Trifaze işletmeler için 2 kat hızlı 280 litrelik ceviz soyma makinesi. Karıştırıcı, çelik bıçak, Fuji sürücü, zamanlayıcı; 380 V ile partide 160–200 kg soyar.",
+  "body": [
+   "Nutmec280ED3, karıştırıcılı 280 litrelik bıçaklı soyma makinesinin trifaze versiyonudur. Makinelerini zaten 380 V sanayi elektriğiyle çalıştıran çiftliklere, kooperatiflere ve küçük işleme tesislerine uygundur.",
+   "280 litrelik kazan parti başına yaklaşık 160 ila 200 kg ceviz alır. Çelik bıçaklar ve iç karıştırıcı yeşil kabuğu yükün tamamında gevşetir; Fuji elektronik kontrol sürücüsü hassas devir ayarı ve zamanlayıcı sunar, böylece makine her çeşide ve hasadın her aşamasına göre ayarlanabilir.",
+   "Tork kontrolü ve motor koruması ağır yük altında tahrik sistemini güvende tutar. Sanayi elektriğine bağlı büyük partili bir ceviz soyma makinesi arıyorsanız bakmanız gereken model budur. Trifaze çalışması, birkaç makinenin aynı sanayi hattını paylaştığı işletmelere de uyar."
+  ],
+  "features": [
+   "280 L kazan, parti başına yaklaşık 160–200 kg",
+   "Karıştırıcılı çelik bıçaklı soyma, 2 kat hız",
+   "Fuji sürücü, devir ayarı ve zamanlayıcı",
+   "Tork kontrolü ve motor koruması",
+   "380 V trifaze sanayi elektriği"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "280 L (yaklaşık 160–200 kg ceviz/parti)"
+   ],
+   [
+    "Soyma sistemi",
+    "Karıştırıcılı çelik bıçaklar"
+   ],
+   [
+    "Kumanda",
+    "Fuji elektronik sürücü, hız ayarı, zamanlayıcı"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Koruma",
+    "Tork kontrolü ve motor koruması"
+   ]
+  ]
+ },
+ "PRE3": {
+  "name": "PRE 3 Ceviz Ön Soyma Makinesi (Ceviz Yıkama Makinesi)",
+  "short": "1.350 L tamburlu PRE 3 yatay ceviz ön yıkama makinesi. Ceviz soyma makinesinden önce yeşil kabuğu yumuşatır; yaprak, taş ve dalı ayırır. 380 V.",
+  "body": [
+   "Temiz besleme daha iyi soyma demektir. PRE 3, işleme hattında ceviz soyma makinesinin önünde yer alan yatay bir ceviz yıkama ünitesidir. Yeşil kabuğu soymadan önce yumuşatır ve hasatla gelen yaprak, küçük taş ve dal parçalarını temizler.",
+   "MAGNUM 3 ve MAGNUM 2 yatay ceviz soyma makineleri için ön işlem ünitesi olarak tasarlanmıştır. Tambur hacmi 1.350 litredir; motor ve tork koruması tahrik sistemini korur. Güç, 380 V trifaze sanayi elektriğinden gelir.",
+   "Sürekli yeşil kabuk soyma yapan tesislerde bu ön yıkama makinesi, arkasındaki soyma makinesinin daha yumuşak kabukla ve daha az yabancı maddeyle çalışmasına yardımcı olur; soyma aşaması daha temiz ve daha homojen bir besleme alır."
+  ],
+  "features": [
+   "1.350 L yatay tambur",
+   "Soymadan önce yeşil kabuğu yumuşatır",
+   "Yaprak, küçük taş ve dalları ayırır",
+   "MAGNUM 2 ve MAGNUM 3 için ön işlem ünitesi",
+   "380 V trifaze, motor ve tork koruması"
+  ],
+  "specs": [
+   [
+    "Kazan hacmi",
+    "1.350 L"
+   ],
+   [
+    "İşlev",
+    "Ön yıkama ve kabuk yumuşatma"
+   ],
+   [
+    "Uyumlu makineler",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Koruma",
+    "Motor ve tork koruması"
+   ]
+  ]
+ },
+ "USTA1": {
+  "name": "Nutmec280ED2 Ceviz Soyma Makinesi ve Master Ceviz Hasat Makinesi Seti",
+  "short": "Ceviz hasat ve soyma seti: 6/8/12 cm silkeleme mesafeli Vibrope Master HM600M ve parti başına 160–200 kg soyan Nutmec280ED2 ceviz soyma makinesi.",
+  "body": [
+   "Bu set, ceviz hasadının iki ana işini karşılar. İlk makine, traktör kuyruk milinden çalışan ağır model halatlı ağaç silkeleme makinesi Vibrope Master HM600M’dir. Silkeleme mesafesi 6, 8 veya 12 cm’ye ayarlanabilir, ağırlığı 76 kg’dır.",
+   "İkinci makine, 280 litrelik kazanlı, karıştırıcılı ve çelik bıçaklı profesyonel ceviz soyma makinesi Nutmec280ED2’dir. Parti başına yaklaşık 160 ila 200 kg ceviz soyar; hassas devir ayarı için Fuji elektronik kontrol sürücüsü, zamanlayıcı ile tork kontrolü ve motor koruması vardır. Soyma makinesi 220 V ev elektriğiyle çalışır.",
+   "Ağaçları silkeleyin, cevizleri toplayın ve aynı gün soyun: ikisini birlikte almak, profesyonel üreticiye büyük ölçekli yeşil kabuk soyma için hasattan soymaya kadar birbirine uyumlu bir donanım sağlar."
+  ],
+  "features": [
+   "Vibrope Master HM600M halatlı ağaç silkeleme makinesi",
+   "6, 8 veya 12 cm ayarlı silkeleme mesafesi",
+   "Nutmec280ED2 soyma makinesi, parti başına yaklaşık 160–200 kg",
+   "Fuji sürücü, devir ayarı ve zamanlayıcı",
+   "Silkeleme makinesi kuyruk milinden, soyma makinesi 220 V"
+  ],
+  "specs": [
+   [
+    "Soyma makinesi",
+    "Nutmec280ED2, 280 L, çelik bıçaklar, 2 kat hız"
+   ],
+   [
+    "Soyma makinesi elektriği",
+    "220 V monofaze"
+   ],
+   [
+    "Silkeleme makinesi",
+    "Vibrope Master HM600M"
+   ],
+   [
+    "Silkeleme tahriki",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "6 / 8 / 12 cm ayarlı"
+   ],
+   [
+    "Silkeleme makinesi ağırlığı",
+    "76 kg"
+   ]
+  ]
+ },
+ "VB180": {
+  "name": "CKS130180EKO 180 L Ceviz Soyma Makinesi ve Vibrope Ceviz Hasat Makinesi Seti",
+  "short": "Ceviz hasat ve soyma seti: kuyruk milinden çalışan Vibrope halatlı silkeleme makinesi ve parti başına 100–120 kg soyan 180 L CKS130180EKO.",
+  "body": [
+   "Bu set, ceviz hasat makinesini ceviz soyma makinesiyle eşleştirir; üretici mahsulü ağaçtan indirip yeşil kabuğunu birbirine uyumlu makinelerle alabilir. Set iki ayrı makineden oluşur.",
+   "Vibrope, gücünü traktör kuyruk milinden alan halatlı tip bir ağaç silkeleme makinesidir; silkeleme mesafesi 10 cm’dir. Kimsenin ağaca çıkmasına ya da dalları sırıkla dövmesine gerek kalmadan cevizleri ağaçtan silkeler.",
+   "İkinci makine, 180 litrelik rendeli ceviz soyma makinesi CKS130180EKO’dur. Kazanı 1,2 mm ST37 çelik rendelerle kaplıdır, parti başına yaklaşık 100 ila 120 kg ceviz alır ve genel olarak cevize uygun bir devirde döner; böylece yerli ve yabancı çeşitler nazikçe soyulur. Motor korumalıdır ve 220 V ev elektriğiyle çalışır. İkisi birlikte hem hasadı hem de yeşil kabuk soymayı makineleştirmek isteyen aile bahçelerine uygundur."
+  ],
+  "features": [
+   "Kuyruk milinden çalışan Vibrope halatlı silkeleme makinesi",
+   "10 cm silkeleme mesafesi",
+   "CKS130180EKO soyma makinesi, 180 L kazan",
+   "Parti başına yaklaşık 100–120 kg ceviz",
+   "Soyma makinesi 220 V, motor korumalı"
+  ],
+  "specs": [
+   [
+    "Soyma makinesi",
+    "CKS130180EKO, 180 L, 1,2 mm çelik rende"
+   ],
+   [
+    "Soyma makinesi elektriği",
+    "220 V monofaze"
+   ],
+   [
+    "Silkeleme makinesi",
+    "Vibrope halatlı silkeleme makinesi"
+   ],
+   [
+    "Silkeleme tahriki",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Silkeleme mesafesi",
+    "10 cm"
+   ]
+  ]
+ },
+ "2600E": {
+  "name": "2600E Elektrik Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 2.800 L",
+  "short": "2.800 L silolu, elektrik ısıtmalı programlanabilir ceviz kurutma makinesi. 380 V trifaze ile bir yükte 1,5–2 ton ceviz, fındık ya da badem kurutur.",
+  "body": [
+   "2600E, programlanabilir silo tipi kurutma makineleri serisinin kompakt üyesidir; ceviz, fındık ve bademin kontrollü ve homojen kurutulması için tasarlanmıştır. 2.800 litrelik silosu bir yükte yaklaşık 1,5 ila 2 ton alır; tam ağırlık ürüne ve hasattaki nem oranına bağlıdır.",
+   "Isı elektrikli rezistanslardan gelir, makine 380 V sanayi elektriğiyle çalışır. Fan, sıcaklık ve helezon birbirinden bağımsız kontrol edilir; karıştırıcının her 2 saatlik dönemde kaç dakika çalışacağını programlayabilirsiniz. Hassas sıcaklık sensörleri kurutma havasını ayarladığınız değerde tutar.",
+   "Ortalama tüketim 6 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 11,5 kWh’e çıkar. Açıkta kurutmadan programlayıp çalışır bırakabileceği bir ceviz kurutma makinesine geçen üreticiler için mantıklı bir başlangıç boyutudur."
+  ],
+  "features": [
+   "2.800 L silo, bir yükte yaklaşık 1,5–2 ton",
+   "Elektrikli rezistanslar, 380 V trifaze",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Ortalama 6 kWh, en fazla 11,5 kWh"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "2.800 L (ürüne ve neme göre yaklaşık 1,5–2 ton)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli rezistanslar"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 6 kWh, en fazla 11,5 kWh"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "2600EMF": {
+  "name": "2600EMF Ev Elektriğiyle Çalışan Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 2.800 L",
+  "short": "220 V ev elektriğiyle çalışan 2.800 L programlanabilir ceviz kurutma makinesi. Bir yükte 1,5–2 ton ceviz, fındık ya da badem kurutur, trifaze gerekmez.",
+  "body": [
+   "Birçok çiftliğin silo tipi kurutucuya yetecek mahsulü vardır ama onu çalıştıracak trifaze bağlantısı yoktur. 2600EMF bu sorunu çözer: 2.800 litrelik programlanabilir kurutma makinesinin monofaze versiyonudur ve 220 V ev elektriğiyle çalışır.",
+   "Silo, ürüne ve nemine göre bir yükte yaklaşık 1,5 ila 2 ton ceviz, fındık ya da badem alır. Isıyı elektrikli rezistanslar sağlar; bağımsız fan, sıcaklık ve helezon kontrolü, her 2 saatlik dönemde programlanabilir karıştırıcı süresi ve hassas sıcaklık sensörleri kurutmayı dengeli ve homojen tutar.",
+   "Ortalama tüketim 6 kWh’tir; tüm rezistanslar, fan ve karıştırıcı çalışırken en fazla 11,5 kWh’tir. Elektrik altyapısını yükseltmeden gerçek bir ceviz kurutma makinesi isteyen aile işletmeleri için başlanacak model budur."
+  ],
+  "features": [
+   "220 V monofaze ev elektriğiyle çalışır",
+   "2.800 L silo, bir yükte yaklaşık 1,5–2 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Ortalama 6 kWh, en fazla 11,5 kWh"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "2.800 L (ürüne ve neme göre yaklaşık 1,5–2 ton)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli rezistanslar"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 6 kWh, en fazla 11,5 kWh"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "5200E": {
+  "name": "5200E Elektrik Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 5.200 L",
+  "short": "Bir yükte 2–3 ton ceviz, fındık ya da badem için 5.200 L elektrik ısıtmalı programlanabilir kurutma makinesi. 380 V trifaze, ortalama 9,5 kWh.",
+  "body": [
+   "5200E, bir seferde 2 ila 3 ton ceviz, fındık ya da badem kurutması gereken üreticiler için elektrik ısıtmalı bir ceviz kurutma makinesidir. 5.200 litrelik silosu kontrollü ve homojen kurutma için tasarlanmıştır; parti başına yük ürüne ve hasattaki neme bağlıdır.",
+   "Pratik ayrıntılar günlük işi kolaylaştırır. Yükseklik ayarı ve çeki demiri kurutucunun yerini kolayca değiştirmenizi sağlar; iki boşaltma ağzı da çuvala ya da konveyör bandına boşaltmaya imkân verir.",
+   "Kumanda programlanabilir: fan, sıcaklık ve helezon bağımsız ayarlanır, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri havayı izler. Ortalama enerji tüketimi 9,5 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 18,5 kWh’e çıkar. 380 V sanayi elektriğiyle çalışır."
+  ],
+  "features": [
+   "5.200 L silo, bir yükte yaklaşık 2–3 ton",
+   "Ortalama 9,5 kWh, en fazla 18,5 kWh",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Çuval ya da konveyör için iki boşaltma ağzı",
+   "Yükseklik ayarı ve çeki demiri"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "5.200 L (ürüne ve neme göre yaklaşık 2–3 ton)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli rezistanslar"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 9,5 kWh, en fazla 18,5 kWh"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "5200M": {
+  "name": "5200M Motorin Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 5.200 L",
+  "short": "Bir yükte yaklaşık 2–3 ton ceviz, fındık ya da badem alan 5.200 L silolu motorin ısıtmalı kurutma makinesi. Programlanabilir fan, sıcaklık ve helezon.",
+  "body": [
+   "5200M’de ısı elektrikli rezistanslardan değil motorin brülöründen gelir; kumanda, fan ve helezon ise 380 V sanayi elektriğiyle çalışır. Bu da makineyi motorinle ısıtmayı tercih eden çiftlikler için uygun kılar.",
+   "5.200 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 2 ila 3 ton ceviz, fındık, badem ve benzeri kuruyemiş kurutur. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrollü ve verimli tutar.",
+   "Silonun çevresinde 5200 serisinin diğer modelleriyle aynı pratik özellikler bulunur: yükseklik ayarı, ceviz kurutma makinesini taşımak için çeki demiri ve çuvala ya da konveyör bandına boşaltmak için iki boşaltma ağzı."
+  ],
+  "features": [
+   "Motorin brülörüyle ısıtma",
+   "5.200 L silo, bir yükte yaklaşık 2–3 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Fan ve kumanda için 380 V trifaze"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "5.200 L (ürüne ve neme göre yaklaşık 2–3 ton)"
+   ],
+   [
+    "Isıtma",
+    "Motorin brülörü"
+   ],
+   [
+    "Yakıt",
+    "Motorin"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "5200P": {
+  "name": "5200P Pelet Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 5.200 L",
+  "short": "5.200 L silolu pelet ısıtmalı kurutma makinesi. Pelet, ceviz ya da fındık kabuğu yakar; programlanabilir kumandayla bir yükte 2–3 ton kuruyemiş kurutur.",
+  "body": [
+   "Ceviz ve fındık işleyenler sezonu yığınla kabukla kapatır. 5200P bu kabukları değerlendirebilir: brülörü pelet, ceviz kabuğu ya da fındık kabuğuyla çalışır; kumanda, fan ve helezonu ise 380 V sanayi elektriği çalıştırır.",
+   "5.200 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 2 ila 3 ton ceviz, fındık ya da badem alır. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrollü ve verimli tutar.",
+   "Yükseklik ayarı, kolay yer değiştirme için çeki demiri ve çuval ya da konveyör bandı için boşaltma ağızları bu kurutma makinesini tamamlar. İşletmesinde zaten bulunabilecek granül bir yakıtla kurutmak isteyen üreticilere uygundur."
+  ],
+  "features": [
+   "Pelet, ceviz kabuğu ya da fındık kabuğu yakar",
+   "5.200 L silo, bir yükte yaklaşık 2–3 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Çuval ya da konveyör için boşaltma ağızları"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "5.200 L (ürüne ve neme göre yaklaşık 2–3 ton)"
+   ],
+   [
+    "Isıtma",
+    "Pelet brülörü (pelet, ceviz veya fındık kabuğu)"
+   ],
+   [
+    "Yakıt",
+    "Pelet, ceviz kabuğu, fındık kabuğu"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "5600E": {
+  "name": "5600E Elektrik Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 5.600 L",
+  "short": "Programlanabilir karıştırıcı süresi ve bağımsız fan, sıcaklık, helezon kontrollü 5.600 L elektrikli kurutma makinesi. 380 V ile bir yükte 2–3 ton kurutur.",
+  "body": [
+   "5600E; ceviz, fındık, badem ve diğer kuruyemişler için elektrik ısıtmalı 5.600 litrelik bir silo sunar. Ürüne ve hasattaki neme göre bir yük yaklaşık 2 ila 3 tondur.",
+   "Kurutma, fan, sıcaklık ve helezon için bağımsız kontrollerle yönetilir. Karıştırıcının her 2 saatlik dönemde kaç dakika çalışacağını programlayabilirsiniz; böylece kuruyemiş ürünün gerektirdiği sıklıkta çevrilir, hassas sıcaklık sensörleri de kurutma havasını sabit tutar.",
+   "Yükseklik ayarı, çuval ya da konveyör bandı için iki boşaltma ağzı ve numune kontrol penceresi standarttır; bu sayede ceviz kurutma makinesini kontrol etmek ve boşaltmak kolaydır. Tamamen 380 V sanayi elektriğiyle çalışır; trifaze elektriği olan ve yakıt taşımak yerine elektrikli ısıtmayı tercih eden çiftliklere uygundur."
+  ],
+  "features": [
+   "5.600 L silo, bir yükte yaklaşık 2–3 ton",
+   "Elektrikli rezistanslar, 380 V trifaze",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Numune kontrol penceresi ve iki boşaltma ağzı"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "5.600 L (ürüne ve neme göre yaklaşık 2–3 ton)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli rezistanslar"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "5600M": {
+  "name": "5600M Motorin Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 5.600 L",
+  "short": "5.600 L silolu motorin ısıtmalı kurutma makinesi. Programlanabilir fan ve sıcaklık kontrolüyle bir yükte 2–3 ton ceviz, fındık ya da badem kurutur.",
+  "body": [
+   "5600M ısı kaynağı olarak motorin brülörü kullanır; fan, helezon ve kumandayı 380 V sanayi elektriği çalıştırır. 5.600 litrelik silo ceviz, fındık, badem ve diğer kuruyemişleri, ürüne ve neme göre yaklaşık 2 ila 3 tonluk yükler hâlinde kurutur.",
+   "Kurutucuyu nasıl çalıştıracağınıza siz karar verirsiniz. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir. Hassas sıcaklık sensörleri, ısının çevrim boyunca seçtiğiniz aralıkta kalmasına yardımcı olur.",
+   "Yükseklik ayarı, çuval ya da konveyör bandı için iki boşaltma ağzı ve numune kontrol penceresi tasarımın parçasıdır. Motorinle ısıtan ve yüksek kapasiteli bir fındık ya da ceviz kurutma makinesi isteyen üreticiler için bu model yakıtlı ısıtmayı tam programlanabilir kumandayla birleştirir."
+  ],
+  "features": [
+   "Motorin brülörüyle ısıtma",
+   "5.600 L silo, bir yükte yaklaşık 2–3 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Yükseklik ayarı ve numune kontrol penceresi"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "5.600 L (ürüne ve neme göre yaklaşık 2–3 ton)"
+   ],
+   [
+    "Isıtma",
+    "Motorin brülörü"
+   ],
+   [
+    "Yakıt",
+    "Motorin"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "5600P": {
+  "name": "5600P Pelet Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 5.600 L",
+  "short": "Pelet, ceviz kabuğu ya da fındık kabuğu yakabilen 5.600 L pelet ısıtmalı kurutma makinesi. Programlanabilir kumandayla bir yükte 2–3 ton kurutur.",
+  "body": [
+   "5600P, granül yakıt yakan bir brülör üzerine kuruludur: pelet, ceviz kabuğu ya da fındık kabuğu. Kendi kuruyemişini kıran işletmeler için bir sezonun kabukları, bir sonraki sezonun kurutmasını ısıtmaya yardımcı olabilir.",
+   "5.600 litrelik silosu, ürüne ve neme göre yaklaşık 2 ila 3 ton ceviz, fındık ya da badem alır. Bağımsız fan, sıcaklık ve helezon kontrolü, her 2 saatlik dönemde programlanabilir karıştırıcı süresi ve hassas sıcaklık sensörleri verimli ve kontrollü kurutma sağlar. Fan ve kumanda 380 V sanayi elektriğiyle çalışır.",
+   "Boşaltma, biri çuval diğeri konveyör bandı için iki boşaltma ağzıyla yapılır; yükseklik ayarı ve numune kontrol penceresi de kurulumda ve kurutma sırasındaki kontrollerde kolaylık sağlar. Daha büyük bir siloda kabuk ya da pelet yakıtı kullanmak isteyen çiftlikler için pratik bir kurutma makinesidir."
+  ],
+  "features": [
+   "Pelet, ceviz kabuğu ya da fındık kabuğu yakar",
+   "5.600 L silo, bir yükte yaklaşık 2–3 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Fan ve kumanda için 380 V trifaze"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "5.600 L (ürüne ve neme göre yaklaşık 2–3 ton)"
+   ],
+   [
+    "Isıtma",
+    "Pelet brülörü (pelet, ceviz veya fındık kabuğu)"
+   ],
+   [
+    "Yakıt",
+    "Pelet, ceviz kabuğu, fındık kabuğu"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "6500E": {
+  "name": "6500E Elektrik Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 6.500 L",
+  "short": "Bir yükte 3–3,5 ton ceviz, fındık ya da badem için 6.500 L elektrikli kurutma makinesi. Programlanabilir kumanda; 380 V trifaze, ortalama 9,5 kWh.",
+  "body": [
+   "6500E, silo tipi kurutma makineleri serisinin en büyük elektrik ısıtmalı modelidir. 6.500 litrelik silosu, ürüne ve nemine göre bir yükte yaklaşık 3 ila 3,5 ton ceviz, fındık, badem ya da diğer kuruyemişleri alır.",
+   "Isıyı 380 V sanayi elektriğiyle çalışan elektrikli rezistanslar sağlar. Ortalama tüketim 9,5 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 18,5 kWh’e çıkar. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrol altında tutar.",
+   "Yer değiştirmek için kurutucuda yükseklik ayarı ve çeki demiri vardır; iki boşaltma ağzı da çuvala ya da konveyör bandına boşaltmanızı sağlar. Trifaze elektriği ve büyük hasadı olan üreticiler için yakıtla uğraştırmayan yüksek kapasiteli bir ceviz kurutma makinesidir."
+  ],
+  "features": [
+   "6.500 L silo, bir yükte yaklaşık 3–3,5 ton",
+   "Ortalama 9,5 kWh, en fazla 18,5 kWh",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Yükseklik ayarı ve çeki demiri"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "6.500 L (ürüne ve neme göre yaklaşık 3–3,5 ton)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli rezistanslar"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 9,5 kWh, en fazla 18,5 kWh"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "6500G": {
+  "name": "6500G Gazlı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 6.500 L",
+  "short": "Bir yükte yaklaşık 3–3,5 ton kuruyemiş alan 6.500 L silolu gazlı kurutma makinesi. LPG, doğalgaz ya da propan yakar; 380 V veya 220 V seçeneği.",
+  "body": [
+   "Gazın en kolay yakıt olduğu yerlerde seçilecek büyük silo 6500G’dir. Brülörü LPG, doğalgaz ya da propan için hazırlanabilir; elektrik tarafı da 380 V sanayi ya da 220 V ev elektriği için sunulur, hepsi seçenek olarak.",
+   "6.500 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 3 ila 3,5 ton ceviz, fındık, badem ve diğer kuruyemişleri kurutur. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri süreci kontrollü ve verimli tutar.",
+   "Günlük kullanımda yükseklik ayarı, yer değiştirmek için çeki demiri ve çuval ya da konveyör bandı için boşaltma ağızları kolaylık sağlar. Hem yakıt hem de elektrik beslemesi seçilebildiğinden bu kurutma makinesi, işletmenizde zaten bulunan altyapıya göre yapılandırılabilir."
+  ],
+  "features": [
+   "Gaz brülörü: LPG, doğalgaz ya da propan",
+   "6.500 L silo, bir yükte yaklaşık 3–3,5 ton",
+   "380 V veya 220 V elektrik seçeneği",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "6.500 L (ürüne ve neme göre yaklaşık 3–3,5 ton)"
+   ],
+   [
+    "Isıtma",
+    "Gaz brülörü (LPG, doğalgaz ya da propan)"
+   ],
+   [
+    "Yakıt",
+    "LPG, doğalgaz ya da propan"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze veya 220 V monofaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "6500M": {
+  "name": "6500M Motorin Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 6.500 L",
+  "short": "Bir yükte yaklaşık 3–3,5 ton ceviz, fındık ya da badem alan 6.500 L silolu motorin ısıtmalı kurutma makinesi. 380 V ile programlanabilir kumanda.",
+  "body": [
+   "Büyük hasat büyük kurutma kapasitesi ister. 6500M, 6.500 litrelik siloyu motorin brülörüyle birleştirir ve ürüne ve neme göre bir yükte yaklaşık 3 ila 3,5 ton ceviz, fındık, badem ve diğer kuruyemişleri kurutur. Fan, helezon ve kumanda 380 V sanayi elektriğiyle çalışır.",
+   "Kurutma, bağımsız fan, sıcaklık ve helezon kontrolüyle ve her 2 saatlik dönemde programlanabilir karıştırıcı süresiyle ayarlanır. Hassas sıcaklık sensörleri havayı izler; böylece ceviz kurutma makinesi seçtiğiniz sıcaklıkta kalır.",
+   "Pratik tarafta, yükseklik ayarı ve çeki demiri makineyi taşımayı kolaylaştırır; iki boşaltma ağzı çuvala ya da konveyör bandına boşaltmanıza imkân verir, numune kontrol penceresi de kurutma sırasında kuruyemişi kontrol etmenizi sağlar."
+  ],
+  "features": [
+   "Motorin brülörüyle ısıtma",
+   "6.500 L silo, bir yükte yaklaşık 3–3,5 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Çuval ya da konveyör için iki boşaltma ağzı"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "6.500 L (ürüne ve neme göre yaklaşık 3–3,5 ton)"
+   ],
+   [
+    "Isıtma",
+    "Motorin brülörü"
+   ],
+   [
+    "Yakıt",
+    "Motorin"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "6500P": {
+  "name": "6500P Pelet Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 6.500 L",
+  "short": "Pelet, ceviz kabuğu ya da fındık kabuğu yakan 6.500 L pelet ısıtmalı kurutma makinesi. Programlanabilir kumandayla bir yükte 3–3,5 ton kurutur.",
+  "body": [
+   "6500P, kabuk ve pelet ısıtmayı silo tipi kurutma serisinin en büyük boyutuna taşır. Brülörü pelet, ceviz kabuğu ya da fındık kabuğu yakar; bu da işletmesinde zaten kabuk atığı çıkan üreticilere uygundur. Fan, helezon ve kumanda 380 V sanayi elektriğiyle çalışır.",
+   "6.500 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 3 ila 3,5 ton ceviz, fındık, badem ve diğer kuruyemişleri kurutur. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrollü ve verimli tutar.",
+   "Çeki demiri ve yükseklik ayarı kurutucunun yerini değiştirmeyi kolaylaştırır; iki boşaltma ağzı çuvala ya da konveyör bandına hizmet eder. Kabuk yakıtı bol olduğunda ve hasat serinin en büyük silosunu gerektirdiğinde bu yüksek kapasiteli kurutma makinesini seçin."
+  ],
+  "features": [
+   "Pelet, ceviz kabuğu ya da fındık kabuğu yakar",
+   "6.500 L silo, bir yükte yaklaşık 3–3,5 ton",
+   "Her 2 saatlik dönemde programlanabilir karıştırıcı süresi",
+   "Bağımsız fan, sıcaklık ve helezon kontrolü",
+   "Yükseklik ayarı ve çeki demiri"
+  ],
+  "specs": [
+   [
+    "Silo hacmi",
+    "6.500 L (ürüne ve neme göre yaklaşık 3–3,5 ton)"
+   ],
+   [
+    "Isıtma",
+    "Pelet brülörü (pelet, ceviz veya fındık kabuğu)"
+   ],
+   [
+    "Yakıt",
+    "Pelet, ceviz kabuğu, fındık kabuğu"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Kumanda",
+    "Programlanabilir karıştırıcı süresi, bağımsız fan / sıcaklık / helezon kontrolü, hassas sensörler"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "1300E": {
+  "name": "1300E Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi 1.300 L",
+  "short": "Bir yükte 600–800 kg yaş ceviz alan 1.300 L kabin tipi ceviz kurutma makinesi. 220 V ev elektriğiyle cevizi yaklaşık 30–50 saatte kurutur.",
+  "body": [
+   "Küçük ceviz bahçelerinin siloya pek ihtiyacı olmaz. 1300E, güvenli ve kolay kullanım için tasarlanmış kabin tipi bir ceviz kurutma makinesidir; 1.300 litrelik kabini, ürüne ve nemine göre yaklaşık 600 ila 800 kg taze kuruyemiş alır.",
+   "Yaş cevizin kurutulması ortalama 30 ila 50 saat sürer. Makine 220 V ev elektriğiyle çalıştığından sanayi tesisatı olmadan bir garaja ya da çiftlik binasına kurulabilir. Ortalama tüketim 3,4 kWh, tam yükte en fazla 6,5 kWh’tir; hassas sıcaklık sensörü kurutma havasını kontrol altında tutar.",
+   "İç yüzeyi gıdaya uygun boyayla kaplanmıştır. Cevizin yanı sıra fındık ve badem de kurutabilir; bu da onu küçük bahçeler için pratik bir kurutma makinesi yapar."
+  ],
+  "features": [
+   "1.300 L kabin, bir yükte yaklaşık 600–800 kg",
+   "Ceviz için yaklaşık 30–50 saat",
+   "220 V monofaze ev elektriği",
+   "Ortalama 3,4 kWh, en fazla 6,5 kWh",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Kabin hacmi",
+    "1.300 L (ürüne ve neme göre yaklaşık 600–800 kg)"
+   ],
+   [
+    "Kurutma süresi",
+    "Ceviz için yaklaşık 30–50 saat"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 3,4 kWh, en fazla 6,5 kWh"
+   ],
+   [
+    "Kaplama",
+    "Gıdaya uygun boya"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "1300EG": {
+  "name": "1300EG Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi Galvanizli Model 1.300 L",
+  "short": "Bir yükte 600–800 kg yaş ceviz alan 1.300 L galvanizli kabin tipi ceviz kurutma makinesi. 220 V ev elektriğiyle yaklaşık 30–50 saatte kurutur.",
+  "body": [
+   "1300EG, 1.300 litrelik kabin tipi kurutucunun galvanizli versiyonudur. Gövdesi galvaniz sacdan üretilmiştir; hacim, kapasite ve elektrik beslemesi boyalı modelle aynıdır.",
+   "Yaklaşık 600 ila 800 kg yaş ceviz alır ve ortalama 30 ila 50 saatte kurutur. Gerçek süre ürüne ve çevre havasının nemine bağlıdır; nemli bir sonbaharda çevrimler uzar. Bu ceviz kurutma makinesi 220 V ev elektriğiyle çalışır ve kurutma havasını hassas bir sıcaklık sensörüyle kontrol eder.",
+   "Ortalama tüketim 3,4 kWh, tam yükte en fazla 6,5 kWh’tir. Fındık ve badem de kurutulabilir; böylece küçük bir bahçe birkaç ürünü tek bir kompakt kurutma makinesiyle karşılayabilir."
+  ],
+  "features": [
+   "Galvaniz sac gövde",
+   "1.300 L kabin, bir yükte yaklaşık 600–800 kg",
+   "Ceviz için yaklaşık 30–50 saat",
+   "Ortalama 3,4 kWh, en fazla 6,5 kWh",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kabin hacmi",
+    "1.300 L (yaklaşık 600–800 kg)"
+   ],
+   [
+    "Kurutma süresi",
+    "Ceviz için yaklaşık 30–50 saat"
+   ],
+   [
+    "Gövde",
+    "Galvaniz sac"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 3,4 kWh, en fazla 6,5 kWh"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "1300KE": {
+  "name": "1300KE Elektrik Isıtmalı Ceviz, Fındık, Badem Kurutma Makinesi + Karıştırma Ataşmanı Seti 1.300 L",
+  "short": "Karıştırma ataşmanıyla gelen 1.300 L kabin tipi ceviz kurutma makinesi. 220 V ev elektriğiyle 600–800 kg yaş cevizi yaklaşık 30–50 saatte kurutur.",
+  "body": [
+   "Bu set, 1.300 litrelik kabin tipi ceviz kurutma makinesini bir karıştırma ataşmanıyla birleştirir. Kurutucu profesyonel ama kullanımı kolay olacak şekilde tasarlanmıştır; ataşman ise kabine karıştırma ekler, böylece yük kurutma sırasında çevrilebilir.",
+   "Kabin, ürüne ve nemine göre yaklaşık 600 ila 800 kg yaş ceviz alır ve yaklaşık 30 ila 50 saatte güvenle kurutur. 220 V ev elektriğiyle çalışır ve kurutma havasını hassas bir sıcaklık sensörüyle kontrol eder.",
+   "Ortalama tüketim 3,4 kWh’tir; tüm rezistanslar, fan ve karıştırıcı çalışırken en fazla 6,5 kWh’tir. Kabin gıdaya uygun boyayla kaplıdır. İlk günden karıştırmalı bir kurutma makinesi isteyen küçük üreticiler için seti almak, ataşmanı sonradan takma zahmetini ortadan kaldırır."
+  ],
+  "features": [
+   "1.300 L kabin, bir yükte yaklaşık 600–800 kg",
+   "Karıştırma ataşmanı dahil",
+   "Ceviz için yaklaşık 30–50 saat",
+   "Ortalama 3,4 kWh, en fazla 6,5 kWh",
+   "220 V monofaze, gıdaya uygun boya"
+  ],
+  "specs": [
+   [
+    "Kabin hacmi",
+    "1.300 L (yaklaşık 600–800 kg)"
+   ],
+   [
+    "Kurutma süresi",
+    "Ceviz için yaklaşık 30–50 saat"
+   ],
+   [
+    "Karıştırıcı",
+    "KA1300 ataşmanı dahil"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 3,4 kWh, en fazla 6,5 kWh"
+   ],
+   [
+    "Kaplama",
+    "Gıdaya uygun boya"
+   ]
+  ]
+ },
+ "2600E-SET": {
+  "name": "2600E Programlanabilir Ceviz – Fındık Kurutma Makinesi ve Nutmec5 Açılı Konveyör Seti 2.800 L",
+  "short": "Kurutma seti: 2600E programlanabilir 2.800 L elektrikli ceviz ve fındık kurutma makinesi ile siloyu doldurup boşaltmak için 4 m Nutmec5 açılı konveyör.",
+  "body": [
+   "Silo tipi kurutucuyu elle doldurmak yavaş ve ağır bir iştir. Bu set, 2600E elektrikli kurutucuyu Nutmec5 açılı yükleme konveyörüyle eşleştirir; böylece ceviz, fındık ve badem siloya kovayla değil bantla taşınır.",
+   "2600E, 380 V trifaze elektrikle çalışan elektrik ısıtmalı 2.800 litrelik bir siloya sahiptir. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrollü ve homojen tutar.",
+   "Nutmec5, 220 V monofaze elektrikle çalışan 4 metrelik açılı bir konveyördür. Uyumlu makineleri hem doldurmak hem boşaltmak için kullanılabilir; dengeli yapısı sayesinde tek kişi kolayca taşıyabilir. İkisi birlikte tek başına bir ceviz kurutma makinesini küçük ve verimli bir kurutma istasyonuna dönüştürür."
+  ],
+  "features": [
+   "2600E kurutucu, 2.800 L silo, elektrikli ısıtma",
+   "Nutmec5 açılı konveyör, 4 m",
+   "Konveyör uyumlu makineleri doldurur ve boşaltır",
+   "Dengeli konveyör, tek kişi taşıyabilir",
+   "Kurutucu 380 V, konveyör 220 V"
+  ],
+  "specs": [
+   [
+    "Kurutucu",
+    "2600E, 2.800 L, elektrikli, programlanabilir"
+   ],
+   [
+    "Konveyör",
+    "Nutmec5, 4 m açılı"
+   ],
+   [
+    "Elektrik",
+    "Kurutucu 380 V trifaze; konveyör 220 V monofaze"
+   ],
+   [
+    "Kurutucu enerji tüketimi",
+    "Ortalama 9,5 kWh, en fazla 18,5 kWh"
+   ]
+  ]
+ },
+ "5200E-SET": {
+  "name": "5200E Programlanabilir Ceviz – Fındık Kurutma Makinesi ve Nutmec5 Açılı Konveyör Seti 5.200 L",
+  "short": "Kurutucu ve konveyör seti: 5.200 L programlanabilir 5200E elektrikli kurutma makinesi ve 4 m Nutmec5 açılı konveyör. Ortalama 9,5 kWh, kurutucu 380 V.",
+  "body": [
+   "İki ayrı makine, tek bir kurutma akışı. Bu set, 5200E programlanabilir elektrikli ceviz kurutma makinesini 4 metrelik Nutmec5 açılı konveyörle birleştirir; böylece silo kasa kaldırmadan doldurulup boşaltılabilir.",
+   "5200E, ceviz, fındık ve badem için 5.200 litrelik bir siloya sahiptir. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi programlanabilir, hassas sıcaklık sensörleri kurutma havasını izler. Ortalama enerji tüketimi 9,5 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 18,5 kWh’e çıkar. Kurutucu 380 V trifaze elektrik gerektirir.",
+   "Nutmec5 konveyör 220 V monofaze elektrikle çalışır ve uyumlu makinelerin hem yüklenmesinde hem boşaltılmasında kullanılabilir. Dengeli yapısı sayesinde iş başka bir makineye geçtiğinde tek kişi onu kolayca taşıyabilir."
+  ],
+  "features": [
+   "5200E kurutucu, 5.200 L silo, elektrikli ısıtma",
+   "Ortalama 9,5 kWh, en fazla 18,5 kWh",
+   "Nutmec5 açılı konveyör, 4 m",
+   "Konveyör uyumlu makineleri yükler ve boşaltır",
+   "Kurutucu 380 V, konveyör 220 V"
+  ],
+  "specs": [
+   [
+    "Kurutucu",
+    "5200E, 5.200 L, elektrikli, programlanabilir"
+   ],
+   [
+    "Konveyör",
+    "Nutmec5, 4 m açılı"
+   ],
+   [
+    "Elektrik",
+    "Kurutucu 380 V trifaze; konveyör 220 V monofaze"
+   ],
+   [
+    "Kurutucu enerji tüketimi",
+    "Ortalama 9,5 kWh, en fazla 18,5 kWh"
+   ]
+  ]
+ },
+ "K500": {
+  "name": "K500 Katlı Ceviz – Badem – Fındık Kurutma Kasası 500 L",
+  "short": "Yaklaşık 450–500 L kurutma alanlı 4 katlı kuruyemiş kurutma kasası; 200–300 kg ceviz, badem ya da fındık alır. Kendi fanlı ya da motorinli ısıtıcınızla kullanılır.",
+  "body": [
+   "K500, daha az yerde daha çok kuruyemiş kurutur. Ceviz, badem ve fındık için 4 katlı bir kurutma kasasıdır; ölçüleri 58 × 58 × 178 cm, toplam hacmi yaklaşık 600 litredir. Bunun yaklaşık 450 ila 500 litresi etkin kurutma alanıdır; alt bölümde ısıtıcı yer alır.",
+   "Bir yük, ürüne ve nemine göre yaklaşık 200 ila 300 kg’dır. Isıtıcı dahil değildir. En az 2.000 W gücünde elektrikli fanlı ısıtıcı ya da portatif motorinli hava ısıtıcısı kullanabilirsiniz.",
+   "Bu da K500’ü, zaten ısıtıcısı olan ya da ısı kaynağını işletmesindeki elektriğe göre kendisi seçmek isteyen küçük üreticiler için basit bir ceviz kurutma makinesi yapar."
+  ],
+  "features": [
+   "4 kat, yaklaşık 450–500 L kurutma alanı",
+   "Bir yükte yaklaşık 200–300 kg",
+   "58 × 58 × 178 cm dış ölçüler",
+   "Isıtıcı dahil değildir",
+   "En az 2.000 W elektrikli fanlı ısıtıcı ya da motorinli ısıtıcı"
+  ],
+  "specs": [
+   [
+    "Kurutma hacmi",
+    "Yaklaşık 450–500 L (toplam 600 L)"
+   ],
+   [
+    "Parti başına yük",
+    "Neme ve ürüne göre yaklaşık 200–300 kg"
+   ],
+   [
+    "Kat sayısı",
+    "4"
+   ],
+   [
+    "Dış ölçüler",
+    "58 × 58 × 178 cm"
+   ],
+   [
+    "Isıtıcı",
+    "Dahil değildir; en az 2.000 W fanlı ısıtıcı ya da portatif motorinli ısıtıcı"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, fındık"
+   ]
+  ]
+ },
+ "K500M": {
+  "name": "K500M Motorinli Isıtıcılı Katlı Ceviz – Fındık Kurutma Makinesi (500 L)",
+  "short": "5 kW portatif motorinli ısıtıcılı 500 L, 4 katlı ceviz ve fındık kurutma makinesi. Bir yükte 200–300 kg kurutur; ısıtıcı 12 V, 24 V ya da 220 V çalışır.",
+  "body": [
+   "K500M, K500 kurutma kasasının eksiksiz versiyonudur: 4 katlı kabin; 5 kW portatif motorinli hava ısıtıcısı, uzaktan kumanda ve 220 V güç adaptörüyle gelir ve ceviz, badem, fındık ve benzeri kuruyemişleri küçük bir alanda kurutmaya hazırdır.",
+   "Kasanın ölçüleri 58 × 58 × 178 cm’dir ve yaklaşık 450 ila 500 litre etkin kurutma alanı vardır; bu da neme ve ürüne göre bir yükte yaklaşık 200 ila 300 kg demektir. Isıtıcı, dahili yakıt depolu Tecnopoint TC18-08’dir. Saatte 0,11 ila 0,28 litre motorin yakar ve 12 V, 24 V ya da 220 V elektrikle çalışabilir.",
+   "Dijital kontrol paneli ve yaklaşık 15 metre menzilli uzaktan kumanda ayarları kolaylaştırır. Isıtıcı 220 V’un yanı sıra 12 V ya da 24 V ile de çalışabildiği için bu ceviz kurutma makinesi ev prizine bağlı kalmaz."
+  ],
+  "features": [
+   "5 kW portatif motorinli ısıtıcı dahil",
+   "4 kat, yaklaşık 450–500 L kurutma alanı",
+   "Saatte 0,11–0,28 L motorin tüketimi",
+   "Isıtıcı 12 V, 24 V ya da 220 V ile çalışır",
+   "Dijital panel ve uzaktan kumanda, yaklaşık 15 m menzil"
+  ],
+  "specs": [
+   [
+    "Kurutma hacmi",
+    "Yaklaşık 450–500 L"
+   ],
+   [
+    "Parti başına yük",
+    "Yaklaşık 200–300 kg"
+   ],
+   [
+    "Kat sayısı",
+    "4"
+   ],
+   [
+    "Dış ölçüler",
+    "58 × 58 × 178 cm"
+   ],
+   [
+    "Isıtıcı",
+    "Tecnopoint TC18-08, 5 kW portatif motorinli"
+   ],
+   [
+    "Yakıt tüketimi",
+    "0,11–0,28 L/saat"
+   ],
+   [
+    "Isıtıcı voltajı",
+    "12 V / 24 V / 220 V"
+   ],
+   [
+    "Kumanda",
+    "Dijital panel ve uzaktan kumanda (yaklaşık 15 m)"
+   ],
+   [
+    "Kutu içeriği",
+    "K500 kurutma kasası, motorinli ısıtıcı, uzaktan kumanda, 220 V adaptör, bağlantı parçaları"
+   ]
+  ]
+ },
+ "MX15E": {
+  "name": "MX15E Elektrik Isıtmalı Programlanabilir Katlı Ceviz – Fındık Kurutma Makinesi 5.000 L",
+  "short": "3 katta 5.000 L hacimli, katlar arası otomatik aktarmalı katlı ceviz kurutma makinesi. 380 V ile bir yükte yaklaşık 2.000–2.500 kg ceviz kurutur.",
+  "body": [
+   "MX15E, 3 kat üzerine kurulu, toplam 5.000 litre çalışma hacmine sahip katlı bir ceviz kurutma makinesidir. Tek yükte yaklaşık 2.000 ila 2.500 kg ceviz kurutur; rezistanslar ve fan 380 V sanayi elektriğiyle çalışır.",
+   "Onu farklı kılan, ürünün hareket şeklidir. Katlar arası aktarma pnömatik pistonlarla yapılır; alt kattaki kuruyemiş kuruduğunda bir sonraki kat, kimse kürek sallamadan aşağı inebilir. Kapasite ve kurutma süreleri ekonomik modelle aynıdır; fark otomatik aktarmadır.",
+   "Tüm rezistanslar, fan ve karıştırıcı devredeyken en yüksek tüketim 15 kW’tır. Her sezon büyük miktarlar kurutan üreticiler ve küçük işletmeler için bu katlı kurutma makinesi katlar arasındaki elle taşımayı azaltır."
+  ],
+  "features": [
+   "3 katta 5.000 L çalışma hacmi",
+   "Bir yükte yaklaşık 2.000–2.500 kg ceviz",
+   "Katlar arası pnömatik aktarma",
+   "Elektrikli ısıtma, 380 V trifaze",
+   "Her şey çalışırken en fazla 15 kW"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "3 katta 5.000 L (2.000–2.500 kg ceviz)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli"
+   ],
+   [
+    "Aktarma",
+    "Katlar arası otomatik"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Tüm rezistanslar, fan ve karıştırıcı açıkken en fazla 15 kW"
+   ]
+  ]
+ },
+ "MX15EKO": {
+  "name": "MX15EKO Elektrik Isıtmalı Programlanabilir Katlı Ceviz – Fındık Kurutma Makinesi 5.000 L",
+  "short": "3 katta 5.000 L hacimli ekonomik katlı ceviz kurutma makinesi. 380 V ile bir yükte 2.000–2.500 kg ceviz kurutur, ortalama tüketimi 7,4 kWh’tir.",
+  "body": [
+   "MX15EKO, verimlilik için tasarlanmış katlı bir ceviz kurutma makinesidir. 3 katlı yapısı 5.000 litre çalışma hacmi sunar ve bir seferde yaklaşık 2.000 ila 2.500 kg ceviz kurutur; 380 V sanayi elektriğiyle çalışan rezistanslar ve fan homojen ve kontrollü kurutma sağlar.",
+   "Enerji değerleri planlamaya yardımcı olur: ortalama tüketim 7,4 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 14 kWh’e çıkar. Cevizin yanı sıra fındık ve badem de kurutur.",
+   "380 V elektrikli ısıtma, sezon boyunca kurulacak bir brülör ya da depolanacak bir yakıt olmaması demektir. 3 katlı düzen, büyük bir ceviz hasadını birkaç küçük kurutucuya ya da bir kurutma sahasına dağıtmak yerine tek makineden yaklaşık iki tonluk partilerle geçirmek isteyen üreticilere uygundur."
+  ],
+  "features": [
+   "3 katta 5.000 L çalışma hacmi",
+   "Bir yükte yaklaşık 2.000–2.500 kg ceviz",
+   "Ortalama 7,4 kWh, en fazla 14 kWh",
+   "Elektrikli ısıtma, 380 V trifaze",
+   "Ceviz, fındık ve badem kurutur"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "3 katta 5.000 L (2.000–2.500 kg ceviz)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 7,4 kWh, en fazla 14 kWh"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "MX20E": {
+  "name": "MX20E Elektrik Isıtmalı Programlanabilir Katlı Ceviz Kurutma Makinesi 9.500 L",
+  "short": "3 katta 9.500 L hacimli elektrikli katlı ceviz kurutma makinesi. Bir yükte 3.000–4.500 kg ceviz kurutur; 380 V trifaze, ortalama 17,5 kWh tüketim.",
+  "body": [
+   "Ceviz, fındık, badem ve diğer kuruyemişlerin yüksek hacimli kurutulması için MX20E, toplam 9.500 litre çalışma hacimli 3 katlı bir yapı sunar. Cevizde bu, tek yükte yaklaşık 3.000 ila 4.500 kg demektir.",
+   "Isı, 380 V sanayi elektriğiyle çalışan elektrikli rezistanslardan gelir. Ortalama tüketim 17,5 kWh, en yüksek tüketim ise tüm rezistanslar, fan ve karıştırıcı devredeyken ulaşılan 33 kWh’tir. Bu değerler, kurulumdan önce yükü elektrik bağlantınızla karşılaştırmayı ve kendi tarifenize göre yük başına işletme maliyetini hesaplamayı kolaylaştırır.",
+   "Büyük çiftliklere, kooperatiflere ve işleme tesislerine yönelik profesyonel bir ceviz kurutma makinesidir. Elektrikli ısıtma, bakımı yapılacak bir brülör ya da depolanacak yakıt olmaması demektir; 3 katlı düzen de büyük miktarda kuruyemişi kompakt bir alanda tutar."
+  ],
+  "features": [
+   "3 katta 9.500 L çalışma hacmi",
+   "Bir yükte yaklaşık 3.000–4.500 kg ceviz",
+   "Ortalama 17,5 kWh, en fazla 33 kWh",
+   "Elektrikli ısıtma, 380 V trifaze",
+   "Ceviz, fındık ve badem kurutur"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "3 katta 9.500 L (3.000–4.500 kg ceviz)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 17,5 kWh, en fazla 33 kWh"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "MX20P": {
+  "name": "MX20P Pelet Isıtmalı Programlanabilir Katlı Ceviz Kurutma Makinesi 9.000 L",
+  "short": "3 katta 9.000 L hacimli pelet ısıtmalı katlı ceviz kurutma makinesi. Pelet ya da kuruyemiş kabuğu yakar, bir yükte 3.000–4.500 kg ceviz kurutur.",
+  "body": [
+   "MX20P; ceviz, fındık, badem ve diğer kuruyemişlerin yüksek hacimli ve homojen kurutulması için tasarlanmıştır. Isıtıcısı pelet, fındık kabuğu ya da ceviz kabuğu yakabilir; böylece işletme onu kendi ürettiği malzemeyle besleyebilir.",
+   "3 kat toplam 9.000 litre çalışma hacmi sağlar; bu, tek yükte yaklaşık 3.000 ila 4.500 kg ceviz demektir. Fan ve kumanda 380 V sanayi elektriğiyle çalışır; 3 kat, büyük miktarda kuruyemişi bir kurutma sahasına yaymak yerine kompakt bir alanda üst üste toplar.",
+   "Ceviz kırıp iç satan üreticilerin her sezon geride kabuk kalır. Bunları büyük bir katlı ceviz kurutma makinesinde yakıt olarak kullanmak, bir seferde tonlarca ceviz kuruturken bu malzemeyi değerlendirmenin pratik bir yoludur."
+  ],
+  "features": [
+   "Pelet, ceviz kabuğu ya da fındık kabuğu yakar",
+   "3 katta 9.000 L çalışma hacmi",
+   "Bir yükte yaklaşık 3.000–4.500 kg ceviz",
+   "Fan ve kumanda için 380 V trifaze"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "3 katta 9.000 L (3.000–4.500 kg ceviz)"
+   ],
+   [
+    "Isıtma",
+    "Pelet brülörü"
+   ],
+   [
+    "Yakıt",
+    "Pelet, ceviz kabuğu, fındık kabuğu"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, fındık, badem"
+   ]
+  ]
+ },
+ "MX25E": {
+  "name": "MX25E Elektrik Isıtmalı Katlı Programlanabilir Ceviz Kurutma Makinesi 25.000 L",
+  "short": "Endüstriyel katlı ceviz kurutma makinesi: 3 katta 25.000 L, bir yükte yaklaşık 8.000–10.000 kg ceviz. Elektrikli ısıtma, 380 V trifaze.",
+  "body": [
+   "MX25E, serinin en büyük elektrikli katlı ceviz kurutma makinesidir ve ceviz, fındık, badem ve diğer kuruyemişlerin yüksek hacimli kurutulması içindir. 3 kat toplam 25.000 litre çalışma hacmi sağlar; bu hacme tek yükte yaklaşık 8.000 ila 10.000 kg ceviz sığar.",
+   "Rezistanslar ve fan 380 V sanayi elektriğiyle çalışır. Ortalama tüketim 22,1 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 42 kWh’tir.",
+   "Bu ölçekte yükleme, kurutma kadar önemlidir. MX25E, MX25K ve KB800 besleyicilerle uyumludur; böylece katları elle doldurmak yerine mekanik yüklemeli bir işleme hattına entegre edilebilir. Elektrikli ısıtma, sezon boyunca yönetilecek bir yakıt tedariki ya da brülör olmaması anlamına da gelir."
+  ],
+  "features": [
+   "3 katta 25.000 L çalışma hacmi",
+   "Bir yükte yaklaşık 8.000–10.000 kg ceviz",
+   "Ortalama 22,1 kWh, en fazla 42 kWh",
+   "MX25K ve KB800 besleyicilerle uyumlu",
+   "Elektrikli ısıtma, 380 V trifaze"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "3 katta 25.000 L (8.000–10.000 kg ceviz)"
+   ],
+   [
+    "Isıtma",
+    "Elektrikli"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Enerji tüketimi",
+    "Ortalama 22,1 kWh, en fazla 42 kWh"
+   ],
+   [
+    "Uyumlu besleyiciler",
+    "MX25K, KB800"
+   ]
+  ]
+ },
+ "MX25P": {
+  "name": "MX25P Pelet Isıtmalı Katlı Programlanabilir Ceviz Kurutma Makinesi 25.000 L",
+  "short": "3 katta 25.000 L hacimli, bir yükte 8.000–10.000 kg ceviz alan pelet ısıtmalı katlı ceviz kurutma makinesi. Pelet, ceviz ya da fındık kabuğu yakar.",
+  "body": [
+   "MX25P boyut olarak MX25E ile aynıdır, ancak elektrikli ısıtma yerine pelet brülörü kullanır. Pelet, fındık kabuğu ya da ceviz kabuğu yakabilir; fan ve kumanda 380 V sanayi elektriğiyle çalışır.",
+   "3 kat 25.000 litre çalışma hacmi sağlar; bu, bir yükte yaklaşık 8.000 ila 10.000 kg ceviz demektir. İşleme tesislerinde ceviz, fındık, badem ve diğer kuruyemişlerin yüksek hacimli kurutulması için üretilmiştir.",
+   "Yükleme için MX25K ve KB800 besleyicilerle çalışır; böylece katlar mekanik olarak doldurulabilir. Kendi kırma hattınızdan çıkan kabuk yakıtıyla birlikte bu ceviz kurutma makinesi, büyük bir tesise yan ürünlerini ısı için yeniden kullanma imkânı verir. Kabuk ya da pelet yakıtı bulmanın, ısıtma için büyük bir elektrik bağlantısı sağlamaktan daha kolay olduğu tesislerin tercihidir."
+  ],
+  "features": [
+   "Pelet, ceviz kabuğu ya da fındık kabuğu yakar",
+   "3 katta 25.000 L çalışma hacmi",
+   "Bir yükte yaklaşık 8.000–10.000 kg ceviz",
+   "MX25K ve KB800 besleyicilerle uyumlu",
+   "Fan ve kumanda için 380 V trifaze"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "3 katta 25.000 L (8.000–10.000 kg ceviz)"
+   ],
+   [
+    "Isıtma",
+    "Pelet brülörü"
+   ],
+   [
+    "Yakıt",
+    "Pelet, ceviz kabuğu, fındık kabuğu"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ],
+   [
+    "Uyumlu besleyiciler",
+    "MX25K, KB800"
+   ]
+  ]
+ },
+ "BFK200": {
+  "name": "BFK200 Konik Kırma Üniteli Badem Kırma ve Kabuk Ayırma Hattı",
+  "short": "Konik kırma üniteli badem kırma ve kabuk ayırma hattı. Saatte yaklaşık 200 kg badem içi üretir, bütün iç oranı %85–97 arasındadır.",
+  "body": [
+   "BFK200, eksiksiz bir badem kırma makinesi ve ayırma hattıdır. Konik kırıcı kabukları nazikçe açar, hat da içi kabuktan ayırır; böylece operatörün elinde elle ayıklanacak karışık bir yığın değil, temiz badem içi kalır.",
+   "Kapasite saatte yaklaşık 200 kg badem içidir. Bütün iç oranı badem çeşidine göre %85 ile %97 arasında değişir; uygun bademlerde içlerin %97’sine kadarı bütün çıkar. Hat, kırma ve iç ayırma işinin %98’ine kadarını otomatikleştirir.",
+   "380 V elektrikle çalışır. Kabuklu yerine iç badem satmak isteyen üreticiler ya da başkalarına fason kırım yapan küçük işletmeler için emek yoğun bir işi sürekli bir sürece dönüştürür ve iç kalitesini yüksek tutar."
+  ],
+  "features": [
+   "Saatte yaklaşık 200 kg badem içi",
+   "Çeşide göre %85–97 bütün iç",
+   "Konik kırma sistemi",
+   "Otomatik kırma ve kabuk ayırma",
+   "380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 200 kg badem içi/saat"
+   ],
+   [
+    "Bütün iç oranı",
+    "%85–97 (çeşide göre değişir)"
+   ],
+   [
+    "Kırma sistemi",
+    "Konik"
+   ],
+   [
+    "Elektrik",
+    "380 V"
+   ]
+  ]
+ },
+ "C1": {
+  "name": "C1 Ceviz, Badem, Fındık ve Kayısı Çekirdeği Kırma Aleti (Hassas Dikey Kırma) (Ahşap Altlık Dahil)",
+  "short": "Ceviz, badem, fındık ve kayısı çekirdeği için elle kullanılan kırma aleti. Çelik dişlerle hassas dikey kırma; ahşap altlığı da birlikte gelir.",
+  "body": [
+   "C1, çelik dişli dikey kırma mekanizması üzerine kurulu, elle çalışan bir ceviz kırma aletidir. Badem, ceviz, kayısı çekirdeği ve fındık gibi sert kabuklu kuruyemişleri az kuvvetle ve içi iyi kontrol ederek açar.",
+   "Elektrik gerektirmez ve ahşap altlığıyla birlikte gelir; masada ya da tezgâhta hemen kullanıma hazırdır. Ev kullanımına, çiftlik satış noktalarına ve kendi sofrası ya da satış için az miktarda kırım yapan üreticilere uygundur."
+  ],
+  "features": [
+   "Hassas dikey kırma mekanizması",
+   "Çelik kırma dişleri",
+   "Ahşap altlık dahil",
+   "Elektrik gerektirmez",
+   "Ceviz, badem, fındık, kayısı çekirdeği"
+  ],
+  "specs": [
+   [
+    "Çalışma şekli",
+    "Elle, dikey"
+   ],
+   [
+    "Altlık",
+    "Ahşap, dahil"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, fındık, kayısı çekirdeği"
+   ]
+  ]
+ },
+ "C10": {
+  "name": "C10 Disk Sistemli Manuel Ceviz, Badem ve Fındık Kırma Aleti",
+  "short": "Ceviz, badem ve fındık için disk sistemli manuel kırma aleti. Düzgün cevizlerde %70–90 bütün iç verir; kompakt yapıda ve yalnızca 4 kg ağırlığında.",
+  "body": [
+   "C10, elle çevrilen bir disk sistemiyle kırar ve küçük üreticiler ile ev kullanımı için tasarlanmıştır. Chandler gibi benzer boydaki kaliteli cevizlerde yaklaşık %70 ila 90 bütün iç verir. Kaliteli fındıkta ise %80 ila 95’i sağlam çıkar.",
+   "Kolu hariç 16 × 13 × 38 cm ölçülerindedir ve 4 kg ağırlığındadır; mutfak tezgâhına ya da pazar tezgâhına sığar. Elektrik gerektirmediği için bu ceviz kırma aleti her yerde kolayca kullanılabilir."
+  ],
+  "features": [
+   "Elle çevrilen disk kırma sistemi",
+   "Düzgün cevizlerde %70–90 bütün iç",
+   "Kaliteli fındıkta %80–95 sağlam iç",
+   "16 × 13 × 38 cm, 4 kg",
+   "Elektrik gerektirmez"
+  ],
+  "specs": [
+   [
+    "Çalışma şekli",
+    "Elle çevirmeli, disk sistem"
+   ],
+   [
+    "Ölçüler",
+    "16 × 13 × 38 cm (kol hariç)"
+   ],
+   [
+    "Ağırlık",
+    "4 kg"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, fındık"
+   ]
+  ]
+ },
+ "C10P": {
+  "name": "C10 PRO Disk Sistemli Elektrikli Ceviz, Badem ve Fındık Kırma Makinesi",
+  "short": "Ceviz, badem ve fındık için disk sistemli elektrikli kırma makinesi. Çift yönlü motoru her iki yönde kırar; 4 kg, 220 V ev elektriğiyle çalışır.",
+  "body": [
+   "C10 PRO, disk sistemli kırıcının elektrikli versiyonudur; ceviz, badem ve fındık için küçük üreticiler ve ev kullanımı düşünülerek üretilmiştir. Motoru iki yönde çalışır; diski saat yönünde ya da tersine döndürerek kırabilirsiniz.",
+   "220 V ev elektriğiyle çalışır, 16 × 24 × 38 cm ölçülerinde ve 4 kg ağırlığındadır. El kolunun yerini motor aldığı için bu elektrikli ceviz kırma makinesi, düzenli kırım yapan ama üretim makinesine ihtiyacı olmayan evlere ve çiftlik satış noktalarına uygundur."
+  ],
+  "features": [
+   "Elektrikli disk kırma sistemi",
+   "Çift yönlü motor, her iki yönde kırar",
+   "220 V monofaze ev elektriği",
+   "16 × 24 × 38 cm, 4 kg"
+  ],
+  "specs": [
+   [
+    "Çalışma şekli",
+    "Elektrikli, disk sistem, çift yönlü"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Ölçüler",
+    "16 × 24 × 38 cm"
+   ],
+   [
+    "Ağırlık",
+    "4 kg"
+   ]
+  ]
+ },
+ "C1E": {
+  "name": "C1E Ceviz, Badem, Fındık ve Kayısı Çekirdeği Kırma Aleti (Tezgâhsız Model)",
+  "short": "Ceviz, badem, fındık ve kayısı çekirdeği için elle kullanılan kırma aleti. Çelik dişlerle hassas dikey kırma; tezgâhsız olarak gönderilir.",
+  "body": [
+   "C1E, C1 ile aynı hassas dikey kırma mekanizmasına ve çelik dişlere sahiptir; badem, ceviz, kayısı çekirdeği ve fındık gibi sert kabuklu kuruyemişleri az kuvvetle açar.",
+   "Fark altlıktadır: C1E tezgâh ya da ahşap altlık olmadan gelir, böylece kendi masanıza ya da tezgâhınıza sabitleyebilirsiniz. Elektrik gerektirmez. Zaten sağlam bir çalışma yüzeyi olan kullanıcılar için elle kırmayı hızlı ve kontrollü tutan kompakt bir ceviz kırma aletidir."
+  ],
+  "features": [
+   "Hassas dikey kırma mekanizması",
+   "Çelik kırma dişleri",
+   "Tezgâh ya da altlık olmadan gönderilir",
+   "Elektrik gerektirmez",
+   "Ceviz, badem, fındık, kayısı çekirdeği"
+  ],
+  "specs": [
+   [
+    "Çalışma şekli",
+    "Elle, dikey"
+   ],
+   [
+    "Altlık",
+    "Dahil değildir"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, fındık, kayısı çekirdeği"
+   ]
+  ]
+ },
+ "C25P": {
+  "name": "C25 PRO Disk Sistemli Elektrikli Ceviz, Badem ve Fındık Kırma Makinesi (Boylama İstemez)",
+  "short": "Sessiz 0,25 kW motorlu, disk sistemli elektrikli ceviz kırma makinesi. Saatte 40–70 kg ceviz, badem ya da fındık kırar; önceden boylama gerekmez.",
+  "body": [
+   "C25 PRO, C10 PRO disk kırıcının daha güçlü motorlu versiyonudur. Ceviz, badem ve fındık için küçük üreticiler ve ev kullanımı düşünülerek tasarlanmıştır ve kuruyemişin önceden boyuna göre ayrılmasını gerektirmez.",
+   "Disk sistemini 0,25 kW bir motor çalıştırır; kapalı alanda kullanılacak kadar sessizdir. Ortalama kapasite ürüne göre saatte 40 ila 70 kg’dır. Makine 220 V ev elektriğiyle çalışır, 30 × 45 × 60 cm ölçülerinde ve 20 kg ağırlığındadır.",
+   "Düzenli verim, düşük ses ve mütevazı boyutun bu birleşimi, bu ceviz kırma makinesini çiftlik satış noktaları, küçük iç satıcıları ve hasadının büyük kısmını kendisi kıran evler için pratik bir üst basamak yapar. Önceden boylama gerekmediği için kuruyemiş depodan doğrudan kırıcıya gidebilir; bu da bir ayıklama adımını ortadan kaldırır."
+  ],
+  "features": [
+   "Ürüne göre saatte yaklaşık 40–70 kg",
+   "Sessiz 0,25 kW motor, kapalı alana uygun",
+   "Önceden boylama gerekmez",
+   "220 V monofaze ev elektriği",
+   "30 × 45 × 60 cm, 20 kg"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "40–70 kg/saat (ürüne göre değişir)"
+   ],
+   [
+    "Motor gücü",
+    "0,25 kW"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Ölçüler",
+    "30 × 45 × 60 cm"
+   ],
+   [
+    "Ağırlık",
+    "20 kg"
+   ]
+  ]
+ },
+ "C3": {
+  "name": "Taşkıran C3 Ceviz, Badem ve Fındık Kırma Aleti",
+  "short": "Ceviz, badem, fındık ve kayısı çekirdeği için Taşkıran C3 kırma aleti. Kola uygulanan 50 kg dişlerde 3 tona kadar çıkar, iç bütün kalır.",
+  "body": [
+   "Taşkıran C3, sert kabuğu içe zarar vermeden açmak için tasarlanmış kollu bir ceviz kırma aletidir. Mekanizması kuvveti 60 kat artırır: kola uygulanan 50 kg’lık itiş, kırma dişlerinde 3 tona kadar kuvvet oluşturur.",
+   "Bu kaldıraç sayesinde ceviz, badem, kayısı çekirdeği ve fındık az kuvvetle kırılır, içler de kalite kaybı olmadan bütün çıkarılabilir. Tamamen elle çalışır ve enerji gerektirmez; ev kullanımına, çiftlik satış noktalarına ve küçük ölçekli iç üretimine uygundur."
+  ],
+  "features": [
+   "Kuvveti 60 kat artıran kol mekanizması",
+   "Kolda 50 kg, dişlerde 3 tona kadar",
+   "Bütün ve sağlam iç çıkarmaya yardımcı olur",
+   "Ceviz, badem, fındık, kayısı çekirdeği",
+   "Elektrik gerektirmez"
+  ],
+  "specs": [
+   [
+    "Çalışma şekli",
+    "Elle, kollu"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, fındık, kayısı çekirdeği"
+   ]
+  ]
+ },
+ "C3A": {
+  "name": "Taşkıran C3A Ceviz, Badem ve Fındık Kırma Aleti (Ahşap Altlıklı Model)",
+  "short": "Ahşap altlıklı Taşkıran C3A kollu kırma aleti. Dişlerde kuvveti 60 kat artırarak ceviz, badem, fındık ve kayısı çekirdeğini kolayca kırar.",
+  "body": [
+   "Taşkıran C3A, C3 ile aynı kol mekanizmasını kullanır ama ahşap bir altlık üzerinde gelir; masada sağlam durur ve işe hazırdır. Kola uygulanan 50 kg’lık itiş, kırma dişlerinde 3 tona kadar kuvvet oluşturur.",
+   "Bu kaldıraç sayesinde ceviz, badem, kayısı çekirdeği ve fındık kolayca açılır, içler de kalite kaybı olmadan bütün çıkar. Elektrik gerektirmez. Bu ceviz kırma aleti mutfaklar, pazar tezgâhları ve küçük partiler hâlinde elle kırım yapan üreticiler için çok uygundur."
+  ],
+  "features": [
+   "Sağlam kurulum için ahşap altlık",
+   "Kuvveti 60 kat artıran kol mekanizması",
+   "Kolda 50 kg, dişlerde 3 tona kadar",
+   "Ceviz, badem, fındık, kayısı çekirdeği",
+   "Elektrik gerektirmez"
+  ],
+  "specs": [
+   [
+    "Çalışma şekli",
+    "Elle, kollu"
+   ],
+   [
+    "Altlık",
+    "Ahşap"
+   ],
+   [
+    "Ürünler",
+    "Ceviz, badem, fındık, kayısı çekirdeği"
+   ]
+  ]
+ },
+ "CKK100": {
+  "name": "CKK100 Ceviz Kırma Makinesi",
+  "short": "Baklavacılar, toptancılar ve yoğun kullanıcılar için ceviz kırma makinesi. Yaklaşık %80, kalibre cevizde %95’e kadar bütün iç; 220 V ev elektriği.",
+  "body": [
+   "CKK100, kullanımı kolay ve yüksek kapasiteli bir ceviz kırma makinesidir. Özellikle baklavacılar, ceviz toptancıları ve büyük miktarda ceviz tüketip içi iyi durumda isteyen diğer işletmeler arasında çok tercih edilir.",
+   "Kırma kalitesi büyük ölçüde gelen cevize bağlıdır. Karışık cevizde CKK100 yaklaşık %80 bütün iç (kelebek) verir. Cevizler önce boylarına göre kalibre edildiğinde bu oran %95’e kadar çıkar. Bu yüzden makineden en iyi sonucu almanın yolu onu bir boylama makinesiyle birlikte kullanmaktır.",
+   "Gıdaya uygun boya ve paslanmaz çelikten üretilmiştir ve 220 V ev elektriğiyle çalışır; sanayi bağlantısı olmadan bir atölyeye, mutfağa ya da küçük bir işleme odasına kurulabilir. Kabuklu ceviz alıp kendisi kıran işletmeler için büyük ölçüde el emeğinden tasarruf ettiren güvenilir bir makinedir."
+  ],
+  "features": [
+   "Yaklaşık %80 bütün iç (kelebek)",
+   "Boyuna göre kalibre cevizde %95’e kadar",
+   "Gıdaya uygun boya ve paslanmaz çelik",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Bütün iç oranı",
+    "Yaklaşık %80"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "CKK200": {
+  "name": "CKK200 Boylarına Ayırarak Kıran Ceviz ve Fındık Kırma Makinesi",
+  "short": "Dahili boylama silindirli ceviz ve fındık kırma makinesi. Kırmadan önce boylarına ayırır, %80–95 bütün ceviz içi verir; 220 V elektrikle çalışır.",
+  "body": [
+   "Boy, cevizin ne kadar temiz kırıldığını güçlü şekilde etkiler. CKK200 bu sorunu makinenin içinde çözer: boylama silindiri ürünü kırıcıya ulaşmadan boylarına ayırır, böylece her boy uygun koşullarda kırılır.",
+   "Cevizde sonuç %80 ila 95 bütün iç (kelebek) oranıdır. Makine fındık da kırar; böylece iki ürünle de çalışan üreticiler ve işletmeler için tek makine her ikisini karşılar.",
+   "Gıdaya uygun boya ve paslanmaz çelikten üretilmiştir ve 220 V ev elektriğiyle çalışır. Ayrı bir kalibre makinesi almadan yüksek iç kalitesi isteyen bir işletme için bu boylamalı ceviz kırma makinesi, boylama ve kırmayı tek ünitede toplar ve küçük bir işleme odasında yer kazandırır."
+  ],
+  "features": [
+   "Dahili boylama silindiri ile boylarına ayırma",
+   "%80–95 bütün ceviz içi",
+   "Ceviz ve fındık kırar",
+   "Gıdaya uygun boya ve paslanmaz çelik",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Bütün iç oranı",
+    "%80–95 (ceviz)"
+   ],
+   [
+    "Boylama",
+    "Dahili boylama silindiri"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "CKK300": {
+  "name": "CKK300 Vurmalı Sistem 3 Yollu Ceviz Kırma Makinesi (Boylama İstemez)",
+  "short": "Profesyonel kullanım için 3 yollu vurmalı ceviz kırma makinesi. Ayarlanabilir kırma seviyesiyle saatte yaklaşık 100 kg kırar; boylama gerekmez.",
+  "body": [
+   "CKK300, kabuğu içteki ceviz içine zarar vermeden açmak için üretilmiş profesyonel bir ceviz kırma makinesidir. Üç yolda vurmalı sistem kullanır ve saatte ortalama yaklaşık 100 kg ceviz kırar.",
+   "Cevizlerin önceden boylarına ayrılmasını gerektirmediği için ceviz depodan doğrudan makineye gidebilir. Kırma seviyesi ayarlanabilir; böylece işlediğiniz çeşide ve kabuk kalınlığına göre ayar yapıp iç yarımlarını koruyabilirsiniz.",
+   "Makine gıdaya uygun boya ile çeşitli metal ve plastik malzemelerden üretilmiştir ve 220 V ev elektriğiyle çalışır. İç satan ceviz üreticilerine, küçük işleme işletmelerine ve her gün ceviz kırıp boylama adımı olmadan tutarlı sonuç isteyen dükkânlara uygundur."
+  ],
+  "features": [
+   "Vurmalı kırma sistemi, 3 yol",
+   "Saatte yaklaşık 100 kg ceviz",
+   "Önceden boylama gerekmez",
+   "Ayarlanabilir kırma seviyesi",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 100 kg/saat"
+   ],
+   [
+    "Kırma sistemi",
+    "Vurmalı, 3 yol"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, metal ve plastik"
+   ]
+  ]
+ },
+ "CKK45": {
+  "name": "CKK45 Ceviz ve Fındık Kırma Makinesi",
+  "short": "Saatte yaklaşık 60–80 kg ceviz kıran kompakt ceviz ve fındık kırma makinesi. İki hız kademesi, sessiz ve yüksek torklu motor; 40 × 22 × 16 cm.",
+  "body": [
+   "CKK45, motorlu bir ceviz kırma makinesini bir mutfak aletinden büyük olmayan bir alana sığdırır. 40 × 22 × 16 cm ölçülerindedir ve saatte yaklaşık 60 ila 80 kg ceviz kırar.",
+   "İki hız kademesi makineyi ürüne göre ayarlamanızı sağlar. Yüksek torklu 12 V motoru sert ceviz ve fındıkları kolayca açar ve ev içinde kullanılacak kadar sessiz çalışır. Makine 220 V ev elektriği için hazır olarak gelir.",
+   "Birkaç ceviz ağacı olan evler, küçük çiftlik satış noktaları ve elle kırmayı bırakmak isteyen iç satıcıları için bir atölyeyi işgal etmeden gerçek bir verim sağlar. İki hız seçeneği, kabuk sertliği partiden partiye değiştiğinde işe yarar. Evdeki hasadı temiz ceviz içine dönüştürmenin basit bir yoludur."
+  ],
+  "features": [
+   "Saatte yaklaşık 60–80 kg ceviz",
+   "İki hız kademesi",
+   "Sessiz, yüksek torklu 12 V motor",
+   "220 V ev elektriği",
+   "Kompakt 40 × 22 × 16 cm"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "60–80 kg/saat ceviz"
+   ],
+   [
+    "Hız kademesi",
+    "2"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Ölçüler",
+    "40 × 22 × 16 cm"
+   ]
+  ]
+ },
+ "CKK50": {
+  "name": "CKK50 Ceviz ve Fındık Kırma Makinesi",
+  "short": "Sanayi tipi motorlu ve tek merdaneli ceviz ve fındık kırma makinesi. Küçük ve orta ölçekli işletmeler için hassas kırma ayarı, 220 V elektrik.",
+  "body": [
+   "CKK50, küçük ve orta ölçekli işletmeler için boyutlandırılmış bir fındık ve ceviz kırma makinesidir. Sanayi tipi bir motor tek bir kırma merdanesini çalıştırır; mekanizma basit ve bakımı kolaydır.",
+   "Tasarımı, kırma ayarının hassas şekilde yapılmasına izin verir. Bu önemlidir; çünkü ceviz ve fındığın boyu ve kabuk kalınlığı farklıdır ve kaç içinin bütün çıkacağını doğru ayar belirler. Her ürün ve parti için dikkatle ayar yapmak, iç verimini artırmanın başlıca yoludur.",
+   "CKK50 gıdaya uygun boya ve paslanmaz çelikten üretilmiştir ve 220 V ev elektriğiyle çalışır. Hem ceviz hem fındık kıran ve her ürüne göre ayarlayabileceği tek bir makine isteyen çiftlik satış noktaları, küçük işletmeler ve pastaneler için mantıklı bir ceviz kırma makinesidir."
+  ],
+  "features": [
+   "Sanayi tipi motor, tek kırma merdanesi",
+   "Hassas kırma ayarı",
+   "Ceviz ve fındık kırar",
+   "Gıdaya uygun boya ve paslanmaz çelik",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Kırma sistemi",
+    "Tek merdane, ayarlı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "FAN80": {
+  "name": "FAN80 Kabuk Ayırma Özellikli Fındık Kırma Makinesi",
+  "short": "Kabuk ayırma fanlı fındık kırma makinesi. Ayarlanabilir kırma boyu, çeşide göre içlerin %30–60’ını ayırır; 220 V ev elektriğiyle çalışır.",
+  "body": [
+   "Fındığı kırmak işin yarısıdır; asıl zaman alan, içi kabuktan ayıklamaktır. FAN80 fındık kırma makinesi ikisini birden yapar. Fındığı ayarlanabilir kırma boyuyla kırar, ardından bir ayırma fanıyla kabuğu içten uzağa savurur.",
+   "Fındık çeşidine göre fan içlerin %30 ila 60’ını kabuktan ayırır; bu da önemli ölçüde elle ayıklamadan tasarruf sağlar. Kırma boyu ayarı, makineyi fındığınızın boyuna ve kabuğuna göre ayarlamanızı sağlar.",
+   "Gıdaya uygun boya ve paslanmaz çelikten üretilmiştir, 220 V ev elektriğiyle çalışır. İç fındık satmak ve kırma ile temizlemedeki işçiliği azaltmak isteyen fındık üreticileri ve küçük işletmeler için pratik bir seçimdir."
+  ],
+  "features": [
+   "Tek makinede kırma ve ayırma",
+   "Çeşide göre %30–60 iç ayırma",
+   "Ayarlanabilir kırma boyu",
+   "Gıdaya uygun boya ve paslanmaz çelik",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "İç ayırma",
+    "%30–60 (çeşide göre değişir)"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "MLT50": {
+  "name": "Multicracker50 Konik Profesyonel Ceviz, Badem, Fındık ve Kayısı Çekirdeği Kırma Makinesi",
+  "short": "Ceviz, fındık, badem ve kayısı çekirdeği için Multicracker50 konik kırma makinesi. 1,2 kW motoruyla ürüne göre saatte 250–450 kg kırar.",
+  "body": [
+   "Multicracker50; ceviz, fındık, badem ve kayısı çekirdeği için yüksek kapasiteli konik bir ceviz kırma makinesidir. Tek bir konik kırma sistemi dört ürünün hepsini işler; böylece işletmenin her ürün için ayrı makineye ihtiyacı olmaz.",
+   "Kırma kapasitesi ürüne göre saatte 250 ila 450 kg’dır. Bu aralık orta ölçekli işletmeleri olduğu kadar yüksek tonajda kırım yapan profesyonel tesisleri de kapsar. Koniyi 1,2 kW motor çalıştırır; makine 220 V ev elektriğiyle ya da opsiyonel olarak 380 V sanayi elektriğiyle çalışır.",
+   "Taban ölçüsü 105 × 65 cm’dir ve kırıcının altındaki çıkış ağzı 72 cm yüksekliktedir. Bu, altına kasa, kutu ya da konveyör koymaya yer bırakır ve makineyi mevcut bir kırma ve ayırma hattına entegre etmeyi kolaylaştırır."
+  ],
+  "features": [
+   "Ürüne göre saatte 250–450 kg",
+   "Konik kırma sistemi",
+   "1,2 kW motor, 220 V ya da opsiyonel 380 V",
+   "105 × 65 cm taban ölçüsü",
+   "Kırıcı altında 72 cm çıkış yüksekliği"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "250–450 kg/saat (ürüne göre değişir)"
+   ],
+   [
+    "Kırma sistemi",
+    "Konik"
+   ],
+   [
+    "Motor gücü",
+    "1,2 kW"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V (opsiyonel)"
+   ],
+   [
+    "Taban ölçüsü",
+    "105 × 65 cm"
+   ],
+   [
+    "Çıkış yüksekliği",
+    "72 cm"
+   ]
+  ]
+ },
+ "KB150": {
+  "name": "KB150 Kalibre Besleme Konveyörü",
+  "short": "Ceviz boylama makineleri için KB150 besleme konveyörü. 2 m PVC bant, C200E ve C300E kalibre makinelerine 220 V ile düzenli ve eşit besleme sağlar.",
+  "body": [
+   "Ceviz boylama makinesi en güvenilir şekilde eşit bir ceviz akışı aldığında çalışır. KB150, C300E ve C200E ceviz kalibre (boylama) makineleri için tasarlanmış, onlara cevizi sabit bir hızla ileten bir besleme konveyörüdür.",
+   "Bu düzenli besleme, boylama oranını yükseltir ve boylama makinesinin bir an aşırı yüklenip bir sonraki an boş çalışması yerine tam verimle çalışmasını sağlar.",
+   "Konveyör 2 metre uzunluğunda ve PVC bantlıdır; yüksekliği boylama makinesinin girişine göre elle ayarlanır. 220 V ev elektriğiyle çalışır. Zaten C200E ya da C300E kullanan üreticiler ve işletmeler için boylama hattını daha tutarlı yapan ve makineyi elle besleme ihtiyacını azaltan basit bir ektir."
+  ],
+  "features": [
+   "C200E ve C300E ceviz boylama makinelerini besler",
+   "2 m PVC konveyör bandı",
+   "Elle yükseklik ayarı",
+   "Eşit besleme boylama sonucunu iyileştirir",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "2 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Uyumlu makineler",
+    "C200E, C300E"
+   ],
+   [
+    "Yükseklik",
+    "Elle ayarlanabilir"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "KB250": {
+  "name": "KB250 Yatay Ceviz Soyma Besleme Konveyörü",
+  "short": "MAGNUM 2 ve MAGNUM 3 yatay ceviz soyma makineleri için KB250 besleme konveyörü. Geniş besleme hunili 2,5 m PVC bant, 220 V elektrikle çalışır.",
+  "body": [
+   "Yatay soyma makinelerinin sürekli çalışabilmesi için düzenli ceviz beslemesi gerekir. KB250, bu iş için üretilmiş ve MAGNUM 2 ile MAGNUM 3 yatay ceviz soyma makinelerini yüklemekte kullanılan bir besleme konveyörüdür.",
+   "Cevizler geniş bir ürün hunisine dökülür ve 2,5 metrelik PVC bantla soyma makinesinin girişine taşınır. Geniş huni, kasaları dökmeden hızla boşaltmayı kolaylaştırır.",
+   "Konveyör 220 V ev elektriğiyle çalışır; bu yüzden işleme hattının trifaze yüküne eklenmez. MAGNUM kullanan herkes için yükleme adımındaki kaldırma işini ortadan kaldırır ve soyma makinesine giden akışı eşit tutmaya yardımcı olur; sürekli çalışan bir ceviz soyma makinesinin düzgün çalışması için gereken de budur."
+  ],
+  "features": [
+   "MAGNUM 2 ve MAGNUM 3 soyma makinelerini besler",
+   "2,5 m PVC bant",
+   "Geniş ürün besleme hunisi",
+   "220 V monofaze ev elektriği"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "2,5 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Uyumlu makineler",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "KB300": {
+  "name": "KB300 3 Metre 3 Yollu Yatay Ceviz Ayıklama Konveyör Bandı",
+  "short": "1 ana ve 2 yan yollu 3 m yatay ceviz ayıklama konveyörü. Soyma sonrası 2, 4 ya da 6 kişilik gözle kontrol için ayarlanabilir hız sunar.",
+  "body": [
+   "Soymadan sonra cevizin hâlâ insan gözüne ihtiyacı vardır. KB300, yeşil kabuk soyma tamamlandıktan sonra gözle kontrol ve çürük ve kırık cevizlerin ayrılması için tasarlanmış yatay bir konveyördür.",
+   "Bantta bir ana yol ve iki yan yol vardır; bu, operatörlere rahat bir çalışma düzeni sağlar: operatörler iki yanda durup cevizler geçerken ayıklama yapabilir. Çalışma hızı ayarlanabilir; böylece hat, hacminize göre 2, 4 ya da 6 kişilik bir ekip için ayarlanabilir.",
+   "3 metre uzunluğundadır, yüksek kaliteli endüstriyel malzemelerden üretilmiştir, motor korumalıdır ve 220 V ev elektriğiyle çalışır. KB300, MAGNUM 2 ve MAGNUM 3 yatay ceviz soyma makineleriyle doğrudan uyumludur ve bir soyma hattının kontrol aşamasını oluşturur."
+  ],
+  "features": [
+   "3 m uzunluk, 1 ana ve 2 yan yol",
+   "Ayarlanabilir çalışma hızı",
+   "2, 4 ya da 6 kişilik kontrol ekipleri için",
+   "MAGNUM 2 ve MAGNUM 3 ile uyumlu",
+   "Motor koruması, 220 V monofaze"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "3 m"
+   ],
+   [
+    "Yol sayısı",
+    "1 ana, 2 yan"
+   ],
+   [
+    "Hız",
+    "Ayarlı"
+   ],
+   [
+    "Uyumlu makineler",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "KB800": {
+  "name": "KB800 Katlı Kurutma Makinesi Dağıtım Konveyörü",
+  "short": "Katlı ceviz kurutma makineleri için 8 m KB800 dağıtım konveyörü. Birden fazla MX25E ya da MX25P üzerine kurulur, her birini pnömatik kapaklarla besler.",
+  "body": [
+   "Bir tesiste birden fazla MX25 katlı kurutucu çalıştığında, bunları tek tek doldurmak darboğaz olur. KB800, birkaç MX25 kurutucunun üzerine monte edilen ve hepsini tek banttan besleyen bir dağıtım konveyörüdür.",
+   "Pnömatik pistonlarla açılıp kapanan kapaklar cevizi doldurulması gereken kurutucuya yönlendirir. Konveyör 8 metre uzunluğundadır; PVC bant ve yüksek kaliteli endüstriyel malzemeler kullanır.",
+   "MX25E ve MX25P ceviz kurutma makineleriyle doğrudan uyumludur ve 220 V ya da 380 V elektrikle sunulabilir. Birkaç büyük kurutucuyla kurutma salonu kuran işletmeler için KB800, ayrı makineleri soyma ile kurutma arasında daha az elle taşımayla tek bir koordineli kurutma hattına dönüştürür."
+  ],
+  "features": [
+   "8 m PVC konveyör bandı",
+   "Açılıp kapanan pnömatik kapaklar",
+   "Birkaç MX25 kurutucunun üzerine kurulur",
+   "MX25E ve MX25P ile uyumlu",
+   "220 V ya da 380 V elektrik"
+  ],
+  "specs": [
+   [
+    "Uzunluk",
+    "8 m"
+   ],
+   [
+    "Bant",
+    "PVC"
+   ],
+   [
+    "Kapaklar",
+    "Pnömatik, açma/kapama"
+   ],
+   [
+    "Uyumlu makineler",
+    "MX25E, MX25P"
+   ],
+   [
+    "Elektrik",
+    "220 V veya 380 V"
+   ]
+  ]
+ },
+ "KDA1500": {
+  "name": "KDA1500 Ceviz ve Badem Dal – Yaprak Ayırma Makinesi",
+  "short": "Ceviz ve badem kabulü için KDA1500 dal ve yaprak ayırma makinesi. Ürünü soyma ve kurutmadan önce temizler; 380 V trifaze, 220 V opsiyonel.",
+  "body": [
+   "Hasat edilen ceviz ve badem çoğu zaman dal ve yaprakla karışık gelir. KDA1500 bu malzemeyi kabulde ayırır; böylece işlemenin bir sonraki aşamasına daha temiz ürün gider.",
+   "Dal ve yaprağı erken ayırmak, hattın ilerisindeki soyma ve kurutma makinelerini korur ve sonradan elle ayıklanması gereken artık miktarını azaltır.",
+   "Ayırıcı hem ceviz hem badem için tasarlanmıştır. 380 V trifaze sanayi elektriğiyle çalışır; trifaze bağlantısı olmayan yerler için 220 V versiyonu opsiyonel olarak sunulur. Bir seferde büyük miktar toplayan üreticiler ve işletmeler için bu kabul temizleme makinesi, ceviz soyma makinesinin önüne konarak ceviz ya da badem işleme hattında pratik bir ilk adım olur."
+  ],
+  "features": [
+   "Kabulde dal ve yaprakları ayırır",
+   "Ceviz ve badem için",
+   "İlerideki soyma ve kurutma makinelerini korur",
+   "380 V trifaze, 220 V opsiyonel"
+  ],
+  "specs": [
+   [
+    "Kullanım",
+    "Ceviz ve badem kabul temizliği"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze (220 V opsiyonel)"
+   ]
+  ]
+ },
+ "KDA1500-1": {
+  "name": "BYS500 Badem Yaprak Savurma (Ayırma) Makinesi",
+  "short": "Kabul temizliği için BYS500 badem yaprak savurma makinesi. Hasat edilen bademin yaprağını soymadan önce ayırır; 380 V trifaze, 220 V opsiyonel.",
+  "body": [
+   "BYS500, badem için bir yaprak savurma ve ayırma makinesidir. Hasat edilen üründeki yaprakları kabulde, bademler soymaya gitmeden önce hava ile savurur; bu yüzden yeri işleme hattının en başıdır.",
+   "Yaprakları bu noktada temizlemek hattın ilerisindeki makineleri korur ve badem soyma makinesinin artıkla değil bademle çalışmasını sağlar. Daha az yaprak, sonradan elle ayıklanacak daha az malzeme demektir; bu da bahçeden aynı anda büyük yüklerin geldiği günlerde en çok önem taşır.",
+   "380 V trifaze sanayi elektriğiyle çalışır; trifaze bağlantısı olmayan yerler için 220 V opsiyonel olarak sunulur. Ağırlıklı olarak badem kabul eden badem çiftlikleri ve soyma noktaları için hattın geri kalanını temiz ürünle çalıştıran basit ve işe özel bir kabul temizleyicisidir."
+  ],
+  "features": [
+   "Yaprakların hava ile ayrılması",
+   "Badem kabul temizliği için",
+   "İlerideki makineleri korur",
+   "380 V trifaze, 220 V opsiyonel"
+  ],
+  "specs": [
+   [
+    "Kullanım",
+    "Badem kabul temizliği"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze (220 V opsiyonel)"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,2501 @@
+{
+ "MX25K": {
+  "name": "MX25K – Convoyeur d’alimentation pour séchoir à étages",
+  "short": "Convoyeur d’alimentation pour séchoirs à noix à étages MX25E et MX25P : bande PVC de 6,5 m à vitesse réglable, alimentation en 220 V ou 380 V au choix.",
+  "body": [
+   "Le MX25K assure le chargement d’un séchoir à noix à étages. Conçu spécialement pour les MX25E et MX25P, ce convoyeur d’alimentation de séchoir fait monter les noix sur une bande PVC de 6,5 m et les déverse dans le séchoir : plus personne n’a à soulever des caisses ou à pelleter le produit à la main au début d’un cycle de séchage.",
+   "Sa principale différence avec la version Eco est le réglage de vitesse. Adapter la vitesse de la bande au débit que le séchoir peut absorber aide à garder une alimentation régulière à l’entrée. Lorsqu’un autre calibre de noix ou un autre taux d’humidité modifie le flux, il suffit d’accélérer ou de ralentir la bande au lieu d’arrêter la ligne.",
+   "L’alimentation électrique est à votre choix : précisez 220 V ou 380 V selon l’installation de votre hangar de séchage."
+  ],
+  "features": [
+   "Conçu pour alimenter les séchoirs MX25E et MX25P",
+   "Bande transporteuse PVC de 6,5 m",
+   "Vitesse de bande réglable",
+   "Alimentation 220 V ou 380 V, au choix"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "6,5 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Vitesse",
+    "Réglable"
+   ],
+   [
+    "Compatible avec",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V"
+   ]
+  ]
+ },
+ "MX25KEKO": {
+  "name": "MX25K Eco – Convoyeur d’alimentation pour séchoir à étages",
+  "short": "Convoyeur MX25K Eco pour alimenter les séchoirs à noix à étages MX25E et MX25P : même bande PVC de 6,5 m que le MX25K, sans variateur. 220 V ou 380 V.",
+  "body": [
+   "Tous les hangars de séchage n’ont pas besoin d’une bande à vitesse variable. Le MX25K Eco conserve l’essentiel du MX25K standard, une bande PVC de 6,5 m dimensionnée pour charger les séchoirs à étages MX25E et MX25P, et fait l’impasse sur le réglage de vitesse.",
+   "Ce convoyeur d’alimentation pour séchoir à noix est donc un choix pratique là où l’on sèche la même récolte saison après saison et où le débit d’alimentation change rarement. Les noix montent sur la bande du sol jusqu’à l’entrée du séchoir à un rythme constant, ce qui suffit pour un cycle de séchage courant.",
+   "Choisissez une alimentation en 220 V ou en 380 V selon votre site. Si vous prévoyez d’alterner entre plusieurs types de fruits à coque ou souhaitez affiner le débit d’alimentation, le MX25K standard avec réglage de vitesse sera plus adapté."
+  ],
+  "features": [
+   "Conçu pour alimenter les séchoirs MX25E et MX25P",
+   "Bande transporteuse PVC de 6,5 m",
+   "Conception simplifiée sans réglage de vitesse",
+   "Alimentation 220 V ou 380 V, au choix"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "6,5 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Compatible avec",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V"
+   ]
+  ]
+ },
+ "NUTMEC1": {
+  "name": "NUTMEC1 – Convoyeur de vidange pour deux séchoirs silos",
+  "short": "Convoyeur de vidange qui vide deux séchoirs silos à fruits à coque des séries 5200 ou 6500 sur une bande modulaire de 6,5 m et charge directement le Boost 1900Z.",
+  "body": [
+   "Dans les exploitations qui font tourner des séchoirs silos par paires, la vidange retarde souvent toute la journée de travail. Le convoyeur de vidange de silo NUTMEC1 se place sous deux séchoirs des séries 5200 ou 6500 et recueille les fruits secs de l’un et de l’autre sur une seule bande modulaire de 6,5 m.",
+   "Sa disposition a été pensée pour que le produit vidé soit chargé directement dans un séparateur de noix vides et pourries Boost 1900Z, sans manutention intermédiaire. Le convoyeur fonctionne à vitesse fixe en standard ; un réglage de vitesse est proposé en option si vous voulez adapter le débit à la machine suivante.",
+   "Il repose sur des roues à frein : on le roule jusqu’à sa position de vidange, puis on le bloque sur place. L’alimentation est en 220 V ou 380 V, au choix selon votre site."
+  ],
+  "features": [
+   "Vide deux séchoirs des séries 5200 ou 6500",
+   "Bande modulaire de 6,5 m",
+   "Charge directement le Boost 1900Z",
+   "Roues à frein pour le positionnement",
+   "Vitesse fixe, vitesse réglable en option",
+   "Alimentation 220 V ou 380 V"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "6,5 m"
+   ],
+   [
+    "Bande",
+    "Modulaire"
+   ],
+   [
+    "Compatible avec",
+    "Séchoirs des séries 5200 et 6500"
+   ],
+   [
+    "Mobilité",
+    "Roues à frein"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V"
+   ]
+  ]
+ },
+ "NUTMEC2": {
+  "name": "NUTMEC2 – Convoyeur de vidange pour séchoir silo",
+  "short": "Convoyeur de vidange compact de 2,5 m pour un séchoir silo à fruits à coque des séries 5200 ou 6500. Bande modulaire, roues à frein, charge le Boost 1900Z.",
+  "body": [
+   "Le NUTMEC2 est la version pour un seul séchoir du convoyeur de vidange de silo NUTMEC1. Avec ses 2,5 m, il est assez court pour se placer sous un séchoir silo des séries 5200 ou 6500, recueillir les fruits secs au moment de la vidange et les transporter sur une bande modulaire jusqu’à l’étape suivante.",
+   "Cette étape suivante est généralement le nettoyage : le convoyeur a été conçu pour charger directement un séparateur de noix vides et pourries Boost 1900Z. Pour un producteur équipé d’un seul séchoir silo, vidange et tri forment ainsi un flux continu au lieu de deux opérations de manutention.",
+   "Grâce à ses roues à frein, on l’écarte pendant le remplissage du séchoir et on le bloque en place pour la vidange. Il fonctionne à vitesse fixe en standard, avec réglage de vitesse en option, en 220 V ou 380 V."
+  ],
+  "features": [
+   "Vide un séchoir des séries 5200 ou 6500",
+   "Bande modulaire de 2,5 m",
+   "Charge directement le Boost 1900Z",
+   "Roues avec freins pour le positionnement",
+   "Vitesse réglable disponible en option",
+   "Alimentation 220 V ou 380 V"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "2,5 m"
+   ],
+   [
+    "Bande",
+    "Modulaire"
+   ],
+   [
+    "Compatible avec",
+    "Séchoirs des séries 5200 et 6500"
+   ],
+   [
+    "Mobilité",
+    "Roues à frein"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V"
+   ]
+  ]
+ },
+ "NUTMEC5": {
+  "name": "NUTMEC5 – Convoyeur incliné de 4 m pour chargement de séchoir",
+  "short": "Convoyeur incliné pour charger les séchoirs à noix, amandes et noisettes. Remplit et vide les séchoirs silos des séries 2600, 5200 et 5500 sur prise 220 V.",
+  "body": [
+   "Le NUTMEC5 est un convoyeur à bande incliné conçu pour les deux tâches qu’exige tout séchoir silo : le remplir de fruits frais et le vider une fois le séchage terminé. Il est prévu pour les noix, amandes, noisettes et fruits à coque similaires, et s’adapte aux séchoirs des séries 2600, 5200 et 5500.",
+   "Il fonctionne sur un simple courant domestique de 220 V : aucun raccordement triphasé n’est nécessaire dans la zone de séchage. Une protection moteur préserve l’entraînement, et la tension de la bande se règle facilement lorsque celle-ci s’allonge au fil d’une saison d’utilisation.",
+   "Fabriqué avec des matériaux de qualité industrielle, il est construit pour durer de nombreuses saisons. Utilisé comme convoyeur de chargement de séchoir, il remplace le travail au seau et à la caisse en haut du séchoir par un flux régulier de produit, et le même appareil ressort ensuite la récolte séchée."
+  ],
+  "features": [
+   "Remplit et vide les séchoirs silos",
+   "Adapté aux séchoirs des séries 2600, 5200 et 5500",
+   "Fonctionne sur le courant domestique 220 V",
+   "Protection moteur sur l’entraînement",
+   "Réglage facile de la tension de bande"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Séchoirs des séries 2600, 5200, 5500"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection moteur"
+   ]
+  ]
+ },
+ "NUTMEC7K": {
+  "name": "NUTMEC7K – Convoyeur à bande PVC de 5 m réglable en hauteur",
+  "short": "Convoyeur à bande PVC de 5 m réglable en hauteur pour charger et vider les séchoirs à fruits à coque des séries 2600, 5200, 5500 et 6500. Fonctionne en 220 V.",
+  "body": [
+   "Dans une exploitation qui s’agrandit, les séchoirs ont rarement tous la même hauteur. Le NUTMEC7K y répond par un réglage de hauteur facile : un seul convoyeur à bande PVC de 5 m peut ainsi servir les séchoirs des séries 2600, 5200, 5500 et 6500, aussi bien pour le remplissage que pour la vidange.",
+   "Il est destiné aux noix, amandes, noisettes et autres fruits à coque. Réglez-le en position haute pour alimenter le sommet d’un grand séchoir silo, puis abaissez-le lorsque ce même convoyeur évacue le produit séché. La tension de la bande se règle elle aussi simplement, ce qui compte sur un convoyeur souvent déplacé et réorienté.",
+   "L’alimentation se fait sur une prise domestique standard de 220 V. Construit en matériaux industriels prévus pour de nombreuses saisons de travail, le NUTMEC7K est un convoyeur de chargement de séchoir polyvalent pour les exploitations qui utilisent plusieurs modèles de séchoirs."
+  ],
+  "features": [
+   "Réglage de hauteur facile",
+   "Bande transporteuse PVC de 5 m",
+   "Adapté aux séchoirs des séries 2600, 5200, 5500 et 6500",
+   "Réglage simple de la tension de bande",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "5 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Hauteur",
+    "Réglable facilement"
+   ],
+   [
+    "Compatible avec",
+    "Séchoirs des séries 2600, 5200, 5500, 6500"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "NutmecS24": {
+  "name": "NutmecS24 – Bac de stockage pour fruits à coque, 2 600 L",
+  "short": "Bac de stockage NutmecS24 pour fruits à coque : 2 600 litres de noix ou d’amandes entre deux étapes. Caisson métallique perforé qui égoutte l’eau, sur roues.",
+  "body": [
+   "Entre l’écalage, le lavage, le tri et le séchage, les fruits à coque doivent pouvoir attendre quelque part. Le NutmecS24 est un bac de stockage métallique de 2 600 litres prévu exactement pour cela : un tampon intermédiaire pendant la transformation, ou un conteneur pour déplacer le produit une fois la transformation terminée.",
+   "Ses parois perforées laissent l’eau s’écouler des noix fraîchement lavées au lieu de stagner au fond. Le bac repose sur des roues et se déplace donc facilement dans l’atelier, par exemple de la sortie de la laveuse jusqu’à la zone de chargement du séchoir.",
+   "Il convient aux noix, aux amandes et aux fruits à coque similaires. Lorsqu’une machine de la ligne marque une pause, le bac absorbe le flux au lieu de laisser le produit s’entasser au sol, et il offre aux petites exploitations un moyen simple de garder des lots distincts séparés jusqu’à l’étape suivante."
+  ],
+  "features": [
+   "Contient 2 600 litres de fruits à coque",
+   "Parois perforées pour l’égouttage",
+   "Base sur roues pour un déplacement facile",
+   "Pour le stockage tampon et le transport entre étapes",
+   "Bac de construction métallique robuste"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "2 600 L"
+   ],
+   [
+    "Parois",
+    "Perforées, égouttent l’eau"
+   ],
+   [
+    "Mobilité",
+    "Roues"
+   ]
+  ]
+ },
+ "NutmecS54": {
+  "name": "NutmecS54 – Bac de stockage pour fruits à coque, 7 200 L",
+  "short": "Grand bac de stockage de 7 200 L pour ateliers de noix et d’amandes. Parois et fond métalliques perforés : égouttent les noix lavées et aèrent les noix sèches.",
+  "body": [
+   "Le NutmecS54 est un bac de stockage métallique de grand volume pour fruits à coque, d’une contenance de 7 200 litres de noix, d’amandes ou de fruits similaires. Les ateliers l’utilisent comme tampon intermédiaire entre les machines de transformation, ou pour conserver le produit avant transport une fois la transformation terminée.",
+   "Les perforations de ses parois latérales et de son fond ont un double rôle. Avec des noix fraîchement lavées, elles laissent l’eau s’écouler au lieu de s’accumuler autour de la couche inférieure. Avec des noix séchées, les mêmes ouvertures laissent l’air circuler dans le chargement.",
+   "Sa taille convient aux unités de transformation où écaleuses, séparateurs et séchoirs travaillent à des cadences différentes. Un grand tampon entre eux permet à chaque machine de travailler à son rythme, et un bac plein peut être mis de côté pour le transport sans immobiliser la ligne."
+  ],
+  "features": [
+   "Contient 7 200 litres de fruits à coque",
+   "Parois latérales et fond perforés",
+   "Égoutte l’eau des noix lavées",
+   "Laisse circuler l’air dans les noix séchées",
+   "Construction métallique pour usage en atelier"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "7 200 L"
+   ],
+   [
+    "Parois",
+    "Perforées, égouttent l’eau"
+   ]
+  ]
+ },
+ "SBK2": {
+  "name": "SBK2 – Convoyeur de distribution pour deux séchoirs silos",
+  "short": "Convoyeur de distribution SBK2 pour charger tour à tour plusieurs séchoirs silos ou bacs de stockage. Bande PVC de 5 m, trappes électriques, 220 V ou 380 V.",
+  "body": [
+   "Dès qu’une exploitation compte plus d’un séchoir silo, amener le produit dans le bon séchoir devient une tâche à part entière. Le convoyeur de distribution SBK2 pour deux silos est conçu pour charger plusieurs séchoirs et/ou plusieurs bacs de stockage à partir d’un seul point d’alimentation.",
+   "Les fruits à coque avancent sur une bande PVC de 5 m, et les trappes de sortie sont ouvertes et fermées par des vérins électriques : l’opérateur dirige le produit vers le séchoir ou le bac choisi sans déplacer de goulottes à la main.",
+   "Il est compatible avec les séchoirs à noix, amandes et noisettes des séries 2600, 5200 et 6500, y compris les versions E, M et P des modèles 5200 et 6500. L’alimentation est en 220 V ou 380 V, au choix selon votre installation."
+  ],
+  "features": [
+   "Charge plusieurs séchoirs ou bacs de stockage",
+   "Trappes ouvertes par vérins électriques",
+   "Bande PVC de 5 m",
+   "Pour séchoirs des séries 2600, 5200 et 6500",
+   "Alimentation 220 V ou 380 V"
+  ],
+  "specs": [
+   [
+    "Longueur",
+    "5 m"
+   ],
+   [
+    "Bande",
+    "PVC"
+   ],
+   [
+    "Trappes",
+    "Vérin électrique"
+   ],
+   [
+    "Compatible avec",
+    "Séchoirs des séries 2600, 5200, 6500"
+   ],
+   [
+    "Alimentation",
+    "220 V ou 380 V"
+   ]
+  ]
+ },
+ "TBK300": {
+  "name": "TBK300 – Trémie de réception à noix avec convoyeur horizontal",
+  "short": "Trémie de réception à noix TBK300 avec convoyeur horizontal. Pleine, elle contient environ deux remorques et alimente la ligne de transformation en 380 V triphasé.",
+  "body": [
+   "Les jours de récolte, les noix arrivent plus vite qu’aucune ligne ne peut les traiter. La trémie de réception à noix TBK300 est le point d’arrivée : les remorques y déchargent, et un convoyeur horizontal entraîne les noix vers la machine suivante à un débit régulier.",
+   "Pleine, elle contient en moyenne environ deux remorques. La ligne dispose ainsi d’une réserve pendant que la remorque suivante est au verger, et la récolte passe de la remorque à la trémie puis à la ligne de transformation au lieu d’être déversée au sol et reprise à la pelle.",
+   "Placée en tête de ligne, elle donne un rythme régulier aux machines situées en aval. L’appareil fonctionne sur le courant industriel triphasé 380 V : prévoyez un raccordement triphasé au point de réception."
+  ],
+  "features": [
+   "Contient environ 2 remorques",
+   "Convoyeur de sortie horizontal",
+   "Point de réception des noix récoltées",
+   "Alimentation régulière de la ligne de transformation",
+   "Courant triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Environ 2 remorques"
+   ],
+   [
+    "Alimentation en produit",
+    "Convoyeur horizontal"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ]
+  ]
+ },
+ "B130": {
+  "name": "B130 – Calibreuse à noix 2+1",
+  "short": "Calibreuse à noix B130 2+1 : trie les noix en coque en trois calibres, petit, moyen et extra, à 200–300 kg par heure. Trois caisses de récupération incluses.",
+  "body": [
+   "Calibrer les noix donne des lots homogènes pour le conditionnement et la vente, et la B130 rend cette étape accessible à l’échelle d’une exploitation. Cette calibreuse à noix trie les noix en coque en trois calibres dans un tambour de 130 cm à deux sections de criblage, l’une percée de trous de 30 mm, l’autre de trous de 35 mm.",
+   "Les noix jusqu’à 30 mm tombent par la première section dans la première caisse : ce sont les petites. Les noix de 30–35 mm sont recueillies comme moyennes, et les plus grosses vont jusqu’au bout du tambour en calibre extra. Trois caisses de récupération en plastique sont livrées avec la machine, une par calibre.",
+   "La capacité est de 200–300 kg par heure sur courant domestique 220 V, ce qui convient aux producteurs, aux boutiques à la ferme et à tous ceux qui calibrent leur propre récolte."
+  ],
+  "features": [
+   "Trois calibres : petit, moyen, extra",
+   "Trous de tambour de 30 mm et 35 mm",
+   "Tambour de calibrage de 130 cm",
+   "200–300 kg par heure",
+   "Courant domestique 220 V",
+   "3 caisses de récupération en plastique incluses"
+  ],
+  "specs": [
+   [
+    "Calibres",
+    "3"
+   ],
+   [
+    "Diamètres des trous",
+    "30 mm et 35 mm"
+   ],
+   [
+    "Longueur du tambour",
+    "130 cm"
+   ],
+   [
+    "Capacité",
+    "200–300 kg/h"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Contenu de la livraison",
+    "Calibreuse et 3 caisses en plastique"
+   ]
+  ]
+ },
+ "B130E": {
+  "name": "B130E – Calibreuse à noix 2+1 (caisses non incluses)",
+  "short": "Calibreuse à noix B130E : la machine B130 2+1 livrée sans caisses. Tambour de 130 cm, trous de 30 et 35 mm, trois calibres à 200–300 kg par heure en 220 V.",
+  "body": [
+   "Si vous avez déjà vos propres caisses, sacs ou bacs, la B130E vous offre la même calibreuse à noix que la B130, sans les caisses de récupération en plastique visibles sur les photos.",
+   "On y retrouve le même tambour de 130 cm à deux zones de criblage. La section de 30 mm retire d’abord les petites noix, la section de 35 mm sépare le calibre moyen, et les plus grosses noix sortent au bout du tambour en calibre extra. Vous obtenez trois groupes homogènes de noix en coque, prêts à être mis en sacs ou vendus.",
+   "La capacité de travail est de 200–300 kg par heure sur une prise domestique standard de 220 V. Placez vos propres contenants sous les trois sorties, et cette calibreuse est prête à trier vos noix."
+  ],
+  "features": [
+   "Même calibreuse que la B130",
+   "Caisses de récupération non incluses",
+   "Trois sorties de calibre",
+   "Sections à trous de 30 mm et 35 mm",
+   "200–300 kg par heure",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Calibres",
+    "3"
+   ],
+   [
+    "Diamètres des trous",
+    "30 mm et 35 mm"
+   ],
+   [
+    "Longueur du tambour",
+    "130 cm"
+   ],
+   [
+    "Capacité",
+    "200–300 kg/h"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "B130F": {
+  "name": "B130F – Calibreuse à noisettes 2+1",
+  "short": "Calibreuse à noisettes B130F 2+1 : trie les noisettes en coque en petit, moyen et gros calibre par des trous de 16 mm et 18 mm, à 300–400 kg par heure.",
+  "body": [
+   "La B130F applique le principe du tambour de la B130 aux noisettes. Cette calibreuse à noisettes trie les noisettes en coque en trois calibres grâce à un tambour de 130 cm percé de trous de criblage de 16 mm et 18 mm.",
+   "Les noisettes jusqu’à 16 mm tombent dans la première caisse de récupération, la fraction de 16–18 mm est recueillie ensuite, et les plus grosses sortent au bout du tambour. Des lots calibrés se vendent plus facilement par taille, et des noisettes homogènes se cassent aussi plus régulièrement si vous transformez vous-même votre récolte.",
+   "Le débit est de 300–400 kg de noisettes par heure, et trois caisses de récupération en plastique sont fournies, une par calibre : le calibrage peut commencer dès que la machine est installée et branchée."
+  ],
+  "features": [
+   "Pour noisettes en coque",
+   "Trous de tambour de 16 mm et 18 mm",
+   "Trois calibres : petit, moyen, gros",
+   "300–400 kg par heure",
+   "Tambour de calibrage de 130 cm",
+   "3 caisses de récupération en plastique incluses"
+  ],
+  "specs": [
+   [
+    "Calibres",
+    "3"
+   ],
+   [
+    "Diamètres des trous",
+    "16 mm et 18 mm"
+   ],
+   [
+    "Longueur du tambour",
+    "130 cm"
+   ],
+   [
+    "Capacité",
+    "300–400 kg/h"
+   ],
+   [
+    "Contenu de la livraison",
+    "Calibreuse et 3 caisses en plastique"
+   ]
+  ]
+ },
+ "BOOST1900E": {
+  "name": "Boost 1900E – Séparateur de noix vides et pourries (alimentation motorisée équilibrée)",
+  "short": "Séparateur de noix vides et pourries Boost 1900E, avec alimentation par brosse d’équilibrage et flux d’air à réglage électronique. Fonctionne en 220 V.",
+  "body": [
+   "Les noix vides, mal remplies et pourries pèsent moins que les noix saines, et le Boost 1900E tire parti de cette différence. Les noix traversent un flux d’air contrôlé qui emporte les noix légères et les débris de coque libres, tandis que les noix pleines poursuivent leur chemin.",
+   "Deux caractéristiques définissent ce modèle. Une brosse d’équilibrage répartit les noix entrantes en un flux régulier : l’air rencontre une couche constante plutôt que des à-coups. Et le flux d’air se règle par un variateur électronique, qui offre un contrôle fin : assez d’air pour soulever les mauvaises noix, sans en mettre trop au point de perdre les bonnes.",
+   "Le moteur est protégé et la machine fonctionne sur courant domestique 220 V : elle s’installe dans un bâtiment agricole sans alimentation triphasée. Souvent appelé souffleuse à noix, ce séparateur de noix vides et pourries est une étape de nettoyage pratique pour les producteurs."
+  ],
+  "features": [
+   "Sépare les noix vides et pourries",
+   "Élimine les débris de coque libres",
+   "Alimentation par brosse d’équilibrage",
+   "Réglage électronique du flux d’air",
+   "Protection moteur sur l’entraînement",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Principe de séparation",
+    "Flux d’air, par différence de poids"
+   ],
+   [
+    "Alimentation en produit",
+    "Brosse d’équilibrage"
+   ],
+   [
+    "Réglage du flux d’air",
+    "Variateur électronique"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection moteur"
+   ]
+  ]
+ },
+ "BOOST1900Z": {
+  "name": "Boost 1900Z – Séparateur de noix vides et pourries (haute précision)",
+  "short": "Séparateur de noix vides et pourries Boost 1900Z avec bande d’alimentation intégrée et réglage précis de l’air. Tri de haute précision à 500–700 kg/h en 220 V.",
+  "body": [
+   "Le Boost 1900Z est conçu pour la précision. Comme les autres séparateurs à air Boost, il exploite la différence de poids : les noix mal remplies, pourries et vides, ainsi que les morceaux de coque cassés, sont plus légers que les bonnes noix et sont soufflés hors du flux.",
+   "Ce qui change ici, c’est l’alimentation. Une bande transporteuse intégrée amène les noix dans le canal d’air à débit régulier, et le flux d’air de séparation se règle avec précision : vous adaptez la machine à votre récolte et gardez les bonnes noix dans le flux de produit. La capacité est de 500–700 kg par heure avec une séparation de haute précision.",
+   "Éliminer tôt les mauvaises noix signifie que les étapes suivantes ne traitent que des noix qui valent la peine d’être gardées. Avec sa protection moteur et son alimentation domestique 220 V, ce séparateur de noix vides et pourries convient aussi bien aux producteurs qu’aux petites unités de transformation."
+  ],
+  "features": [
+   "500–700 kg par heure",
+   "Séparation des noix vides de haute précision",
+   "Bande d’alimentation intégrée",
+   "Réglage précis du flux d’air",
+   "Protection moteur sur l’entraînement",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "500–700 kg/h"
+   ],
+   [
+    "Principe de séparation",
+    "Flux d’air, par différence de poids"
+   ],
+   [
+    "Alimentation en produit",
+    "Bande transporteuse intégrée"
+   ],
+   [
+    "Réglage du flux d’air",
+    "Réglage précis"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Protection",
+    "Protection moteur"
+   ]
+  ]
+ },
+ "BOOST3200Z": {
+  "name": "Boost 3200Z – Séparateur professionnel de noix vides et pourries",
+  "short": "Séparateur professionnel de noix vides et pourries Boost 3200Z pour lignes de transformation : bande d’alimentation intégrée, air réglable avec précision, 380 V.",
+  "body": [
+   "Le Boost 3200Z est le modèle professionnel triphasé de la gamme Boost. Il sépare les noix mal remplies, vides et pourries, ainsi que les morceaux de coque cassés, par différence de poids : un flux d’air réglé avec précision emporte les éléments légers tandis que les noix saines poursuivent leur chemin.",
+   "Une bande transporteuse intégrée alimente la zone de séparation de façon régulière, ce qui compte lorsque la machine est intégrée à une ligne de transformation au lieu d’être chargée à la main depuis des sacs. Le flux d’air de séparation s’ajuste finement selon la variété et l’état de la récolte, pour limiter les pertes de bonnes noix.",
+   "Alimenté en courant industriel triphasé 380 V et doté d’une protection moteur, ce séparateur de noix vides et pourries s’adresse aux unités de transformation et aux grands producteurs qui veulent une étape de nettoyage dédiée sur leur ligne de noix."
+  ],
+  "features": [
+   "Sépare les noix vides et pourries",
+   "Élimine les morceaux de coque cassés",
+   "Alimentation par bande transporteuse intégrée",
+   "Réglage précis du flux d’air de séparation",
+   "Protection moteur sur l’entraînement",
+   "Courant triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Principe de séparation",
+    "Flux d’air, par différence de poids"
+   ],
+   [
+    "Alimentation en produit",
+    "Bande transporteuse intégrée"
+   ],
+   [
+    "Réglage du flux d’air",
+    "Réglage précis"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Protection",
+    "Protection moteur"
+   ]
+  ]
+ },
+ "BOOST500Z": {
+  "name": "Boost 500Z – Séparateur de coques pour noix, amandes et noisettes",
+  "short": "Séparateur de coques Boost 500Z pour noix, amandes et noisettes cassées. Un flux d’air retire les coques vides ; 0,14 kW, 220 V, 125 × 50 × 60 cm.",
+  "body": [
+   "Après le cassage, cerneaux et coques sortent mélangés du casse-noix. Le séparateur de coques Boost 500Z utilise un flux d’air contrôlé pour enlever les morceaux de coque légers et vides, en laissant les cerneaux plus lourds et les coques contenant encore un cerneau pour l’étape suivante.",
+   "Le taux de séparation annoncé dépend du fruit : 70–95 % pour les noisettes et 60–90 % pour les amandes. Pour les noix, il est de 20–40 %, car une plus grande partie de la récolte a tendance à rester dans la coque après le cassage.",
+   "La machine est équipée d’un moteur de 0,14 kW, fonctionne sur courant domestique 220 V et mesure 125 × 50 × 60 cm : assez compacte pour se placer à côté d’un casse-noix dans un atelier de ferme ou un petit local de transformation."
+  ],
+  "features": [
+   "Séparation des coques par air après cassage",
+   "Pour noix, amandes et noisettes",
+   "Séparation : noisette 70–95 %, amande 60–90 %",
+   "Moteur de 0,14 kW en 220 V",
+   "Caisson compact de 125 × 50 × 60 cm"
+  ],
+  "specs": [
+   [
+    "Taux de séparation",
+    "Noisette 70–95 %, amande 60–90 %, noix 20–40 %"
+   ],
+   [
+    "Puissance moteur",
+    "0,14 kW"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Dimensions",
+    "125 × 50 × 60 cm"
+   ]
+  ]
+ },
+ "BOOST5100Z": {
+  "name": "Boost 5100Z – Séparateur de noix vides et pourries grande capacité",
+  "short": "Séparateur de noix vides et pourries Boost 5100Z grande capacité pour usines : 2 000–3 000 kg par heure, 5,5 kW, ventilateur à variateur électronique, 380 V.",
+  "body": [
+   "Les grandes unités de transformation de noix ont besoin d’un séparateur qui suit le rythme d’une ligne continue. Le Boost 5100Z est un séparateur professionnel de noix vides et pourries développé pour les usines à grande capacité, avec une capacité de travail de 2 000–3 000 kg par heure.",
+   "Un moteur de 5,5 kW entraîne le ventilateur, piloté par un variateur électronique pour un réglage précis. Les opérateurs peuvent ajuster finement le flux d’air à la récolte du jour, de sorte que les noix vides et pourries soient éliminées tandis que les noix saines restent dans le flux, même lorsque l’humidité et le calibre varient au fil de la saison.",
+   "Il fonctionne sur courant industriel triphasé 380 V et est conçu pour s’intégrer aux lignes de transformation de noix en fonctionnement continu, où l’étape de nettoyage doit suivre la cadence des écaleuses, convoyeurs et séchoirs qui l’entourent."
+  ],
+  "features": [
+   "2 000–3 000 kg par heure",
+   "Moteur de ventilateur de 5,5 kW",
+   "Variateur électronique pour un réglage précis du ventilateur",
+   "Conçu pour les lignes de transformation en continu",
+   "Courant triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "2 000–3 000 kg/h"
+   ],
+   [
+    "Puissance moteur",
+    "5,5 kW"
+   ],
+   [
+    "Réglage du ventilateur",
+    "Variateur électronique"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Utilisation",
+    "Usines de transformation de noix"
+   ]
+  ]
+ },
+ "C200E": {
+  "name": "C200E – Calibreuse à noix à tambour 2 + 1 à vitesse variable",
+  "short": "Calibreuse à noix à tambour C200E 2+1 avec variateur électronique. Trie les noix en coque en trois calibres à 800–1 000 kg par heure, sur courant 220 V.",
+  "body": [
+   "La C200E est une calibreuse à noix à tambour pour les producteurs et transformateurs dont les volumes dépassent les petites calibreuses de ferme. Les noix en coque entrent dans un tambour de 65 cm de diamètre et 190 cm de long et en ressortent triées en trois calibres, à une moyenne de 800–1 000 kg par heure.",
+   "La vitesse du tambour se règle par un variateur électronique. Ralentir le tambour laisse à chaque noix plus de temps au-dessus des trous pour un calibrage plus net ; l’accélérer augmente le débit lorsque le lot est homogène. La protection moteur et le contrôle du couple préservent l’entraînement lorsque le tambour est pleinement chargé.",
+   "Avec les grilles standard, les plus petites noix, de 0–28 mm, forment leur propre calibre ; d’autres tailles de trous peuvent être commandées selon votre marché. La machine mesure 230 cm de long au total et fonctionne sur courant domestique 220 V."
+  ],
+  "features": [
+   "800–1 000 kg par heure",
+   "Trois calibres de noix",
+   "Tambour de 65 × 190 cm",
+   "Réglage électronique de la vitesse du tambour",
+   "Protection moteur et contrôle du couple",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "800–1 000 kg/h"
+   ],
+   [
+    "Calibres",
+    "3"
+   ],
+   [
+    "Tambour",
+    "65 cm de diamètre × 190 cm"
+   ],
+   [
+    "Longueur de la machine",
+    "230 cm"
+   ],
+   [
+    "Réglage de vitesse",
+    "Variateur électronique"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "C200EXL": {
+  "name": "C200E XL – Calibreuse à noix à tambour 2 + 1 à vitesse variable",
+  "short": "Calibreuse à noix C200E XL : tambour agrandi de 80 × 250 cm, trois calibres et variateur électronique pour 1 500–1 800 kg de noix en coque par heure.",
+  "body": [
+   "Quand la C200E ne suit plus le rythme de votre récolte, la version XL prend le relais. Cette calibreuse à noix est l’édition grande capacité de la C200E, construite autour d’un tambour plus grand de 80 cm de diamètre et 250 cm de long.",
+   "Le débit moyen passe à 1 500–1 800 kg par heure, tandis que la précision du tri reste la même que sur la C200E. Les noix en coque sont calibrées en trois tailles, prêtes pour le conditionnement ou une transformation ultérieure.",
+   "La vitesse du tambour se règle avec précision par un variateur électronique, et la protection moteur avec contrôle du couple préserve l’entraînement à pleine charge. La machine mesure 280 cm de long et fonctionne toujours sur courant domestique 220 V : elle peut s’installer dans un bâtiment agricole existant sans alimentation triphasée."
+  ],
+  "features": [
+   "1 500–1 800 kg par heure",
+   "Tambour de 80 cm × 250 cm",
+   "Trois calibres, même précision que la C200E",
+   "Réglage électronique de la vitesse du tambour",
+   "Protection moteur et contrôle du couple",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "1 500–1 800 kg/h"
+   ],
+   [
+    "Calibres",
+    "3"
+   ],
+   [
+    "Tambour",
+    "80 cm de diamètre × 250 cm"
+   ],
+   [
+    "Longueur de la machine",
+    "280 cm"
+   ],
+   [
+    "Réglage de vitesse",
+    "Variateur électronique"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "C300E": {
+  "name": "C300E – Calibreuse à noix à tambour 3 + 1",
+  "short": "Calibreuse à noix à tambour C300E 3+1 qui trie les noix en coque en quatre calibres, par paliers de 28, 32 et 36 mm. 750–1 000 kg par heure en 220 V.",
+  "body": [
+   "Certains acheteurs et marchés export veulent des noix triées plus finement qu’en petit, moyen et gros calibre. La calibreuse à noix C300E y répond en répartissant les noix en coque en quatre calibres au lieu de trois.",
+   "Avec les grilles standard, les calibres sont 0–28 mm, 28–32 mm et 32–36 mm, tout ce qui dépasse 36 mm sortant en bout de tambour. D’autres tailles de trous peuvent être commandées si votre marché travaille avec d’autres calibres. La capacité moyenne est de 750–1 000 kg par heure.",
+   "La machine mesure 340 cm de long et fonctionne sur courant domestique 220 V. Dans une ligne de transformation, elle peut être alimentée par le convoyeur KB150 en option : les noix arrivent au tambour sans être versées à la main."
+  ],
+  "features": [
+   "Quatre calibres de noix",
+   "Calibres standard par paliers de 28, 32 et 36 mm",
+   "750–1 000 kg par heure",
+   "Longueur de la machine : 340 cm",
+   "Convoyeur d’alimentation KB150 en option",
+   "Courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Calibres",
+    "4"
+   ],
+   [
+    "Capacité",
+    "750–1 000 kg/h"
+   ],
+   [
+    "Longueur de la machine",
+    "340 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Alimentateur",
+    "KB150 (en option)"
+   ]
+  ]
+ },
+ "CBFSET1": {
+  "name": "CBFSET1 – Ensemble de cassage et de séparation des coques pour noix, amandes et noisettes",
+  "short": "Ensemble de cassage et séparation des coques CBFSET1 : casse-noix à disques C25 PRO, crible vibrant TE1 et séparateur Boost 500Z. 220 V, 380 V en option.",
+  "body": [
+   "Le CBFSET1 réunit trois machines qui cassent les fruits à coque dure et séparent les coques. Il traite les noix, amandes, noisettes et fruits à coque similaires, et convient aux petites et moyennes entreprises comme à un usage domestique.",
+   "Le cassage est assuré par le casse-noix électrique C25 PRO à système de disques. Le mélange cassé passe ensuite sur la piste vibrante de séparation des coques TE1 avant d’atteindre le Boost 500Z, qui sépare les coques du produit par l’air.",
+   "Par rapport à une installation à deux machines, l’étape de criblage supplémentaire fournit au séparateur de coques un produit plus propre et laisse moins de travail de tri manuel. Cet ensemble complet de cassage des noix fonctionne sur courant domestique 220 V, avec le 380 V en option, et occupe 66 × 214 × 172 cm."
+  ],
+  "features": [
+   "Casse-noix électrique C25 PRO à disques",
+   "Piste vibrante de séparation des coques TE1",
+   "Séparateur de coques Boost 500Z",
+   "Pour noix, amandes et noisettes",
+   "220 V, 380 V en option",
+   "Encombrement de l’ensemble : 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Casse-noix",
+    "C25 PRO"
+   ],
+   [
+    "Crible",
+    "Piste vibrante TE1"
+   ],
+   [
+    "Séparateur",
+    "Boost 500Z"
+   ],
+   [
+    "Alimentation",
+    "220 V (380 V en option)"
+   ],
+   [
+    "Encombrement",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CFSET": {
+  "name": "CFSET – Ensemble casse-noix et ventilateur de séparation des coques pour noix, amandes et noisettes",
+  "short": "Ensemble de cassage CFSET : casse-noix à disques C25 PRO et ventilateur séparateur de coques Boost 500Z pour noix, amandes et noisettes. 220 V, 380 V en option.",
+  "body": [
+   "Pour les petits transformateurs et les particuliers qui cassent eux-mêmes leurs noix, amandes ou noisettes, le CFSET couvre le cassage et la séparation des coques avec un seul ensemble assorti.",
+   "La casseuse de noix électrique C25 PRO casse les fruits grâce à un système de disques ; sa capacité annoncée est de 40–70 kg par heure. Le mélange cassé passe ensuite dans le Boost 500Z, un ventilateur de séparation qui chasse les morceaux de coque légers et vides loin des cerneaux plus lourds et des coques contenant encore un cerneau.",
+   "L’ensemble fonctionne sur courant domestique 220 V, avec le 380 V disponible en option, et nécessite un espace de 66 × 214 × 172 cm. Si vous souhaitez aussi un crible vibrant entre les deux étapes, tournez-vous vers le CBFSET1."
+  ],
+  "features": [
+   "Casse-noix C25 PRO à disques",
+   "Ventilateur de séparation des coques Boost 500Z",
+   "Casse noix, amandes et noisettes",
+   "220 V, 380 V en option",
+   "Encombrement de l’ensemble : 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Casse-noix",
+    "C25 PRO, système à disques, 40–70 kg/h"
+   ],
+   [
+    "Séparateur",
+    "Boost 500Z"
+   ],
+   [
+    "Alimentation",
+    "220 V (380 V en option)"
+   ],
+   [
+    "Encombrement",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CKA300": {
+  "name": "CKA300 – Séparateur cerneaux-coques pour noix (vibrant, avec ventilateur)",
+  "short": "Séparateur de cerneaux et de coques de noix CKA300 à cribles vibrants et ventilateur. Trie les noix cassées en trois fractions et enlève la poussière ; 380 V.",
+  "body": [
+   "Le cassage n’est que la moitié du travail : il faut encore libérer les cerneaux des coques et de la poussière. Le CKA300 est un séparateur de cerneaux de noix professionnel conçu pour cette étape, sur des noix dont la coque dure a déjà été cassée.",
+   "Le mélange cassé passe sur un système de cribles vibrants qui le divise en trois fractions de taille, tandis qu’un ventilateur évacue les morceaux de coque et la poussière. On obtient des cerneaux triés par taille, prêts pour le tri final et le conditionnement.",
+   "Il est recommandé après les casse-noix CKK300 ou C25 PRO et fonctionne sur courant industriel triphasé 380 V. Associé à l’un d’eux, il transforme les noix cassées en cerneaux triés par taille sur un seul poste."
+  ],
+  "features": [
+   "Sépare les cerneaux de noix des coques",
+   "Cribles vibrants triant en 3 tailles",
+   "Ventilateur évacuant coques et poussière",
+   "Recommandé après CKK300 ou C25 PRO",
+   "Courant triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Séparation",
+    "Cribles vibrants et ventilateur"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ],
+   [
+    "Recommandé avec",
+    "CKK300, C25 PRO"
+   ]
+  ]
+ },
+ "CKAPRO1": {
+  "name": "CKAPRO1 – Ligne de cassage de noix et de séparation des coques",
+  "short": "Ligne de cassage de noix CKAPRO1 : casse-noix à percussion CKK300, séparateur de coques Boost 500Z et séparateur de cerneaux CKA300, env. 100 kg par heure.",
+  "body": [
+   "Le CKAPRO1 relie trois machines assorties en une seule ligne de cassage de noix et de séparation des coques. Elle commence par le CKK300, une casseuse de noix à percussion à trois voies qui casse les noix de façon contrôlée sans calibrage préalable, ce qui aide à préserver le rendement en cerneaux.",
+   "Ensuite, le Boost 500Z élimine les coques qui ne contiennent plus de cerneau, avant l’étape de séparation des cerneaux. Enfin, l’unité à cribles vibrants et ventilateur CKA300 sépare les cerneaux des coques restantes et de la poussière, et les trie par taille.",
+   "La capacité horaire est d’environ 100 kg, et la ligne fonctionne sur courant triphasé 380 V. Pour les transformateurs qui passent du cassage manuel à une production mécanisée de cerneaux, c’est une installation complète où chaque machine est choisie pour travailler avec la suivante."
+  ],
+  "features": [
+   "Trois machines en une ligne",
+   "Casse-noix à percussion CKK300, sans calibrage préalable",
+   "Boost 500Z pour éliminer les coques vides",
+   "CKA300 pour séparer et calibrer les cerneaux",
+   "Environ 100 kg par heure",
+   "Courant triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Environ 100 kg/h"
+   ],
+   [
+    "Machines",
+    "CKK300, Boost 500Z, CKA300"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ]
+  ]
+ },
+ "CKAPRO2": {
+  "name": "CKAPRO2 – Ligne de cassage de noix et de séparation des coques",
+  "short": "Ligne de cassage de noix CKAPRO2 à deux casse-noix, CKK300 et C25 PRO, avec séparateur de coques Boost 500Z et séparateur CKA300. Env. 100 kg par heure.",
+  "body": [
+   "Le CKAPRO2 est conçu pour casser les noix, séparer les coques vides et classer les cerneaux au sein d’une seule ligne de cassage de noix. Il reprend la configuration à trois machines du CKAPRO1 et y ajoute un second casse-noix, le C25 PRO à système de disques.",
+   "La casseuse à percussion à trois voies CKK300 traite les noix sans calibrage préalable. Le C25 PRO apporte à la ligne une seconde unité de cassage, utile pour les noix qui demandent un passage supplémentaire. Le Boost 500Z élimine ensuite les coques vides, et le CKA300 sépare les cerneaux des coques et de la poussière à l’aide de cribles vibrants et d’un ventilateur, en les triant par taille.",
+   "La capacité nominale est d’environ 100 kg par heure sur courant triphasé 380 V. Avec quatre machines travaillant à la suite, il reste moins d’étapes manuelles entre les noix entières et les cerneaux triés."
+  ],
+  "features": [
+   "Ligne de cassage de noix à quatre machines",
+   "Casse-noix CKK300 et C25 PRO",
+   "Séparation des coques vides par Boost 500Z",
+   "Séparation et calibrage des cerneaux par CKA300",
+   "Environ 100 kg par heure",
+   "Courant triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Environ 100 kg/h"
+   ],
+   [
+    "Machines",
+    "CKK300, C25 PRO, Boost 500Z, CKA300"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ]
+  ]
+ },
+ "SET002": {
+  "name": "SET002 – Ensemble séparateur professionnel de noix vides et pourries (par soufflage) et calibreuse",
+  "short": "Ensemble de nettoyage des noix SET002 : séparateur professionnel de noix vides et pourries Boost 3200Z, associé à la calibreuse à noix à tambour C200E 2+1.",
+  "body": [
+   "Le SET002 associe deux machines qui couvrent le nettoyage des noix après la récolte. D’abord, le séparateur professionnel de noix vides et pourries Boost 3200Z, une machine alimentée par bande et équipée d’un variateur, chasse par soufflage les noix mal remplies et pourries ainsi que les coques cassées. Ensuite, la calibreuse à tambour C200E 2+1 trie les noix saines par taille.",
+   "Sur le séparateur, une bande transporteuse intégrée alimente le canal d’air et le flux d’air de séparation se règle avec précision. Sur la calibreuse, un variateur électronique fixe la vitesse du tambour. Chaque machine de l’ensemble dispose d’une protection moteur.",
+   "Il convient aux producteurs et transformateurs qui veulent une séparation pneumatique professionnelle suivie d’un calibrage : les mauvaises noix sont retirées avant que les noix saines n’atteignent le tambour de calibrage, et le lot fini est trié par taille."
+  ],
+  "features": [
+   "Séparateur de noix professionnel Boost 3200Z",
+   "Calibreuse à noix à tambour C200E 2+1",
+   "Alimentation par bande intégrée sur le séparateur",
+   "Vitesse de tambour électronique sur la calibreuse",
+   "Protection moteur sur toutes les machines",
+   "Noix saines calibrées en trois tailles"
+  ],
+  "specs": [
+   [
+    "Séparateur",
+    "Boost 3200Z, alimenté par bande, flux d’air précis"
+   ],
+   [
+    "Calibreuse",
+    "C200E, 3 calibres, vitesse électronique"
+   ],
+   [
+    "Alimentation",
+    "220 V (380 V en option)"
+   ]
+  ]
+ },
+ "SET003": {
+  "name": "SET003 – Ensemble séparateur de noix vides et pourries (par soufflage), convoyeur intermédiaire et calibreuse",
+  "short": "Ligne de tri et de calibrage des noix SET003 : séparateur de noix vides et pourries Boost 1900Z, convoyeur KB150 et calibreuse C200E. 220 V, 380 V en option.",
+  "body": [
+   "Le SET003 fait du nettoyage des noix un flux continu. Il commence par le Boost 1900Z, un séparateur de noix vides et pourries alimenté par bande et équipé d’un variateur, qui élimine par l’air les noix mal remplies et pourries.",
+   "Les noix saines qui sortent du séparateur sont reprises par le convoyeur d’alimentation KB150, un transporteur intermédiaire réglable en hauteur, et amenées à la calibreuse à noix à tambour C200E 2+1. Personne n’a à porter de caisses entre les deux machines, et la calibreuse reçoit une alimentation plus régulière qu’avec un chargement manuel.",
+   "Le Boost 1900Z offre un flux d’air de séparation précis et une bande transporteuse intégrée, la C200E dispose d’une vitesse de tambour à réglage électronique, et toutes les machines sont équipées d’une protection moteur. L’alimentation se fait sur courant domestique 220 V, ou en 380 V en option."
+  ],
+  "features": [
+   "Séparateur de noix vides et pourries Boost 1900Z",
+   "Convoyeur d’alimentation KB150 réglable en hauteur",
+   "Calibreuse à noix à tambour C200E 2+1",
+   "Aucun transfert manuel entre les machines",
+   "Protection moteur sur toutes les machines",
+   "220 V, 380 V en option"
+  ],
+  "specs": [
+   [
+    "Séparateur",
+    "Boost 1900Z"
+   ],
+   [
+    "Convoyeur",
+    "KB150, réglable en hauteur"
+   ],
+   [
+    "Calibreuse",
+    "C200E, 3 calibres"
+   ],
+   [
+    "Alimentation",
+    "220 V (380 V en option)"
+   ]
+  ]
+ },
+ "SET1900Z": {
+  "name": "SET1900Z – Ensemble de tri et de calibrage des noix",
+  "short": "Ensemble de tri et de calibrage des noix SET1900Z : séparateur de noix vides et pourries Boost 1900Z et calibreuse à tambour C200E. 220 V, 380 V en option.",
+  "body": [
+   "Deux étapes déterminent l’aspect d’un lot de noix aux yeux d’un acheteur : retirer les mauvaises noix et trier les bonnes par taille. Le SET1900Z réunit une machine pour chacune.",
+   "Le Boost 1900Z, un séparateur de noix vides et pourries alimenté par bande et piloté par variateur, utilise un flux d’air réglable pour éliminer les noix mal remplies et pourries. Sa bande transporteuse intégrée garde une alimentation régulière, et le flux d’air de séparation se règle avec précision. La calibreuse à noix à tambour C200E 2+1 trie ensuite les noix saines en trois calibres, avec un variateur électronique pour une vitesse de tambour précise.",
+   "Les deux machines sont protégées par une protection moteur et fonctionnent sur courant domestique 220 V, avec le 380 V disponible en option. L’ensemble ne comprend pas de convoyeur intermédiaire : c’est vous qui choisissez comment les noix passent du séparateur à la calibreuse."
+  ],
+  "features": [
+   "Séparateur de noix vides et pourries Boost 1900Z",
+   "Calibreuse à noix à tambour C200E 2+1",
+   "Alimentation par bande intégrée et flux d’air précis",
+   "Réglage électronique de la vitesse du tambour",
+   "Protection moteur sur les deux machines",
+   "220 V, 380 V en option"
+  ],
+  "specs": [
+   [
+    "Séparateur",
+    "Boost 1900Z, alimenté par bande, flux d’air réglable"
+   ],
+   [
+    "Calibreuse",
+    "C200E, 3 calibres, vitesse électronique"
+   ],
+   [
+    "Alimentation",
+    "220 V (380 V en option)"
+   ]
+  ]
+ },
+ "TE1": {
+  "name": "TE1 – Piste vibrante de séparation des coques (crible à une voie)",
+  "short": "Piste vibrante TE1 de séparation des coques : crible à une voie avec moteur vibrant 12 V, qui aide à séparer cerneaux et coques après cassage. Alimentation 220 V.",
+  "body": [
+   "Après le cassage des noix, amandes ou noisettes, cerneaux et coques sortent ensemble. Le TE1 est une machine de séparation qui aide à les distinguer : un crible vibrant à une voie qui fait avancer le mélange cassé en le secouant le long de sa piste.",
+   "Il est entraîné par un moteur vibrant de 12 V et se branche sur une alimentation 220 V. L’efficacité de la séparation dépend du type de fruit cassé : attendez-vous à des résultats différents avec les noisettes et les amandes qu’avec les noix.",
+   "Le TE1 est compatible avec les casse-noix CKK45, CKK50 et CKK300, le C10 et le séparateur de coques Boost 500Z. Il s’ajoute donc facilement à une installation existante comme étape de nettoyage supplémentaire entre le cassage et le tri final, ce qui réduit la quantité de coques à trier à la main."
+  ],
+  "features": [
+   "Crible vibrant à une voie",
+   "Moteur vibrant 12 V",
+   "Alimentation 220 V",
+   "Pour noix, amandes et noisettes cassées",
+   "Fonctionne avec CKK45, CKK50, CKK300, C10 et Boost 500Z"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Crible vibrant à une voie"
+   ],
+   [
+    "Moteur",
+    "Moteur vibrant 12 V"
+   ],
+   [
+    "Alimentation",
+    "220 V"
+   ],
+   [
+    "Compatible avec",
+    "CKK45, CKK50, CKK300, C10, Boost 500Z"
+   ]
+  ]
+ },
+ "cikcik": {
+  "name": "Cikcik – Pique à cerneaux de noix",
+  "short": "Pique à cerneaux de noix Cikcik : petit outil manuel pour extraire les cerneaux des coques cassées, pratique à la maison, à la table de tri ou après un casse-noix.",
+  "body": [
+   "Même après un cassage soigné, des morceaux de cerneau restent coincés dans la coque. Le Cikcik est une pique à cerneaux de noix, un outil manuel simple pour les extraire sans les écraser.",
+   "Gardez-en un à la table de tri pour terminer le travail commencé par la casseuse, ou utilisez-le à la maison lorsque vous cassez vos noix à la main. Il ne demande ni électricité ni installation."
+  ],
+  "features": [
+   "Outil manuel pour extraire les cerneaux de noix",
+   "Sort les cerneaux des coques cassées",
+   "Ni électricité ni installation nécessaires",
+   "Pour la maison ou les tables de tri"
+  ],
+  "specs": [
+   [
+    "Utilisation",
+    "Extraction des cerneaux de noix"
+   ]
+  ]
+ },
+ "PRO8000": {
+  "name": "PRO8000 – Remorque de récolte avec séparation des feuilles, unilatérale",
+  "short": "Remorque de récolte PRO8000 avec séparation des feuilles : cadre récepteur unilatéral de 8 × 16 m qui recueille la récolte de deux arbres à la fois. Sur tracteur.",
+  "body": [
+   "Secouer un arbre est rapide ; c’est le ramassage de ce qui tombe qui prend du temps à la récolte. La remorque de récolte PRO8000 déploie un cadre récepteur de 8 × 16 m et est conçue pour récolter deux arbres en une seule mise en place.",
+   "Elle dispose d’un système de déploiement unique et travaille dans un seul sens, ce qui simplifie le positionnement le long du rang. Les feuilles sont séparées de la récolte : moins de débris se retrouvent dans le produit récolté. La remorque est entraînée par le tracteur.",
+   "La PRO8000 est conçue pour travailler avec un secoueur d’arbres mécanique ; les modèles de secoueurs compatibles figurent dans les caractéristiques. Elle convient aux vergers où les arbres sont secoués mécaniquement et où l’objectif est de rentrer une récolte propre avec moins de personnel au sol."
+  ],
+  "features": [
+   "Cadre récepteur de 8 × 16 m",
+   "Récolte deux arbres par mise en place",
+   "Sépare les feuilles de la récolte",
+   "Unilatérale, travail dans un seul sens",
+   "Entraînée par le tracteur"
+  ],
+  "specs": [
+   [
+    "Cadre récepteur",
+    "8 × 16 m, unilatéral"
+   ],
+   [
+    "Arbres par mise en place",
+    "2"
+   ],
+   [
+    "Entraînement",
+    "Tracteur"
+   ],
+   [
+    "Compatible avec",
+    "Secoueurs Spedo Fruipick"
+   ]
+  ]
+ },
+ "HMXS1": {
+  "name": "HMX (EMR400) – Jeu crochet et caoutchoucs (1 crochet, 2 caoutchoucs)",
+  "short": "Jeu de rechange crochet et caoutchoucs pour récolteuses d’olives HMX et EMR400 : un crochet de récolte, deux manchons en caoutchouc et deux boulons de fixation.",
+  "body": [
+   "Le crochet est la pièce de la récolteuse d’olives qui travaille dans la frondaison, et il s’use à chaque saison. Ce jeu de rechange pour récolteuses d’olives HMX et EMR400 contient un crochet de récolte, deux manchons de crochet en caoutchouc et deux boulons d’assemblage.",
+   "Avec le jeu complet sous la main, un crochet usé ou endommagé se remplace directement dans l’oliveraie, au lieu de laisser la machine à l’arrêt en pleine récolte."
+  ],
+  "features": [
+   "Un crochet de récolte d’olives HMX",
+   "Deux manchons de crochet en caoutchouc",
+   "Deux boulons d’assemblage",
+   "Pour récolteuses HMX et EMR400"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "1 crochet, 2 manchons en caoutchouc, 2 boulons"
+   ],
+   [
+    "Compatible avec",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "HMXS2": {
+  "name": "HMX (EMR400) – Caoutchoucs de crochet de rechange pour récolteuse d’olives (lot de 4)",
+  "short": "Lot de quatre caoutchoucs de crochet de rechange pour récolteuses d’olives HMX et EMR400, en caoutchouc souple et résistant. Des rechanges pour toute la saison.",
+  "body": [
+   "Les manchons en caoutchouc du crochet d’une récolteuse d’olives sont en contact permanent avec les branches : ce sont parmi les premières pièces à s’user. Ce lot contient quatre caoutchoucs de crochet de rechange pour récolteuses d’olives HMX et EMR400.",
+   "Ils sont fabriqués en caoutchouc souple et résistant à l’usure. Avec quatre pièces par lot, vous remplacez les caoutchoucs usés tout en gardant des rechanges pour le reste de la saison."
+  ],
+  "features": [
+   "Quatre caoutchoucs de crochet par lot",
+   "Caoutchouc souple et résistant",
+   "Pour récolteuses HMX et EMR400",
+   "Remplace les caoutchoucs de crochet usés"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "4 caoutchoucs de crochet"
+   ],
+   [
+    "Compatible avec",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "KHMY6H": {
+  "name": "Vibrope – Kit câble acier pour secoueur à câble",
+  "short": "Kit câble acier pour secoueurs d’arbres à câble Vibrope : 10 m de câble acier de 8 mm, quatre serre-câbles et deux protège-câbles. Pour Vibrope, X, Master et Eco.",
+  "body": [
+   "Un secoueur d’arbres à câble transmet la vibration à l’arbre par son câble en acier : un câble usé, c’est un secouage moins efficace. Ce kit contient 10 m de câble acier de 8 mm, quatre serre-câbles en acier et deux protège-câbles.",
+   "L’épaisseur de 8 mm est la section retenue pour transmettre la vibration sur les secoueurs mécaniques. Le kit convient aux Vibrope, Vibrope X, Vibrope Master et Vibrope Eco : un seul kit de rechange couvre un parc de machines mixte."
+  ],
+  "features": [
+   "10 m de câble acier de 8 mm",
+   "Quatre serre-câbles en acier",
+   "Deux protège-câbles",
+   "Compatible avec les quatre modèles Vibrope"
+  ],
+  "specs": [
+   [
+    "Câble",
+    "Acier 8 mm, 10 m"
+   ],
+   [
+    "Contenu",
+    "Câble, 4 serre-câbles, 2 protège-câbles"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope, Vibrope X, Vibrope Master, Vibrope Eco"
+   ]
+  ]
+ },
+ "KHMY6HM": {
+  "name": "Vibrope Master – Kit câble acier pour secoueur à câble",
+  "short": "Kit câble acier pour secoueur d’arbres Vibrope Master : 10 m de câble acier de 8 mm, quatre serre-câbles, deux protège-câbles et un étrier en U dans un seul colis.",
+  "body": [
+   "Ce jeu de câble est composé pour le Vibrope Master. En plus de 10 m de câble acier de 8 mm, de quatre serre-câbles et de deux protège-câbles, il comprend un étrier en U pour câble : toute la liaison par câble peut ainsi être renouvelée en une fois.",
+   "Le 8 mm est l’épaisseur de câble retenue pour transmettre la vibration d’un secoueur mécanique à l’arbre. Si vous avez aussi besoin d’un crochet de levage et d’une élingue en polyester, le kit complet pour le Master est le meilleur choix."
+  ],
+  "features": [
+   "10 m de câble acier de 8 mm",
+   "Quatre serre-câbles et deux protège-câbles",
+   "Étrier en U pour câble inclus",
+   "Pour le Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Câble",
+    "Acier 8 mm, 10 m"
+   ],
+   [
+    "Contenu",
+    "Câble, 4 serre-câbles, 2 protège-câbles, étrier en U"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMS": {
+  "name": "Vibrope Master – Kit câble acier pour secoueur à câble – Kit complet",
+  "short": "Kit câble complet pour Vibrope Master : 10 m de câble acier de 8 mm, quatre serre-câbles, deux protège-câbles, étrier en U, crochet de levage et élingue polyester.",
+  "body": [
+   "Tout ce qu’il faut pour gréer un secoueur d’arbres Vibrope Master est réuni dans ce kit complet : 10 m de câble acier de 8 mm, quatre serre-câbles, deux protège-câbles, un étrier en U pour câble, un crochet de levage et une élingue en polyester.",
+   "Le câble de 8 mm est l’épaisseur retenue pour transmettre la vibration à l’arbre. Avec le crochet et l’élingue inclus, vous pouvez remplacer tout le gréement d’un coup avant le début de la saison, au lieu de commander les pièces une par une."
+  ],
+  "features": [
+   "10 m de câble acier de 8 mm",
+   "Quatre serre-câbles et deux protège-câbles",
+   "Étrier en U et crochet de levage",
+   "Élingue en polyester incluse",
+   "Pour le Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Câble",
+    "Acier 8 mm, 10 m"
+   ],
+   [
+    "Contenu",
+    "Câble, 4 serre-câbles, 2 protège-câbles, étrier en U, crochet de levage, élingue en polyester"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMSA": {
+  "name": "Vibrope Master – Jeu complet d’élingues de récolte – 3 t 5 m – Kit complet double élingue",
+  "short": "Kit double élingue de récolte pour Vibrope Master : élingues de 3 t × 5 m et 3 t × 2 m avec deux serre-câbles et un crochet, alternative au câble acier.",
+  "body": [
+   "Certains producteurs préfèrent gréer leur secoueur d’arbres avec des élingues plutôt qu’avec un câble acier. Ce jeu complet pour le Vibrope Master contient deux élingues de récolte, l’une de 3 t × 5 m et l’autre de 3 t × 2 m, ainsi que deux serre-câbles et un crochet.",
+   "L’élingue de 3 t et 5 m est la taille retenue pour transmettre la vibration à l’arbre. Les serre-câbles et le crochet sont ceux adaptés au Master : le jeu est prêt à monter."
+  ],
+  "features": [
+   "Élingue de récolte de 3 t × 5 m",
+   "Élingue de récolte de 3 t × 2 m",
+   "Deux serre-câbles et un crochet",
+   "Pour le Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Élingues",
+    "3 t × 5 m et 3 t × 2 m"
+   ],
+   [
+    "Contenu",
+    "2 élingues, 2 serre-câbles, 1 crochet"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HS": {
+  "name": "Vibrope – Kit câble acier pour secoueur à câble – Kit complet",
+  "short": "Kit câble acier complet pour secoueur d’arbres Vibrope : 10 m de câble de 8 mm, 4 serre-câbles, 2 protège-câbles, raccord Vibrope, crochet et élingue polyester.",
+  "body": [
+   "Voici le kit de gréement complet pour le secoueur d’arbres à câble Vibrope standard. Il associe 10 m de câble acier de 8 mm, quatre serre-câbles et deux protège-câbles à une pièce de raccordement Vibrope, un crochet de levage et une élingue en polyester.",
+   "Le câble de 8 mm est l’épaisseur retenue pour transmettre la vibration du secoueur à l’arbre. Remplacer tout le jeu d’un coup est un bon début de saison si votre gréement actuel montre des signes d’usure."
+  ],
+  "features": [
+   "10 m de câble acier de 8 mm",
+   "Quatre serre-câbles et deux protège-câbles",
+   "Pièce de raccordement Vibrope",
+   "Crochet de levage et élingue en polyester",
+   "Pour le Vibrope standard"
+  ],
+  "specs": [
+   [
+    "Câble",
+    "Acier 8 mm, 10 m"
+   ],
+   [
+    "Contenu",
+    "Câble, 4 serre-câbles, 2 protège-câbles, raccord Vibrope, crochet de levage, élingue en polyester"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HSV": {
+  "name": "Vibrope – Jeu complet d’élingues de récolte – 3 t 5 m – Kit complet double élingue",
+  "short": "Jeu double élingue de récolte pour secoueur d’arbres Vibrope : une élingue de 3 t × 5 m et une de 3 t × 2 m avec serre-câble et crochet, à la place du câble acier.",
+  "body": [
+   "Si vous préférez gréer votre Vibrope avec des élingues plutôt qu’avec un câble acier, ce jeu contient l’essentiel : deux élingues de récolte de 3 t × 5 m et de 3 t × 2 m, plus un serre-câble et un crochet adaptés au Vibrope.",
+   "L’élingue de 3 t et 5 m est la taille retenue pour transmettre la vibration à l’arbre. Tout est livré dans un seul colis, prêt à être monté sur la machine avant le début de la récolte."
+  ],
+  "features": [
+   "Élingue de récolte de 3 t × 5 m",
+   "Élingue de récolte de 3 t × 2 m",
+   "Un serre-câble et un crochet",
+   "Pour le Vibrope standard"
+  ],
+  "specs": [
+   [
+    "Élingues",
+    "3 t × 5 m et 3 t × 2 m"
+   ],
+   [
+    "Contenu",
+    "2 élingues, 1 serre-câble, 1 crochet"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HX": {
+  "name": "Vibrope X et Eco – Kit câble acier pour secoueur à câble – Kit complet",
+  "short": "Kit câble acier complet pour secoueurs d’arbres Vibrope X et Vibrope Eco : 10 m de câble de 8 mm, 4 serre-câbles, 2 protège-câbles, crochet et élingue polyester.",
+  "body": [
+   "Les Vibrope X et Vibrope Eco partagent ce kit de gréement complet. Il contient 10 m de câble acier de 8 mm, quatre serre-câbles, deux protège-câbles, un crochet de levage et une élingue en polyester : tout ce qu’il faut pour regréer l’une ou l’autre machine.",
+   "Le 8 mm est l’épaisseur de câble retenue pour transmettre la vibration sur les secoueurs mécaniques. Monter un câble, des serre-câbles et une élingue neufs avant la récolte aide à éviter les arrêts en pleine saison."
+  ],
+  "features": [
+   "10 m de câble acier de 8 mm",
+   "Quatre serre-câbles et deux protège-câbles",
+   "Crochet de levage et élingue en polyester",
+   "Pour Vibrope X et Vibrope Eco"
+  ],
+  "specs": [
+   [
+    "Câble",
+    "Acier 8 mm, 10 m"
+   ],
+   [
+    "Contenu",
+    "Câble, 4 serre-câbles, 2 protège-câbles, crochet de levage, élingue en polyester"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope X, Vibrope Eco"
+   ]
+  ]
+ },
+ "KVS23": {
+  "name": "Élingue de levage pour secoueurs à câble – 2 m – 3 t",
+  "short": "Élingue de levage pour secoueurs d’arbres à câble, longueur 2 m, charge 3 t. Pièce de rechange de gréement pour Vibrope, Vibrope X, Vibrope Master et VEGA.",
+  "body": [
+   "Cette élingue de levage de 2 m, d’une charge de 3 tonnes, est une pièce de rechange pour secoueurs d’arbres à câble. Elle est compatible avec les Vibrope, Vibrope X, Vibrope Master et VEGA : une seule pièce de rechange couvre plusieurs machines.",
+   "Les élingues font partie du gréement qui relie un secoueur à câble à l’arbre, et elles s’usent à l’usage. Avec une élingue de rechange gardée près du tracteur, une élingue endommagée n’arrête pas la récolte."
+  ],
+  "features": [
+   "Élingue de levage de 2 m",
+   "Charge de 3 tonnes",
+   "Pour Vibrope, Vibrope X et Vibrope Master",
+   "Compatible aussi avec la récolteuse VEGA"
+  ],
+  "specs": [
+   [
+    "Dimensions",
+    "2 m, 3 t"
+   ],
+   [
+    "Compatible avec",
+    "Vibrope, Vibrope X, VEGA, Vibrope Master"
+   ]
+  ]
+ },
+ "HM110A": {
+  "name": "HMX4 – Accessoire secoueur de branches (olives) haute vitesse (compatible débroussailleuses de fabrication chinoise)",
+  "short": "Accessoire récolte d’olives HMX4 pour débroussailleuses à dos type BG520. Boîtier haute vitesse et perche de 220 cm : votre débroussailleuse 2 temps devient vibreur.",
+  "body": [
+   "Si vous possédez déjà une débroussailleuse à dos, le HMX4 vous permet de l’utiliser pour la récolte des olives. Cet accessoire secoueur de branches s’adapte à la plupart des débroussailleuses dont le moteur se porte sur le dos, et cette version correspond aux modèles de type BG520 fabriqués en Chine.",
+   "L’accessoire de récolte d’olives utilise un boîtier de renvoi haute vitesse et une perche de 220 cm qui atteint la frondaison pour faire tomber les olives des branches en les secouant. Il est entraîné par le moteur essence 2 temps de votre débroussailleuse, non inclus.",
+   "Le HMX4 est certifié CE et TSE et s’appuie sur un rapport d’essai de l’Université Uludağ. Merci d’indiquer la marque et le modèle de votre débroussailleuse dans la note de commande afin que la version adaptée puisse être fournie."
+  ],
+  "features": [
+   "Pour débroussailleuses à dos type BG520",
+   "Boîtier haute vitesse pour un secouage rapide",
+   "Perche de récolte de 220 cm",
+   "Fonctionne avec un moteur essence 2 temps, non inclus",
+   "Certifié CE et TSE"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Débroussailleuses type BG520 (Secho, Hyundai, Datsu, Palmera, etc.)"
+   ],
+   [
+    "Longueur de la perche",
+    "220 cm"
+   ],
+   [
+    "Source d’énergie",
+    "Débroussailleuse essence 2 temps (non incluse)"
+   ],
+   [
+    "Certificats",
+    "CE, TSE, rapport d’essai de l’Université Uludağ"
+   ]
+  ]
+ },
+ "HM110AO": {
+  "name": "HMX4 – Accessoire secoueur de branches (olives) haute vitesse (compatible Oleo-Mac 453BP Ergo)",
+  "short": "Accessoire vibreur à olives haute vitesse HMX4 adapté à la débroussailleuse à dos Oleo-Mac 453BP Ergo. Perche de 220 cm, certifié CE et TSE, pour la récolte.",
+  "body": [
+   "Les propriétaires d’une Oleo-Mac 453BP Ergo peuvent transformer leur débroussailleuse à dos en récolteuse d’olives grâce à cet accessoire secoueur de branches HMX4. C’est la version du HMX4 adaptée à ce moteur.",
+   "Un boîtier de renvoi haute vitesse entraîne la perche de 220 cm, qui secoue la branche pour faire tomber les olives sur les filets placés en dessous. L’énergie vient du propre moteur essence 2 temps de la débroussailleuse : pas de second moteur à acheter ni à entretenir.",
+   "Le HMX4 est certifié CE et TSE et s’appuie sur un rapport d’essai de l’Université Uludağ. En tant qu’accessoire vibreur à olives, il donne à la débroussailleuse que vous utilisez déjà un second travail à l’oliveraie au moment de la récolte. Le HMX4 est conçu pour les débroussailleuses dont le moteur se porte sur le dos, et cette version est réglée spécifiquement pour la 453BP Ergo."
+  ],
+  "features": [
+   "Adapté à l’Oleo-Mac 453BP Ergo",
+   "Boîtier haute vitesse entraînant la perche",
+   "Perche de récolte de 220 cm",
+   "Entraîné par le moteur 2 temps de votre débroussailleuse",
+   "Certifié CE et TSE, testé par l’Université Uludağ"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Oleo-Mac 453BP Ergo"
+   ],
+   [
+    "Longueur de la perche",
+    "220 cm"
+   ],
+   [
+    "Source d’énergie",
+    "Moteur de débroussailleuse (non inclus)"
+   ],
+   [
+    "Certificats",
+    "CE, TSE, rapport d’essai de l’Université Uludağ"
+   ]
+  ]
+ },
+ "HM110AS": {
+  "name": "HMX4 – Accessoire secoueur de branches (olives) haute vitesse (compatible Stihl FR450)",
+  "short": "Accessoire vibreur à olives HMX4 pour la débroussailleuse à dos Stihl FR450. Un boîtier haute vitesse et une perche de 220 cm font de votre moteur une récolteuse.",
+  "body": [
+   "Ce HMX4 est conçu pour la Stihl FR450. Montez-le sur la débroussailleuse à dos que vous possédez déjà et vous disposez d’une récolteuse d’olives pour la saison, sans acheter de moteur séparé.",
+   "La perche mesure 220 cm de long, ce qui permet de travailler dans la frondaison, et le boîtier de renvoi haute vitesse secoue la branche pour libérer les olives. Le moteur essence 2 temps de votre FR450 fournit l’énergie, et le moteur reste sur votre dos pendant que la perche travaille.",
+   "Le HMX4 est certifié CE et TSE et dispose d’un rapport d’essai de l’Université Uludağ. Avant de commander cet accessoire vibreur à olives, vérifiez que votre débroussailleuse est bien le modèle FR450 ; des versions du HMX4 pour d’autres débroussailleuses à dos sont proposées séparément."
+  ],
+  "features": [
+   "Adapté à la Stihl FR450",
+   "Boîtier de secouage haute vitesse",
+   "Perche de récolte de 220 cm",
+   "Entraîné par le moteur 2 temps de votre débroussailleuse",
+   "Certifié CE et TSE"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Stihl FR450"
+   ],
+   [
+    "Longueur de la perche",
+    "220 cm"
+   ],
+   [
+    "Source d’énergie",
+    "Moteur de débroussailleuse (non inclus)"
+   ],
+   [
+    "Certificats",
+    "CE, TSE, rapport d’essai de l’Université Uludağ"
+   ]
+  ]
+ },
+ "HM115BG": {
+  "name": "HMX4 – Récolteuse d’olives à moteur puissant 63 cm³ (3,1 ch)",
+  "short": "Récolteuse d’olives à dos avec moteur 63 cm³ (3,1 ch) et perche vibrante HMX4 de 220 cm. 3 500 coups par minute, 13,5 kg au total, certifiée CE et TSE.",
+  "body": [
+   "La récolteuse d’olives HMX4 63 cm³ est une machine complète, prête à l’emploi : un moteur essence deux temps de 63 cm³ et 3,1 ch porté sur le dos, relié à la perche vibrante HMX4 de 220 cm. Son système haute vitesse secoue la branche 3 500 fois par minute et fait tomber les olives rapidement sans abîmer la branche ni le fruit.",
+   "Comme le moteur est porté dans un harnais ergonomique sur le dos, son poids ne se reporte pas sur vos bras : vous ressentez surtout dans les mains la vibration de la branche. Le boîtier en bout de perche pèse 1,56 kg, et la machine complète pèse 13,5 kg.",
+   "Cette machine de récolte des olives est certifiée CE et TSE et s’appuie sur un rapport d’essai de l’Université Uludağ. Elle convient aux producteurs qui veulent une récolteuse dotée de son propre moteur plutôt qu’un accessoire pour débroussailleuse."
+  ],
+  "features": [
+   "Moteur 2 temps de 63 cm³ et 3,1 ch",
+   "3 500 coups par minute",
+   "Perche vibrante HMX4 de 220 cm",
+   "Boîtier de 1,56 kg en bout de perche",
+   "Poids total de 13,5 kg",
+   "Certifiée CE et TSE"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "BG630, 63 cm³, 3,1 ch, essence 2 temps"
+   ],
+   [
+    "Perche",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Poids du boîtier (tête)",
+    "1,56 kg"
+   ],
+   [
+    "Poids total",
+    "13,5 kg"
+   ],
+   [
+    "Certificats",
+    "CE, TSE, rapport d’essai de l’Université Uludağ"
+   ]
+  ]
+ },
+ "HM130P": {
+  "name": "HMX4 – Secoueur de branches (olives) à moteur Kawasaki",
+  "short": "Récolteuse d’olives HMX4 avec moteur à dos Kawasaki TJ53E. Perche vibrante haute vitesse de 220 cm, 3 500 coups par minute et 13 kg au total.",
+  "body": [
+   "Cette version de la récolteuse d’olives HMX4 associe la perche vibrante haute vitesse à un moteur essence deux temps Kawasaki TJ53E de nouvelle génération. Le moteur se porte sur le dos, ce qui laisse une perche pratique qui se faufile facilement entre les branches.",
+   "Le HMX4 secoue la branche 3 500 fois par minute et est conçu pour récolter les olives, y compris les olives de table, sans abîmer l’arbre ni le fruit. La cadence rapide permet d’enchaîner les arbres, que la récolte parte au moulin ou à la table.",
+   "La perche mesure 220 cm avec un boîtier de 1,56 kg à son extrémité, et la machine complète pèse 13 kg. Elle est certifiée CE et TSE et s’appuie sur un rapport d’essai de l’Université Uludağ."
+  ],
+  "features": [
+   "Moteur 2 temps Kawasaki TJ53E",
+   "3 500 coups par minute",
+   "Perche vibrante HMX4 de 220 cm",
+   "Tête de boîtier de 1,56 kg",
+   "Poids total de 13 kg",
+   "Certifiée CE et TSE"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "Kawasaki TJ53E, essence 2 temps"
+   ],
+   [
+    "Perche",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Poids du boîtier (tête)",
+    "1,56 kg"
+   ],
+   [
+    "Poids total",
+    "13 kg"
+   ],
+   [
+    "Certificats",
+    "CE, TSE, rapport d’essai de l’Université Uludağ"
+   ]
+  ]
+ },
+ "HMA100": {
+  "name": "HMA100 – Harnais de portage (modèles à cadre droit) – Harnais pour récolteuse d’olives HMX",
+  "short": "Harnais de portage HMA100 pour récolteuses d’olives HMX à cadre dorsal métallique à côtés droits. Support de portage réglable pour les longues journées au verger.",
+  "body": [
+   "Le HMA100 est un harnais de portage de type balancier pour récolteuses d’olives HMX à cadre dorsal métallique. Son support de portage est réglable : le harnais s’ajuste à l’opérateur et à la charge.",
+   "Ce modèle est destiné aux cadres dont le profil latéral est droit. Vérifiez votre cadre avant de commander : si les côtés du cadre dorsal sont courbés, choisissez plutôt le HMA100K."
+  ],
+  "features": [
+   "Pour cadres dorsaux HMX à côtés droits",
+   "Support de portage réglable",
+   "Pour récolteuses d’olives HMX à cadre métallique",
+   "Les cadres courbés nécessitent le HMA100K"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Récolteuses d’olives HMX à cadre dorsal métallique (côtés droits)"
+   ],
+   [
+    "Réglage",
+    "Support de portage réglable"
+   ]
+  ]
+ },
+ "HMA100K": {
+  "name": "HMA100K – Harnais de portage (modèles à cadre courbé) – Harnais pour récolteuse d’olives HMX",
+  "short": "Harnais de portage HMA100K pour récolteuses d’olives HMX dont le cadre dorsal métallique a des côtés courbés. Support de portage réglable selon chaque opérateur.",
+  "body": [
+   "Avant de commander, regardez le côté du cadre dorsal métallique de votre récolteuse d’olives HMX. Si le profil est courbé, le HMA100K est le harnais de portage de type balancier qui lui correspond.",
+   "Il s’adapte aux récolteuses d’olives HMX à cadre dorsal métallique, et son support de portage se règle selon l’opérateur. Si votre cadre a des côtés droits, commandez plutôt le HMA100."
+  ],
+  "features": [
+   "Pour cadres dorsaux HMX à côtés courbés",
+   "Support de portage réglable",
+   "Pour récolteuses d’olives HMX à cadre métallique",
+   "Les cadres droits nécessitent le HMA100"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Récolteuses d’olives HMX à cadre dorsal métallique (côtés courbés)"
+   ],
+   [
+    "Réglage",
+    "Support de portage réglable"
+   ]
+  ]
+ },
+ "HM600": {
+  "name": "Vibrope – Secoueur d’arbres à câble et récolteuse",
+  "short": "Secoueur d’arbres à câble Vibrope entraîné par la prise de force, course de 10 cm pour noyers, amandiers, oliviers et pistachiers. Plus de 10 000 utilisateurs.",
+  "body": [
+   "Le secoueur d’arbres à câble Vibrope est choisi par plus de 10 000 utilisateurs pour son châssis robuste et sa simplicité d’utilisation. Il fonctionne sur la prise de force du tracteur : un câble partant de la machine est attaché à l’arbre, et la machine tire et relâche rapidement ce point pour faire tomber la récolte.",
+   "Sur le Vibrope standard, la course de traction-relâchement est de 10 cm, et la machine s’utilise sur les noyers, amandiers, oliviers et pistachiers. La longueur de câble utilisée dépend de l’arbre : environ 4–6 m sur les jeunes arbres et jusqu’à 8–10 m sur les plus âgés.",
+   "Sa mise en place simple permet à un seul tracteur d’avancer dans le verger arbre après arbre, ce qui fait du Vibrope une entrée pratique dans la récolte mécanisée, pour les vergers familiaux comme pour les grandes exploitations."
+  ],
+  "features": [
+   "Entraînement par prise de force du tracteur",
+   "Course de traction-relâchement de 10 cm",
+   "Pour noyer, amandier, olivier et pistachier",
+   "Câble de 4–6 m sur jeunes arbres, 8–10 m sur arbres âgés",
+   "Châssis robuste, utilisation simple"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course",
+    "10 cm"
+   ],
+   [
+    "Longueur de câble utilisée",
+    "4–6 m jeunes arbres, 8–10 m arbres adultes"
+   ],
+   [
+    "Cultures",
+    "Noyer, amandier, olivier, pistachier"
+   ]
+  ]
+ },
+ "HM600EKO": {
+  "name": "Vibrope Eco – Secoueur d’arbres à câble (Olive S)",
+  "short": "Secoueur d’arbres à câble Vibrope Eco (Olive S) à course de 6 cm, entraîné par la prise de force. Un modèle Vibrope simplifié, pensé pour la récolte des olives.",
+  "body": [
+   "Le Vibrope Eco, aussi appelé Olive S, est le modèle simplifié de la famille de secoueurs à câble Vibrope. Comme les autres, il fonctionne sur la prise de force du tracteur : un câble est fixé à l’arbre, et la machine le tire et le relâche pour faire tomber la récolte.",
+   "Sa course de traction-relâchement est de 6 cm. Selon le modèle, ces secoueurs à câble déplacent le point d’attache de l’arbre de 5–12 cm, ce qui place l’Eco vers le bas de l’échelle, en accord avec son nom tourné vers l’olive.",
+   "Sur les jeunes arbres, la longueur de câble de travail est généralement de 4–6 m ; les arbres plus âgés et plus hauts peuvent demander 8–10 m. Pour les producteurs qui veulent un secoueur d’arbres à câble sur prise de force sans fonctions de réglage supplémentaires, l’Eco reste simple."
+  ],
+  "features": [
+   "Entraînement par prise de force du tracteur",
+   "Course de traction-relâchement de 6 cm",
+   "Version Olive S pour oliveraies",
+   "Câble de 4–6 m sur jeunes arbres, 8–10 m sur arbres âgés"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course",
+    "6 cm"
+   ],
+   [
+    "Longueur de câble utilisée",
+    "4–6 m jeunes arbres, 8–10 m arbres adultes"
+   ]
+  ]
+ },
+ "HM600M": {
+  "name": "Vibrope Master – Secoueur d’arbres à câble (réglable, modèle lourd)",
+  "short": "Secoueur d’arbres à câble lourd Vibrope Master, course réglable de 6, 8 ou 12 cm. Machine de 76 kg sur prise de force, adaptable à des arbres de tailles variées.",
+  "body": [
+   "Le Vibrope Master est le modèle lourd de la gamme de secoueurs d’arbres à câble Vibrope : il pèse 76 kg et est entraîné par la prise de force du tracteur. Sa caractéristique principale est la course de secouage réglable : la distance de traction-relâchement peut être réglée sur 6, 8 ou 12 cm.",
+   "Ce réglage permet à une seule machine de traiter différentes parcelles d’arbres. Choisissez une course plus courte pour un travail plus léger et la course de 12 cm là où il faut plus de mouvement pour faire tomber la récolte.",
+   "Le câble s’utilise à environ 4–6 m sur les jeunes arbres et à 8–10 m sur les arbres âgés. Avec sa construction plus lourde et sa course réglable, le Master s’adresse aux producteurs qui récoltent de nombreux arbres par saison et veulent adapter la machine à chacun."
+  ],
+  "features": [
+   "Course réglable : 6, 8 ou 12 cm",
+   "Modèle lourd de 76 kg",
+   "Entraînement par prise de force du tracteur",
+   "Câble de 4–6 m sur jeunes arbres, 8–10 m sur arbres âgés"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course",
+    "6 / 8 / 12 cm réglable"
+   ],
+   [
+    "Poids",
+    "76 kg"
+   ],
+   [
+    "Longueur de câble utilisée",
+    "4–6 m jeunes arbres, 8–10 m arbres adultes"
+   ]
+  ]
+ },
+ "HM600MS": {
+  "name": "Vibrope Master – Secoueur d’arbres avec élingue de levage (réglable)",
+  "short": "Secoueur d’arbres Vibrope Master gréé d’une élingue de levage polyester de 3 t et 5 m au lieu du câble acier. Course réglable de 10, 12 ou 14 cm, prise de force.",
+  "body": [
+   "Cette version du Vibrope Master remplace le câble acier par une élingue de levage en polyester de 5 m de long et d’une charge de 3 tonnes. Elle est livrée avec cette élingue standard, prête à être reliée entre la machine et l’arbre.",
+   "La course de secouage est réglable, avec une distance de traction-relâchement de 10, 12 ou 14 cm : vous adaptez la course à la taille de l’arbre devant vous. L’entraînement se fait par la prise de force du tracteur.",
+   "Pour les producteurs qui préfèrent une liaison à l’arbre par élingue, ce secoueur d’arbres à câble associe dès le départ le mécanisme réglable du Master à un gréement par élingue. Des élingues de rechange et des kits d’élingues complets pour le Master sont disponibles séparément si vous voulez un second jeu pour la saison."
+  ],
+  "features": [
+   "Élingue de levage polyester de 3 t et 5 m",
+   "Course réglable : 10, 12 ou 14 cm",
+   "Entraînement par prise de force du tracteur",
+   "Mécanisme Master avec gréement par élingue"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course",
+    "10 / 12 / 14 cm réglable"
+   ],
+   [
+    "Élingue",
+    "Polyester, 3 t, 5 m"
+   ]
+  ]
+ },
+ "HM600V": {
+  "name": "VEGA – Récolteuse à noix à quatre pieds",
+  "short": "Récolteuse à noix VEGA à quatre pieds, support lestable et course réglable de 10, 12 ou 14 cm. Sur prise de force, livrée avec câble acier et élingue.",
+  "body": [
+   "La VEGA est une récolteuse à noix de type à câble qui repose sur quatre pieds. Son support de fixation est conçu pour recevoir un lest supplémentaire, ce qui aide à garder la machine stable pendant le travail.",
+   "La course de secouage est réglable : la distance de traction-relâchement peut être réglée sur 10, 12 ou 14 cm. L’entraînement se fait par la prise de force du tracteur.",
+   "L’équipement standard couvre les deux options de gréement. La VEGA est livrée avec un jeu de câble acier de 10 m et une élingue de levage en polyester de 5 m d’une charge de 3 tonnes : vous choisissez comment vous relier à chaque arbre sans acheter de pièces supplémentaires. Pour les nuciculteurs, une base stable à quatre pieds associée à une course réglable fait de la VEGA un secoueur d’arbres polyvalent pour les vergers aux arbres de tailles variées."
+  ],
+  "features": [
+   "Support de fixation à quatre pieds",
+   "Support acceptant un lest supplémentaire",
+   "Course réglable : 10, 12 ou 14 cm",
+   "Jeu de câble acier de 10 m inclus",
+   "Élingue polyester de 5 m et 3 t incluse",
+   "Entraînement par prise de force du tracteur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course",
+    "10 / 12 / 14 cm réglable"
+   ],
+   [
+    "Support",
+    "Quatre pieds, lestable"
+   ],
+   [
+    "Inclus",
+    "Câble acier de 10 m, élingue polyester de 5 m 3 t"
+   ]
+  ]
+ },
+ "HM600X": {
+  "name": "Vibrope X – Secoueur d’arbres à câble à boîtier (piston)",
+  "short": "Secoueur d’arbres à câble Vibrope X avec boîtier à piston et course de traction-relâchement de 6 cm. Entraîné par la prise de force pour la récolte mécanisée.",
+  "body": [
+   "Le Vibrope X reprend le principe du secoueur à câble Vibrope et l’entraîne par un boîtier à mécanisme à piston. Un câble va de la machine à l’arbre, et la machine le tire et le relâche pour faire tomber la récolte.",
+   "Chaque course tire et relâche le point d’attache de l’arbre de 6 cm, une course courte dans la plage de 5–12 cm de la gamme, et le boîtier est entraîné par la prise de force du tracteur.",
+   "La longueur de câble à dérouler dépend de l’arbre : comptez 4–6 m pour les jeunes arbres et 8–10 m pour les plus âgés. Pour les producteurs qui veulent un secoueur d’arbres à câble à boîtier avec une course courte et rapide, le X est le modèle à considérer."
+  ],
+  "features": [
+   "Entraînement par boîtier à piston",
+   "Course de traction-relâchement de 6 cm",
+   "Entraînement par prise de force du tracteur",
+   "Câble de 4–6 m sur jeunes arbres, 8–10 m sur arbres âgés"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Boîtier",
+    "Type piston"
+   ],
+   [
+    "Course",
+    "6 cm"
+   ],
+   [
+    "Longueur de câble utilisée",
+    "4–6 m jeunes arbres, 8–10 m arbres adultes"
+   ]
+  ]
+ },
+ "HM600Z": {
+  "name": "Master – Récolteuse d’olives à câble (câble court, réglable, modèle lourd)",
+  "short": "Récolteuse d’olives à câble Master avec câble court de 6 m et course réglable de 6, 8 ou 12 cm. Secoueur lourd de 76 kg sur prise de force, réglé pour l’oliveraie.",
+  "body": [
+   "Sur l’olivier, plus le câble est court, meilleur est le résultat de récolte. Cette récolteuse d’olives à câble Master est donc livrée avec un câble de 6 m, la longueur adaptée à la récolte des olives, et sur les jeunes arbres le câble peut être raccourci à 3–4 m.",
+   "Elle reprend la construction lourde du Master, de 76 kg, et la course de secouage réglable de 6, 8 ou 12 cm. Les secoueurs à câble de cette famille tirent le point d’attache de 5–12 cm selon le modèle ; sur celui-ci, vous choisissez vous-même le réglage. L’entraînement se fait par la prise de force du tracteur.",
+   "Pour les oléiculteurs qui veulent un secoueur d’arbres préparé pour leur culture dès le départ, ce modèle arrive avec un gréement déjà dimensionné pour les oliviers."
+  ],
+  "features": [
+   "Câble de 6 m pour la récolte des olives",
+   "Câble raccourcissable à 3–4 m pour les jeunes arbres",
+   "Course réglable : 6, 8 ou 12 cm",
+   "Modèle lourd de 76 kg",
+   "Entraînement par prise de force du tracteur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Course",
+    "6 / 8 / 12 cm réglable"
+   ],
+   [
+    "Câble",
+    "6 m (raccourcissable à 3–4 m pour les jeunes arbres)"
+   ],
+   [
+    "Poids",
+    "76 kg"
+   ],
+   [
+    "Culture",
+    "Olive"
+   ]
+  ]
+ },
+ "E5500": {
+  "name": "Smart – Motobineuse thermique",
+  "short": "Motobineuse thermique Smart avec moteur de 6,5 ch et largeur de travail de 90 cm. Quatre engrenages et courroie pour pentes et sols durs ; 62 kg, avant et arrière.",
+  "body": [
+   "La Smart E5500 est une motobineuse thermique pour petites parcelles, vergers et endroits où un tracteur ne peut pas travailler. Un moteur de 6,5 ch entraîne les fraises par un système à quatre engrenages combiné à une transmission par courroie, pour un travail du sol énergique en pente et dans les terres difficiles.",
+   "Elle travaille une bande de 90 cm et dispose d’une marche avant et d’une marche arrière, ce qui facilite les sorties de recoins étroits entre les arbres. Avec ses 62 kg, elle reste une machine compacte pour un seul opérateur.",
+   "Les petites motobineuses travaillent souvent près des arbres et des jeunes plants : l’E5500 est donc équipée de protections latérales conçues pour ne pas blesser un arbre ou un jeune plant si la machine le heurte pendant le travail dans le rang."
+  ],
+  "features": [
+   "Moteur essence de 6,5 ch",
+   "Largeur de travail de 90 cm",
+   "Transmission à quatre engrenages et courroie",
+   "1 marche avant et 1 marche arrière",
+   "Poids total de 62 kg",
+   "Protections latérales qui préservent arbres et jeunes plants"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "Essence 6,5 ch"
+   ],
+   [
+    "Largeur de travail",
+    "90 cm"
+   ],
+   [
+    "Vitesses",
+    "1 avant, 1 arrière"
+   ],
+   [
+    "Poids",
+    "62 kg"
+   ]
+  ]
+ },
+ "KCP80F": {
+  "name": "KCP80F – Brosse de balayage de voirie (moteur hydraulique inclus)",
+  "short": "Brosse de balayage de voirie KCP80F, moteur hydraulique inclus. Fonctionne sur l’hydraulique du tracteur ou un châssis porte-outil équipé d’un distributeur.",
+  "body": [
+   "La KCP80F est une brosse de balayage pour nettoyer les chemins et les surfaces revêtues autour de l’exploitation. Le moteur hydraulique qui entraîne la brosse est inclus : inutile d’en chercher un séparément.",
+   "Elle est alimentée soit par l’hydraulique du tracteur, soit par un châssis porte-outil équipé d’un distributeur hydraulique. C’est donc un complément pratique pour les producteurs qui utilisent déjà des outils hydrauliques et veulent garder cours et chemins d’accès propres."
+  ],
+  "features": [
+   "Brosse de balayage de voirie",
+   "Moteur hydraulique inclus",
+   "Fonctionne sur l’hydraulique du tracteur",
+   "Compatible avec châssis porte-outil à distributeur hydraulique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur ou châssis porte-outil avec distributeur hydraulique"
+   ],
+   [
+    "Moteur",
+    "Hydraulique, inclus"
+   ]
+  ]
+ },
+ "KDM1": {
+  "name": "Eco KDM1 – Châssis à palpeur pour intercep (sans outils)",
+  "short": "Châssis à palpeur Eco KDM1 pour intercep, livré sans outils. Hydraulique du tracteur de 20 L/min ; portée de 160–260 cm depuis l’axe du tracteur.",
+  "body": [
+   "Le KDM1 est l’unité de base de l’intercep Eco : un châssis porté par le tracteur avec un système de palpeur hydraulique, vendu seul pour que vous l’équipiez des outils dont votre verger ou votre vigne a besoin.",
+   "Le bras atteint 160–260 cm à droite de l’axe du tracteur. Le bras palpeur détecte troncs et piquets et fait contourner l’outil de travail : le sol entre les plants du rang se travaille sans les abîmer. Le besoin hydraulique est modeste : un débit d’huile de 20 L/min et au moins deux sorties hydrauliques, quatre étant recommandées pour utiliser la fonction vérin.",
+   "Le système de palpeur est garanti 4 ans. Trains de disques, buttoirs, lames de binage et charrue sont disponibles comme outils ; aucun n’est inclus avec le châssis."
+  ],
+  "features": [
+   "Palpeur hydraulique contournant troncs et piquets",
+   "Débit d’huile hydraulique de 20 L/min",
+   "Portée du bras de 160–260 cm",
+   "2 sorties hydrauliques minimum, 4 recommandées",
+   "Garantie 4 ans sur le système de palpeur",
+   "Livré sans outils"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Outils",
+    "Non inclus"
+   ]
+  ]
+ },
+ "KDM100": {
+  "name": "Intercep Eco – Train de 4 disques",
+  "short": "Intercep Eco avec train de 4 disques KDM203, prêt à travailler. Le palpeur hydraulique contourne les troncs ; débit de 20 L/min, portée du bras de 160–260 cm.",
+  "body": [
+   "Voici l’intercep Eco dans une version prête à l’emploi : le châssis à palpeur standard KDM1 équipé du train de 4 disques KDM203. Il travaille la bande de sol entre les arbres ou les ceps qu’un cultivateur classique laisse intacte.",
+   "Le bras atteint 160–260 cm à droite de l’axe du tracteur, et le palpeur guide le train de disques autour de chaque tronc ou piquet. La machine demande un débit d’huile hydraulique de 20 L/min et au moins deux sorties hydrauliques ; quatre sont recommandées pour la fonction vérin.",
+   "Le système de palpeur hydraulique est garanti 4 ans, et les pièces mécaniques 1 an. D’autres outils, dont des trains de 3, 4 et 5 disques, des buttoirs, des lames de binage et un jeu de charrue, peuvent être ajoutés par la suite."
+  ],
+  "features": [
+   "Châssis KDM1 avec train de 4 disques KDM203",
+   "Palpeur hydraulique guidant les disques autour des troncs",
+   "Débit d’huile hydraulique de 20 L/min",
+   "Portée du bras de 160–260 cm",
+   "Garantie 4 ans palpeur, 1 an mécanique",
+   "Accepte d’autres outils Eco"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Inclus",
+    "Châssis KDM1, train de 4 disques KDM203"
+   ]
+  ]
+ },
+ "KDM103": {
+  "name": "Intercep Eco – Train de 4 disques + ensemble buttoir à 2 corps",
+  "short": "Ensemble intercep Eco avec train de 4 disques et buttoir à 2 corps : ameublir le rang, puis butter la terre autour des arbres et des jeunes plants. 20 L/min.",
+  "body": [
+   "Deux travaux, un seul châssis à palpeur. Cet ensemble intercep Eco associe la machine à palpeur standard KDM1, le train de 4 disques KDM203 pour travailler le sol dans le rang, et le buttoir KDM201, qui forme une butte de terre au pied des arbres et des jeunes plants.",
+   "Les deux outils sont guidés par le palpeur hydraulique, qui leur fait contourner chaque tronc pour travailler au plus près des plants. Le bras couvre 160–260 cm à droite de l’axe du tracteur, et le système demande un débit d’huile hydraulique de 20 L/min avec au moins deux sorties ; quatre sont recommandées pour la fonction vérin.",
+   "Le système de palpeur est garanti 4 ans et la mécanique 1 an. D’autres trains de disques, des lames de binage et un jeu de charrue peuvent être ajoutés en option."
+  ],
+  "features": [
+   "Châssis KDM1, train de 4 disques KDM203, buttoir KDM201",
+   "Forme des buttes autour des arbres et jeunes plants",
+   "Palpeur hydraulique guidant les outils autour des troncs",
+   "Débit d’huile hydraulique de 20 L/min",
+   "Portée du bras de 160–260 cm",
+   "Garantie 4 ans palpeur, 1 an mécanique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Inclus",
+    "Châssis KDM1, train de 4 disques KDM203, buttoir KDM201"
+   ]
+  ]
+ },
+ "KDM104U6": {
+  "name": "EXTRA – Intercep pour vergers classiques, oliveraies et pistacheraies, ensemble à 3 outils",
+  "short": "Ensemble intercep EXTRA pour vergers classiques, oliveraies et pistacheraies : train de 6 disques, lame longue et buttoir à 4 corps ; portée de 210–320 cm.",
+  "body": [
+   "Les vergers de plantation traditionnelle, les oliveraies et les pistacheraies ont des arbres à large couronne qui tiennent le tracteur loin du tronc. L’intercep EXTRA est construit avec des dimensions spéciales pour travailler sous ces couronnes, avec un bras qui atteint 210–320 cm à droite de l’axe du tracteur.",
+   "Cet ensemble donne trois outils à une seule machine : le train de 6 disques KDM207 pour ameublir le sol, la lame de binage longue KDM205U pour couper les racines des adventices, et le buttoir à 4 corps KDM2014 pour butter le pied des troncs. Le palpeur hydraulique guide chaque outil autour des arbres.",
+   "Le besoin hydraulique est de 20 L/min de débit d’huile et d’au moins deux sorties, quatre étant recommandées pour la fonction vérin. Le système de palpeur est garanti 4 ans, et les pièces mécaniques 1 an."
+  ],
+  "features": [
+   "Portée du bras de 210–320 cm",
+   "Train de 6 disques KDM207 inclus",
+   "Lame de binage longue KDM205U incluse",
+   "Buttoir à 4 corps KDM2014 inclus",
+   "Débit d’huile hydraulique de 20 L/min",
+   "Garantie 4 ans palpeur, 1 an mécanique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "210–320 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Inclus",
+    "Châssis EXTRA, train de 6 disques KDM207, lame longue KDM205U, buttoir à 4 corps KDM2014"
+   ]
+  ]
+ },
+ "KDM105U6": {
+  "name": "EXTRA – Intercep pour vergers classiques, oliveraies et pistacheraies, avec train de 6 disques",
+  "short": "Intercep EXTRA avec train de 6 disques pour vergers classiques, oliveraies et pistacheraies. Portée de 210–320 cm sous les larges couronnes ; 20 L/min.",
+  "body": [
+   "Sous une large frondaison d’olivier ou de pistachier, le tracteur ne peut pas s’approcher du tronc. La version EXTRA de l’intercep à palpeur y répond par un bras plus long, qui atteint 210–320 cm à droite de l’axe du tracteur, et dans cette configuration elle est livrée avec le train de 6 disques KDM207.",
+   "Le palpeur hydraulique fait contourner chaque tronc au train de disques : le sol peut être ameubli sur toute la longueur du rang. Côté tracteur, prévoyez un débit d’huile de 20 L/min et au moins deux sorties hydrauliques, ou quatre si vous voulez utiliser la fonction vérin.",
+   "D’autres outils peuvent être montés en option sur la même machine : trains de 3, 4 et 5 disques, buttoirs à 2, 3 et 4 corps, lames de binage courtes et longues, et un jeu de charrue. Le système de palpeur est garanti 4 ans, la mécanique 1 an."
+  ],
+  "features": [
+   "Portée du bras de 210–320 cm",
+   "Train de 6 disques KDM207 inclus",
+   "Pour vergers classiques, oliveraies et pistacheraies",
+   "Palpeur hydraulique guidant les disques autour des troncs",
+   "Débit d’huile hydraulique de 20 L/min",
+   "Garantie 4 ans palpeur, 1 an mécanique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "210–320 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Inclus",
+    "Châssis EXTRA Eco, train de 6 disques KDM207"
+   ]
+  ]
+ },
+ "KDM201": {
+  "name": "KDM201 – Buttoir à 2 corps compatible intercep Eco",
+  "short": "Buttoir à 2 corps KDM201 pour l’intercep à palpeur Eco. Il ramène la terre vers le rang pour former une butte au pied des arbres et des jeunes plants.",
+  "body": [
+   "Les corps de buttage ramènent la terre vers le rang et forment une butte autour de chaque arbre ou de chaque cep. Le KDM201 en porte deux et se monte sur l’intercep à palpeur Eco, qui l’entraîne et lui fait contourner troncs et piquets.",
+   "Avec deux corps, c’est le modèle compact parmi les buttoirs. Montez-le à la place du train de disques une fois le sol ameubli, lorsque vous voulez butter le rang."
+  ],
+  "features": [
+   "Deux corps de buttage",
+   "Forme des buttes dans le rang",
+   "Se monte sur l’intercep à palpeur Eco",
+   "Guidé autour des troncs par le palpeur"
+  ],
+  "specs": [
+   [
+    "Corps",
+    "2"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM2013": {
+  "name": "KDM2013 – Buttoir à 3 corps compatible intercep Eco",
+  "short": "Buttoir à 3 corps KDM2013 pour l’intercep à palpeur Eco. Trois corps ramènent la terre vers le rang pour butter le pied des troncs et des ceps.",
+  "body": [
+   "Le KDM2013 est le buttoir à trois corps de l’intercep à palpeur Eco. Il se raccorde à l’intercep et travaille par son intermédiaire : le palpeur fait contourner chaque tronc ou piquet aux corps de buttage.",
+   "Trois corps déplacent la terre vers le rang et forment une butte autour des arbres ou des ceps en un seul passage. Il se situe entre les versions à deux et à quatre corps, pour les producteurs qui veulent déplacer un peu plus de terre qu’avec le modèle à deux corps."
+  ],
+  "features": [
+   "Trois corps de buttage",
+   "Forme une butte autour des troncs",
+   "Se raccorde à l’intercep à palpeur Eco",
+   "Guidé autour des troncs par le palpeur"
+  ],
+  "specs": [
+   [
+    "Corps",
+    "3"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM2014": {
+  "name": "KDM2014 – Buttoir à 4 corps compatible intercep Eco",
+  "short": "Buttoir à 4 corps KDM2014 pour l’intercep à palpeur Eco, avec quatre corps pour former une large butte de terre le long du rang d’arbres.",
+  "body": [
+   "Le KDM2014 porte quatre corps de buttage et se raccorde à l’intercep à palpeur Eco, qui l’entraîne et lui fait contourner chaque tronc. Il ramène la terre vers le rang et forme une butte autour des arbres et des ceps.",
+   "Choisissez quatre corps lorsque vous voulez une butte plus large en un seul passage. Si une butte plus petite suffit, les versions à deux et trois corps font le même travail avec moins de corps."
+  ],
+  "features": [
+   "Quatre corps de buttage",
+   "Forme une large butte en un passage",
+   "Se raccorde à l’intercep à palpeur Eco",
+   "Guidé autour des troncs par le palpeur"
+  ],
+  "specs": [
+   [
+    "Corps",
+    "4"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM202": {
+  "name": "KDM202 – Train de 3 disques compatible intercep Eco",
+  "short": "Train de 3 disques KDM202 pour l’intercep à palpeur Eco. Il ameublit le sol dans le rang et est très utilisé dans les vignes à plantation serrée.",
+  "body": [
+   "Le KDM202 est un train de trois disques qui travaille avec l’intercep à palpeur Eco. Il ameublit le sol de la bande entre les ceps ou les arbres, tandis que le palpeur de l’intercep lui fait contourner chaque tronc ou piquet.",
+   "Trois disques travaillent une bande plus étroite que les trains plus grands : c’est pourquoi cet outil de travail du sol est préféré et largement utilisé dans les vignes à plantation serrée."
+  ],
+  "features": [
+   "Train de trois disques",
+   "Ameublit le sol dans le rang",
+   "Très utilisé dans les vignes à plantation serrée",
+   "Compatible avec l’intercep à palpeur Eco"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "3"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ],
+   [
+    "Utilisation",
+    "Vignes à plantation serrée"
+   ]
+  ]
+ },
+ "KDM203": {
+  "name": "KDM203 – Train de 4 disques compatible intercep Eco",
+  "short": "Train de 4 disques KDM203 pour l’intercep à palpeur Eco. Recommandé pour les vergers classiques et semi-nains et les vignes à grand écartement.",
+  "body": [
+   "Avec ses quatre disques, le KDM203 est le train de disques recommandé pour les vergers fruitiers classiques et semi-nains et pour les vignes à grand écartement entre les rangs. Il se monte sur l’intercep à palpeur Eco et ameublit le sol dans le rang d’arbres.",
+   "Le palpeur hydraulique de l’intercep fait contourner troncs et piquets au train de disques : il peut ainsi travailler au plus près des plants. Par rapport à la version à trois disques, il couvre une bande plus large à chaque passage."
+  ],
+  "features": [
+   "Train de quatre disques",
+   "Pour vergers classiques et semi-nains",
+   "Adapté aux vignes à grand écartement",
+   "Compatible avec l’intercep à palpeur Eco"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "4"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ],
+   [
+    "Utilisation",
+    "Vergers classiques et semi-nains, vignes larges"
+   ]
+  ]
+ },
+ "KDM204": {
+  "name": "KDM204 – Charrue compatible intercep Eco",
+  "short": "Charrue KDM204 pour l’intercep à palpeur Eco. Elle fait un travail proche du train de 3 disques, mais travaille le sol du rang beaucoup plus profondément.",
+  "body": [
+   "Lorsque le sol du rang d’arbres demande un travail plus profond que celui des disques, la charrue KDM204 est l’outil à monter. Elle fait un travail proche de celui du train de trois disques, mais peut descendre beaucoup plus profondément dans le sol.",
+   "Elle se raccorde à l’intercep à palpeur Eco, dont le palpeur la guide autour des troncs et des piquets, et s’échange avec les outils à disques selon l’évolution de l’état du sol au fil de l’année."
+  ],
+  "features": [
+   "Corps de charrue pour le travail du sol dans le rang",
+   "Travaille beaucoup plus profond que le train de 3 disques",
+   "Compatible avec l’intercep à palpeur Eco",
+   "Guidée autour des troncs par le palpeur"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Corps de charrue"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM205": {
+  "name": "KDM205 – Jeu de lames compatible intercep Eco",
+  "short": "Jeu de lames de binage KDM205 pour l’intercep à palpeur Eco. Une lame de longueur standard qui tranche les adventices juste sous la surface du sol.",
+  "body": [
+   "Tous les passages n’ont pas besoin de retourner la terre. Le jeu de lames KDM205 se monte sur l’intercep à palpeur Eco et tranche les racines des adventices juste sous la surface, en laissant le sol en grande partie intact.",
+   "C’est un outil pratique pour garder le rang propre entre deux travaux du sol plus profonds, le palpeur guidant la lame autour de chaque tronc ou piquet. Une version longue, la KDM205U, est proposée pour les bandes plus larges."
+  ],
+  "features": [
+   "Lame de binage de longueur standard",
+   "Tranche les adventices sous la surface",
+   "Faible perturbation du sol",
+   "Compatible avec l’intercep à palpeur Eco"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Lame de binage, longueur standard"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM205U": {
+  "name": "KDM205U – Jeu de lames longues compatible intercep Eco",
+  "short": "Jeu de lames de binage longues KDM205U pour interceps à palpeur Eco et EXTRA. Tranche les adventices sur une bande plus large sous les grands arbres.",
+  "body": [
+   "La KDM205U est la version longue de la lame de binage de l’intercep à palpeur Eco, et elle s’adapte aussi au châssis EXTRA. Une lame plus longue couvre une bande plus large à chaque passage, ce qui aide sous les larges couronnes des arbres de plantation traditionnelle.",
+   "Comme la lame standard, elle tranche les racines des adventices juste sous la surface du sol au lieu de retourner la terre : elle convient donc pour garder les rangs propres entre deux travaux du sol plus profonds."
+  ],
+  "features": [
+   "Lame de binage longue",
+   "Couvre une bande plus large par passage",
+   "Compatible avec les châssis Eco et EXTRA",
+   "Tranche les adventices en perturbant peu le sol"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Lame de binage, longue"
+   ],
+   [
+    "Compatible avec",
+    "Interceps à palpeur Eco (KDM) et EXTRA"
+   ]
+  ]
+ },
+ "KDM206": {
+  "name": "KDM206 – Train de 5 disques compatible intercep Eco",
+  "short": "Train de 5 disques KDM206 pour l’intercep à palpeur Eco. Cinq disques ameublissent une bande de sol plus large dans le rang d’arbres à chaque passage.",
+  "body": [
+   "Le KDM206 ajoute un cinquième disque au train, pour les producteurs qui veulent travailler une bande de sol plus large à chaque passage. Il se monte sur l’intercep à palpeur Eco, dont le palpeur hydraulique lui fait contourner troncs et piquets.",
+   "Comme les autres trains de disques de la gamme Eco, il s’adapte au même intercep : une seule machine peut ainsi porter le nombre de disques qui convient à chaque parcelle."
+  ],
+  "features": [
+   "Train de cinq disques",
+   "Travaille une large bande par passage",
+   "Guidé autour des troncs par le palpeur hydraulique",
+   "Compatible avec l’intercep à palpeur Eco"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "5"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ],
+   [
+    "Utilisation",
+    "Vergers classiques et vignes à grand écartement"
+   ]
+  ]
+ },
+ "KDM207": {
+  "name": "KDM207 – Train de 6 disques compatible intercep Eco",
+  "short": "Train de 6 disques KDM207 pour l’intercep à palpeur Eco. Recommandé pour les vergers classiques, les oliveraies et les vignes à grand écartement.",
+  "body": [
+   "Le KDM207 porte six disques et travaille avec l’intercep à palpeur Eco : il ameublit une large bande de sol dans le rang tandis que le palpeur hydraulique lui fait contourner chaque tronc ou piquet.",
+   "Il est recommandé pour les vergers fruitiers classiques et semi-nains, les vignes à grand écartement ainsi que les vergers et oliveraies de plantation traditionnelle, et il convient aussi aux pistacheraies à large frondaison."
+  ],
+  "features": [
+   "Train de six disques",
+   "Pour vergers classiques et oliveraies",
+   "Adapté aux pistacheraies à large frondaison",
+   "Compatible avec l’intercep à palpeur Eco"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "6"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Eco (KDM)"
+   ],
+   [
+    "Utilisation",
+    "Vergers classiques, oliveraies et pistacheraies à large frondaison"
+   ]
+  ]
+ },
+ "KDM300": {
+  "name": "KDM300 – Balayeuse de branches compatible Roto et KM1",
+  "short": "Balayeuse de branches KDM300 pour porte-outils ROTO et KM1. Dégage les bois de taille du rang, entraînée par l’hydraulique du tracteur ou un châssis porte-outil.",
+  "body": [
+   "Après la taille, les branches coupées restent sous les arbres, là où elles sont difficiles à atteindre. La balayeuse de branches KDM300 les sort du rang pour qu’elles puissent être ramassées ou broyées dans l’inter-rang.",
+   "Elle est compatible avec le ROTO et le KM1 et est entraînée soit par l’hydraulique du tracteur, soit par un châssis porte-outil équipé d’un distributeur hydraulique."
+  ],
+  "features": [
+   "Balayeuse pour bois de taille",
+   "Compatible avec ROTO et KM1",
+   "Fonctionne sur l’hydraulique du tracteur",
+   "Compatible avec châssis porte-outil à distributeur hydraulique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur ou châssis porte-outil"
+   ],
+   [
+    "Compatible avec",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM300EKO": {
+  "name": "KDM300EKO – Balayeuse de branches compatible Roto et KM1",
+  "short": "Balayeuse de branches KDM300EKO, version Eco pour ROTO et KM1. Sort les bois de taille de sous les arbres grâce à l’hydraulique du tracteur ou du châssis.",
+  "body": [
+   "La KDM300EKO est la version Eco de la balayeuse de branches KDM300. Elle fait le même travail : sortir les branches taillées de sous les arbres pour qu’elles puissent être ramassées ou broyées dans l’inter-rang.",
+   "Elle est compatible avec le ROTO et le KM1 et tire son énergie de l’hydraulique du tracteur ou d’un châssis porte-outil équipé d’un distributeur hydraulique."
+  ],
+  "features": [
+   "Version Eco de la KDM300",
+   "Sort les bois de taille du rang",
+   "Compatible avec ROTO et KM1",
+   "Hydraulique du tracteur ou du châssis porte-outil"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur ou châssis porte-outil"
+   ],
+   [
+    "Compatible avec",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM500": {
+  "name": "Intercep Eco – Ensemble avec lame de binage",
+  "short": "Ensemble intercep Eco avec lame de binage. Le palpeur guide la lame autour des troncs pour couper les adventices du rang ; 20 L/min, portée de 160–260 cm.",
+  "body": [
+   "Certains rangs n’ont besoin que d’un désherbage, pas d’un travail du sol complet. Cet ensemble intercep Eco associe le châssis à palpeur KDM1 à une lame de binage qui coupe les adventices dans le rang d’arbres ou de vigne en perturbant peu le sol.",
+   "Le palpeur hydraulique fait contourner chaque tronc ou piquet à la lame : tout le rang peut être désherbé au plus près des plants. Le bras atteint 160–260 cm à droite de l’axe du tracteur. Votre tracteur doit fournir 20 L/min d’huile par au moins deux sorties hydrauliques ; quatre sont recommandées pour pouvoir utiliser la fonction vérin.",
+   "D’autres outils peuvent être ajoutés par la suite : trains de 3, 4 et 5 disques, buttoirs à 2 et 3 corps, lames de binage courtes et longues et un jeu de charrue. Le système de palpeur est garanti 4 ans et la mécanique 1 an."
+  ],
+  "features": [
+   "Châssis KDM1 avec lame de binage",
+   "Coupe les adventices en perturbant peu le sol",
+   "Palpeur hydraulique guidant la lame autour des troncs",
+   "Débit d’huile hydraulique de 20 L/min",
+   "Portée du bras de 160–260 cm",
+   "Garantie 4 ans palpeur, 1 an mécanique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Inclus",
+    "Châssis KDM1, lame de binage"
+   ]
+  ]
+ },
+ "KDM505": {
+  "name": "KDM505 – Châssis porte-outil léger pour tondeuse et balayeuse",
+  "short": "Châssis porte-outil léger KDM505 pour tondeuses et balayeuses, équipé d’un seul vérin. Une base simple pour les outils de verger montés latéralement.",
+  "body": [
+   "Le KDM505 est un châssis de type léger conçu pour porter des tondeuses et des balayeuses. Il fonctionne avec un seul vérin : il n’y en a donc qu’un à manœuvrer et à entretenir.",
+   "Choisissez-le lorsque le travail dans votre verger consiste à tondre et à balayer plutôt qu’à travailler le sol, et que vous voulez un porte-outil simple et léger pour ces outils sur le côté du tracteur."
+  ],
+  "features": [
+   "Châssis porte-outil de type léger",
+   "Pour tondeuses et balayeuses",
+   "Équipé d’un seul vérin",
+   "Construction simple et légère"
+  ],
+  "specs": [
+   [
+    "Vérins",
+    "1"
+   ]
+  ]
+ }
+}

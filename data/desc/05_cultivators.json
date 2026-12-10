@@ -1,1143 +1,1228 @@
 {
-"KDM1": {
-"short": "Eco KDM1 sensor chassis for in-row weed control in orchards and vineyards. Tractor-hydraulic, 20 L/min, 160–260 cm reach; add the attachments you need.",
-"body": [
-"The KDM1 is the base of the Eco inter-row cultivator system: a side-mounted boom with a hydraulic sensor that works the strip between trees or vines, where a normal cultivator cannot reach.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker.",
-"Choose disc harrows, ridging bodies, hoe blades or a plough as attachments; the chassis is supplied without them."
-],
-"features": [
-"Hydraulic sensor avoids trunks and posts",
-"Only 20 L/min hydraulic flow needed",
-"Takes all Eco attachments",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Attachments",
-"Not included"
-]
-]
-},
-"KDR100": {
-"short": "ROTO KDR100 sensor chassis for inter-row cultivation, with double-acting sensor. 30 L/min, 160–260 cm reach; supplied without attachments.",
-"body": [
-"The ROTO chassis is the heavier sensor platform, built to drive powered tools such as vertical rotary tillers and mower attachments as well as discs and ridgers.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker.",
-"Supplied as a bare chassis so you can equip it for your crop."
-],
-"features": [
-"Double-acting hydraulic sensor",
-"Drives powered attachments",
-"160–260 cm reach",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic requirement",
-"180 bar, 30 L/min, 2 outlets"
-],
-[
-"Sensor",
-"Double-acting cylinder"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Attachments",
-"Not included"
-]
-]
-},
-"KDM100": {
-"short": "Eco inter-row cultivator with 4-disc harrow. Hydraulic sensor works the soil between trees and vines; 20 L/min tractor hydraulics.",
-"body": [
-"A ready-to-work set: the KDM1 Eco chassis plus the KDM203 four-disc harrow, the most common setup for classic and semi-dwarf orchards and wide vineyards.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"KDM1 chassis + 4-disc harrow",
-"Hydraulic trunk sensor",
-"20 L/min hydraulic flow",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Included",
-"KDM1 chassis, KDM203 4-disc harrow"
-]
-]
-},
-"KDM103": {
-"short": "Eco inter-row cultivator set with 4-disc harrow and 2-body ridging attachment. Cultivate, then build soil ridges around young trees.",
-"body": [
-"This set adds the KDM201 ridging attachment to the four-disc Eco cultivator. After loosening the soil, switch to the ridger to bank earth around trunks and saplings, protecting roots and holding water.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"4-disc harrow + 2-body ridger",
-"Hydraulic trunk sensor",
-"20 L/min hydraulic flow",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Included",
-"KDM1 chassis, KDM203 4-disc harrow, KDM201 ridger"
-]
-]
-},
-"KDM500": {
-"short": "Eco inter-row cultivator set with blade hoe. Undercuts weed roots in the tree row without disturbing deep soil.",
-"body": [
-"Fitted with a horizontal hoe blade, this Eco set slices weeds just below the surface between trees and vines. It is ideal for shallow-rooted crops and for keeping the row clean between disc passes.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"Blade hoe for shallow weeding",
-"Hydraulic trunk sensor",
-"20 L/min hydraulic flow",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Included",
-"KDM1 chassis, blade attachment"
-]
-]
-},
-"KDM105U6": {
-"short": "EXTRA wide-reach inter-row cultivator with 6-disc harrow for classic orchards, olive and pistachio groves. Reaches 210–320 cm under wide canopies.",
-"body": [
-"Large traditional trees have wide canopies that keep the tractor far from the trunk. The EXTRA chassis reaches 210–320 cm from tractor centre, and the six-disc harrow works a wide strip under the crown.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"210–320 cm extended reach",
-"6-disc harrow",
-"For olives, pistachios, classic orchards",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"210–320 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Included",
-"EXTRA Eco chassis, KDM207 6-disc harrow"
-]
-]
-},
-"KDM104U6": {
-"short": "EXTRA wide-reach inter-row cultivator set: 6-disc harrow, long hoe blade and 4-body ridger. Complete in-row care for large trees.",
-"body": [
-"The complete EXTRA set for traditional orchards and olive or pistachio groves. Loosen with the six discs, cut weeds with the long blade, then ridge soil around trunks with the four-body ridger.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"210–320 cm reach",
-"3 attachments included",
-"For large-canopy trees",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"210–320 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Included",
-"EXTRA chassis, KDM207 6-disc, KDM205U long blade, KDM2014 4-body ridger"
-]
-]
-},
-"KDMSETYAP": {
-"short": "Build your own Eco inter-row cultivator: choose the chassis and any combination of discs, ridgers, blades and plough. Price on request.",
-"body": [
-"Every orchard and vineyard is different. Tell us your row spacing, tree size and tractor, and we will configure an Eco sensor cultivator with exactly the attachments you need.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"Configured to your farm",
-"Any Eco attachment",
-"Double-acting sensor",
-"Quote on request"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-]
-]
-},
-"ROTOSETYAP": {
-"short": "Build your own ROTO inter-row cultivator with any attachments: rotary tillers, discs, ridgers, blades or mower. Price on request.",
-"body": [
-"The ROTO chassis can carry powered and passive tools. Tell us what your rows need and we will put together a ROTO set and quote it.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"Configured to your farm",
-"Powered and passive tools",
-"Hydraulic sensor",
-"Quote on request"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended for the extension cylinder)"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-]
-]
-},
-"KDR101": {
-"short": "ROTO inter-row cultivator with disc tiller attachment. 3-function joystick, double-acting sensor, 30 L/min at 180 bar.",
-"body": [
-"The ROTO set comes ready to cultivate with a disc tiller. A three-function control lever puts boom reach, tool angle and sensor control under one hand.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"3-function control lever",
-"Double-acting sensor",
-"Disc tiller included",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic requirement",
-"180 bar, 30 L/min, 2 outlets"
-],
-[
-"Sensor",
-"Double-acting cylinder"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-]
-]
-},
-"KDR101S": {
-"short": "ROTO inter-row rotary cultivator plus tractor mower attachment. Cultivate the row in spring, mow it in summer with one chassis.",
-"body": [
-"This set pairs the ROTO cultivator with the KDR203 tractor mower attachment, so one machine handles both soil work and grass control in the tree row.",
-"A spring-loaded sensor arm touches each trunk or vine post and the hydraulic valve swings the tool out of the way, then back into the row. You cultivate right up to the plants without damaging them and without a second worker."
-],
-"features": [
-"Cultivator + mower attachment",
-"3-function control lever",
-"Double-acting sensor",
-"4-year sensor valve warranty"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic requirement",
-"180 bar, 30 L/min, 2 outlets"
-],
-[
-"Sensor",
-"Double-acting cylinder"
-],
-[
-"Boom reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Warranty",
-"4 years hydraulic sensor valve, 1 year mechanical"
-],
-[
-"Included",
-"KDR101 ROTO cultivator, KDR203 mower"
-]
-]
-},
-"KDM202": {
-"short": "3-disc harrow attachment for the Eco (KDM) sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to narrow-planted vineyards.",
-"body": [
-"This 3-disc gang mounts on the Eco (KDM) sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for narrow-planted vineyards."
-],
-"features": [
-"3 discs",
-"Fits Eco (KDM) sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"3"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-],
-[
-"Use",
-"Narrow-planted vineyards"
-]
-]
-},
-"KDM203": {
-"short": "4-disc harrow attachment for the Eco (KDM) sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to classic and semi-dwarf orchards and wide vineyards.",
-"body": [
-"This 4-disc gang mounts on the Eco (KDM) sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for classic and semi-dwarf orchards and wide vineyards."
-],
-"features": [
-"4 discs",
-"Fits Eco (KDM) sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"4"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-],
-[
-"Use",
-"Classic and semi-dwarf orchards and wide vineyards"
-]
-]
-},
-"KDM206": {
-"short": "5-disc harrow attachment for the Eco (KDM) sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to classic orchards and wide-spaced vineyards.",
-"body": [
-"This 5-disc gang mounts on the Eco (KDM) sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for classic orchards and wide-spaced vineyards."
-],
-"features": [
-"5 discs",
-"Fits Eco (KDM) sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"5"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-],
-[
-"Use",
-"Classic orchards and wide-spaced vineyards"
-]
-]
-},
-"KDM207": {
-"short": "6-disc harrow attachment for the Eco (KDM) sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to classic orchards, olive and pistachio groves with wide canopies.",
-"body": [
-"This 6-disc gang mounts on the Eco (KDM) sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for classic orchards, olive and pistachio groves with wide canopies."
-],
-"features": [
-"6 discs",
-"Fits Eco (KDM) sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"6"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-],
-[
-"Use",
-"Classic orchards, olive and pistachio groves with wide canopies"
-]
-]
-},
-"KRD2": {
-"short": "2-disc harrow attachment for the ROTO sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to dwarf orchards and tight vineyard rows.",
-"body": [
-"This 2-disc gang mounts on the ROTO sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for dwarf orchards and tight vineyard rows."
-],
-"features": [
-"2 discs",
-"Fits ROTO sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"2"
-],
-[
-"Fits",
-"Roto sensor inter-row cultivator"
-],
-[
-"Use",
-"Dwarf orchards and tight vineyard rows"
-]
-]
-},
-"KRD3": {
-"short": "3-disc harrow attachment for the ROTO sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to dwarf orchards and narrow vineyards.",
-"body": [
-"This 3-disc gang mounts on the ROTO sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for dwarf orchards and narrow vineyards."
-],
-"features": [
-"3 discs",
-"Fits ROTO sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"3"
-],
-[
-"Fits",
-"Roto sensor inter-row cultivator"
-],
-[
-"Use",
-"Dwarf orchards and narrow vineyards"
-]
-]
-},
-"KRD5": {
-"short": "5-disc harrow attachment for the ROTO sensor inter-row cultivator. Loosens soil and cuts weeds in the row; suited to classic orchards, olives, walnuts, almonds and pistachios.",
-"body": [
-"This 5-disc gang mounts on the ROTO sensor inter-row cultivator and turns the strip between trees or vines. More discs work a wider strip; fewer suit tighter rows.",
-"Recommended for classic orchards, olives, walnuts, almonds and pistachios."
-],
-"features": [
-"5 discs",
-"Fits ROTO sensor inter-row cultivator",
-"Loosens soil, buries weeds"
-],
-"specs": [
-[
-"Discs",
-"5"
-],
-[
-"Fits",
-"Roto sensor inter-row cultivator"
-],
-[
-"Use",
-"Classic orchards, olives, walnuts, almonds and pistachios"
-]
-]
-},
-"KDM201": {
-"short": "2-body ridging attachment for the Eco (KDM) sensor inter-row cultivator. Banks soil around trunks and saplings to protect roots and hold water.",
-"body": [
-"Ridging bodies pull soil towards the row and build a raised bed around each tree or vine. The 2-body version mounts on the Eco (KDM) sensor inter-row cultivator."
-],
-"features": [
-"2 ridging bodies",
-"Builds soil ridges in the row",
-"Fits Eco (KDM) sensor inter-row cultivator"
-],
-"specs": [
-[
-"Bodies",
-"2"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-]
-]
-},
-"KDM2013": {
-"short": "3-body ridging attachment for the Eco (KDM) sensor inter-row cultivator. Banks soil around trunks and saplings to protect roots and hold water.",
-"body": [
-"Ridging bodies pull soil towards the row and build a raised bed around each tree or vine. The 3-body version mounts on the Eco (KDM) sensor inter-row cultivator."
-],
-"features": [
-"3 ridging bodies",
-"Builds soil ridges in the row",
-"Fits Eco (KDM) sensor inter-row cultivator"
-],
-"specs": [
-[
-"Bodies",
-"3"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-]
-]
-},
-"KDM2014": {
-"short": "4-body ridging attachment for the Eco (KDM) sensor inter-row cultivator. Banks soil around trunks and saplings to protect roots and hold water.",
-"body": [
-"Ridging bodies pull soil towards the row and build a raised bed around each tree or vine. The 4-body version mounts on the Eco (KDM) sensor inter-row cultivator."
-],
-"features": [
-"4 ridging bodies",
-"Builds soil ridges in the row",
-"Fits Eco (KDM) sensor inter-row cultivator"
-],
-"specs": [
-[
-"Bodies",
-"4"
-],
-[
-"Fits",
-"Eco (kdm) sensor inter-row cultivator"
-]
-]
-},
-"KRDK2": {
-"short": "2-body ridging attachment for the ROTO sensor inter-row cultivator. Banks soil around trunks and saplings to protect roots and hold water.",
-"body": [
-"Ridging bodies pull soil towards the row and build a raised bed around each tree or vine. The 2-body version mounts on the ROTO sensor inter-row cultivator."
-],
-"features": [
-"2 ridging bodies",
-"Builds soil ridges in the row",
-"Fits ROTO sensor inter-row cultivator"
-],
-"specs": [
-[
-"Bodies",
-"2"
-],
-[
-"Fits",
-"Roto sensor inter-row cultivator"
-]
-]
-},
-"KDM204": {
-"short": "Plough attachment for the Eco inter-row cultivator. Works deeper than a disc harrow for heavy soils and root zones.",
-"body": [
-"The plough body does the same job as the three-disc harrow but reaches much deeper, opening compacted or heavy soil in the tree row."
-],
-"features": [
-"Deeper than discs",
-"For heavy soils",
-"Fits Eco cultivator"
-],
-"specs": [
-[
-"Type",
-"Plough body"
-],
-[
-"Fits",
-"Eco (KDM) sensor cultivator"
-]
-]
-},
-"KDM205": {
-"short": "Hoe blade attachment set for the Eco inter-row cultivator. Undercuts weeds just below the surface.",
-"body": [
-"A horizontal blade slices weed roots just under the soil, without turning it over. Good for keeping the row clean between deeper cultivations."
-],
-"features": [
-"Shallow undercutting",
-"Low soil disturbance",
-"Fits Eco cultivator"
-],
-"specs": [
-[
-"Type",
-"Hoe blade, standard length"
-],
-[
-"Fits",
-"Eco (KDM) sensor cultivator"
-]
-]
-},
-"KDM205U": {
-"short": "Long hoe blade attachment set for the Eco inter-row cultivator. Wider undercut for large trees and wide rows.",
-"body": [
-"The long version of the hoe blade covers a wider strip per pass, matching the extended reach of the EXTRA chassis under big canopies."
-],
-"features": [
-"Long blade, wider strip",
-"Shallow undercutting",
-"Fits Eco and EXTRA chassis"
-],
-"specs": [
-[
-"Type",
-"Hoe blade, long"
-],
-[
-"Fits",
-"Eco (KDM) and EXTRA sensor cultivators"
-]
-]
-},
-"KDR202": {
-"short": "Hoe blade attachment set for the ROTO inter-row cultivator. Cuts weeds just below the surface in the tree row.",
-"body": [
-"Mounted on the ROTO chassis, the blade undercuts weeds without inverting soil."
-],
-"features": [
-"Shallow undercutting",
-"Fits ROTO cultivator"
-],
-"specs": [
-[
-"Type",
-"Hoe blade"
-],
-[
-"Fits",
-"ROTO sensor cultivator"
-]
-]
-},
-"KDR20140": {
-"short": "40 cm vertical rotary tiller for the ROTO sensor chassis. Powered tines break up soil around trunks; recommended for tractors under 70 hp.",
-"body": [
-"A hydraulically driven rotor with vertical tines tills the soil around trees and vines, breaking clods and mixing in weeds. The 40 cm diameter model is recommended for tractors under 70 hp."
-],
-"features": [
-"40 cm rotor",
-"Hydraulically driven",
-"Fits ROTO chassis"
-],
-"specs": [
-[
-"Rotor diameter",
-"40 cm"
-],
-[
-"Recommended tractor",
-"Tractors under 70 hp"
-],
-[
-"Fits",
-"ROTO sensor chassis"
-]
-]
-},
-"KDR20150": {
-"short": "50 cm vertical rotary tiller for the ROTO sensor chassis. Powered tines break up soil around trunks; recommended for tractors of 70 hp and above.",
-"body": [
-"A hydraulically driven rotor with vertical tines tills the soil around trees and vines, breaking clods and mixing in weeds. The 50 cm diameter model is recommended for tractors of 70 hp and above."
-],
-"features": [
-"50 cm rotor",
-"Hydraulically driven",
-"Fits ROTO chassis"
-],
-"specs": [
-[
-"Rotor diameter",
-"50 cm"
-],
-[
-"Recommended tractor",
-"Tractors of 70 hp and above"
-],
-[
-"Fits",
-"ROTO sensor chassis"
-]
-]
-},
-"KS101": {
-"short": "Star hoe attachment for the ROTO chassis. Ground-driven star wheels break the crust and pull out young weeds in the row.",
-"body": [
-"Star-shaped wheels roll along the row and stir the top layer, uprooting young weeds and breaking the soil crust without deep tillage."
-],
-"features": [
-"Star wheels",
-"Breaks surface crust",
-"Fits ROTO chassis"
-],
-"specs": [
-[
-"Type",
-"Star hoe"
-],
-[
-"Fits",
-"ROTO sensor chassis"
-]
-]
-},
-"KS100": {
-"short": "KS100 Star orchard and vineyard cultivator with 160–260 cm telescopic boom. Cultivates about 8–14 hectares a day.",
-"body": [
-"The KS100 is a stand-alone star cultivator for tree and vine rows. Its telescopic boom reaches 160 to 260 cm, and the star wheels clean the row as the tractor drives.",
-"Expect to cover about 80 to 140 decares (8–14 ha) per day."
-],
-"features": [
-"About 8–14 ha per day",
-"160–260 cm telescopic boom",
-"Star-wheel action",
-"Tractor-mounted"
-],
-"specs": [
-[
-"Reach",
-"160–260 cm telescopic"
-],
-[
-"Daily output",
-"About 8–14 ha"
-],
-[
-"Drive",
-"Tractor"
-]
-]
-},
-"KDM600": {
-"short": "Capamatik sensor attachment for chisels and cultivators. Adds an in-row hoe blade to your existing implement; 15 L/min, fits any tractor.",
-"body": [
-"Capamatik bolts onto your existing chisel or cultivator and adds a 50 cm sensor-controlled blade that works between the trees while the main implement works the alley.",
-"It needs only 15 L/min of hydraulic flow, so it suits any make or model of tractor."
-],
-"features": [
-"Adds in-row blade to your implement",
-"Single-acting sensor",
-"50 cm blade",
-"Only 15 L/min hydraulic flow"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"15 L/min"
-],
-[
-"Sensor",
-"Single-acting cylinder"
-],
-[
-"Blade length",
-"50 cm"
-]
-]
-},
-"KDRS4": {
-"short": "Twin-cylinder in-row ridging and weed control machine for orchards and vineyards. 160–260 cm reach; takes mower, sweeper and star hoe options.",
-"body": [
-"The KDRS4 builds soil ridges along the tree or vine row and fights weeds there at the same time. Two hydraulic cylinders control reach and angle.",
-"Optional attachments include the KDR203 mower, KDM300 branch sweepers and KS100 star hoe."
-],
-"features": [
-"Ridging and weeding",
-"2 hydraulic cylinders",
-"160–260 cm reach",
-"Optional mower, sweeper, star hoe"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended)"
-],
-[
-"Reach",
-"160–260 cm right of tractor centre"
-],
-[
-"Options",
-"KDR203 mower, KDM300 / KDM300EKO sweeper, KS100 star hoe"
-]
-]
-},
-"KDR203": {
-"short": "Tractor mower attachment for ROTO and KM1 chassis. Hydraulic side mower for grass and weeds along tree rows.",
-"body": [
-"Fitted to a ROTO or KM1 carrier, this hydraulic mower cuts grass and weeds along and between tree rows."
-],
-"features": [
-"Hydraulic mower",
-"Fits ROTO and KM1"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics or Kadıoğlu carrier chassis"
-],
-[
-"Fits",
-"ROTO, KM1"
-]
-]
-},
-"KDM300": {
-"short": "Branch sweeper attachment for ROTO and KM1 chassis. Sweeps pruning wood out of the tree row into the alley for shredding.",
-"body": [
-"After pruning, the KDM300 sweeps branches out from under the trees into the alley, where a shredder can pick them up."
-],
-"features": [
-"Clears pruning wood from the row",
-"Hydraulic drive",
-"Fits ROTO and KM1"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics or carrier chassis"
-],
-[
-"Fits",
-"ROTO, KM1"
-]
-]
-},
-"KDM300EKO": {
-"short": "Economical branch sweeper attachment for ROTO and KM1 chassis.",
-"body": [
-"The Eco version of the KDM300 sweeper for clearing pruning wood out of tree rows."
-],
-"features": [
-"Lower-cost sweeper",
-"Hydraulic drive",
-"Fits ROTO and KM1"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics or carrier chassis"
-],
-[
-"Fits",
-"ROTO, KM1"
-]
-]
-},
-"KCP80F": {
-"short": "Road sweeping brush attachment with hydraulic motor. Cleans farm roads and yards from a tractor or carrier chassis.",
-"body": [
-"A rotating brush driven by its own hydraulic motor, for sweeping yards, farm tracks and concrete pads."
-],
-"features": [
-"Hydraulic motor included",
-"Fits tractor or carrier chassis"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics or Kadıoğlu carrier chassis"
-],
-[
-"Motor",
-"Hydraulic, included"
-]
-]
-},
-"KDM505": {
-"short": "Light carrier chassis with one cylinder for mower and sweeper attachments.",
-"body": [
-"A simple, light chassis that carries the KDR203 mower or KDM300 sweepers on the side of the tractor."
-],
-"features": [
-"Single cylinder",
-"Light build",
-"Carries mower and sweeper"
-],
-"specs": [
-[
-"Cylinders",
-"1"
-]
-]
-},
-"KDM505P": {
-"short": "Light carrier chassis with twin cylinders for mower and sweeper attachments.",
-"body": [
-"The twin-cylinder KDM505 adds a second hydraulic movement for finer positioning of mowers and sweepers."
-],
-"features": [
-"Twin cylinders",
-"Light build",
-"Carries mower and sweeper"
-],
-"specs": [
-[
-"Cylinders",
-"2"
-]
-]
-},
-"KDM505T": {
-"short": "Steel balance wheel set for KDM505 and ROTO chassis. Keeps attachments at an even working height.",
-"body": [
-"Steel wheels that support the outer end of the chassis, so attachments follow the ground at a steady height."
-],
-"features": [
-"Steel wheels",
-"Even working height"
-],
-"specs": [
-[
-"Fits",
-"KDM505, ROTO chassis"
-]
-]
-},
-"E5500": {
-"short": "Petrol garden tiller, 6.5 hp, 90 cm working width. Four-gear plus belt transmission for slopes and heavy ground; 62 kg.",
-"body": [
-"The E5500 combines a 6.5 hp petrol engine with a four-gear and belt drive, giving more torque than typical two-gear tillers on slopes and hard soil.",
-"It tills a 90 cm strip and has one forward and one reverse gear."
-],
-"features": [
-"6.5 hp petrol engine",
-"90 cm width",
-"Forward and reverse",
-"62 kg"
-],
-"specs": [
-[
-"Engine",
-"6.5 hp petrol"
-],
-[
-"Working width",
-"90 cm"
-],
-[
-"Gears",
-"1 forward, 1 reverse"
-],
-[
-"Weight",
-"62 kg"
-]
-]
-},
-"X75S": {
-"short": "Drill-powered earth auger for planting, 7.5 cm wide and 25 cm long. Digs planting holes for seedlings, bulbs and vegetables in seconds.",
-"body": [
-"Fit it to a cordless drill (14 V or more recommended) and drill neat planting holes for seedlings, flowers and vegetables. The 25 cm length suits pots and beds. Made in Turkey."
-],
-"features": [
-"7.5 cm diameter",
-"25 cm length",
-"Fits standard drills"
-],
-"specs": [
-[
-"Diameter",
-"7.5 cm"
-],
-[
-"Length",
-"25 cm"
-],
-[
-"Power",
-"Drill, 14 V+ recommended"
-]
-]
-},
-"X75L": {
-"short": "Drill-powered earth auger for planting, 7.5 cm wide and 45 cm long. Digs planting holes for seedlings, bulbs and vegetables in seconds.",
-"body": [
-"Fit it to a cordless drill (14 V or more recommended) and drill neat planting holes for seedlings, flowers and vegetables. The 45 cm length reaches deeper for saplings and bulbs. Made in Turkey."
-],
-"features": [
-"7.5 cm diameter",
-"45 cm length",
-"Fits standard drills"
-],
-"specs": [
-[
-"Diameter",
-"7.5 cm"
-],
-[
-"Length",
-"45 cm"
-],
-[
-"Power",
-"Drill, 14 V+ recommended"
-]
-]
-}
+ "KDM1": {
+  "short": "Eco KDM1 inter-row cultivator sensor chassis, supplied without attachments. Needs 20 L/min tractor hydraulics; reaches 160–260 cm from tractor centre.",
+  "body": [
+   "The KDM1 is the base unit of the Eco inter-row cultivator: a tractor-mounted chassis with a hydraulic sensor system, sold on its own so you can build it up with the attachments your orchard or vineyard needs.",
+   "The boom reaches 160–260 cm to the right of the tractor's centre line. The sensor arm detects trunks and posts and moves the working tool around them, so the soil between plants in the row can be worked without damaging them. Hydraulic demand is modest: an oil flow of 20 L/min and at least two hydraulic outlets, with four recommended to use the cylinder function.",
+   "The sensor system carries a 4-year warranty. Disc harrows, ridging bodies, hoe blades and a plough are available as attachments; none are included with the chassis."
+  ],
+  "features": [
+   "Hydraulic sensor works around trunks and posts",
+   "20 L/min hydraulic oil flow",
+   "Boom reach 160–260 cm",
+   "Minimum 2 hydraulic outlets, 4 recommended",
+   "4-year sensor system warranty",
+   "Supplied without attachments"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Attachments",
+    "Not included"
+   ]
+  ]
+ },
+ "KDR100": {
+  "short": "ROTO KDR100 inter-row cultivator sensor chassis, supplied without attachments. Double-acting sensor, 160–260 cm boom reach and 30 L/min hydraulic demand.",
+  "body": [
+   "The KDR100 is the bare ROTO sensor chassis, the base on which a complete inter-row cultivator is built. It suits growers who already know which tools they want, or who plan to add attachments over time rather than buy a fixed set.",
+   "The boom reaches 160–260 cm to the right of the tractor centre. When the sensor arm touches a trunk or vine post, the double-acting cylinder swings the tool out and brings it back into the row once the obstacle is passed. Cultivation can therefore run close to the plants without damaging bark or roots.",
+   "On the tractor side, the chassis needs 30 L/min of hydraulic oil flow and at least 2 hydraulic outlets; 4 are recommended for the extension cylinder. The sensor system is covered by a 4-year warranty."
+  ],
+  "features": [
+   "Bare sensor chassis, attachments not included",
+   "Double-acting hydraulic sensor",
+   "160–260 cm reach from tractor centre",
+   "30 L/min hydraulic flow requirement",
+   "4-year warranty on the sensor system"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic requirement",
+    "180 bar, 30 L/min, 2 outlets"
+   ],
+   [
+    "Sensor",
+    "Double-acting cylinder"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Attachments",
+    "Not included"
+   ]
+  ]
+ },
+ "KDM100": {
+  "short": "Eco inter-row cultivator with KDM203 4-disc harrow, ready to work. Hydraulic sensor tills around trunks; 20 L/min oil flow, 160–260 cm boom reach.",
+  "body": [
+   "This is the Eco inter-row cultivator in a ready-to-work form: the KDM1 standard sensor chassis fitted with the KDM203 4-disc harrow attachment. It cultivates the strip of soil between trees or vines that a normal cultivator leaves untouched.",
+   "The boom reaches 160–260 cm to the right of the tractor's centre line, and the sensor guides the disc gang around each trunk or post. The machine needs 20 L/min of hydraulic oil flow and at least two hydraulic outlets; four are recommended for the cylinder function.",
+   "The hydraulic sensor system has a 4-year warranty, and the mechanical parts are covered for 1 year. Other attachments, including 3, 4 and 5-disc harrows, ridging bodies, hoe blades and a plough set, can be added later."
+  ],
+  "features": [
+   "KDM1 chassis with KDM203 4-disc harrow",
+   "Hydraulic sensor guides discs around trunks",
+   "20 L/min hydraulic oil flow",
+   "Boom reach 160–260 cm",
+   "4-year sensor, 1-year mechanical warranty",
+   "Accepts further Eco attachments"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Included",
+    "KDM1 chassis, KDM203 4-disc harrow"
+   ]
+  ]
+ },
+ "KDM103": {
+  "short": "Eco inter-row cultivator set with 4-disc harrow and 2-unit ridging attachment: loosen the row, then bank soil around trees and saplings. 20 L/min.",
+  "body": [
+   "Two jobs, one sensor chassis. This Eco inter-row cultivator set combines the KDM1 standard sensor machine with the KDM203 4-disc harrow for working the soil in the row, and the KDM201 ridging attachment, which builds up a soil bank around the base of trees and saplings.",
+   "Both tools are guided by the hydraulic sensor, which moves them around each trunk so you can work close to the plants. The boom covers 160–260 cm to the right of the tractor centre line, and the system needs 20 L/min of hydraulic oil flow with at least two outlets; four are recommended for the cylinder function.",
+   "The sensor system is covered by a 4-year warranty and the mechanics by 1 year. Further disc harrows, hoe blades and a plough set can be added as options."
+  ],
+  "features": [
+   "KDM1 chassis, KDM203 4-disc harrow, KDM201 ridger",
+   "Builds soil banks around trees and saplings",
+   "Hydraulic sensor guides tools around trunks",
+   "20 L/min hydraulic oil flow",
+   "Boom reach 160–260 cm",
+   "4-year sensor, 1-year mechanical warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Included",
+    "KDM1 chassis, KDM203 4-disc harrow, KDM201 ridger"
+   ]
+  ]
+ },
+ "KDM500": {
+  "short": "Eco inter-row cultivator set with blade-type hoe. The sensor guides the blade around trunks to cut weeds in the row; 20 L/min, 160–260 cm boom reach.",
+  "body": [
+   "Some rows only need weeding, not full cultivation. This Eco inter-row cultivator set pairs the KDM1 sensor chassis with a blade-type hoe that cuts weeds in the tree or vine row with little disturbance to the soil.",
+   "The hydraulic sensor moves the blade around each trunk or post, so the whole row can be weeded close to the plants. The boom reaches 160–260 cm to the right of the tractor centre line. Your tractor has to supply 20 L/min of oil through at least two hydraulic outlets; four are recommended so the cylinder function can be used.",
+   "Further attachments can be added later: 3, 4 and 5-disc harrows, 2 and 3-unit ridgers, short and long hoe blades and a plough set. The sensor system has a 4-year warranty and the mechanics 1 year."
+  ],
+  "features": [
+   "KDM1 chassis with blade-type hoe",
+   "Cuts weeds with low soil disturbance",
+   "Hydraulic sensor guides blade around trunks",
+   "20 L/min hydraulic oil flow",
+   "Boom reach 160–260 cm",
+   "4-year sensor, 1-year mechanical warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Included",
+    "KDM1 chassis, blade attachment"
+   ]
+  ]
+ },
+ "KDM105U6": {
+  "short": "EXTRA inter-row cultivator with 6-disc harrow for classic orchards, olive and pistachio groves. Reaches 210–320 cm under wide crowns; 20 L/min hydraulics.",
+  "body": [
+   "Under a wide olive or pistachio canopy, the tractor cannot get close to the trunk. The EXTRA version of the sensor inter-row cultivator answers that with a longer boom, reaching 210–320 cm to the right of the tractor centre line, and in this configuration it comes with the KDM207 6-disc harrow.",
+   "The hydraulic sensor steers the disc gang around each trunk, so the soil can be loosened right through the row. On the tractor side, plan for a 20 L/min oil supply and a minimum of two hydraulic outlets, or four if you want to use the cylinder function.",
+   "Other attachments can be fitted to the same machine as options: 3, 4 and 5-disc harrows, 2, 3 and 4-unit ridgers, short and long hoe blades, and a plough set. The sensor system carries a 4-year warranty, the mechanics 1 year."
+  ],
+  "features": [
+   "Boom reach 210–320 cm",
+   "KDM207 6-disc harrow included",
+   "For classic orchards, olive and pistachio groves",
+   "Hydraulic sensor guides discs around trunks",
+   "20 L/min hydraulic oil flow",
+   "4-year sensor, 1-year mechanical warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "210–320 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Included",
+    "EXTRA Eco chassis, KDM207 6-disc harrow"
+   ]
+  ]
+ },
+ "KDM104U6": {
+  "short": "EXTRA inter-row cultivator set for classic orchards, olive and pistachio groves: 6-disc harrow, long hoe blade and 4-unit ridger; 210–320 cm reach.",
+  "body": [
+   "Traditionally planted orchards, olive groves and pistachio plantations have wide-crowned trees that keep the tractor well away from the trunk. The EXTRA inter-row cultivator is built with special dimensions for working under those crowns, with a boom reaching 210–320 cm to the right of the tractor centre line.",
+   "This set gives one machine three attachments: the KDM207 6-disc harrow for loosening soil, the KDM205U long hoe blade for cutting weed roots, and the KDM2014 4-unit ridging attachment for banking soil around the trunks. The hydraulic sensor guides each tool around the trees.",
+   "Hydraulic needs are 20 L/min of oil flow and at least two outlets, with four recommended for the cylinder function. The sensor system has a 4-year warranty, and mechanical parts are covered for 1 year."
+  ],
+  "features": [
+   "Boom reach 210–320 cm",
+   "KDM207 6-disc harrow included",
+   "KDM205U long hoe blade included",
+   "KDM2014 4-unit ridger included",
+   "20 L/min hydraulic oil flow",
+   "4-year sensor, 1-year mechanical warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "210–320 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Included",
+    "EXTRA chassis, KDM207 6-disc, KDM205U long blade, KDM2014 4-body ridger"
+   ]
+  ]
+ },
+ "KDMSETYAP": {
+  "short": "Build your own Eco inter-row cultivator: a sensor chassis with 160–260 cm reach, equipped with the discs, ridgers, weeding blades or plough your rows need.",
+  "body": [
+   "No two orchards are laid out the same way. Tree spacing, vine posts, soil type and tractor size all change which tools make sense. This Eco inter-row cultivator is configured to order: start from the sensor chassis and choose the attachments that fit your rows.",
+   "Options include 3-, 4- and 5-disc gangs, 2- and 3-body ridging attachments, short and long weed-root cutting blades and a plough set. The boom works 160–260 cm to the right of the tractor centre line, and a double-acting sensor cylinder moves the tool around each trunk and back into the row, so you can cultivate close to the plants without a second person walking alongside.",
+   "On the tractor side, at least 2 hydraulic outlets are needed; 4 are recommended to use the cylinder function. The hydraulic sensor valve carries a 4-year warranty and the mechanical parts 1 year."
+  ],
+  "features": [
+   "Configured with the attachments you choose",
+   "Double-acting hydraulic sensor",
+   "160–260 cm boom reach from tractor centre",
+   "Min. 2 hydraulic outlets, 4 recommended",
+   "4-year sensor valve, 1-year mechanical warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ]
+  ]
+ },
+ "ROTOSETYAP": {
+  "short": "Build your own ROTO inter-row cultivator: a sensor chassis with 160–260 cm reach, fitted with the discs, ridgers, blades or plough set your orchard needs.",
+  "body": [
+   "The ROTO chassis is the platform for both passive tools, such as discs and ridgers, and powered tools such as rotary tillers and mower attachments. Instead of buying a fixed set, you specify the inter-row cultivator around your crop, row width and tractor.",
+   "Available attachments include 3-, 4- and 5-disc gangs, 2- and 3-body ridgers, short and long weed-root cutting blades and a plough set. Whatever you fit, the hydraulic sensor follows the row: when it touches a trunk or post the tool moves out, then returns, so the soil is worked close to each plant.",
+   "The boom reaches 160–260 cm to the right of the tractor centre. The tractor needs at least 2 hydraulic outlets, and 4 are recommended for the cylinder function. Warranty is 4 years on the hydraulic sensor valve and 1 year on mechanical parts."
+  ],
+  "features": [
+   "Built to order with your choice of attachments",
+   "Carries passive and powered tools",
+   "Hydraulic trunk sensor",
+   "160–260 cm reach from tractor centre",
+   "4-year sensor valve, 1-year mechanical warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended for the extension cylinder)"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ]
+  ]
+ },
+ "KDR101": {
+  "short": "ROTO inter-row cultivator supplied with a disc tiller attachment. Double-acting sensor, 3-function control lever and 160–260 cm reach for orchard rows.",
+  "body": [
+   "This ROTO set arrives ready to work: the sensor inter-row cultivator chassis comes fitted with a disc tiller attachment for loosening soil and cutting weeds in the tree row.",
+   "Control is through a 3-function lever, which gives the operator simple and precise command of the machine. The boom reaches 160–260 cm to the right of the tractor centre, and the double-acting sensor cylinder steers the disc around each trunk before returning it to the row.",
+   "The tractor must supply 180 bar pressure, 30 L/min of oil flow and 2 hydraulic outlets. The chassis also accepts other tools as options, including 3- and 4-disc gangs, 2- and 3-body ridging attachments, a blade attachment and a tractor mower attachment. The hydraulic sensor valve has a 4-year warranty and the mechanical parts 1 year."
+  ],
+  "features": [
+   "Disc tiller attachment included",
+   "3-function control lever",
+   "Double-acting sensor cylinder",
+   "Needs 180 bar, 30 L/min, 2 outlets",
+   "4-year sensor valve warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic requirement",
+    "180 bar, 30 L/min, 2 outlets"
+   ],
+   [
+    "Sensor",
+    "Double-acting cylinder"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ]
+  ]
+ },
+ "KDR101S": {
+  "short": "ROTO inter-row rotary cultivator plus KDR203 tractor mower attachment: one sensor chassis for soil work in spring and grass control in the tree row.",
+  "body": [
+   "Many orchards need two different jobs in the tree row: cultivation early in the season and mowing once the grass takes over. This set covers both with one sensor chassis. It combines the KDR101 ROTO inter-row cultivator with the KDR203 tractor mower attachment.",
+   "Swap the tools on the same frame and keep the same controls. A 3-function control lever handles the machine, the boom reaches 160–260 cm to the right of the tractor centre, and the double-acting sensor moves the working head around trunks and posts.",
+   "Tractor requirements are 180 bar, 30 L/min of oil flow and 2 hydraulic outlets. Further options for the chassis include 3- and 4-disc gangs, ridging attachments and a blade attachment. Warranty is 4 years on the hydraulic sensor valve and 1 year on mechanical parts."
+  ],
+  "features": [
+   "KDR101 cultivator and KDR203 mower in one set",
+   "Cultivates and mows with one chassis",
+   "3-function control lever",
+   "160–260 cm boom reach",
+   "4-year sensor valve warranty"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic requirement",
+    "180 bar, 30 L/min, 2 outlets"
+   ],
+   [
+    "Sensor",
+    "Double-acting cylinder"
+   ],
+   [
+    "Boom reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Warranty",
+    "4 years hydraulic sensor valve, 1 year mechanical"
+   ],
+   [
+    "Included",
+    "KDR101 ROTO cultivator, KDR203 mower"
+   ]
+  ]
+ },
+ "KDM202": {
+  "short": "KDM202 3-disc harrow attachment for the Eco sensor inter-row cultivator. Loosens soil in the row and is widely used in narrow-planted vineyards.",
+  "body": [
+   "The KDM202 is a three-disc harrow that works with the Eco sensor inter-row cultivator. It loosens the soil in the strip between vines or trees, while the cultivator's sensor steers it around each trunk or post.",
+   "Three discs work a narrower strip than the larger gangs, which is why this soil-working attachment is preferred and widely used in narrow-planted vineyards."
+  ],
+  "features": [
+   "Three-disc harrow gang",
+   "Loosens soil in the row",
+   "Widely used in narrow-planted vineyards",
+   "Fits the Eco sensor cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "3"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Narrow-planted vineyards"
+   ]
+  ]
+ },
+ "KDM203": {
+  "short": "KDM203 4-disc harrow attachment for the Eco sensor inter-row cultivator. Recommended for classic and semi-dwarf orchards and wide-spaced vineyards.",
+  "body": [
+   "Four discs make the KDM203 the recommended disc harrow for classic and semi-dwarf fruit orchards and for vineyards with wide row spacing. It mounts on the Eco sensor inter-row cultivator and loosens the soil in the tree row.",
+   "The cultivator's hydraulic sensor moves the disc gang around trunks and posts, so the harrow can work close to the plants. Compared with the three-disc version, it covers a wider strip in each pass."
+  ],
+  "features": [
+   "Four-disc harrow gang",
+   "For classic and semi-dwarf orchards",
+   "Suits wide-spaced vineyards",
+   "Fits the Eco sensor cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "4"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Classic and semi-dwarf orchards and wide vineyards"
+   ]
+  ]
+ },
+ "KDM206": {
+  "short": "KDM206 5-disc harrow attachment for the Eco sensor inter-row cultivator. Five discs loosen a broader strip of soil in the tree row with each pass.",
+  "body": [
+   "The KDM206 adds a fifth disc to the gang, for growers who want to work a broader strip of soil in each pass. It mounts on the Eco sensor inter-row cultivator, which steers it around trunks and posts with its hydraulic sensor.",
+   "Like the other disc gangs in the Eco range, it fits the same cultivator, so one machine can carry whichever disc count suits each block."
+  ],
+  "features": [
+   "Five-disc harrow gang",
+   "Works a broad strip per pass",
+   "Steered around trunks by the hydraulic sensor",
+   "Fits the Eco sensor cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "5"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Classic orchards and wide-spaced vineyards"
+   ]
+  ]
+ },
+ "KDM207": {
+  "short": "KDM207 6-disc harrow attachment for the Eco sensor inter-row cultivator. Recommended for classic orchards, olive groves and wide-spaced vineyards.",
+  "body": [
+   "The KDM207 carries six discs and works with the Eco sensor inter-row cultivator, loosening a wide strip of soil in the row while the hydraulic sensor steers it around each trunk or post.",
+   "It is recommended for classic and semi-dwarf fruit orchards, widely spaced vineyards and traditionally planted orchards and olive groves, and it also suits pistachio plantations with wide canopies."
+  ],
+  "features": [
+   "Six-disc harrow gang",
+   "For classic orchards and olive groves",
+   "Suits wide-canopy pistachio plantations",
+   "Fits the Eco sensor cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "6"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Classic orchards, olive and pistachio groves with wide canopies"
+   ]
+  ]
+ },
+ "KRD2": {
+  "short": "KRD2 2-disc harrow attachment for the ROTO sensor inter-row cultivator. A narrow disc gang for dwarf orchards and vineyards with close row spacing.",
+  "body": [
+   "The KRD2 is the narrowest disc harrow attachment in the ROTO range: a gang of 2 discs that loosens soil and cuts weeds in the strip between trees or vines.",
+   "Its compact working width is why it is recommended for dwarf orchards and for vineyards with tight planting distances, where a wider gang would crowd the plants. It mounts on the ROTO sensor inter-row cultivator."
+  ],
+  "features": [
+   "2-disc gang for narrow rows",
+   "Loosens soil and cuts weeds in the row",
+   "For dwarf orchards and tight vineyards",
+   "Fits ROTO sensor inter-row cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "2"
+   ],
+   [
+    "Fits",
+    "Roto sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Dwarf orchards and tight vineyard rows"
+   ]
+  ]
+ },
+ "KRD3": {
+  "short": "KRD3 3-disc harrow attachment for the ROTO sensor inter-row cultivator. Loosens soil and cuts weeds in dwarf orchards and narrow-spaced vineyards.",
+  "body": [
+   "With 3 discs, the KRD3 is the mid-sized disc harrow attachment for the ROTO sensor inter-row cultivator. It turns the soil strip under the trees, breaking the surface crust and cutting weeds as it goes.",
+   "The KRD3 is recommended for dwarf orchards and vineyards with close planting, where you want a little more working width than the smallest gang without crowding the plants."
+  ],
+  "features": [
+   "3-disc gang for close planting",
+   "Breaks the surface and cuts weeds",
+   "For dwarf orchards and narrow vineyards",
+   "Fits ROTO sensor inter-row cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "3"
+   ],
+   [
+    "Fits",
+    "Roto sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Dwarf orchards and narrow vineyards"
+   ]
+  ]
+ },
+ "KRD5": {
+  "short": "KRD5 5-disc harrow attachment for the ROTO inter-row cultivator. Wide gang for classic orchards, olive groves and walnut, almond and pistachio trees.",
+  "body": [
+   "Widely spaced trees leave a broad strip to cultivate, and the KRD5 is sized for it. This 5-disc gang mounts on the ROTO sensor inter-row cultivator and loosens the soil while cutting weeds around the trees.",
+   "It is the recommended disc attachment for classically planted orchards, olive groves and nut orchards such as walnut, almond and pistachio, where the extra discs cover more ground per pass."
+  ],
+  "features": [
+   "5-disc gang for a wider strip",
+   "For olive, walnut, almond and pistachio orchards",
+   "Suited to classic tree spacing",
+   "Fits ROTO sensor inter-row cultivator"
+  ],
+  "specs": [
+   [
+    "Discs",
+    "5"
+   ],
+   [
+    "Fits",
+    "Roto sensor inter-row cultivator"
+   ],
+   [
+    "Use",
+    "Classic orchards, olives, walnuts, almonds and pistachios"
+   ]
+  ]
+ },
+ "KDM201": {
+  "short": "KDM201 2-unit ridging attachment for the Eco sensor inter-row cultivator. Draws soil towards the row to build a bank around tree and sapling bases.",
+  "body": [
+   "Ridging bodies draw soil towards the row and build a raised bank around each tree or vine. The KDM201 carries two of them and mounts on the Eco sensor inter-row cultivator, which drives it and steers it around trunks and posts.",
+   "With two units, it is the compact choice among the ridging attachments. Fit it in place of the disc harrow once the soil has been loosened and you want to earth up the row."
+  ],
+  "features": [
+   "Two ridging units",
+   "Builds soil banks in the row",
+   "Mounts on the Eco sensor cultivator",
+   "Guided around trunks by the sensor"
+  ],
+  "specs": [
+   [
+    "Bodies",
+    "2"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ]
+  ]
+ },
+ "KDM2013": {
+  "short": "KDM2013 3-unit ridging attachment for the Eco sensor inter-row cultivator. Three bodies pull soil into the row and bank it around trunks and vines.",
+  "body": [
+   "The KDM2013 is the three-unit ridging attachment for the Eco sensor inter-row cultivator. It connects to the cultivator and works through it, so the sensor steers the ridging bodies around each trunk or post.",
+   "Three bodies move soil towards the row and build a raised bank around trees or vines in a single pass. It sits between the two-unit and four-unit versions for growers who want a little more soil movement than the two-unit option gives."
+  ],
+  "features": [
+   "Three ridging units",
+   "Builds a raised bank around trunks",
+   "Connects to the Eco sensor cultivator",
+   "Steered around trunks by the sensor"
+  ],
+  "specs": [
+   [
+    "Bodies",
+    "3"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ]
+  ]
+ },
+ "KDM2014": {
+  "short": "KDM2014 4-unit ridging attachment for the Eco sensor inter-row cultivator, with four bodies for building a broad soil bank along the tree row.",
+  "body": [
+   "The KDM2014 carries four ridging bodies and connects to the Eco sensor inter-row cultivator, which drives it and steers it around each trunk. It draws soil in towards the row and builds a raised bank around trees and vines.",
+   "Choose four units when you want a broader bank in a single pass. If a smaller bank is enough, the two-unit and three-unit versions do the same job with fewer bodies."
+  ],
+  "features": [
+   "Four ridging units",
+   "Builds a broad soil bank in one pass",
+   "Connects to the Eco sensor cultivator",
+   "Steered around trunks by the sensor"
+  ],
+  "specs": [
+   [
+    "Bodies",
+    "4"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor inter-row cultivator"
+   ]
+  ]
+ },
+ "KRDK2": {
+  "short": "KRDK2 2-body ridging attachment for the ROTO sensor inter-row cultivator. Pulls soil towards the row to build a raised bed around each tree or vine.",
+  "body": [
+   "Ridging, or earthing up, pulls loose soil from the alley side towards the plants and banks it around the base of trees and vines. The KRDK2 ridging attachment does this with 2 ridging bodies mounted on the ROTO sensor inter-row cultivator.",
+   "The ROTO sensor lets the ridger work close to the trunks and swing round them, so the raised bed is built along the whole row, not only between plants."
+  ],
+  "features": [
+   "2 ridging bodies",
+   "Builds soil ridges along the row",
+   "Works close to trunks with the sensor",
+   "Fits ROTO sensor inter-row cultivator"
+  ],
+  "specs": [
+   [
+    "Bodies",
+    "2"
+   ],
+   [
+    "Fits",
+    "Roto sensor inter-row cultivator"
+   ]
+  ]
+ },
+ "KDM204": {
+  "short": "KDM204 plough attachment for the Eco sensor inter-row cultivator. Does a similar job to the 3-disc harrow but works the soil in the row much deeper.",
+  "body": [
+   "When the soil in the tree row needs deeper working than discs provide, the KDM204 plough attachment is the tool to fit. It does a similar job to the three-disc harrow, but it can go much deeper into the ground.",
+   "It connects to the Eco sensor inter-row cultivator, whose sensor guides it around trunks and posts, and it can be swapped with the disc attachments as soil conditions change through the year."
+  ],
+  "features": [
+   "Plough body for in-row tillage",
+   "Works much deeper than the 3-disc harrow",
+   "Fits the Eco sensor cultivator",
+   "Guided around trunks by the sensor"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Plough body"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor cultivator"
+   ]
+  ]
+ },
+ "KDM205": {
+  "short": "KDM205 hoe blade attachment set for the Eco sensor inter-row cultivator. A standard-length blade that undercuts weeds just below the soil surface.",
+  "body": [
+   "Not every pass needs to turn the soil. The KDM205 blade set fits the Eco sensor inter-row cultivator and slices through weed roots just below the surface, leaving the soil largely undisturbed.",
+   "It is a practical tool for keeping the row clean between deeper cultivations, with the sensor guiding the blade around each trunk or post. A long version, the KDM205U, is available for wider strips."
+  ],
+  "features": [
+   "Standard-length hoe blade",
+   "Undercuts weeds below the surface",
+   "Low soil disturbance",
+   "Fits the Eco sensor cultivator"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Hoe blade, standard length"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) sensor cultivator"
+   ]
+  ]
+ },
+ "KDM205U": {
+  "short": "KDM205U long hoe blade attachment set for Eco and EXTRA sensor inter-row cultivators. Undercuts weeds across a wider strip under large trees.",
+  "body": [
+   "The KDM205U is the long version of the hoe blade for the Eco sensor inter-row cultivator, and it also fits the EXTRA chassis. A longer blade covers a wider strip with each pass, which helps under the broad crowns of traditionally planted trees.",
+   "Like the standard blade, it slices weed roots just below the soil surface instead of turning the soil over, so it suits keeping rows clean between deeper cultivations."
+  ],
+  "features": [
+   "Long hoe blade",
+   "Covers a wider strip per pass",
+   "Fits Eco and EXTRA chassis",
+   "Undercuts weeds with low soil disturbance"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Hoe blade, long"
+   ],
+   [
+    "Fits",
+    "Eco (KDM) and EXTRA sensor cultivators"
+   ]
+  ]
+ },
+ "KDR202": {
+  "short": "KDR202 hoe blade attachment set for the ROTO inter-row cultivator. Undercuts weeds just below the surface in the tree row without turning the soil over.",
+  "body": [
+   "When weeds are small and the soil does not need deep work, a blade is often all the row needs. The KDR202 blade attachment set mounts on the ROTO sensor inter-row cultivator and slices weeds just under the surface.",
+   "The blade works under the surface without inverting the soil. The ROTO sensor guides the blade around trunks and back into the row."
+  ],
+  "features": [
+   "Hoe blade attachment set",
+   "Shallow undercutting of weeds",
+   "Does not invert the soil",
+   "Fits ROTO sensor inter-row cultivator"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Hoe blade"
+   ],
+   [
+    "Fits",
+    "ROTO sensor cultivator"
+   ]
+  ]
+ },
+ "KDR20140": {
+  "short": "KDR20140 vertical rotary tiller attachment with a 40 cm rotor for the ROTO sensor chassis. Recommended for tractors under 70 hp working orchard rows.",
+  "body": [
+   "The KDR20140 is a vertical rotary tiller attachment for the ROTO sensor inter-row cultivator chassis. Its tines turn on a vertical axis to break up soil and mix in weeds around trees and vines.",
+   "This is the 40 cm diameter version. It is the model to choose if your tractor is below 70 hp; for 70 hp and above, the larger-rotor model in the same series is recommended. The attachment runs only on the ROTO chassis."
+  ],
+  "features": [
+   "40 cm rotor diameter",
+   "Vertical tines for in-row tillage",
+   "Recommended for tractors under 70 hp",
+   "Fits ROTO sensor chassis"
+  ],
+  "specs": [
+   [
+    "Rotor diameter",
+    "40 cm"
+   ],
+   [
+    "Recommended tractor",
+    "Tractors under 70 hp"
+   ],
+   [
+    "Fits",
+    "ROTO sensor chassis"
+   ]
+  ]
+ },
+ "KDR20150": {
+  "short": "KDR20150 vertical rotary tiller with a 50 cm rotor for the ROTO sensor chassis. Breaks up soil around trunks; recommended for tractors of 70 hp and above.",
+  "body": [
+   "Larger tractors can drive a wider rotor, and the KDR20150 is built for them. This vertical rotary tiller mounts on the ROTO sensor chassis and works the soil around trees and vines, breaking clods and mixing in weeds.",
+   "The 50 cm diameter model is recommended for tractors of 70 hp and above. If your tractor has less power, choose the 40 cm version instead."
+  ],
+  "features": [
+   "50 cm rotor diameter",
+   "Vertical tines for tilling around trunks",
+   "Recommended for tractors of 70 hp and above",
+   "Fits ROTO sensor chassis"
+  ],
+  "specs": [
+   [
+    "Rotor diameter",
+    "50 cm"
+   ],
+   [
+    "Recommended tractor",
+    "Tractors of 70 hp and above"
+   ],
+   [
+    "Fits",
+    "ROTO sensor chassis"
+   ]
+  ]
+ },
+ "KS101": {
+  "short": "KS101 star hoe attachment for the ROTO chassis. Star-shaped wheels break the soil crust and pull out young weeds in orchard and vineyard tree rows.",
+  "body": [
+   "The KS101 star hoe attachment fits the ROTO inter-row cultivator chassis and adds star-wheel weeding to the same machine that carries your discs, ridgers or tiller.",
+   "Star-shaped wheels roll along the row and stir the top layer, uprooting young weeds and breaking the surface crust without deep tillage. It is a good tool for frequent, light passes between heavier cultivations on the same ROTO frame."
+  ],
+  "features": [
+   "Star-wheel hoe attachment",
+   "Breaks the surface crust",
+   "Uproots young weeds",
+   "Fits ROTO sensor chassis"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Star hoe"
+   ],
+   [
+    "Fits",
+    "ROTO sensor chassis"
+   ]
+  ]
+ },
+ "KS100": {
+  "short": "KS100 Star orchard and vineyard cultivator with a 160–260 cm telescopic boom. Star wheels clean the tree row and cover about 80–140 decares per day.",
+  "body": [
+   "The KS100 Star is a stand-alone star cultivator for growers who want to keep tree and vine rows clean without a full sensor chassis. It mounts on the tractor and works the strip under the plants while you drive along the alley.",
+   "Star-shaped wheels roll through the top layer of soil, stirring it and pulling out young weeds before they establish. Because the action is shallow, it suits regular passes through the season rather than one deep cultivation.",
+   "The boom is telescopic, adjustable from 160 to 260 cm, so the same machine can be set for different row spacings in orchards and vineyards alike. Daily output depends on row length and speed, but around 80–140 decares (about 8–14 ha) per day is typical."
+  ],
+  "features": [
+   "Star-wheel in-row cultivation",
+   "160–260 cm telescopic boom",
+   "About 80–140 decares (8–14 ha) per day",
+   "Tractor-mounted, stand-alone machine"
+  ],
+  "specs": [
+   [
+    "Reach",
+    "160–260 cm telescopic"
+   ],
+   [
+    "Daily output",
+    "About 8–14 ha"
+   ],
+   [
+    "Drive",
+    "Tractor"
+   ]
+  ]
+ },
+ "KDM600": {
+  "short": "Capamatik inter-row cultivator attachment for chisels and cultivators: a 50 cm sensor-guided blade that works between trees on 15 L/min tractor hydraulics.",
+  "body": [
+   "Most growers already own a chisel or field cultivator that works the alley well but cannot get close to the trunks. Capamatik closes that gap. It is an inter-row cultivator attachment that bolts onto the existing implement and adds a 50 cm blade for the strip between the trees, so the alley and the tree row are worked in the same pass.",
+   "A sensor arm detects each trunk and a single-acting hydraulic cylinder moves the blade out of the way, then lets it return into the row. Power comes from the tractor hydraulics, and the requirement is modest: 15 L/min of oil flow. That means it can be matched to practically any make and model of tractor without extra pumps.",
+   "For orchards where hand hoeing around trees takes too much labour, this in-row weeding blade is a practical way to mechanise the job with equipment you already have."
+  ],
+  "features": [
+   "Mounts on existing chisels and cultivators",
+   "50 cm in-row hoe blade",
+   "Single-acting sensor cylinder",
+   "Runs on 15 L/min tractor hydraulic flow",
+   "Works the tree row and alley together"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "15 L/min"
+   ],
+   [
+    "Sensor",
+    "Single-acting cylinder"
+   ],
+   [
+    "Blade length",
+    "50 cm"
+   ]
+  ]
+ },
+ "KDRS4": {
+  "short": "KDRS4 in-row ridging and weed control machine with 2 hydraulic cylinders. Builds even soil ridges along orchard and vineyard rows, 160–260 cm reach.",
+  "body": [
+   "The KDRS4 was developed for two jobs that often go together in orchards and vineyards: building a soil ridge along the row and keeping weeds down on it. A 4-disc ridging attachment pulls soil towards the plants and forms a regular, uniform ridge, while a depth adjustment wheel helps keep the working depth consistent.",
+   "Two hydraulic cylinders move the working unit, and the boom works 160–260 cm to the right of the tractor centre. The tractor needs at least 2 hydraulic outlets; 4 are recommended for the cylinder function.",
+   "The frame also takes optional tools, so the same machine can be used outside the ridging season: the KDR203 tractor mower, the KDM300 and KDM300EKO branch sweepers and the KS100 Star hoe."
+  ],
+  "features": [
+   "Ridge building and weed control in one pass",
+   "4-disc ridging attachment for uniform ridges",
+   "2 hydraulic cylinders",
+   "160–260 cm reach from tractor centre",
+   "Optional mower, branch sweeper and star hoe"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended)"
+   ],
+   [
+    "Reach",
+    "160–260 cm right of tractor centre"
+   ],
+   [
+    "Options",
+    "KDR203 mower, KDM300 / KDM300EKO sweeper, KS100 star hoe"
+   ]
+  ]
+ },
+ "KDR203": {
+  "short": "KDR203 tractor mower attachment for ROTO and KM1 carriers. Hydraulic mower for cutting grass and weeds along tree and vine rows in orchards and vineyards.",
+  "body": [
+   "The KDR203 turns a ROTO or KM1 carrier into a hydraulic tractor mower for the tree row. It cuts grass and weeds along and between trees and vines, where a standard alley mower cannot reach.",
+   "It runs from the tractor hydraulics, or from a carrier chassis fitted with its own hydraulic distributor. Growers who own a ROTO inter-row cultivator can use the same chassis for mowing once the cultivation season is over."
+  ],
+  "features": [
+   "Hydraulic in-row mower attachment",
+   "Fits ROTO chassis",
+   "Fits KM1 chassis",
+   "Runs on tractor or carrier hydraulics"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics or carrier chassis with hydraulic distributor"
+   ],
+   [
+    "Fits",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM300": {
+  "short": "KDM300 branch sweeper attachment for ROTO and KM1 carriers. Clears pruning wood from the tree row, driven by tractor hydraulics or a carrier chassis.",
+  "body": [
+   "After pruning, cut branches lie under the trees where they are hard to reach. The KDM300 branch sweeper attachment sweeps them out from the row so they can be collected or shredded in the alley.",
+   "It is compatible with the ROTO and KM1 and is powered either by tractor hydraulics or by an attachment carrier chassis with a hydraulic distributor."
+  ],
+  "features": [
+   "Branch sweeper for pruning wood",
+   "Compatible with ROTO and KM1",
+   "Runs from tractor hydraulics",
+   "Fits carrier chassis with hydraulic distributor"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics or carrier chassis"
+   ],
+   [
+    "Fits",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM300EKO": {
+  "short": "KDM300EKO branch sweeper attachment, the Eco version for ROTO and KM1. Sweeps pruning wood out from under the trees using tractor or chassis hydraulics.",
+  "body": [
+   "The KDM300EKO is the Eco version of the KDM300 branch sweeper. It does the same job, sweeping pruned branches out from under the trees so they can be gathered or shredded in the alley.",
+   "It is compatible with the ROTO and KM1 and takes its power from the tractor hydraulics or from an attachment carrier chassis fitted with a hydraulic distributor."
+  ],
+  "features": [
+   "Eco version of the KDM300",
+   "Sweeps pruning wood from the row",
+   "Compatible with ROTO and KM1",
+   "Tractor or carrier chassis hydraulics"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics or carrier chassis"
+   ],
+   [
+    "Fits",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KCP80F": {
+  "short": "KCP80F road sweeping brush attachment with hydraulic motor included. Runs from tractor hydraulics or a carrier chassis with a hydraulic distributor.",
+  "body": [
+   "The KCP80F is a sweeping brush attachment for clearing roads and paved areas around the farm. The hydraulic motor that drives the brush is included, so there is no need to source one separately.",
+   "It is powered either from the tractor's hydraulics or from an attachment carrier chassis fitted with a hydraulic distributor. That makes it a practical addition for growers who already run hydraulic implements and want to keep yards and access roads clean."
+  ],
+  "features": [
+   "Road sweeping brush attachment",
+   "Hydraulic motor included",
+   "Runs from tractor hydraulics",
+   "Fits carrier chassis with hydraulic distributor"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics or carrier chassis with hydraulic distributor"
+   ],
+   [
+    "Motor",
+    "Hydraulic, included"
+   ]
+  ]
+ },
+ "KDM505": {
+  "short": "KDM505 light carrier chassis for mower and sweeper attachments, fitted with a single cylinder. A simple base for side-mounted orchard tools.",
+  "body": [
+   "The KDM505 is a light-type chassis designed to carry mower and sweeper attachments. It works with a single cylinder, so there is only one to operate and look after.",
+   "Choose it when the work in your orchard is mowing and sweeping rather than soil cultivation, and you want a straightforward, lightweight carrier for those attachments on the side of the tractor."
+  ],
+  "features": [
+   "Light-type carrier chassis",
+   "For mower and sweeper attachments",
+   "Fitted with a single cylinder",
+   "Straightforward, light construction"
+  ],
+  "specs": [
+   [
+    "Cylinders",
+    "1"
+   ]
+  ]
+ },
+ "KDM505P": {
+  "short": "KDM505P light carrier chassis with two hydraulic cylinders, built to carry tractor mower and branch sweeper attachments along orchard and vineyard rows.",
+  "body": [
+   "The KDM505P is the twin-piston version of the light KDM505 carrier chassis. It holds a mower or sweeper attachment at the side of the tractor, so a single frame can handle grass in summer and pruning waste after the winter cut.",
+   "The second hydraulic cylinder adds one more movement for placing the working head. That extra adjustment matters in rows where trunk spacing, ground level or canopy height change, and you need to set the mower or brush more carefully than a single-cylinder frame allows."
+  ],
+  "features": [
+   "Two hydraulic cylinders for head positioning",
+   "Light-duty carrier chassis",
+   "Carries tractor mower attachments",
+   "Carries branch sweeper attachments"
+  ],
+  "specs": [
+   [
+    "Cylinders",
+    "2"
+   ]
+  ]
+ },
+ "KDM505T": {
+  "short": "Steel balance wheel set for the KDM505 and ROTO chassis. Supports the outer end of the frame so the attachment keeps an even working height in the row.",
+  "body": [
+   "This steel balance wheel set fits the KDM505 and ROTO carrier chassis. It supports the outer end of the frame, where the attachment works, and lets the tool follow the ground at a steady height instead of digging in or riding up on uneven rows.",
+   "Fitting the wheels is a practical upgrade for growers who work long rows with changing ground, or who want more consistent results from the mower, sweeper or cultivator head."
+  ],
+  "features": [
+   "Steel balance wheels",
+   "Fits KDM505 chassis",
+   "Fits ROTO chassis",
+   "Helps hold an even working height"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "KDM505, ROTO chassis"
+   ]
+  ]
+ },
+ "E5500": {
+  "short": "Smart petrol tiller with a 6.5 hp engine and 90 cm working width. Four-gear plus belt drive for slopes and hard ground; 62 kg, forward and reverse.",
+  "body": [
+   "The Smart E5500 is a petrol tiller for small plots, orchards and places where a tractor cannot work. A 6.5 hp engine drives the tines through a four-gear system combined with a belt transmission, giving strong tilling on slopes and in ground that is hard to work.",
+   "It tills a 90 cm strip and has one forward and one reverse gear, which makes it easier to back out of tight corners between trees. At 62 kg, it remains a compact machine for a single operator.",
+   "Small tillers are often used close to trees and saplings, so the E5500 has side guards designed not to damage a tree or sapling if the machine knocks against it during work in the row."
+  ],
+  "features": [
+   "6.5 hp petrol engine",
+   "90 cm working width",
+   "Four-gear plus belt transmission",
+   "1 forward and 1 reverse gear",
+   "Weighs 62 kg in total",
+   "Side guards that protect trees and saplings"
+  ],
+  "specs": [
+   [
+    "Engine",
+    "6.5 hp petrol"
+   ],
+   [
+    "Working width",
+    "90 cm"
+   ],
+   [
+    "Gears",
+    "1 forward, 1 reverse"
+   ],
+   [
+    "Weight",
+    "62 kg"
+   ]
+  ]
+ },
+ "X75S": {
+  "short": "X75S short earth auger for planting with a cordless drill. 7.5 cm wide, 25 cm long; drills neat holes for seedlings, flowers and vegetables in beds and pots.",
+  "body": [
+   "Planting out a tray of seedlings by hand is slow work. The X75S planting auger fits a cordless drill and bores a neat 7.5 cm hole with each push, so rows of vegetables, flowers and young plants go in faster and with less effort.",
+   "The 25 cm length is handy in raised beds, pots and borders where you do not need depth. Use a cordless drill of 14 V or more for smooth work. Made in Türkiye."
+  ],
+  "features": [
+   "7.5 cm diameter",
+   "25 cm length for beds and pots",
+   "Fits cordless drills, 14 V+ recommended",
+   "Speeds up planting seedlings"
+  ],
+  "specs": [
+   [
+    "Diameter",
+    "7.5 cm"
+   ],
+   [
+    "Length",
+    "25 cm"
+   ],
+   [
+    "Power",
+    "Drill, 14 V+ recommended"
+   ]
+  ]
+ },
+ "X75L": {
+  "short": "X75L long earth auger for planting, driven by a cordless drill. 7.5 cm wide and 45 cm long for deeper holes for saplings, seedlings and bulbs in the garden.",
+  "body": [
+   "Chuck the X75L into a cordless drill and you have a planting auger that digs clean planting holes with less effort than a trowel. It is 7.5 cm wide and 45 cm long, so it reaches deeper than the short version, which helps with saplings and larger bulbs.",
+   "Use it for seedlings, vegetables, flowers and other plants when there are many holes to make. A cordless drill of 14 V or more is recommended for smooth work. Made in Türkiye."
+  ],
+  "features": [
+   "7.5 cm diameter",
+   "45 cm long for deeper holes",
+   "Fits cordless drills, 14 V+ recommended",
+   "For seedlings, vegetables and flowers"
+  ],
+  "specs": [
+   [
+    "Diameter",
+    "7.5 cm"
+   ],
+   [
+    "Length",
+    "45 cm"
+   ],
+   [
+    "Power",
+    "Drill, 14 V+ recommended"
+   ]
+  ]
+ }
 }

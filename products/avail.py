@@ -10,6 +10,7 @@ def slugify(t):
 def load_tr(lang):
     d = {}
     for f in sorted(glob.glob(os.path.join(ROOT, "desc_i18n", lang, "*.json"))):
+        if os.path.basename(f) == "hullers.json": continue   # superseded by g1..g5 (Dec 2026 rewrite)
         d.update(json.load(open(f, encoding="utf-8")))
     return d
 

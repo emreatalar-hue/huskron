@@ -13,8 +13,9 @@ def slug(t):
     return '-'.join(out)
 def cut(t,n):
     if len(t)<=n:return t
-    t=t[:n].rsplit(' ',1)[0].rstrip(' ,;–-(')
-    return t
+    w=t[:n].rsplit(' ',1)[0].rstrip(' ,;–-(').split(' ')
+    while len(w)>2 and (w[-1].lower().strip(',;:') in ('a','an','and','or','of','for','with','to','the','in','on','by','from','at','as') or w[-1] in ('–','-','/')): w.pop()
+    return ' '.join(w).rstrip(' ,;–-(')
 used=set();prods=[];man=[]
 for r in rows:
     s=r['SKU'];d=D[s];name=r['Name']

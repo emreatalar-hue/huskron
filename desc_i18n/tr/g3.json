@@ -1,0 +1,2450 @@
+{
+ "KDM505P": {
+  "name": "KDM505P – Hafif Tip Traktör Tırpanı ve Dal Süpürme Şasisi (Çift Pistonlu)",
+  "short": "KDM505P çift hidrolik pistonlu hafif tip taşıyıcı şasi. Bağ ve meyve bahçesi sıralarında traktör tırpanı ve dal süpürme ataşmanlarını taşımak için üretilmiştir.",
+  "body": [
+   "KDM505P, hafif tip KDM505 taşıyıcı şasinin çift pistonlu versiyonudur. Traktör tırpanı ya da dal süpürme ataşmanını traktörün yanında taşır; böylece tek bir şasiyle yazın ot biçilir, kış budamasından sonra da budama artıkları toplanır.",
+   "İkinci hidrolik piston, çalışma kafasını konumlandırmak için bir hareket daha ekler. Ağaç aralığının, zemin seviyesinin veya taç yüksekliğinin değiştiği sıralarda bu ek ayar önemlidir; tırpanı ya da fırçayı tek pistonlu bir şasinin izin verdiğinden daha hassas ayarlamanız gerekir."
+  ],
+  "features": [
+   "Kafa konumlandırma için iki hidrolik piston",
+   "Hafif tip taşıyıcı şasi",
+   "Traktör tırpanı ataşmanlarını taşır",
+   "Dal süpürme ataşmanlarını taşır"
+  ],
+  "specs": [
+   [
+    "Piston sayısı",
+    "2"
+   ]
+  ]
+ },
+ "KDM505T": {
+  "name": "KDM505T – KDM505 ve ROTO Şasi ile Uyumlu Çelik Denge Tekerleği Seti",
+  "short": "KDM505 ve ROTO şasiler için çelik denge tekerleği seti. Şasinin dış ucunu taşır; böylece ataşman sırada eşit çalışma yüksekliğini korur.",
+  "body": [
+   "Bu çelik denge tekerleği seti, KDM505 ve ROTO taşıyıcı şasilere uyar. Ataşmanın çalıştığı şasinin dış ucunu taşır ve engebeli sıralarda aletin toprağa gömülmesini ya da yukarı kalkmasını önleyerek zemini sabit bir yükseklikte izlemesini sağlar.",
+   "Zemini değişken, uzun sıralarda çalışan ya da tırpan, süpürge veya duyargalı çapa makinesi kafasından daha istikrarlı sonuç almak isteyen üreticiler için tekerlek takmak pratik bir yükseltmedir."
+  ],
+  "features": [
+   "Çelik denge tekerlekleri",
+   "KDM505 şasiye uyar",
+   "ROTO şasiye uyar",
+   "Eşit çalışma yüksekliğini korumaya yardımcı olur"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "KDM505, ROTO şasi"
+   ]
+  ]
+ },
+ "KDM600": {
+  "name": "Çapamatik – Çizel ve Kültivatörler İçin Duyargalı Çapa Aparatı",
+  "short": "Çizel ve kültivatörlere takılan Çapamatik duyargalı çapa aparatı: ağaç aralarında çalışan 50 cm bıçak, 15 L/dk traktör hidroliğiyle çalışır.",
+  "body": [
+   "Üreticilerin çoğunda sıra arasını iyi işleyen ama ağaç gövdesine yaklaşamayan bir çizel ya da kültivatör zaten vardır. Çapamatik bu boşluğu kapatır. Mevcut ekipmana cıvatayla bağlanan bir duyargalı çapa aparatıdır ve ağaçların arasındaki şerit için 50 cm’lik bir bıçak ekler; böylece sıra arası ve ağaç sırası aynı geçişte işlenir.",
+   "Duyarga kolu her ağaç gövdesini algılar, tek etkili hidrolik piston bıçağı yoldan çeker, ardından tekrar sıraya girmesini sağlar. Güç traktör hidroliğinden alınır ve ihtiyaç mütevazıdır: 15 L/dk yağ debisi. Bu sayede ek pompa gerekmeden hemen her marka ve model traktörle kullanılabilir.",
+   "Ağaç diplerini elle çapalamanın çok işçilik gerektirdiği bahçelerde bu sıra üzeri ot temizleme bıçağı, işi elinizdeki ekipmanla makineleştirmenin pratik bir yoludur."
+  ],
+  "features": [
+   "Mevcut çizel ve kültivatörlere takılır",
+   "50 cm sıra üzeri çapa bıçağı",
+   "Tek etkili duyarga pistonu",
+   "15 L/dk traktör hidrolik debisiyle çalışır",
+   "Ağaç sırasını ve sıra arasını birlikte işler"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "15 L/dk"
+   ],
+   [
+    "Duyarga",
+    "Tek etkili piston"
+   ],
+   [
+    "Bıçak uzunluğu",
+    "50 cm"
+   ]
+  ]
+ },
+ "KDMSETYAP": {
+  "name": "EKO Duyargalı Çapa Makinesi (İstediğiniz Ataşmanlarla Kendi Makinenizi Oluşturun)",
+  "short": "Kendi EKO duyargalı çapa makinenizi oluşturun: 160–260 cm erişimli duyargalı şasi; sıralarınıza uygun disk, boğaz doldurma, ot bıçağı veya pulluk ile.",
+  "body": [
+   "Hiçbir bahçenin düzeni bir diğerine benzemez. Ağaç aralığı, bağ direkleri, toprak tipi ve traktör büyüklüğü hangi aletin uygun olduğunu değiştirir. Bu EKO duyargalı çapa makinesi siparişe göre yapılandırılır: duyargalı şasiden başlar, sıralarınıza uyan ataşmanları seçersiniz.",
+   "Seçenekler arasında 3’lü, 4’lü ve 5’li disk grupları, 2 ve 3 gövdeli kapama (boğaz doldurma) ataşmanları, kısa ve uzun ot kökü kesme bıçakları ve pulluk seti bulunur. Kol, traktör orta hattının 160–260 cm sağında çalışır; çift etkili duyarga pistonu aleti her ağaç gövdesinin etrafından geçirip tekrar sıraya sokar. Böylece yanınızda yürüyen ikinci bir kişiye gerek kalmadan bitkilere yakın çapa yapabilirsiniz.",
+   "Traktör tarafında en az 2 hidrolik çıkış gerekir; piston fonksiyonunu kullanmak için 4 çıkış önerilir. Hidrolik duyarga valfi 4 yıl, mekanik parçalar 1 yıl garantilidir."
+  ],
+  "features": [
+   "Seçtiğiniz ataşmanlarla yapılandırılır",
+   "Çift etkili hidrolik duyarga",
+   "Traktör merkezinden 160–260 cm kol erişimi",
+   "En az 2 hidrolik çıkış, 4 önerilir",
+   "Duyarga valfine 4 yıl, mekaniğe 1 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin 160–260 cm sağı"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik 1 yıl"
+   ]
+  ]
+ },
+ "KDR100": {
+  "name": "ROTO KDR100 – Duyargalı Çapa Makinesi Duyargalı Şasisi (Ataşmansız)",
+  "short": "ROTO KDR100 duyargalı çapa makinesi şasisi, ataşmansız gönderilir. Çift etkili duyarga, 160–260 cm kol erişimi ve 30 L/dk hidrolik debi ihtiyacı.",
+  "body": [
+   "KDR100, eksiksiz bir duyargalı çapa makinesinin üzerine kurulduğu çıplak ROTO duyargalı şasidir. Hangi aletleri istediğini zaten bilen ya da sabit bir set almak yerine ataşmanları zamanla eklemeyi planlayan üreticilere uygundur.",
+   "Kol, traktör merkezinin 160–260 cm sağına uzanır. Duyarga kolu bir ağaç gövdesine ya da bağ direğine değdiğinde çift etkili piston aleti dışarı çeker, engel geçilince tekrar sıraya sokar. Bu sayede çapa, kabuğa ve köklere zarar vermeden bitkilere yakın yapılabilir.",
+   "Traktör tarafında şasi 30 L/dk hidrolik yağ debisi ve en az 2 hidrolik çıkış ister; uzatma pistonu için 4 çıkış önerilir. Duyarga sistemi 4 yıl garantilidir."
+  ],
+  "features": [
+   "Çıplak duyargalı şasi, ataşmanlar dahil değildir",
+   "Çift etkili hidrolik duyarga",
+   "Traktör merkezinden 160–260 cm erişim",
+   "30 L/dk hidrolik debi ihtiyacı",
+   "Duyarga sistemine 4 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik ihtiyacı",
+    "180 bar, 30 L/dk, 2 çıkış"
+   ],
+   [
+    "Duyarga",
+    "Çift etkili piston"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin 160–260 cm sağı"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik 1 yıl"
+   ],
+   [
+    "Ataşmanlar",
+    "Dahil değildir"
+   ]
+  ]
+ },
+ "KDR101": {
+  "name": "Roto Duyargalı Çapa Makinesi (Disk Toprak Frezesi Ataşmanlı Set)",
+  "short": "Disk toprak frezesi ataşmanıyla gelen ROTO duyargalı çapa makinesi. Çift etkili duyarga, 3 fonksiyonlu kumanda kolu, bahçe sıraları için 160–260 cm erişim.",
+  "body": [
+   "Bu ROTO seti çalışmaya hazır gelir: duyargalı çapa makinesi şasisi, ağaç sırasında toprağı kabartmak ve otları kesmek için disk toprak frezesi ataşmanıyla donatılmıştır.",
+   "Kumanda, operatöre makineyi basit ve hassas biçimde yönetme imkânı veren 3 fonksiyonlu bir kolla yapılır. Kol, traktör merkezinin 160–260 cm sağına uzanır; çift etkili duyarga pistonu diski her ağaç gövdesinin etrafından geçirip tekrar sıraya getirir.",
+   "Traktör 180 bar basınç, 30 L/dk yağ debisi ve 2 hidrolik çıkış sağlamalıdır. Şasiye opsiyonel olarak başka aletler de takılabilir: 3’lü ve 4’lü disk grupları, 2 ve 3 gövdeli kapama ataşmanları, bıçak ataşmanı ve traktör tırpanı ataşmanı. Hidrolik duyarga valfi 4 yıl, mekanik parçalar 1 yıl garantilidir."
+  ],
+  "features": [
+   "Disk toprak frezesi ataşmanı dahil",
+   "3 fonksiyonlu kumanda kolu",
+   "Çift etkili duyarga pistonu",
+   "180 bar, 30 L/dk, 2 çıkış ihtiyacı",
+   "Duyarga valfine 4 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik ihtiyacı",
+    "180 bar, 30 L/dk, 2 çıkış"
+   ],
+   [
+    "Duyarga",
+    "Çift etkili piston"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin 160–260 cm sağı"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik 1 yıl"
+   ]
+  ]
+ },
+ "KDR101S": {
+  "name": "Roto Duyargalı Freze Çapa Makinesi ve Traktör Tırpanı Ataşmanı Seti",
+  "short": "ROTO duyargalı freze çapa makinesi ve KDR203 traktör tırpanı ataşmanı: ağaç sırasında baharda toprak işleme, sonra ot biçme için tek duyargalı şasi.",
+  "body": [
+   "Pek çok bahçede ağaç sırasında iki ayrı iş vardır: sezon başında çapa, otlar bastırınca da biçme. Bu set ikisini tek duyargalı şasiyle karşılar. KDR101 ROTO duyargalı çapa makinesini KDR203 traktör tırpanı ataşmanıyla birleştirir.",
+   "Aynı şasi üzerinde aletleri değiştirir, aynı kumandayı kullanırsınız. Makineyi 3 fonksiyonlu bir kumanda kolu yönetir; kol traktör merkezinin 160–260 cm sağına uzanır ve çift etkili duyarga, çalışma kafasını ağaç gövdeleri ve direklerin etrafından geçirir.",
+   "Traktör ihtiyacı 180 bar, 30 L/dk yağ debisi ve 2 hidrolik çıkıştır. Şasi için diğer seçenekler arasında 3’lü ve 4’lü disk grupları, kapama ataşmanları ve bıçak ataşmanı bulunur. Hidrolik duyarga valfi 4 yıl, mekanik parçalar 1 yıl garantilidir."
+  ],
+  "features": [
+   "KDR101 çapa ve KDR203 tırpan tek sette",
+   "Tek şasiyle çapa ve ot biçme",
+   "3 fonksiyonlu kumanda kolu",
+   "160–260 cm kol erişimi",
+   "Duyarga valfine 4 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik ihtiyacı",
+    "180 bar, 30 L/dk, 2 çıkış"
+   ],
+   [
+    "Duyarga",
+    "Çift etkili piston"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin 160–260 cm sağı"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik 1 yıl"
+   ],
+   [
+    "Set içeriği",
+    "KDR101 ROTO çapa makinesi, KDR203 tırpan"
+   ]
+  ]
+ },
+ "KDR20140": {
+  "name": "KDR20140 – Roto Duyargalı Şasi ile Uyumlu Dikey Toprak Frezesi (40 cm Çap)",
+  "short": "ROTO duyargalı şasi için 40 cm rotorlu KDR20140 dikey toprak frezesi ataşmanı. Bahçe sıralarında çalışan 70 BG altı traktörler için önerilir.",
+  "body": [
+   "KDR20140, ROTO duyargalı çapa makinesi şasisi için dikey toprak frezesi ataşmanıdır. Çatal uçları dikey eksen etrafında dönerek ağaç ve asma diplerinde toprağı parçalar ve otları toprağa karıştırır.",
+   "Bu, 40 cm çaplı versiyondur. Traktörünüz 70 BG’nin altındaysa seçmeniz gereken modeldir; 70 BG ve üzeri için aynı serideki büyük rotorlu model önerilir. Ataşman yalnızca ROTO şasi üzerinde çalışır."
+  ],
+  "features": [
+   "40 cm rotor çapı",
+   "Sıra üzeri toprak işleme için dikey çatallar",
+   "70 BG altı traktörler için önerilir",
+   "ROTO duyargalı şasiye uyar"
+  ],
+  "specs": [
+   [
+    "Rotor çapı",
+    "40 cm"
+   ],
+   [
+    "Önerilen traktör",
+    "70 BG altı traktörler"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı şasi"
+   ]
+  ]
+ },
+ "KDR20150": {
+  "name": "KDR20150 – Roto Duyargalı Şasi ile Uyumlu Dikey Toprak Frezesi (50 cm Çap)",
+  "short": "ROTO duyargalı şasi için 50 cm rotorlu KDR20150 dikey toprak frezesi. Ağaç diplerinde toprağı parçalar; 70 BG ve üzeri traktörler için önerilir.",
+  "body": [
+   "Büyük traktörler daha geniş bir rotoru çevirebilir; KDR20150 da onlar için yapılmıştır. Bu dikey toprak frezesi ROTO duyargalı şasiye takılır, ağaç ve asma diplerindeki toprağı işler, kesekleri parçalar ve otları toprağa karıştırır.",
+   "50 cm çaplı model 70 BG ve üzeri traktörler için önerilir. Traktörünüzün gücü daha düşükse 40 cm’lik versiyonu seçin."
+  ],
+  "features": [
+   "50 cm rotor çapı",
+   "Ağaç diplerini işlemek için dikey çatallar",
+   "70 BG ve üzeri traktörler için önerilir",
+   "ROTO duyargalı şasiye uyar"
+  ],
+  "specs": [
+   [
+    "Rotor çapı",
+    "50 cm"
+   ],
+   [
+    "Önerilen traktör",
+    "70 BG ve üzeri traktörler"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı şasi"
+   ]
+  ]
+ },
+ "KDR202": {
+  "name": "KDR202 – Roto Duyargalı Çapa Makinesi ile Uyumlu Bıçak Ataşmanı Seti",
+  "short": "ROTO duyargalı çapa makinesi için KDR202 çapa bıçağı ataşman seti. Ağaç sırasındaki otları toprağı devirmeden yüzeyin hemen altından keser.",
+  "body": [
+   "Otlar küçükken ve toprağın derin işlenmesi gerekmediğinde, sıranın ihtiyacı çoğu zaman sadece bir bıçaktır. KDR202 bıçak ataşmanı seti ROTO duyargalı çapa makinesine takılır ve otları yüzeyin hemen altından keser.",
+   "Bıçak toprağı devirmeden yüzeyin altında çalışır. ROTO duyargası bıçağı ağaç gövdelerinin etrafından geçirip tekrar sıraya getirir."
+  ],
+  "features": [
+   "Çapa bıçağı ataşman seti",
+   "Otları yüzeysel olarak alttan keser",
+   "Toprağı devirmez",
+   "ROTO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Tip",
+    "Çapa bıçağı"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KDR203": {
+  "name": "KDR203 – Roto ve KM1 ile Uyumlu Traktör Tırpanı Ataşmanı",
+  "short": "ROTO ve KM1 taşıyıcılar için KDR203 traktör tırpanı ataşmanı. Meyve bahçesi ve bağlarda ağaç ve asma sıraları boyunca ot biçen hidrolik tırpan.",
+  "body": [
+   "KDR203, ROTO veya KM1 taşıyıcıyı ağaç sırası için hidrolik bir traktör tırpanına dönüştürür. Standart sıra arası biçme makinesinin ulaşamadığı yerlerde, ağaç ve asmaların boyunca ve aralarında çim ve otları keser.",
+   "Traktör hidroliğinden ya da kendi hidrolik distribütörü olan bir taşıyıcı şasiden çalışır. ROTO duyargalı çapa makinesi olan üreticiler, çapa sezonu bittiğinde aynı şasiyi ot biçmek için kullanabilir."
+  ],
+  "features": [
+   "Hidrolik sıra üzeri tırpan ataşmanı",
+   "ROTO şasiye uyar",
+   "KM1 şasiye uyar",
+   "Traktör veya taşıyıcı hidroliğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği veya hidrolik distribütörlü taşıyıcı şasi"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDRS4": {
+  "name": "KDRS4 2 Pistonlu Sıra Üzeri Set Yapma ve Ot Mücadele Makinesi",
+  "short": "2 hidrolik pistonlu KDRS4 sıra üzeri set yapma ve ot mücadele makinesi. Bahçe ve bağ sıralarında düzgün toprak seti oluşturur, 160–260 cm erişim.",
+  "body": [
+   "KDRS4, bahçe ve bağlarda çoğu zaman birlikte yapılan iki iş için geliştirildi: sıra boyunca toprak seti oluşturmak ve setin üzerinde otu bastırmak. 4 diskli kapama ataşmanı toprağı bitkilere doğru çeker ve düzenli, eşit bir set oluşturur; derinlik ayar tekerleği de çalışma derinliğini sabit tutmaya yardımcı olur.",
+   "Çalışma ünitesini iki hidrolik piston hareket ettirir ve kol, traktör merkezinin 160–260 cm sağında çalışır. Traktörde en az 2 hidrolik çıkış gerekir; piston fonksiyonu için 4 çıkış önerilir.",
+   "Şasiye opsiyonel aletler de takılabildiğinden aynı makine set yapma sezonu dışında da kullanılır: KDR203 traktör tırpanı, KDM300 ve KDM300EKO dal süpürme makineleri ve KS100 Star çapa."
+  ],
+  "features": [
+   "Tek geçişte set yapma ve ot mücadelesi",
+   "Düzgün set için 4 diskli kapama ataşmanı",
+   "2 hidrolik piston",
+   "Traktör merkezinden 160–260 cm erişim",
+   "Opsiyonel tırpan, dal süpürme ve yıldız çapa"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2 (4 önerilir)"
+   ],
+   [
+    "Erişim",
+    "Traktör merkezinin 160–260 cm sağı"
+   ],
+   [
+    "Opsiyonlar",
+    "KDR203 tırpan, KDM300 / KDM300EKO dal süpürme, KS100 yıldız çapa"
+   ]
+  ]
+ },
+ "KRD2": {
+  "name": "KRD2 – ROTO Duyargalı Çapa Makinesi ile Uyumlu 2’li Diskaro Ataşmanı",
+  "short": "ROTO duyargalı çapa makinesi için KRD2 2’li diskaro ataşmanı. Sık dikimli bodur meyve bahçeleri ve bağlar için dar bir disk grubu.",
+  "body": [
+   "KRD2, ROTO serisinin en dar diskaro ataşmanıdır: ağaç ya da asma aralarındaki şeritte toprağı kabartan ve otları kesen 2 diskli bir gruptur.",
+   "Kompakt çalışma genişliği sayesinde, daha geniş bir grubun bitkileri sıkıştıracağı bodur meyve bahçeleri ve sık dikimli bağlar için önerilir. ROTO duyargalı çapa makinesine takılır."
+  ],
+  "features": [
+   "Dar sıralar için 2 diskli grup",
+   "Sırada toprağı kabartır ve otu keser",
+   "Bodur bahçeler ve sık dikimli bağlar için",
+   "ROTO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "2"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Bodur meyve bahçeleri ve sık dikimli bağlar"
+   ]
+  ]
+ },
+ "KRD3": {
+  "name": "KRD3 – ROTO Duyargalı Çapa Makinesi ile Uyumlu 3’lü Diskaro Ataşmanı",
+  "short": "ROTO duyargalı çapa makinesi için KRD3 3’lü diskaro ataşmanı. Bodur meyve bahçeleri ve dar aralıklı bağlarda toprağı kabartır, otları keser.",
+  "body": [
+   "3 diskiyle KRD3, ROTO duyargalı çapa makinesinin orta boy diskaro ataşmanıdır. Ağaçların altındaki toprak şeridini işler, yüzeydeki kaymağı kırar ve ilerlerken otları keser.",
+   "KRD3, en küçük grubun biraz üzerinde çalışma genişliği isteyen ama bitkileri sıkıştırmak istemeyen bodur meyve bahçeleri ve sık dikimli bağlar için önerilir."
+  ],
+  "features": [
+   "Sık dikim için 3 diskli grup",
+   "Yüzey kaymağını kırar, otları keser",
+   "Bodur bahçeler ve dar aralıklı bağlar için",
+   "ROTO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "3"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Bodur meyve bahçeleri ve dar aralıklı bağlar"
+   ]
+  ]
+ },
+ "KRD5": {
+  "name": "KRD5 – ROTO Duyargalı Çapa Makinesi ile Uyumlu 5’li Diskaro Ataşmanı",
+  "short": "ROTO duyargalı çapa makinesi için KRD5 5’li diskaro ataşmanı. Klasik bahçeler, zeytinlikler ile ceviz, badem ve antep fıstığı ağaçları için geniş grup.",
+  "body": [
+   "Geniş aralıklı ağaçlar işlenecek geniş bir şerit bırakır; KRD5 bu şeride göre boyutlandırılmıştır. Bu 5 diskli grup ROTO duyargalı çapa makinesine takılır, ağaçların çevresinde toprağı kabartırken otları da keser.",
+   "Klasik dikimli meyve bahçeleri, zeytinlikler ve ceviz, badem, antep fıstığı gibi sert kabuklu meyve bahçeleri için önerilen disk ataşmanıdır; fazladan diskler her geçişte daha fazla alan kaplar."
+  ],
+  "features": [
+   "Daha geniş şerit için 5 diskli grup",
+   "Zeytin, ceviz, badem ve antep fıstığı bahçeleri için",
+   "Klasik ağaç aralığına uygun",
+   "ROTO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Disk sayısı",
+    "5"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı çapa makinesi"
+   ],
+   [
+    "Kullanım alanı",
+    "Klasik bahçeler, zeytin, ceviz, badem ve antep fıstığı"
+   ]
+  ]
+ },
+ "KRDK2": {
+  "name": "KRDK2 – ROTO Duyargalı Çapa Makinesi ile Uyumlu 2’li Kapama Ataşmanı",
+  "short": "ROTO duyargalı çapa makinesi için KRDK2 2 gövdeli kapama ataşmanı. Toprağı sıraya doğru çekerek her ağaç ya da asmanın çevresinde yükseltilmiş set yapar.",
+  "body": [
+   "Kapama ya da boğaz doldurma, gevşek toprağı sıra arası tarafından bitkilere doğru çekip ağaç ve asmaların dibine yığma işidir. KRDK2 kapama ataşmanı bunu ROTO duyargalı çapa makinesine takılan 2 kapama gövdesiyle yapar.",
+   "ROTO duyargası kapama gövdelerinin ağaç gövdelerine yakın çalışıp etraflarından dönmesini sağlar; böylece set yalnızca bitki aralarında değil, sıranın tamamı boyunca oluşturulur."
+  ],
+  "features": [
+   "2 kapama gövdesi",
+   "Sıra boyunca toprak seti oluşturur",
+   "Duyarga sayesinde gövdelere yakın çalışır",
+   "ROTO duyargalı çapa makinesine uyar"
+  ],
+  "specs": [
+   [
+    "Gövde sayısı",
+    "2"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı çapa makinesi"
+   ]
+  ]
+ },
+ "KS100": {
+  "name": "KS100 Star Yıldız Tipi Bağ – Bahçe Çapa Makinesi",
+  "short": "160–260 cm teleskopik kollu KS100 Star yıldız tipi bağ bahçe çapa makinesi. Yıldız tekerlekler ağaç sırasını temizler, günde yaklaşık 80–140 dekar işler.",
+  "body": [
+   "KS100 Star, tam bir duyargalı şasiye gerek kalmadan ağaç ve asma sıralarını temiz tutmak isteyen üreticiler için tek başına çalışan yıldız tipi bir çapa makinesidir. Traktöre takılır ve siz sıra arasında ilerlerken bitkilerin altındaki şeridi işler.",
+   "Yıldız biçimli tekerlekler toprağın üst katmanında yuvarlanarak onu karıştırır ve genç otları kök salmadan söker. Etkisi yüzeysel olduğu için tek bir derin işlemeden çok, sezon boyunca düzenli geçişlere uygundur.",
+   "Kol teleskopiktir ve 160 ile 260 cm arasında ayarlanır; böylece aynı makine hem meyve bahçelerinde hem bağlarda farklı sıra aralıklarına göre ayarlanabilir. Günlük kapasite sıra uzunluğuna ve hıza bağlıdır, ancak günde yaklaşık 80–140 dekar (8–14 ha) tipik bir değerdir."
+  ],
+  "features": [
+   "Yıldız tekerlekli sıra üzeri çapa",
+   "160–260 cm teleskopik kol",
+   "Günde yaklaşık 80–140 dekar (8–14 ha)",
+   "Traktöre takılan, bağımsız makine"
+  ],
+  "specs": [
+   [
+    "Erişim",
+    "160–260 cm teleskopik"
+   ],
+   [
+    "Günlük kapasite",
+    "Yaklaşık 8–14 ha"
+   ],
+   [
+    "Tahrik",
+    "Traktör"
+   ]
+  ]
+ },
+ "KS101": {
+  "name": "KS101 – Roto ile Uyumlu Star Çapa Ataşmanı",
+  "short": "ROTO şasi için KS101 yıldız çapa ataşmanı. Yıldız biçimli tekerlekler bahçe ve bağ sıralarında toprak kaymağını kırar, genç otları söker.",
+  "body": [
+   "KS101 yıldız çapa ataşmanı ROTO duyargalı çapa makinesi şasisine uyar ve disklerinizi, kapama gövdelerinizi ya da frezenizi taşıyan aynı makineye yıldız tekerlekli ot temizliği ekler.",
+   "Yıldız biçimli tekerlekler sıra boyunca yuvarlanıp üst katmanı karıştırır; derin işleme yapmadan genç otları söker ve yüzey kaymağını kırar. Aynı ROTO şasi üzerinde, daha ağır işlemelerin arasında sık ve hafif geçişler için iyi bir alettir."
+  ],
+  "features": [
+   "Yıldız tekerlekli çapa ataşmanı",
+   "Yüzey kaymağını kırar",
+   "Genç otları söker",
+   "ROTO duyargalı şasiye uyar"
+  ],
+  "specs": [
+   [
+    "Tip",
+    "Yıldız çapa"
+   ],
+   [
+    "Uyumlu makineler",
+    "ROTO duyargalı şasi"
+   ]
+  ]
+ },
+ "ROTOSETYAP": {
+  "name": "Roto Duyargalı Çapa Makinesi (İstediğiniz Ataşmanlarla Kendi Makinenizi Oluşturun)",
+  "short": "Kendi ROTO duyargalı çapa makinenizi oluşturun: 160–260 cm erişimli duyargalı şasi; bahçenize uygun disk, kapama, bıçak veya pulluk setiyle donatılır.",
+  "body": [
+   "ROTO şasi hem disk ve kapama gövdesi gibi pasif aletlerin hem de toprak frezesi ve tırpan ataşmanı gibi tahrikli aletlerin platformudur. Sabit bir set almak yerine duyargalı çapa makinenizi ürününüze, sıra genişliğinize ve traktörünüze göre belirlersiniz.",
+   "Ataşman seçenekleri arasında 3’lü, 4’lü ve 5’li disk grupları, 2 ve 3 gövdeli kapama ataşmanları, kısa ve uzun ot kökü kesme bıçakları ve pulluk seti bulunur. Hangisini takarsanız takın hidrolik duyarga sırayı izler: bir ağaç gövdesine ya da direğe değdiğinde alet dışarı çıkar, sonra geri döner; böylece toprak her bitkiye yakın işlenir.",
+   "Kol, traktör merkezinin 160–260 cm sağına uzanır. Traktörde en az 2 hidrolik çıkış gerekir, piston fonksiyonu için 4 çıkış önerilir. Hidrolik duyarga valfi 4 yıl, mekanik parçalar 1 yıl garantilidir."
+  ],
+  "features": [
+   "Seçtiğiniz ataşmanlarla siparişe göre üretilir",
+   "Pasif ve tahrikli aletleri taşır",
+   "Hidrolik ağaç gövdesi duyargası",
+   "Traktör merkezinden 160–260 cm erişim",
+   "Duyarga valfine 4 yıl, mekaniğe 1 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2 (uzatma pistonu için 4 önerilir)"
+   ],
+   [
+    "Kol erişimi",
+    "Traktör merkezinin 160–260 cm sağı"
+   ],
+   [
+    "Garanti",
+    "Hidrolik duyarga valfi 4 yıl, mekanik 1 yıl"
+   ]
+  ]
+ },
+ "X75L": {
+  "name": "X75L Matkap İçin Fide Dikim Toprak Burgusu Uzun Model",
+  "short": "Akülü matkapla çalışan X75L uzun fide dikim toprak burgusu. 7,5 cm çap ve 45 cm boy; bahçede fidan, fide ve soğanlı bitkiler için daha derin çukur açar.",
+  "body": [
+   "X75L’yi akülü matkabın mandrenine takın; elinizde mala ile kazmaktan çok daha az zahmetle temiz dikim çukurları açan bir fide dikim burgusu olur. 7,5 cm genişliğinde ve 45 cm uzunluğundadır; kısa modelden daha derine indiği için fidanlarda ve iri soğanlı bitkilerde işe yarar.",
+   "Açılacak çok çukur olduğunda fide, sebze, çiçek ve diğer bitkiler için kullanın. Rahat çalışma için 14 V veya üzeri akülü matkap önerilir. Türkiye’de üretilmiştir."
+  ],
+  "features": [
+   "7,5 cm çap",
+   "Daha derin çukur için 45 cm boy",
+   "Akülü matkaplara uyar, 14 V ve üzeri önerilir",
+   "Fide, sebze ve çiçekler için"
+  ],
+  "specs": [
+   [
+    "Çap",
+    "7,5 cm"
+   ],
+   [
+    "Uzunluk",
+    "45 cm"
+   ],
+   [
+    "Güç kaynağı",
+    "Matkap, 14 V ve üzeri önerilir"
+   ]
+  ]
+ },
+ "X75S": {
+  "name": "X75S Matkap İçin Fide Dikim Toprak Burgusu Kısa Model",
+  "short": "Akülü matkapla çalışan X75S kısa fide dikim toprak burgusu. 7,5 cm çap, 25 cm boy; tarh ve saksılarda fide, çiçek ve sebzeler için düzgün çukur açar.",
+  "body": [
+   "Bir viyol dolusu fideyi elle dikmek yavaş bir iştir. X75S fide dikim burgusu akülü matkaba takılır ve her bastırışta düzgün bir 7,5 cm çukur açar; böylece sebze, çiçek ve genç bitki sıraları daha hızlı ve daha az zahmetle dikilir.",
+   "25 cm boyu, derinliğe ihtiyaç olmayan yükseltilmiş tarhlarda, saksılarda ve bordürlerde kullanışlıdır. Rahat çalışma için 14 V veya üzeri akülü matkap kullanın. Türkiye’de üretilmiştir."
+  ],
+  "features": [
+   "7,5 cm çap",
+   "Tarh ve saksılar için 25 cm boy",
+   "Akülü matkaplara uyar, 14 V ve üzeri önerilir",
+   "Fide dikimini hızlandırır"
+  ],
+  "specs": [
+   [
+    "Çap",
+    "7,5 cm"
+   ],
+   [
+    "Uzunluk",
+    "25 cm"
+   ],
+   [
+    "Güç kaynağı",
+    "Matkap, 14 V ve üzeri önerilir"
+   ]
+  ]
+ },
+ "SE2": {
+  "name": "SE2 Defne Yaprağı Silkme Dökme Makinesi",
+  "short": "220 V ev elektriğiyle çalışan SE2 defne yaprağı silkme makinesi. Hasat edilen dallardan yaprağı ayırır; tek operatör birkaç işçinin işini yapar.",
+  "body": [
+   "Kesilen dallardan defne yaprağını elle ayırmak, defne yaprağı üretiminin en yavaş adımlarından biridir. SE2 defne yaprağı silkme makinesi bu adımı makineleştirir: hasat edilen dallar makineye verilir, makine silkeleyerek yaprakları daldan ayırır.",
+   "Asıl kazanç işçiliktir. Normalde birkaç işçi gerektiren işi tek kişi yorulmadan yapabilir; ayrılan yaprak da daha düzgün çıkar ve kurutma ile ayıklamaya giden partinin kalitesini artırır.",
+   "SE2 normal 220 V monofaze ev elektriğiyle çalışır; bu nedenle trifaze hatta ya da traktöre gerek kalmadan bir çiftlik deposunda veya paketleme alanında kurulabilir. Makine 2 yıl garantiyle teslim edilir."
+  ],
+  "features": [
+   "Defne yaprağını daldan ayırır",
+   "Tek operatör birkaç işçinin yerini tutar",
+   "220 V ev elektriğiyle çalışır",
+   "2 yıl garantiyle teslim edilir"
+  ],
+  "specs": [
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Ürün",
+    "Defne"
+   ]
+  ]
+ },
+ "DP220": {
+  "name": "DP220 Traktörle Çalışan Dal Parçalama Makinesi",
+  "short": "Çekiç bıçaklı, 217 cm çalışma genişliğinde DP220 traktörle çalışan dal parçalama makinesi. Budama dalı, ot ve sap için kuyruk milli malçör, 740 kg.",
+  "body": [
+   "Kış budamasından sonra sıra aralarında kalan dalların bir yere gitmesi gerekir. DP220 dal parçalama makinesi onları olduğu yerde malça dönüştürür; taşımaya ya da yakmaya gerek kalmaz, organik madde de toprağa geri döner.",
+   "Çok amaçlı bir makinedir: çekiç bıçaklar dalları parçalar, ama aynı zamanda çimi, otları ve bitki saplarını da keser; böylece aynı makine sezon boyunca savurmalı biçme makinesi olarak kullanılabilir.",
+   "DP220 traktörün üç nokta askı sistemine bağlanır ve gücünü kuyruk milinden alır. Çalışma genişliği 217 cm, dış ölçüleri 229 cm genişlik, 141 cm uzunluk ve 108 cm yüksekliktir; toplam ağırlığı 740 kg’dır. Hem budama artıklarını hem sıra arası bitki örtüsünü tek makine hallettiği için bağlanacak ve bakımı yapılacak bir ekipman eksilir."
+  ],
+  "features": [
+   "Dal, ot ve sap için çekiç bıçaklar",
+   "217 cm çalışma genişliği",
+   "Kuyruk mili tahriki, üç nokta askı bağlantısı",
+   "740 kg toplam ağırlık"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili"
+   ],
+   [
+    "Çalışma genişliği",
+    "217 cm"
+   ],
+   [
+    "Ölçüler",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Bıçak tipi",
+    "Çekiç"
+   ],
+   [
+    "Ağırlık",
+    "740 kg"
+   ]
+  ]
+ },
+ "DT230": {
+  "name": "DT230 Meyve Bahçeleri ve Bağlar İçin Dal Toplama Ekipmanı",
+  "short": "Bahçe ve bağlar için 135–230 cm ayarlı çalışma genişliğine sahip DT230 dal toplama makinesi. Budama dallarını parçalama makinesi için tek sırada toplar.",
+  "body": [
+   "Sıra arasına dağılmış budama dalları parçalamayı yavaşlatır ve kaldırmayı zorlaştırır. DT230 dal toplama makinesi bu dalları traktörün arkasında tek bir sıra hâlinde toplar; dal parçalama makinesi ya da yükleme için hazır hâle getirir.",
+   "Traktörün üç nokta askı sistemine bağlanır, hidrolik hortumları traktörün çıkışlarına takılır. Yan kanatlar kolayca sökülüp takılabilir; böylece sıra aralığına göre 135 cm ya da 230 cm genişlikte çalışabilirsiniz.",
+   "Budama artıklarını her yıl parçalayan bahçe ve bağlarda önce toplamak, parçalama makinesinin sıra arasında dal kovalamak yerine tek ve düzgün bir sırada çalışması demektir. Ayrıca çapa makinelerinin ve ilaçlama makinelerinin açık bir yola ihtiyaç duyduğu bahar işleri başlamadan dalları ağaç sırasından uzak tutar."
+  ],
+  "features": [
+   "135–230 cm ayarlı çalışma genişliği",
+   "Sökülebilir yan kanatlar",
+   "Üç nokta askı bağlantısı",
+   "Traktör hidroliğini kullanır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "3 nokta askı + traktör hidroliği"
+   ],
+   [
+    "Çalışma genişliği",
+    "135–230 cm ayarlı"
+   ]
+  ]
+ },
+ "KDT100S": {
+  "name": "KDT100S – Meyve Bahçeleri ve Bağlar İçin Dal Süpürme Makinesi (Traktör Arkası Fırça)",
+  "short": "Bahçe ve bağlar için traktör arkası KDT100S dal süpürme makinesi. Esnek PVC parmaklar budama dallarını ağaç altından sıra arasına süpürür; 15 L/dk hidrolik.",
+  "body": [
+   "Ağaç tacının altına düşen budama dalları, parçalama makinesinin en zor ulaştığı yerdir. KDT100S dal süpürme makinesi bu dalları ağaç sırasından traktör yoluna süpürür; orada parçalanabilir ya da toplanabilir.",
+   "İşi esnek PVC parmaklar yapar. İnce çırpıları ve yaprakları, hatta 15 cm kalınlığa kadar kalın dalları ağaçlara zarar vermeden sıra arasına süpürürler. Süpürge, traktörün arkasında 160 ile 260 cm arasında ayarlanan teleskopik bir kola takılıdır ve traktör merkezinin en fazla 200 cm sağına uzanır.",
+   "Traktör hidroliğiyle çalışır ve 15 L/dk yağ debisi ister. Traktörde en az 2 hidrolik çıkış bulunmalıdır; 4 çıkış önerilir. Parçalamadan önce sıraları temizlemenin ekonomik bir yoludur."
+  ],
+  "features": [
+   "Esnek PVC süpürme parmakları",
+   "15 cm kalınlığa kadar dalları süpürür",
+   "160–260 cm teleskopik kol",
+   "15 L/dk traktör hidroliğiyle çalışır",
+   "En az 2 hidrolik çıkış, 4 önerilir"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "15 L/dk"
+   ],
+   [
+    "Kol",
+    "160–260 cm teleskopik"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 200 cm sağı"
+   ]
+  ]
+ },
+ "KDT100SEKO": {
+  "name": "KDT100SEKO – Traktör Arkası Dal Süpürme Makinesi",
+  "short": "Traktör arkası KDT100SEKO dal süpürme makinesi, EKO versiyon. 160–260 cm teleskopik kolla budama dallarını ağaç ve asma altından sıra arasına alır.",
+  "body": [
+   "KDT100SEKO, traktör arkası dal süpürme makinesinin EKO modelidir. Budama dallarını ağaç sırasından sıra arasına taşıyıp parçalama makinesine hazırlama işini aynı şekilde yapar ve bu iş için sade bir makine isteyen üreticilere uygundur.",
+   "Süpürge traktörün arkasında, 160 ile 260 cm arasında ayarlanan teleskopik bir kolda durur ve traktör merkezinin 200 cm sağına kadar uzanır; böylece farklı sıra aralıklarına göre ayarlanabilir.",
+   "Hidrolik ihtiyacı düşüktür: traktörden 15 L/dk yağ debisi. En az 2 hidrolik çıkış gerekir, 4 çıkış önerilir. Bir dal parçalama makinesiyle birlikte kullanarak budama artıklarını iki hızlı geçişte toplayıp malçlayabilir, ağaç sırasını bahar işlerine temiz bırakabilirsiniz."
+  ],
+  "features": [
+   "EKO traktör arkası dal süpürme makinesi",
+   "160–260 cm teleskopik kol",
+   "Traktör merkezinden 200 cm’ye kadar erişim",
+   "15 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "15 L/dk"
+   ],
+   [
+    "Kol",
+    "160–260 cm teleskopik"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 200 cm sağı"
+   ]
+  ]
+ },
+ "KDT110": {
+  "name": "KDT110 – Traktör Önü Tek Yönlü Dal Süpürme Makinesi",
+  "short": "Hidrolik kumanda kollu, traktör önü KDT110 tek yönlü dal süpürme makinesi. PVC fırçalar budama dallarını sıra arasına süpürür; 110–180 cm teleskopik kol.",
+  "body": [
+   "Dal süpürme makinesini traktörün önüne takmak, fırçaları sürücünün görebileceği yere koyar. KDT110 bu şekilde çalışır: budanmış dalları bağ ve meyve bahçesi sıralarından süpürür ve sıra arasının ortasında toplar.",
+   "Fırçaları özel olarak üretilmiş PVC malzemedendir. Çalışma kolu, traktör merkezinden ölçülerek 110 cm ile 180 cm arasında uzayıp kısalır; böylece fırçalar sıraya göre ayarlanabilir, sıra başında ya da engellerin çevresinde içeri çekilebilir. Önden bağlantı, arka askıyı da başka ekipmanlar için boş bırakır. Hareketler hidrolik bir kumanda koluyla yapılır.",
+   "KDT110 tek yönlü bir süpürme makinesidir; traktör hidroliğiyle çalışır ve 15 L/dk yağ debisi ister."
+  ],
+  "features": [
+   "İyi görüş için traktör önüne takılır",
+   "Tek yönlü süpürme",
+   "110–180 cm teleskopik kol",
+   "Hidrolik kumanda kolu",
+   "15 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "15 L/dk"
+   ],
+   [
+    "Kol",
+    "110–180 cm teleskopik"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 180 cm sağı"
+   ]
+  ]
+ },
+ "KDT112": {
+  "name": "KDT112 – Traktör Önü Çift Yönlü Çalışan Dal Süpürme Makinesi",
+  "short": "Hidrolik kumanda kollu, traktör önü KDT112 çift yönlü dal süpürme makinesi. PVC fırçalar budama dallarını iki taraftan sıra arasına toplar; 20 L/dk hidrolik.",
+  "body": [
+   "KDT112, traktör önü dal süpürme makinesi ailesinin çift yönlü üyesidir. Traktörün önüne takılır ve hidroliğiyle çalışır; bağ ve bahçe sıralarındaki budanmış dalları sıra arasının ortasında toplar, siz ilerlerken iki tarafı birden temizler.",
+   "Fırçalar özel olarak üretilmiş PVC’dendir. Çalışma kolu, traktör merkezinden ölçülerek 220 cm ile 330 cm arasında uzayıp kısalır; bu da makineyi daha geniş sıra aralıklarına uygun kılar. Tüm hareketler hidrolik bir kumanda koluyla yapılır.",
+   "Makine 20 L/dk hidrolik yağ debisi ister. Uzun sıralarda budama artığı olan üreticiler için iki tarafı tek geçişte çalışmak, parselde yapılan tur sayısını azaltır ve parçalama makinesinin daha erken girmesini sağlar."
+  ],
+  "features": [
+   "Traktör önü çift yönlü süpürme makinesi",
+   "İki tarafı da sıra arasına temizler",
+   "220–330 cm çalışma kolu",
+   "Hidrolik kumanda kolu",
+   "20 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ]
+  ]
+ },
+ "DP220X": {
+  "name": "DP220X Traktörle Çalışan Dal Parçalama Makinesi",
+  "short": "Kayar pistonlu hidrolik yan üniteye sahip DP220X dal parçalama ve biçme makinesi. 15 cm’ye kadar dalları parçalar, ağaç diplerindeki otu keser; 820 kg.",
+  "body": [
+   "DP220X dal parçalama makinesi tek geçişte iki iş yapar. Çekiç bıçaklı ana rotoru 15 cm kalınlığa kadar budama dallarını öğütür; aynı makine sıra arasında çim biçme makinesi olarak da çalışır.",
+   "Standart DP220’den farkı, kayar piston üzerindeki hidrolik biçme ataşmanıdır. Kesimi ana rotorun ötesine uzatır ve ağaçlara doğru uzanarak, sabit bir malçörün biçilmeden bıraktığı şeritte, gövde diplerinde büyüyen otları keser. Kayar piston, operatörün yan üniteyi ağaç gövdelerinin çevresinde içeri ve dışarı hareket ettirmesini sağlar.",
+   "DP220X traktör kuyruk milinden çalışır ve yan ünite için 2 hidrolik çıkış ister. Dış ölçüleri 229 cm genişlik, 141 cm uzunluk ve 108 cm yüksekliktir; ağırlığı 820 kg’dır."
+  ],
+  "features": [
+   "15 cm’ye kadar dalları parçalar",
+   "Ana rotorda çekiç bıçaklar",
+   "Ağaç dipleri için hidrolik yan ünite",
+   "Kuyruk mili tahriki ve 2 hidrolik çıkış",
+   "820 kg toplam ağırlık"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör kuyruk mili + 2 hidrolik çıkış"
+   ],
+   [
+    "Çalışma genişliği",
+    "217 cm + 60 cm"
+   ],
+   [
+    "Ölçüler",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Bıçak tipi",
+    "Çekiç"
+   ],
+   [
+    "Ağırlık",
+    "820 kg"
+   ]
+  ]
+ },
+ "ECR250": {
+  "name": "ECOROLLER – Ot Malçlama ve Anız Kırma Makinesi",
+  "short": "Ot malçlama ve anız kırma için ECOROLLER bastırma silindiri; 250 cm çalışma genişliğinden 150 cm’ye katlanır. Örtü bitkileri için 900 kg traktör silindiri.",
+  "body": [
+   "Silindirle bastırıp ezme, örtü bitkilerini ve otları toprak işlemeden ya da herbisit kullanmadan kontrol etmenin bir yoludur. ECOROLLER traktörle tarlada çekilir, bitkileri yatırır ve saplarını ezer; böylece bitkiler yüzeyde bir malç tabakası oluşturur.",
+   "Bu örtü toprağı gölgeler, yeni ot çıkışını bastırır ve nemi tutmaya yardımcı olur. Aynı silindir hasattan sonra anızı da kırar; bu yüzden hem bahçe tabanı yönetimine hem tarla ekim nöbetine uyar.",
+   "Açıkken çalışma genişliği 250 cm’dir; tarlalar arasında taşıma ve kapılardan geçiş için makine 150 cm’ye kapanır. Makine 900 kg ağırlığındadır. Örtü bitkilerini ve otları mekanik yolla yöneten, toprağı çıplak bırakmak yerine yüzeyde malç tabakası isteyen üreticiler için uygun bir ot malçlama makinesidir."
+  ],
+  "features": [
+   "Ot malçlama ve anız kırma",
+   "Açık 250 cm, kapalı 150 cm",
+   "900 kg ağırlık",
+   "Traktörle çekilen ezici silindir"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör"
+   ],
+   [
+    "Çalışma genişliği",
+    "Katlı 150 cm, açık 250 cm"
+   ],
+   [
+    "Ağırlık",
+    "900 kg"
+   ]
+  ]
+ },
+ "KCP80": {
+  "name": "KCP80 Traktörle Çalışan Kaldırım ve Kilit Taşı Otu Temizleme Biçme Makinesi",
+  "short": "Traktörle çalışan KCP80 kaldırım otu temizleme makinesi. 160–260 cm teleskopik yan kolla bordür, yol ve kilit taşlarındaki otu ve kiri fırçalar.",
+  "body": [
+   "Bordür, kaldırım ve kilit taşı derzlerinde biten otları elle temizlemek yavaştır ve otlar her sezon geri gelir. KCP80, tam da bu sorun için belediyeler, çiftlik avluları, siteler ve taş döşeli çalışma alanları için üretilmiş, traktöre takılan bir süpürme ve ot sökme makinesidir.",
+   "Fırça kafası, 160 ile 260 cm arasında ayarlanan teleskopik bir yan kolla çalışır ve traktör merkezinin en fazla 200 cm sağına uzanır. Böylece traktör yolda ya da avluda kalırken kafa bordür hattını veya döşeme kenarını izler.",
+   "Bağlantı hızlıdır: makine traktörün üç nokta askı sistemine takılır ve çalışmaya hazırdır. 20 L/dk yağ debisiyle traktör hidroliğinden çalışır; en az 2 hidrolik çıkış gerekir, 4 çıkış önerilir."
+  ],
+  "features": [
+   "Döşemeden otu süpürür ve söker",
+   "160–260 cm teleskopik yan kol",
+   "Traktör merkezinden 200 cm’ye kadar erişim",
+   "Üç nokta askı bağlantısı",
+   "20 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Kol",
+    "160–260 cm teleskopik"
+   ],
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2 (4 önerilir)"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 200 cm sağı"
+   ]
+  ]
+ },
+ "KDMSETYAP2": {
+  "name": "KDM505 Şasi ile Makine Oluşturma (İstediğiniz Ataşmanlarla Kendi Makinenizi Oluşturun)",
+  "short": "KDM505 tek pistonlu taşıyıcı şasi üzerinde kendi makinenizi oluşturun: bağ ve bahçe sıraları için traktör tırpanı, dal süpürme veya fırça kafası seçin.",
+  "body": [
+   "KDM505, tek pistonlu bir ataşman taşıyıcı şasidir; bu serideki traktör tırpanlarında ve dal süpürme makinelerinde kullanılan şasinin aynısıdır. Bu ürünle onu, gerçekten ihtiyaç duyduğunuz ataşmanlar etrafında kurulmuş eksiksiz bir makine olarak sipariş edebilirsiniz.",
+   "Ağaç sırasında otu olan ve her kış budama artığı çıkan bir üretici, tek taşıyıcı üzerinde yazın tırpan kafasını, budamadan sonra da süpürge kafasını kullanabilir. Başkaları ise tek bir özel alet isteyebilir. Her iki durumda da makine sabit bir set olarak satılmaz, sizin belirlediğiniz şekilde monte edilir.",
+   "Ürününüzü, sıra aralığınızı ve traktörünüzü bize bildirin; KDM505 seti işinize uyan kafalarla yapılandırılsın. Birden fazla iş için tek taşıyıcı seçmek, işletmedeki şasi, hortum ve bağlantı sayısını da azaltır."
+  ],
+  "features": [
+   "KDM505 tek pistonlu taşıyıcı şasi",
+   "Seçilen ataşmanlarla siparişe göre üretilir",
+   "Traktör tırpanı kafası takılır",
+   "Dal süpürme kafası takılır"
+  ],
+  "specs": [
+   [
+    "Şasi",
+    "KDM505, tek piston"
+   ]
+  ]
+ },
+ "KDT100": {
+  "name": "KDT100 Ecoskid Traktör Tırpanı",
+  "short": "Bahçe ve bağlar için KDT100 Ecoskid traktör tırpanı. 160–260 cm teleskopik kol üzerinde misinayla ağaç gövdeleri ve direklerin çevresindeki otu biçer.",
+  "body": [
+   "Bıçak ile ağaç gövdesi bir arada olmaz. KDT100 Ecoskid, bunun yerine standart tırpan misinasıyla kesen bir traktör tırpanıdır; bu sayede ağaçlara, asmalara ve direklere kadar sokulup malçörün geride bıraktığı otu temizleyebilir.",
+   "Kafa, 160 ile 260 cm arasında ayarlanan, hidrolik pistonla uzayıp kısalan teleskopik bir kol üzerinde durur ve traktör merkezinin en fazla 200 cm sağına uzanır. Ota göre düşük veya yüksek devirde çalışabilir.",
+   "Normal tırpan misinası kullanır, en az 4 mm önerilir; misina sarma sistemi kolayca doldurulur ve tek seferde 100 m’ye kadar sarılabilir. Traktör tarafında 20 L/dk yağ debisi ve en az 2 hidrolik çıkış gerekir, 4 çıkış önerilir."
+  ],
+  "features": [
+   "Bıçakla değil misinayla keser",
+   "160–260 cm teleskopik kol",
+   "Düşük ve yüksek devirde çalışma",
+   "100 m’ye kadar misina alır",
+   "20 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Kol",
+    "160–260 cm teleskopik"
+   ],
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2 (4 önerilir)"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 200 cm sağı"
+   ],
+   [
+    "Misina",
+    "Standart tırpan misinası, en az 4 mm"
+   ]
+  ]
+ },
+ "KDT100M": {
+  "name": "KDT100M Ecoskid Traktör Tırpanı ve 500 Metre Misina Seti",
+  "short": "500 m’lik 4 mm kare misina makarasıyla gelen KDT100M Ecoskid traktör tırpanı; ağaç ve asma çevresinde uzun bir biçme sezonuna hazır.",
+  "body": [
+   "Bu, 500 m’lik 4 mm kare tırpan misinası makarasıyla birlikte gelen KDT100 Ecoskid traktör tırpanıdır; sezona elinizde bol misinayla başlarsınız.",
+   "Ecoskid bıçak yerine misinayla keser; bu da ağaç gövdelerine, asmalara ve direklere yakın çalışmasını sağlar. Kafa, pistonla uzayan 160–260 cm teleskopik bir kol üzerinde taşınır, traktör merkezinin 200 cm sağına kadar uzanır ve düşük ya da yüksek devirde çalışabilir. Misina doldurmak kolaydır; tek seferde 100 m’ye kadar sarılır.",
+   "Traktör ihtiyacı 20 L/dk hidrolik yağ debisi ve en az 2 hidrolik çıkıştır; 4 çıkış önerilir. Daha sonra herhangi bir standart tırpan misinası kullanılabilir; önerilen en düşük kalınlık 4 mm’dir."
+  ],
+  "features": [
+   "500 m 4 mm kare misina dahil",
+   "Ağaç gövdelerine yakın misinalı biçme",
+   "160–260 cm teleskopik kol",
+   "100 m’ye kadar misina alır",
+   "20 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Kol",
+    "160–260 cm teleskopik"
+   ],
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2 (4 önerilir)"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 200 cm sağı"
+   ],
+   [
+    "Set içeriği",
+    "500 m 4 mm kare misina"
+   ]
+  ]
+ },
+ "KDT300": {
+  "name": "KDT300 3 Pistonlu Kumanda Kollu Tekerlekli Ecoskid Traktör Tırpanı",
+  "short": "3 pistonlu, kumanda kollu KDT300 Ecoskid tekerlekli traktör tırpanı. Misinalı biçme kafası, engebeli bahçe ve bağ sıralarını izlemek için 4 eksende hareket eder.",
+  "body": [
+   "Engebeli sıralar, eğimler ve düzensiz ağaç hatları, sabit bir biçme kafasının zorlandığı yerlerdir. KDT300 Ecoskid operatöre daha fazla kontrol verir: tek bir hidrolik kumanda koluyla yönetilen üç hidrolik piston, biçme kafasını 4 eksende hareket ettirir.",
+   "Bu hareketler kolun uzayıp kısalmasını ve kafa açısının aşağı yukarı ayarlanmasını kapsar; böylece misina sıranın tamamı boyunca ağaç ve asmalara yakın konumlandırılabilir. Tırpan tekerleklidir ve ota göre düşük veya yüksek devirde çalışabilir. Maksimum erişim traktör merkezinin 200 cm sağıdır.",
+   "Standart tırpan misinası kullanır, 3,5–4 mm önerilir ve tek sarımda 100 m’ye kadar alır. Traktörde en az 2 hidrolik çıkış ve 20 L/dk yağ debisi gerekir."
+  ],
+  "features": [
+   "3 hidrolik piston, 4 eksenli kafa hareketi",
+   "Tek hidrolik kumanda kolu",
+   "Tekerlekli tırpan yapısı",
+   "3,5–4 mm misina, 100 m’ye kadar",
+   "20 L/dk hidrolik debi"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Hidrolik debi",
+    "20 L/dk"
+   ],
+   [
+    "Hidrolik çıkış",
+    "En az 2"
+   ],
+   [
+    "Maksimum erişim",
+    "Traktör merkezinin 200 cm sağı"
+   ],
+   [
+    "Misina",
+    "3,5–4 mm, 100 m’ye kadar"
+   ]
+  ]
+ },
+ "KBB1": {
+  "name": "KBB1 Tek Yönlü 1 Pistonlu Bağ ve Bodur Meyve Bahçesi Filiz Kesme ve Budama Makinesi",
+  "short": "1 hidrolik pistonlu, 200 cm kesici bıçaklı KBB1 tek yönlü bağ ve bodur bahçe budama makinesi. 2–2,5 cm’ye kadar filizlerde temiz kesim.",
+  "body": [
+   "KBB1, serideki en sade bıçaklı filiz kesme makinesidir: tek taraf, tek piston, tek 200 cm kesici bıçak. 2–2,5 cm kalınlığa kadar yaz filizlerinin ve ince odunun hızlı ve düzgün kesilmesi gereken bağ sıraları ve bodur meyve bahçeleri için tasarlanmıştır.",
+   "İleri geri çalışan bıçak, uçları ezmeden ya da çapaklı bırakmadan temiz keser; bu da budama sonrası bitki sağlığı için önemlidir. Tek piston bıçağı konumlandırır ve makine her geçişte sıranın bir tarafını keser.",
+   "Traktör hidroliğinden çalışır. 200 cm bıçak standarttır, ancak KBB1 siparişe göre farklı uzunluklarda ya da özel donanımla da üretilebilir; böylece alışılmadık taç şekillerine uydurulabilir. Karmaşık bir makine olmadan mekanik budama isteyen küçük bağlar için akıllıca bir budama makinesi seçimidir."
+  ],
+  "features": [
+   "Tek yönlü filiz kesme makinesi",
+   "1 hidrolik piston",
+   "200 cm kesici bıçak, siparişe göre diğer ölçüler",
+   "2–2,5 cm’ye kadar temiz kesim",
+   "Traktör hidroliğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Kesme kapasitesi",
+    "2–2,5 cm’ye kadar dallar"
+   ],
+   [
+    "Çalışma tarafı",
+    "1"
+   ],
+   [
+    "Piston sayısı",
+    "1"
+   ],
+   [
+    "Bıçak",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB124": {
+  "name": "KBB124 Tek Yönlü 4 Pistonlu – 2 Bıçaklı Bağ ve Bodur Meyve Bahçesi Filiz Kesme ve Budama Makinesi",
+  "short": "4 hidrolik pistonlu, iki çift hareketli bıçaklı KBB124 tek yönlü bağ budama makinesi. 2–2,5 cm’ye kadar filiz ve dallarda düzgün, temiz kesim.",
+  "body": [
+   "Sıranın bir tarafında en yüksek kontrolü isteyen üreticiler için KBB124, 4 hidrolik pistonu iki kesici bıçakla birleştirir. Pistonlar kesiciyi dört yönde hareket ettirir ve tümü hidrolik bir kumanda kolundan yönetilir; böylece taç bıçağa değil, bıçaklar taca göre şekillendirilir.",
+   "İki bıçak da çift hareketlidir; makine bağlarda ve bodur meyve bahçelerinde 2–2,5 cm kalınlığa kadar filiz ve dallarda düzgün, çapaksız kesim yapar.",
+   "Bıçak uzunluğu siparişe göre belirlenir; böylece budama makinesi telli terbiye yüksekliğinize uydurulabilir. Traktör bağlantısı da sipariş sırasında seçilir: üç nokta askı sistemine ya da traktörün ön ağırlık taşıyıcısına uyacak şekilde teslim edilebilir. Güç traktör hidroliğinden alınır."
+  ],
+  "features": [
+   "4 hidrolik piston, hidrolik kumanda kolu",
+   "İki çift hareketli bıçak",
+   "2–2,5 cm’ye kadar filizleri keser",
+   "Bıçak uzunluğu siparişe göre",
+   "Üç nokta veya ön ağırlık bağlantısı"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Kesme kapasitesi",
+    "2–2,5 cm’ye kadar dallar"
+   ],
+   [
+    "Çalışma tarafı",
+    "1"
+   ],
+   [
+    "Piston sayısı",
+    "4"
+   ],
+   [
+    "Bıçak",
+    "Siparişe göre uzunluk"
+   ]
+  ]
+ },
+ "KBB14": {
+  "name": "KBB14 Tek Yönlü 2 Pistonlu Bağ ve Bodur Meyve Bahçesi Filiz Kesme ve Budama Makinesi",
+  "short": "Aşağı-yukarı ve sağ-sol hareket için 2 hidrolik pistonlu KBB14 tek yönlü bağ filiz kesme makinesi. 200 cm bıçak, 2–2,5 cm’ye kadar temiz kesim.",
+  "body": [
+   "KBB14, tek yönlü filiz kesme makinesine ikinci bir hidrolik piston, onunla birlikte de ikinci bir hareket yönü ekler. Bıçak aşağı yukarı ve sağa sola hareket ettirilebilir; bu da bir bağ sırası ya da bodur meyve ağacı çiti boyunca farklı açılarda budamayı kolaylaştırır.",
+   "2–2,5 cm kalınlığa kadar filiz ve dalları keser, çapaksız düzgün kesik bırakır. Standart bıçak uzunluğu 200 cm’dir; telli terbiye edilen ürünlerde yaz budaması için pratik bir ölçüdür.",
+   "Makine traktör hidroliğiyle çalışır ve her geçişte sıranın bir tarafını budar. Tek pistonlu temel model ile dört pistonlu versiyon arasında yer alır; giriş modelinin sunduğundan daha fazla konumlandırma isteyen üreticiler için uygun bir budama makinesidir."
+  ],
+  "features": [
+   "Tek yönlü filiz kesme makinesi",
+   "2 piston: aşağı-yukarı ve sağ-sol",
+   "200 cm standart kesici bıçak",
+   "2–2,5 cm’ye kadar temiz kesim",
+   "Traktör hidroliğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Kesme kapasitesi",
+    "2–2,5 cm’ye kadar dallar"
+   ],
+   [
+    "Çalışma tarafı",
+    "1"
+   ],
+   [
+    "Piston sayısı",
+    "2"
+   ],
+   [
+    "Bıçak",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB2": {
+  "name": "KBB2 Çift Yönlü 1 Pistonlu Bağ ve Bodur Meyve Bahçesi Budama Makinesi",
+  "short": "Aşağı-yukarı hareket için 1 hidrolik pistonlu KBB2 çift yönlü bağ budama makinesi. Sıranın iki tarafını 2–2,5 cm’ye kadar temiz kesimle budar.",
+  "body": [
+   "Bir bağ sırasının iki tarafını tek geçişte budamak, her seferinde bir tarafı çalışmaya göre her sırada tur tasarrufu sağlar. KBB2, bağlar ve bodur meyve bahçeleri için, kesiciyi indirip kaldıran tek bir hidrolik piston üzerine kurulmuş çift yönlü bıçaklı budama makinesidir.",
+   "2–2,5 cm kalınlığa kadar dalları temiz ve çapaksız kesmek için tasarlanmıştır; böylece budama bitkide düzgün yaralar bırakır. Standart bıçak uzunluğu 200 cm’dir.",
+   "Sıralarınız farklı bir ölçü ya da özel bir düzen gerektiriyorsa KBB2 talep üzerine özel ölçü ve özelliklerde üretilebilir. Traktör hidroliğinden çalışır. Yönetilecek tek piston olduğundan kurulumu ve kullanımı basittir; iki taraflı budamayı en sade hâliyle isteyen bağlara uygundur."
+  ],
+  "features": [
+   "Sıranın iki tarafını budar",
+   "Aşağı-yukarı hareket için 1 piston",
+   "200 cm standart kesici bıçak",
+   "2–2,5 cm’ye kadar temiz kesim",
+   "Özel ölçüler yapılabilir"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Kesme kapasitesi",
+    "2–2,5 cm’ye kadar dallar"
+   ],
+   [
+    "Çalışma tarafı",
+    "2"
+   ],
+   [
+    "Piston sayısı",
+    "1"
+   ],
+   [
+    "Bıçak",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB24": {
+  "name": "KBB24 Çift Yönlü 3 Pistonlu Bağ ve Bodur Meyve Bahçesi Filiz Kesme ve Budama Makinesi",
+  "short": "3 hidrolik pistonlu, İtalyan yapımı çift hareketli bıçaklı KBB24 çift yönlü bağ filiz kesme makinesi. 200 cm bıçak, 2–2,5 cm’ye kadar temiz kesim.",
+  "body": [
+   "KBB24, hem iş hızı hem kontrol isteyen üreticiler için çift yönlü bıçaklı filiz kesme makinesidir. Bağ ya da bodur meyve bahçesi sırasının iki tarafını tek geçişte budar; 3 hidrolik piston kesiciyi hem sağa sola hem aşağı yukarı hareket ettirir.",
+   "Çift hareketli bıçaklar İtalya’da üretilmiş yüksek kaliteli ünitelerdir. Üç yönlü piston sistemiyle birlikte, bıçağın düzensiz bir tacı izlemesi gerektiğinde bile 2–2,5 cm kalınlığa kadar filiz ve dallarda temiz, çapaksız kesim sağlarlar. İki hareket de hidrolik olduğundan bıçak traktör koltuğundan ayarlanabilir.",
+   "Bıçak uzunluğu standart olarak 200 cm’dir ve makine traktör hidroliğinden çalışır. Yaz budamasının büyümeye yetişmesi gereken büyük telli dikimler için uygun bir budama makinesidir."
+  ],
+  "features": [
+   "Tek geçişte iki tarafı budar",
+   "3 piston: sağ-sol ve aşağı-yukarı",
+   "İtalyan yapımı çift hareketli bıçaklar",
+   "200 cm standart kesici bıçak",
+   "2–2,5 cm’ye kadar temiz kesim"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Kesme kapasitesi",
+    "2–2,5 cm’ye kadar dallar"
+   ],
+   [
+    "Çalışma tarafı",
+    "2"
+   ],
+   [
+    "Piston sayısı",
+    "3"
+   ],
+   [
+    "Bıçak",
+    "200 cm"
+   ]
+  ]
+ },
+ "BURSA2046": {
+  "name": "BURSA2046 X Tipi Profesyonel Diskaro, 190 cm Genişlik, 20 × 46 cm Disk, 780 kg",
+  "short": "BURSA2046 X tipi profesyonel diskaro: 190 cm çalışma genişliği, 46 cm çaplı 20 disk, 780 kg. 35 BG’den itibaren traktörlere uygun, 60 BG ve üzeri önerilir.",
+  "body": [
+   "BURSA2046, X tipi profesyonel diskaro serisinin giriş modeli ve küçük traktörler için olan modeldir. 35 BG’den itibaren traktörlerle çekilebilir, ancak rahat çalışma için 60 BG veya üzeri önerilir.",
+   "Diskaro, 190 cm çalışma genişliğinde 46 cm çaplı 20 disk taşır ve toplam ağırlığı 780 kg’dır. Disk göbekleri en ağır tarla koşullarına dayanacak şekilde özel olarak üretilmiştir; hidrolik piston Teflon yataklar üzerinde 45 cm kayarak çalışır.",
+   "Kompakt genişliğiyle küçük tarlalar, bahçe sıra araları ve traktörü düşük güç sınıfında olup yine de birinci ve ikinci toprak işleme için ağır yapılı bir diskaroya ihtiyaç duyan işletmeler için iyi bir seçimdir."
+  ],
+  "features": [
+   "190 cm çalışma genişliği",
+   "46 cm çaplı 20 disk",
+   "780 kg ağırlık",
+   "35 BG’den itibaren, 60 BG ve üzeri önerilir",
+   "Piston Teflon yataklarda 45 cm kayar"
+  ],
+  "specs": [
+   [
+    "Çalışma genişliği",
+    "190 cm"
+   ],
+   [
+    "Diskler",
+    "20 × 46 cm"
+   ],
+   [
+    "Ağırlık",
+    "780 kg"
+   ],
+   [
+    "Traktör",
+    "En az 35 BG, 60 BG ve üzeri önerilir"
+   ]
+  ]
+ },
+ "BURSA2051": {
+  "name": "BURSA2051 X Tipi Profesyonel Diskaro, 190 cm Genişlik, 20 × 51 cm Disk, 790 kg",
+  "short": "190 cm çalışma genişliğinde 20 × 51 cm diskli BURSA2051 X tipi profesyonel diskaro. 790 kg; 40 BG’den itibaren traktörler için, 65 BG önerilir.",
+  "body": [
+   "BURSA2051, en küçük modelin kompakt 190 cm şasisini korur ama daha büyük disklere geçer: her biri 51 cm çapında 20 disk. Orta boy bir traktörün arkasında daha geniş ve daha ağır bir diskaroya geçmeden daha büyük disk isteyen üreticiler için seçenektir.",
+   "Ağırlığı 790 kg’dır. Model 40 BG’den itibaren traktörlerle kullanılabilir, 65 BG veya üzeri önerilir. Serinin diğer modelleri gibi en zor koşullar için özel olarak yapılmış disk göbeklerine sahiptir ve hidrolik pistonu Teflon yataklar üzerinde 45 cm kayar.",
+   "Tarlalarınız dar ya da traktörünüz orta boy, ama toprak sert, kesekli veya yoğun bitki artığıyla kaplıysa ve daha büyük disk çapı istiyorsanız bu versiyonu seçin."
+  ],
+  "features": [
+   "51 cm çaplı 20 disk",
+   "190 cm çalışma genişliği",
+   "790 kg ağırlık",
+   "40 BG’den itibaren, 65 BG ve üzeri önerilir",
+   "Ağır koşullar için yapılmış göbekler"
+  ],
+  "specs": [
+   [
+    "Çalışma genişliği",
+    "190 cm"
+   ],
+   [
+    "Diskler",
+    "20 × 51 cm"
+   ],
+   [
+    "Ağırlık",
+    "790 kg"
+   ],
+   [
+    "Traktör",
+    "En az 40 BG, 65 BG ve üzeri önerilir"
+   ]
+  ]
+ },
+ "BURSA2446": {
+  "name": "BURSA2446 X Tipi Profesyonel Diskaro, 223 cm Genişlik, 24 × 46 cm Disk, 810 kg",
+  "short": "46 cm çaplı 24 diskle 223 cm genişlikte çalışan BURSA2446 X tipi profesyonel diskaro. 810 kg; 45 BG’den itibaren traktörlerle, 75 BG ve üzeri önerilir.",
+  "body": [
+   "Genişlikte bir üst basamak olan BURSA2446, 46 cm çaplı 24 diskle her geçişte 223 cm işler. Daha fazla genişlik, tarla başına daha az geçiş demektir.",
+   "Diskaro 810 kg ağırlığındadır. En düşük traktör gücü 45 BG’dir, 75 BG veya üzeri önerilir. Disk göbekleri ağır topraklar için özel olarak yapılmıştır; hidrolik piston Teflon yataklar üzerinde 45 cm kayarak çalışır.",
+   "Bu model, daha büyük disk ölçüsüne geçmeden dar modellerin verdiğinden daha geniş bir tohum yatağı ya da anız geçişi isteyen işletmelere uygundur. Hem birinci hem ikinci toprak işlemeyi yapar."
+  ],
+  "features": [
+   "223 cm çalışma genişliği",
+   "46 cm çaplı 24 disk",
+   "810 kg ağırlık",
+   "45 BG’den itibaren, 75 BG ve üzeri önerilir",
+   "Piston Teflon yataklarda 45 cm kayar"
+  ],
+  "specs": [
+   [
+    "Çalışma genişliği",
+    "223 cm"
+   ],
+   [
+    "Diskler",
+    "24 × 46 cm"
+   ],
+   [
+    "Ağırlık",
+    "810 kg"
+   ],
+   [
+    "Traktör",
+    "En az 45 BG, 75 BG ve üzeri önerilir"
+   ]
+  ]
+ },
+ "BURSA2451": {
+  "name": "BURSA2451 X Tipi Profesyonel Diskaro, 223 cm Genişlik, 24 × 51 cm Disk, 820 kg",
+  "short": "BURSA2451 X tipi profesyonel diskaro: 223 cm genişlik, 51 cm çaplı 24 disk, 820 kg. 50 BG’den itibaren traktörler için, 80 BG ve üzeri önerilir.",
+  "body": [
+   "BURSA2451, 223 cm şasiyi daha büyük 51 cm disklerle birleştirir; bunlardan 24 tane vardır. Hem genişlik hem de toprağa iyi giren bir diskaro isteyen üreticiler içindir. Daha büyük disk çapının işe yaradığı sert topraklar ve yoğun bitki artıkları hedeflenmiştir.",
+   "Toplam ağırlığı 820 kg’dır. 50 BG’den itibaren traktörler çekebilir, ancak 80 BG veya üzeri önerilir. Disk göbekleri en ağır çalışma koşulları için özel olarak üretilmiştir; hidrolik piston Teflon yataklar üzerinde 45 cm kayar.",
+   "Bu model ile aynı genişlikteki küçük diskli versiyon arasında karar veriyorsanız, seçim genellikle toprak tipine ve çekecek traktörün gücüne bağlıdır. İkisi de aynı ağır hizmet yapısını ve aynı 223 cm şasiyi paylaşır."
+  ],
+  "features": [
+   "223 cm çalışma genişliği",
+   "51 cm çaplı 24 disk",
+   "820 kg ağırlık",
+   "50 BG’den itibaren, 80 BG ve üzeri önerilir",
+   "Ağır koşullar için yapılmış göbekler"
+  ],
+  "specs": [
+   [
+    "Çalışma genişliği",
+    "223 cm"
+   ],
+   [
+    "Diskler",
+    "24 × 51 cm"
+   ],
+   [
+    "Ağırlık",
+    "820 kg"
+   ],
+   [
+    "Traktör",
+    "En az 50 BG, 80 BG ve üzeri önerilir"
+   ]
+  ]
+ },
+ "BURSA2851": {
+  "name": "BURSA2851 X Tipi Profesyonel Diskaro, 246 cm Genişlik, 28 × 50 cm Disk, 840 kg",
+  "short": "Serinin en genişi BURSA2851 X tipi profesyonel diskaro: 246 cm genişlik, 28 disk ve 840 kg ağırlık. 60 BG’den itibaren traktörler için, 80 BG önerilir.",
+  "body": [
+   "BURSA2851, X tipi profesyonel diskaro serisinin en geniş modelidir. 28 diskli 246 cm çalışma genişliği her geçişte daha fazla alan işler; bu da onu büyük tarlalar ve yüksek güçlü traktörler için doğru seçim yapar.",
+   "Diskaronun toplam ağırlığı 840 kg’dır. En düşük traktör gücü 60 BG’dir, 80 BG veya üzeri önerilir. Diğer modellerde olduğu gibi disk göbekleri en ağır topraklar için özel olarak yapılmıştır ve hidrolik piston Teflon yataklar üzerinde 45 cm kayar.",
+   "Güçlü traktörü ve hazırlanacak geniş alanları olan işletmelerde fazladan genişlik, serinin dar modellerine göre geçiş sayısını ve tarlada geçen süreyi azaltır. Büyük, açık tarlalarda birinci ve ikinci toprak işleme için yapılmıştır."
+  ],
+  "features": [
+   "246 cm çalışma genişliği",
+   "Çalışma genişliği boyunca 28 disk",
+   "840 kg ağırlık",
+   "60 BG’den itibaren, 80 BG ve üzeri önerilir",
+   "Piston Teflon yataklarda 45 cm kayar"
+  ],
+  "specs": [
+   [
+    "Çalışma genişliği",
+    "246 cm"
+   ],
+   [
+    "Diskler",
+    "28 × 50 cm"
+   ],
+   [
+    "Ağırlık",
+    "840 kg"
+   ],
+   [
+    "Traktör",
+    "En az 60 BG, 80 BG ve üzeri önerilir"
+   ]
+  ]
+ },
+ "KS9000": {
+  "name": "KS9000 Meyve Ağacı ve Bağ Sökme Makinesi",
+  "short": "Traktöre takılan KS9000 meyve ağacı ve bağ sökme makinesi. Bahçe ya da bağ yeniden dikim için temizlenirken yaşlı ağaç ve asmaları kökleriyle söker.",
+  "body": [
+   "Her meyve bahçesi ve bağ, yeni dikim yapılmadan önce yaşlı, verimsiz ya da hastalıklı bitkilerin sökülmesi gereken noktaya gelir. Bunları elle kazıp çıkarmak yavaş ve ağır bir iştir. KS9000 meyve ağacı ve bağ sökme makinesi, bu temizlik işi için üretilmiş, traktörle çalışan bir makinedir.",
+   "Bitkiyi kavrar ve kökleriyle birlikte çıkarır; böylece kütük ve kök topu toprakta bırakılmaz, temizlenir. Kök sisteminin temizlenmesi parselin işlenmesini ve yeniden dikilmesini de kolaylaştırır.",
+   "Traktörden çalıştığı için araziyi hazırlayan operatör, ayrı bir iş makinesi getirmeden temizliği de yapabilir. Dikimlerini yenileyen meyve üreticilerine, bağlara ve hizmet veren müteahhitlere uygundur."
+  ],
+  "features": [
+   "Meyve ağaçlarını ve asmaları söker",
+   "Bitkileri kökleriyle çıkarır",
+   "Traktörle çalışır",
+   "Bahçe ve bağ yenileme için"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör"
+   ]
+  ]
+ },
+ "SM1700": {
+  "name": "SM1700 Gübrematik Katı Gübre ve Kompost Dağıtma Makinesi (Çift Helezonlu)",
+  "short": "1,4–1,5 m³ organik gübreyi yükleyip dağıtan SM1700 Gübrematik çift helezonlu kompost ve gübre dağıtma makinesi. Hidrolik, 40–80 BG traktörler için.",
+  "body": [
+   "Kompost ya da ahır gübresi uygulamak genellikle yüklemek için bir, dağıtmak için başka bir makine demektir. SM1700 Gübrematik ikisini birden yapar: kovası malzemeyi yükler, ardından çift helezon dağıtır; hepsi traktör hidroliğiyle.",
+   "Üreticilerin gerçekten kullandığı organik gübreleri işler: kompost, ahır gübresi, solucan gübresi ve leonardit. Kova yaklaşık 1,4–1,5 m³ alır; bu ölçü bahçelere, bağlara ve küçük tarlalara uygundur.",
+   "Dış ölçüleri 2100 × 1310 mm’dir ve makine yaklaşık 470 kg ağırlığındadır. İdeal traktör 40–80 BG aralığındadır. SM1700 gübre dağıtma makinesi Türkiye’de üretilmiştir."
+  ],
+  "features": [
+   "Tek makineyle yükler ve dağıtır",
+   "Dağıtım için çift helezon",
+   "Yaklaşık 1,4–1,5 m³ kova hacmi",
+   "40–80 BG traktörler için",
+   "Yaklaşık 470 kg, 2100 × 1310 mm"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör hidroliği"
+   ],
+   [
+    "Kova hacmi",
+    "Yaklaşık 1,4–1,5 m³"
+   ],
+   [
+    "Dış ölçüler",
+    "2100 × 1310 mm"
+   ],
+   [
+    "Ağırlık",
+    "Yaklaşık 470 kg"
+   ],
+   [
+    "Traktör",
+    "40–80 BG"
+   ],
+   [
+    "Menşe",
+    "Türkiye"
+   ]
+  ]
+ },
+ "TR100X": {
+  "name": "Fidan, Çalı ve Kazık Kökleme – Sökme Aleti Seti (Krampon Dahil)",
+  "short": "Krampon dahil, elle kullanılan fidan, çalı ve kazık sökme aleti seti. 1 ila 5 cm kalınlıktaki gövdeleri kazmadan söker; 130 cm boy, 3 açı ayarı.",
+  "body": [
+   "İstenmeyen fidanları, çalıları ve eski kazıkları kazıp çıkarmak zahmetlidir. Bu fidan sökme aleti gövdeyi kavrar ve kaldıraç etkisiyle, yalnızca insan gücüyle topraktan çeker.",
+   "1 ila 5 cm kalınlıktaki gövdeleri söker. Alet 130 cm boyundadır ve bitkiye ve zemine göre 3 açı ayarı vardır; set içindeki krampon da çekerken sağlam basmanızı sağlar. Bahçe kenarlarında, çit hatlarında ve kendiliğinden çıkan sürgünlerin temizliğinde işe yarar."
+  ],
+  "features": [
+   "1 ila 5 cm gövdeleri söker",
+   "3 açı ayarı",
+   "130 cm boy",
+   "Tutunma için krampon dahil",
+   "Elle çalışır, yakıt ya da elektrik gerekmez"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Elle"
+   ],
+   [
+    "Yükseklik",
+    "130 cm"
+   ],
+   [
+    "Gövde kalınlığı",
+    "1–5 cm"
+   ]
+  ]
+ },
+ "4JETDANSEKO": {
+  "name": "Elektrojet 4JET EKO Çapraz Tip İlaçlama Cihazı (4 Jet, 2 Kol)",
+  "short": "2 kol üzerinde 4 jetli Elektrojet 4JET EKO çapraz tip ilaçlama kafası. 12 V traktör aküsüyle çalışan hareketli kafa, 10–20 bar veren pülverizatörler için.",
+  "body": [
+   "Sabit bir meme her seferinde aynı çizgiyi ilaçlar. Elektrojet ilaçlama kafası ise sürekli hareket eder ve bir badana fırçası gibi çalışır: aynı alanın üzerinden iki veya daha fazla kez geçer, böylece ilaç hedefe birden fazla yönden ulaşır.",
+   "4JET EKO, 2 kol üzerinde 4 jet taşıyan çapraz tip bir düzene sahiptir. Tahriki gücünü 12 V traktör aküsünden alır, sıvı ise mevcut pülverizatör pompanızdan gelir. Sabit 10–20 bar basınç verebilen her ilaçlama deposuyla çalışır.",
+   "Gövdesi pirinç ve paslanmaz çeliktir, elektrostatik boya ile kaplanmıştır; hareketli ilaçlama kafası 2 yıl garantilidir."
+  ],
+  "features": [
+   "Çapraz tip, 2 kolda 4 jet",
+   "Hareketli kafa her alanı tekrar tekrar ilaçlar",
+   "12 V traktör aküsüyle tahrik",
+   "Sabit 10–20 bar veren pülverizatörler için",
+   "Kafaya 2 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 4 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "6JETDANSEKO": {
+  "name": "Elektrojet 6JET EKO Çapraz Tip İlaçlama Cihazı (6 Jet, 2 Kol)",
+  "short": "Elektrojet 6JET EKO çapraz tip ilaçlama kafası, 2 kolda 6 jet. Sabit 10–20 bar basınç veren her ilaçlama deposu için aküyle çalışan hareketli kafa.",
+  "body": [
+   "6JET EKO, Elektrojet çapraz tip EKO serisinin 6 jetli modelidir. 2 kola dağılmış 6 jetiyle her geçişte, daha az jetli EKO kafalara göre daha fazla çıkışı çalıştırır.",
+   "Her Elektrojet ilaçlama kafası gibi yerinde durmaz. İlaçlama sırasında sürekli hareket eder ve sıvıyı aynı noktaya iki veya daha fazla kez ulaştırır; tıpkı bir fırçanın boyayı birkaç darbede sürmesi gibi. Eşit kaplamanın ardındaki çalışma prensibi bu tekrarlı uygulamadır.",
+   "Hareket için güç 12 V traktör aküsünden, basınç ise sabit 10–20 bar vermesi gereken pülverizatör pompanızdan gelir. Kafa pirinç ve paslanmaz çelikten, elektrostatik boyalı olarak üretilmiştir ve 2 yıl garantilidir."
+  ],
+  "features": [
+   "Çapraz tip, 2 kolda 6 jet",
+   "Hareketli kafayla tekrarlı uygulama",
+   "12 V traktör aküsüyle çalışır",
+   "Sabit 10–20 bar pompa basıncı gerekir",
+   "Pirinç ve paslanmaz çelik gövde"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 6 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "6JETDNS": {
+  "name": "Elektrojet 6JET Çapraz Tip İlaçlama Cihazı (6 Jet, 2 Kol) (Damla Önleyicili)",
+  "short": "Damla önleyicili Elektrojet 6JET çapraz tip ilaçlama kafası: 2 kolda 6 jet, 12 V aküyle tahrik, sabit 10–20 bar veren her pülverizatörden beslenir.",
+  "body": [
+   "Bu 6 jetli çapraz tip Elektrojet, damla önleyici korumayla donatılmıştır. İlaçlama durduğunda çıkışlardan damlama engellenir; böylece ilaç gitmesi gereken yerde kalır, dönüşlerde ve duruşlarda israf olmaz.",
+   "2 kol 6 jet taşır ve ilaçlama kafası çalışırken hareket eder. Her alan ilacı iki veya daha fazla kez alır; tek bir serpme yerine fırçayla boyamakla aynı fikirdir ve Elektrojet’in eksiksiz kaplamayı hedeflemesinin yolu budur.",
+   "Bağlantısı basittir: tahrik gücü 12 V traktör aküsünden alınır, sıvı ise mevcut pülverizatörünüzden sabit 10–20 bar ile gelir. Malzemeler pirinç, paslanmaz çelik ve elektrostatik boyadır; hareketli kafa 2 yıl garantilidir."
+  ],
+  "features": [
+   "Çapraz tip, 2 kolda 6 jet",
+   "Duruşlarda damla önleyici koruma",
+   "12 V traktör aküsüyle tahrik",
+   "10–20 bar pülverizatörlerle çalışır",
+   "Kafaya 2 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 6 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "APT1": {
+  "name": "APT1 Nano ve Herba için Traktör Önü Bağlantı Aparatı (Yükseklik Ayarlı)",
+  "short": "NANO ve HERBA ot ilaçlama aparatları için yükseklik ayarlı APT1 traktör önü bağlantı aparatı. Aparatı sürücünün önüne bağlar; ilaçlama aparatı dahil değildir.",
+  "body": [
+   "APT1, NANO veya HERBA ot ilaçlama aparatını, sürücünün ilerlerken püskürtme desenini görebileceği traktörün önüne takmayı kolaylaştıran bir bağlantı braketidir.",
+   "Çalışma yüksekliği ayarlanabilir; böylece aparat ürüne ve zemine göre ayarlanır. Yalnızca braket teslim edilir; ilaçlama aparatı ayrıca satılır. NANO ve HERBA aparatlarının en fazla 5 bar ile kullanılması gerektiğini unutmayın."
+  ],
+  "features": [
+   "İlaçlama aparatları için traktör önü bağlantı",
+   "Ayarlanabilir çalışma yüksekliği",
+   "NANO ve HERBA aparatlarına uyar",
+   "Yalnızca braket, ilaçlama aparatı dahil değildir"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "Yalnızca bağlantı aparatı"
+   ]
+  ]
+ },
+ "KH100": {
+  "name": "Nano HERBA Ot İlaçlama Aparatı",
+  "short": "Traktör pülverizatörleri için Nano HERBA ot ilaçlama aparatı. Herbisiti 2–5 bar ile, ince sis oluşturmadan, düşük sürüklenmeyle 2,5–10 m genişlikte uygular.",
+  "body": [
+   "İnce sis hâlinde sürüklenen herbisit ilacı boşa harcar ve hedef şeridin yanındaki ürünlere zarar verebilir. Nano HERBA ot ilaçlama aparatı bunu önlemek için tasarlanmıştır. Sıradan bir traktör pülverizatörünün pompasıyla beslenir, düşük 2–5 bar basınçta çalışır ve herbisiti buluta dönüştürmeden toprağa bırakır.",
+   "Çalışma genişliği 2,5 ile 10 m arasında istenen değere ayarlanabilir; dar ağaç sıralarını da geniş tarla kenarlarını ve açık alanları da kapsar.",
+   "Klasik bom memelerinden düşük basınçlı bir ot ilaçlama makinesine geçen üreticiler için basit bir dönüşümdür: mevcut depo ve pompa kalır, yalnızca uygulama noktası değişir."
+  ],
+  "features": [
+   "Düşük basınçlı herbisit uygulaması, 2–5 bar",
+   "İnce sis oluşturmadan ilaçlar",
+   "2,5–10 m çalışma genişliği",
+   "Traktör pülverizatörünün pompasıyla çalışır"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ]
+  ]
+ },
+ "KH100D": {
+  "name": "Nano HERBA 2 Ot İlaçlama Aparatı (Damla Önleyicili) (2 Metre Çift Hortumlu Set)",
+  "short": "Damla önleyici valfli ve iki adet 2 m hortumlu Nano HERBA 2 ot ilaçlama aparatı. 2–5 bar ile, 2,5–10 m genişlikte düşük sürüklenmeli herbisit uygulaması.",
+  "body": [
+   "Nano HERBA 2 seti, bu ürün grubundaki en eksiksiz HERBA setidir: düşük basınçlı ot ilaçlama aparatı, damla önleyici valf ve pülverizatöre bağlamak için iki adet 2 m hortum.",
+   "Damla önleyici valf sıra sonunda önem kazanır. Durduğunuzda ya da döndüğünüzde memeler tek bir noktaya herbisit damlatmaya devam etmez; bu da ilaçtan tasarruf sağlar ve yanık lekelerini önler. Aparatın kendisi pülverizatör pompasından 2–5 bar ile çalışır ve herbisiti ince sise dönüştürmeden uygular.",
+   "Çalışma genişliği, ağaç altındaki dar şeritlerden geniş tarla başlarına kadar 2,5 ile 10 m arasında ayarlanabilir. Hortumlar dahil olduğundan set mevcut bir traktör pülverizatörüne bağlanmaya ve hemen kullanılmaya hazırdır; ayrıca bağlantı parçası aramanız gerekmez."
+  ],
+  "features": [
+   "Damla önleyici valf dahil",
+   "İki adet 2 m hortum dahil",
+   "2,5–10 m çalışma genişliği",
+   "Düşük basınçlı 2–5 bar çalışma",
+   "İnce sis oluşturmadan ilaçlar"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ],
+   [
+    "Damla önleyici",
+    "Ayarlı valf"
+   ],
+   [
+    "Hortumlar",
+    "2 × 2 m dahil"
+   ]
+  ]
+ },
+ "KH101": {
+  "name": "Nano HERBA Ot İlaçlama Aparatı (2 Metre Çift Hortumlu Set)",
+  "short": "İki adet 2 m hortumla gelen Nano HERBA ot ilaçlama aparatı. Her traktör pülverizatöründen 2–5 bar ile, 2,5–10 m genişlikte düşük basınçlı herbisit uygulaması.",
+  "body": [
+   "Bu set, Nano HERBA ot ilaçlama aparatını iki adet 2 m hortumla bir araya getirir; böylece ayrıca hortum aramadan kutudan çıktığı gibi pülverizatörünüze bağlanabilir.",
+   "Aparat düşük basınçta herbisit uygulaması için tasarlanmıştır. Pülverizatör pompasından 2–5 bar ile çalışır ve ilacı ince sis oluşturmadan verir; bu da herbisitin ürünlere ya da komşu sıralara sürüklenmek yerine otların üzerinde kalmasına yardımcı olur.",
+   "Püskürtme genişliği 2,5 ile 10 m arasında ayarlanır; tarla kenarları için yeterince geniş, bahçede ağaç altındaki şerit için yeterince dardır. Duruş ve dönüşlerde damlamaya karşı koruma da istiyorsanız damla önleyici valfli versiyon mevcuttur. Her iki durumda da mevcut depo ve pompa kullanılmaya devam eder."
+  ],
+  "features": [
+   "İki adet 2 m hortum dahil",
+   "Düşük basınçlı 2–5 bar çalışma",
+   "2,5–10 m çalışma genişliği",
+   "Düşük sürüklenmeli herbisit uygulaması"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ],
+   [
+    "Hortumlar",
+    "2 × 2 m dahil"
+   ]
+  ]
+ },
+ "NANO1": {
+  "name": "NANO İlaçlama Nozulu (Memesi) Seti (2 Takım ve Yedekleriyle)",
+  "short": "Ot ilaçlama makineleri için NANO nozul seti: 2 komple nozul takımı, 2 yedek uç ve 2 yedek iç parça. 2–5 bar ile ve 16 km/sa’e kadar hızlarda çalışır.",
+  "body": [
+   "Herbisit uygulaması için iki komple NANO nozul takımı; 2 yedek uç ve 2 yedek dar girişli iç parçayla birlikte gelir. Aşınmış memeleri değiştirmek ya da düşük basınçlı bir herbisit bomu kurmak için kullanın.",
+   "Nozullar 2–5 bar ile çalışır ve 16 km/sa’e kadar ilerleme hızlarına uygundur; bunun üzerinde püskürtme deseni kayabilir. Tek bir nozul en fazla 4,5–5 m genişlik kaplar, iki nozul birlikte 10 m’ye ulaşabilir."
+  ],
+  "features": [
+   "Yedekleriyle 2 nozul takımı",
+   "2–5 bar çalışma basıncı",
+   "16 km/sa’e kadar uygun",
+   "Nozul başına 4,5–5 m genişlik"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "2 nozul takımı, 2 yedek uç, 2 yedek iç parça"
+   ],
+   [
+    "Basınç",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO2": {
+  "name": "NANO İlaçlama Nozulu (Memesi) Seti – Küresel Vanalı (2 Takım ve Yedekleriyle)",
+  "short": "NANO nozul seti, Küresel Vanalı versiyon: ayarlı damla önleyici valfli 2 nozul takımı, 2 nipel, yedek uç ve iç parçalar. 2–5 bar, 16 km/sa’e kadar.",
+  "body": [
+   "Bu NANO ilaçlama nozulu seti, temel pakete valf ve bağlantı parçaları ekler. İçinde 2 NANO nozul takımı, 2 ayarlı damla önleyici valf, 2 nipel, 2 yedek uç ve 2 yedek dar girişli iç parça bulunur.",
+   "Nozullar 2–5 bar ve 16 km/sa’e kadar ilerleme hızları için tasarlanmıştır. Bir nozul 4,5–5 m’ye kadar kaplar, iki nozul birlikte en fazla 10 m’ye ulaşır. Damla önleyici valfler, sıra sonunda pülverizatör kapatıldığında damlamayı durdurur."
+  ],
+  "features": [
+   "Damla önleyici valfli 2 nozul takımı",
+   "Nipel, yedek uç ve iç parçalar dahil",
+   "2–5 bar, 16 km/sa’e kadar",
+   "İki nozulla 10 m’ye kadar"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "Ayarlı damla önleyici valfli ve nipelli 2 nozul takımı, 2 yedek uç, 2 yedek iç parça"
+   ],
+   [
+    "Basınç",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO3": {
+  "name": "NANO İlaçlama Nozulu (Memesi) Seti – Damla Önleyicili (2 Takım ve Yedekleriyle)",
+  "short": "Damla önleyicili NANO nozul seti: 2 ayarlı damla önleyici valfli 2 nozul takımı, 2 nipel ve yedek uçlar. 2–5 bar herbisit bomları için, 16 km/sa’e kadar.",
+  "body": [
+   "Her sıranın sonundaki damlalar herbisiti boşa harcar ve toprağı yakabilir. Bu NANO ilaçlama nozulu seti damla önleyici koruma üzerine kuruludur: her biri ayarlı damla önleyici valfli 2 NANO nozul takımı, ayrıca 2 nipel, 2 yedek uç ve 2 yedek dar girişli iç parça.",
+   "Düzgün bir desen için 2–5 bar ile çalışın ve hızı 16 km/sa veya altında tutun. Genişlik tek nozulla 4,5–5 m’ye, iki nozulla 10 m’ye kadar ulaşır."
+  ],
+  "features": [
+   "2 ayarlı damla önleyici valf",
+   "Nipelli 2 nozul takımı",
+   "Yedek uç ve iç parçalar dahil",
+   "2–5 bar, 16 km/sa’e kadar"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "Ayarlı damla önleyici valfli ve nipelli 2 nozul takımı, 2 yedek uç, 2 yedek iç parça"
+   ],
+   [
+    "Basınç",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO600": {
+  "name": "NANO600 Bağ Bahçe Ot İlaçlama Makinesi (600 L)",
+  "short": "600 L depolu, 80 L/dk 50 bar pistonlu membran pompalı ve NANO B damla önleyici aparatlı NANO600 bağ bahçe ot ilaçlama makinesi; herbisit için hazır gelir.",
+  "body": [
+   "NANO600 bir kit değil, eksiksiz bir bağ bahçe ot ilaçlama makinesidir. 600 litrelik askılı pülverizatörü NANO B damla önleyicili bahçe tipi aparatla birleştirir; böylece farklı tedarikçilerden parça toplamadan herbisit uygulamasına hazırdır.",
+   "Pompa 3 pistonlu membran tiptir; en yüksek debisi 80 L/dk, en yüksek basıncı 50 bar’dır ve 3–4 bar’lık hava odası basıncı dengeler. Depodaki karıştırıcı, ilaçlama sırasında karışımın homojen kalmasını sağlar. Ünite için verilen güç değeri 9,9 BG’dir.",
+   "Pülverizatör ve NANO B aparatıyla birlikte iki adet 2 m ilaçlama hortumu ve traktör kuyruk mili (kardan) teslim edilir. Ağaç ve asma sıraları için özel bir herbisit pülverizatörüne ihtiyaç duyan üreticiler için depo, pompa ve düşük sürüklenmeli uygulamayı kapsayan tek bir pakettir."
+  ],
+  "features": [
+   "Karıştırıcılı 600 L askılı depo",
+   "3 pistonlu membran pompa, 80 L/dk, 50 bar",
+   "NANO B damla önleyicili aparat dahil",
+   "İki adet 2 m hortum ve kardan mili dahil",
+   "3–4 bar hava odası"
+  ],
+  "specs": [
+   [
+    "Depo",
+    "600 L"
+   ],
+   [
+    "Pompa",
+    "3 pistonlu membran, 80 L/dk, 50 bar"
+   ],
+   [
+    "Güç ihtiyacı",
+    "9,9 BG"
+   ],
+   [
+    "Set içeriği",
+    "NANO B aparatı, 2 × 2 m hortum, kardan mili"
+   ]
+  ]
+ },
+ "NANOKB2": {
+  "name": "NANO İlaçlama Nozulu Seti (Kolay Bağlantı Aparatlı – Küresel Vanalı)",
+  "short": "NANO nozul seti, Kolay Bağlantılı / Küresel Vanalı versiyon. 3D baskı sağ ve sol braketler nozulları her metal yüzeye hızla sabitler; 2–5 bar ile çalışır.",
+  "body": [
+   "Nozulları kendi yaptığınız ya da mevcut bir boma takmak çoğu zaman işin uğraştırıcı kısmıdır. Bu NANO ilaçlama nozulu seti, dayanıklı ve kaliteli malzemeden 3D baskıyla üretilmiş sağ ve sol kolay bağlantı braketleri içerir; böylece nozullar her metal yüzeye hızlı ve düzgün biçimde sabitlenebilir.",
+   "Pakette 2 NANO nozul takımı, 2 braket, 1 yedek uç, 2 yedek dar girişli iç parça ve montaj için cıvata ve somunlar bulunur. Çalışma basıncı 2–5 bar’dır."
+  ],
+  "features": [
+   "Kolay bağlantılı sağ ve sol braketler",
+   "Her metal yüzeye takılır",
+   "Yedekleriyle 2 nozul takımı",
+   "2–5 bar çalışma basıncı"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "2 nozul takımı, 2 braket, yedek uç, 2 yedek iç parça, cıvatalar"
+   ],
+   [
+    "Basınç",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANOM2": {
+  "name": "NANO MASTER Çift Yönlü 3 Pistonlu Ot İlaçlama Makinesi",
+  "short": "3 hidrolik pistonlu, kumanda kollu NANO MASTER çift yönlü ot ilaçlama makinesi. NANO damla önleyicili memeler traktörün iki yanında ağaç altını ilaçlar.",
+  "body": [
+   "NANO MASTER, çift yönlü NANO ot ilaçlama bomudur. Traktörün iki yanındaki ağaç ya da asma altı şeridini aynı geçişte ilaçlar; böylece bir parsel, tek yönlü bir boma göre daha az turla biter.",
+   "Üç hidrolik piston bomu 4 eksende hareket ettirir ve tüm hareketler tek bir kumanda kolundan yönetilir. Operatör durmadan sıra genişliğindeki ve zemindeki değişiklikleri izleyebilir. Bom, basınç ayarlı damla önleyici valfli NANO memelerle donatılmıştır; böylece ilaçlama sıra sonunda temiz biçimde durur.",
+   "Traktörünüz ve mevcut pülverizatörünüzle çalışır. Su tüketimi için fikir vermesi açısından: 4 bar ve 6 km/sa hızda, 8 m püskürtme genişliğiyle tüketim 10 dekarda ortalama yaklaşık 137 litredir."
+  ],
+  "features": [
+   "Tek geçişte iki tarafı ilaçlar",
+   "3 piston, 4 eksenli hareket",
+   "Tek hidrolik kumanda kolu",
+   "Damla önleyici valfli NANO memeler",
+   "8 m’de 10 dekara yaklaşık 137 L"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör ve pülverizatör"
+   ],
+   [
+    "Çalışma tarafı",
+    "2"
+   ],
+   [
+    "Piston sayısı",
+    "3"
+   ],
+   [
+    "Memeler",
+    "Basınç ayarlı damla önleyici valfli NANO memeler"
+   ]
+  ]
+ },
+ "SPD1": {
+  "name": "SPD1 Tek Yönlü 2 Pistonlu Ot İlaçlama Makinesi",
+  "short": "4 eksenli hareket için 2 hidrolik pistonlu, açı ayarlı memeli SPD1 traktör ot ilaçlama bomu; ağaç ve asma altında herbisit uygulaması için.",
+  "body": [
+   "SPD1, ağaç ve asma altındaki şeridi ilaçlamak için hidrolik bir ot ilaçlama bomudur. Traktöre takılır ve sıvıyı mevcut pülverizatörünüzden alır; böylece yeni bir depo almadan hassas sıra ilaçlaması eklersiniz.",
+   "İki hidrolik piston bomu 4 eksende hareket ettirir. Bu da operatörün sıra değiştikçe erişimi ve konumu ayarlamasını, ilacı gövdelere ya da sıra arasına değil ot şeridine vermesini sağlar.",
+   "Memeler açı ayarlıdır; püskürtme yönü otların boyuna ve sıranın şekline göre ayarlanıp ağaç gövdelerinden uzak tutulabilir. Seride SPD1, elle ayarlanan SPDEKO ile kumanda kollu SPD2 arasında yer alan ot ilaçlama makinesidir."
+  ],
+  "features": [
+   "Ağaç ve asma altında herbisit uygulaması",
+   "2 hidrolik piston",
+   "4 eksenli bom hareketi",
+   "Püskürtme açısı ayarlı memeler",
+   "Traktörünüz ve mevcut pülverizatörünüzle çalışır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör ve pülverizatör"
+   ],
+   [
+    "Çalışma tarafı",
+    "1"
+   ],
+   [
+    "Piston sayısı",
+    "2"
+   ],
+   [
+    "Memeler",
+    "Açı ayarlı memeler"
+   ]
+  ]
+ },
+ "SPD2": {
+  "name": "SPD2 Çift Yönlü 3 Pistonlu Ot İlaçlama Makinesi",
+  "short": "3 hidrolik pistonlu ve kumanda kollu SPD2 çift yönlü ot ilaçlama bomu. Traktörün iki yanında ağaç altına tek geçişte herbisit uygular.",
+  "body": [
+   "Büyük bahçe ve bağlarda her seferinde bir tarafı ilaçlamak işi ikiye katlar. SPD2 ot ilaçlama bomu, traktörün iki yanındaki ağaç sırasını aynı anda ilaçlar.",
+   "Bomu 4 eksende hareket ettiren 3 hidrolik pistonu ve tüm hareketleri tek ele toplayan bir kumanda kolu vardır. Operatör sırayı izlemek için erişimi ve açıyı ilerlerken ayarlayabilir.",
+   "Açı ayarlı memeler ilacı ağaç gövdelerinden uzakta, ot şeridine yöneltmenizi sağlar. SPD2 traktörünüz ve mevcut pülverizatörünüzle çalışır, yani yatırım yalnızca bom içindir. NANO MASTER ile karşılaştırıldığında damla önleyici valfli NANO memeler yerine açı ayarlı memeler kullanır; bu da zaten klasik herbisit memeleriyle çalışan üreticilere uygun bir ot ilaçlama makinesi yapar."
+  ],
+  "features": [
+   "Tek geçişte iki tarafı ilaçlar",
+   "3 hidrolik piston, 4 eksenli hareket",
+   "Hidrolik kumanda kolu",
+   "Püskürtme açısı ayarlı memeler",
+   "Traktörünüz ve mevcut pülverizatörünüzle çalışır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör ve pülverizatör"
+   ],
+   [
+    "Çalışma tarafı",
+    "2"
+   ],
+   [
+    "Piston sayısı",
+    "3"
+   ],
+   [
+    "Memeler",
+    "Açı ayarlı memeler"
+   ]
+  ]
+ },
+ "SPDEKO": {
+  "name": "SPDEKO Tek Yönlü Ot İlaçlama Makinesi (Pistonsuz Model)",
+  "short": "Elle uzatılan teleskopik bomlu, hidrolik pistonsuz SPDEKO ot ilaçlama bomu. Ağaç altında basit herbisit uygulaması için açı ayarlı memeler.",
+  "body": [
+   "Her işletmenin hidrolik bom kumandasına ihtiyacı yoktur. SPDEKO, serideki en sade ot ilaçlama bomudur: piston yoktur, bomu işe başlamadan önce sıraya göre elle uzatıp kısaltırsınız.",
+   "Ayarlandıktan sonra, mevcut pülverizatörünüzden aldığı sıvıyla ağaç ve asma altındaki şeride herbisit uygular. Açı ayarlı memeler ilacı ağaç gövdelerinden uzakta, ot şeridine yöneltmenizi sağlar.",
+   "Traktöre hidrolik bağlantısı olmadığından takması kolaydır; düzenli sıra aralığına sahip ve mekanik sıra ilaçlamaya basit bir başlangıç isteyen üreticilere uygun bir ot ilaçlama makinesidir. İleride bomu koltuktan ayarlamanız gerekirse SPD1 ve SPD2, ilerlerken bomu hareket ettiren hidrolik pistonlar ekler."
+  ],
+  "features": [
+   "Hidrolik piston gerektirmez",
+   "Elle uzatılan teleskopik bom",
+   "Püskürtme açısı ayarlı memeler",
+   "Traktörünüz ve mevcut pülverizatörünüzle çalışır"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "Traktör ve pülverizatör"
+   ],
+   [
+    "Çalışma tarafı",
+    "1"
+   ],
+   [
+    "Piston sayısı",
+    "0"
+   ],
+   [
+    "Memeler",
+    "Açı ayarlı memeler"
+   ]
+  ]
+ },
+ "XN1": {
+  "name": "Nano XN1 EXTRA Bom Uzatma Nozulları (2 Adet) (Yeni Nesil Çatal Meme – Süne Memesi)",
+  "short": "Nano XN1 EXTRA bom uzatma nozulları, 2 adet. Mevcut kanatlı pülverizatörün püskürtme genişliğini 2–5 bar ile artıran yeni nesil çatal memeler.",
+  "body": [
+   "XN1 EXTRA, kanatlı tarla pülverizatörlerinin uçları için yeni nesil çatal tip bir memedir. Bomun her iki ucuna takıldığında, her geçişte kapladığınız püskürtme genişliğini artırır.",
+   "Memeler sürüklenmeye yol açan mikro damlacıklar oluşturmaz ve her parçası ayrı ayrı değiştirilebilir. 2–5 bar ile çalışır ve 16 km/sa’e kadar hızlara uygundur. 2 adet olarak satılır."
+  ],
+  "features": [
+   "Kanatlı pülverizatörlerin genişliğini artırır",
+   "Yeni nesil çatal meme tasarımı",
+   "Sürüklenmeye yatkın mikro damlacık oluşturmaz",
+   "Her parçası ayrı değiştirilebilir",
+   "16 km/sa’e kadar uygun"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "2 nozul"
+   ],
+   [
+    "Basınç",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "YC101EKO": {
+  "name": "Elektrojet 2JET EKO İlaçlama Cihazı (2 Jet, 1 Kol)",
+  "short": "Tek kol üzerinde 2 jetli Elektrojet 2JET EKO ilaçlama kafası. Sabit 10–20 bar veren pülverizatörler için 12 V traktör aküsüyle çalışan hareketli kafa.",
+  "body": [
+   "2JET EKO, 2 jet taşıyan tek kollu Elektrojet ilaçlama kafasıdır. İki çıkışlı tek bir kolun işi gördüğü durumlarda düşünülecek modeldir.",
+   "Prensip serinin tamamında aynıdır. Kafa ilaçlama sırasında hareket eder ve her alana iki veya daha fazla kez ulaşır; sabit bir memenin alana bir kez değmesi yerine, bir badana fırçasının duvarı birkaç darbede kaplaması gibi. Çok kollu kafalarla aynı çalışma prensibidir, burada tek kola uygulanmıştır.",
+   "Hareket 12 V traktör aküsünden beslenir, ilaç sıvısı ise sabit 10–20 bar vermesi gereken kendi pülverizatörünüzden gelir. Kafa pirinç ve paslanmaz çelikten, elektrostatik boya kaplamalı olarak üretilmiştir ve 2 yıl garantilidir."
+  ],
+  "features": [
+   "Tek kolda 2 jet",
+   "Tekrarlı kaplama için hareketli kafa",
+   "12 V traktör aküsüyle tahrik",
+   "Sabit 10–20 bar pompa basıncı gerekir",
+   "Kafaya 2 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "1 kol, 2 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "YC102": {
+  "name": "Elektrojet 4JET İlaçlama Cihazı (4 Jet, 2 Kol) (Damla Önleyicili)",
+  "short": "Damla önleyicili Elektrojet 4JET ilaçlama kafası, 2 kolda 4 jet. Sabit 10–20 bar basınç veren her ilaçlama deposu için aküyle çalışan hareketli kafa.",
+  "body": [
+   "Elektrojet 4JET, damla önleyicili 4 jetli bir ilaçlama kafasıdır. 2 kolu 4 jet taşır; damla önleyici özellik de örneğin tarla başlarında ve dönüşlerde ilaçlama durduğunda çıkışlardan sıvı akmasını engeller.",
+   "Elektrojet kafası sabit bir püskürtme çizgisi yerine sürekli hareket eder. Aynı noktanın üzerinden birkaç darbede geçen bir fırça gibi, sıvıyı her alana iki veya daha fazla kez uygular; etkili kaplamasının temeli budur.",
+   "Hareket için 12 V traktör aküsüne, sıvı için pülverizatörünüze bağlanır. Sabit 10–20 bar verebilen her ilaçlama deposu uygundur. Kafa pirinç ve paslanmaz çelikten yapılmış, elektrostatik boyayla kaplanmıştır ve 2 yıl garantilidir."
+  ],
+  "features": [
+   "2 kolda 4 jet",
+   "Çıkışlarda damla önleyici özellik",
+   "12 V traktör aküsüyle tahrik",
+   "10–20 bar pülverizatörlerle çalışır",
+   "Pirinç ve paslanmaz çelik gövde"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 4 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "YC102EKO": {
+  "name": "Elektrojet 4JET EKO İlaçlama Cihazı (4 Jet, 2 Kol)",
+  "short": "Damla önleyicisiz Elektrojet 4JET EKO ilaçlama kafası, 2 kolda 4 jet. 10–20 bar veren pülverizatörler için 12 V traktör aküsüyle çalışan hareketli kafa.",
+  "body": [
+   "4JET EKO, 4JET ile aynı 2 kolda 4 jet düzenine sahiptir, ancak o modelin adında yer alan damla önleyici özellik yoktur. Hareketli kafa prensibini iki kollu bir kafada isteyen ve damlama kontrolüne ihtiyaç duymayan üreticilere uygundur.",
+   "Elektrojet kafaları ilaçlarken sürekli hareket eder. Her alan, tek yöne yöneltilmiş sabit bir memenin tek geçişi yerine, bir badana fırçasının art arda darbeleri gibi sıvıyı iki veya daha fazla kez alır.",
+   "Hareket için güç 12 V traktör aküsünden gelir. İlaç sıvısı, sabit 10–20 bar sağlaması gereken mevcut pülverizatörünüzden gelir. Malzemeler pirinç, paslanmaz çelik ve elektrostatik boyadır; kafa 2 yıl garantilidir."
+  ],
+  "features": [
+   "2 kolda 4 jet",
+   "Damla önleyicisiz EKO versiyon",
+   "Tekrarlı kaplama için hareketli kafa",
+   "12 V traktör aküsüyle tahrik",
+   "10–20 bar veren pülverizatörler için"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 4 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "YC102LITE": {
+  "name": "Elektrojet 2JET LITE İlaçlama Cihazı (2 Jet, 2 Kol)",
+  "short": "Elektrojet 2JET LITE ilaçlama kafası: 2 kola dağılmış 2 jet, her kolda bir jet. Sabit 10–20 bar veren pülverizatörler için 12 V aküyle çalışan hareketli kafa.",
+  "body": [
+   "2JET LITE, 2 jeti 2 kola dağıtır; her kolda bir jet bulunur. İki kollu Elektrojet kafasının, her kolunda tek jet olan LITE versiyonudur.",
+   "Kafa ilaçlarken hareket eder; böylece her alan sıvıyı iki veya daha fazla kez alır, üst üste binen darbelerle fırçayla boyamaya benzer şekilde. Bu tekrarlı geçiş, Elektrojet’in çalışma prensibidir.",
+   "Sabit 10–20 bar verebilen her ilaçlama deposuna takın; hareket 12 V traktör aküsünden beslenir. Baştan sona pirinç ve paslanmaz çelik parçalar ile elektrostatik boya kaplama kullanılmıştır; hareketli kafa 2 yıl garantilidir."
+  ],
+  "features": [
+   "2 kolda 2 jet",
+   "İki kollu kafanın LITE versiyonu",
+   "Tekrarlı kaplama için hareketli kafa",
+   "12 V traktör aküsüyle tahrik",
+   "Kafaya 2 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 2 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "YC300": {
+  "name": "NANO Ot İlaçlama Aparatı (Damla Önleyicili)",
+  "short": "Damla önleyici valfli NANO ot ilaçlama aparatı. 2–5 bar düşük basınçla, sis oluşturmadan herbisit uygulaması; 2,5 ile 10 m arasında ayarlanabilir genişlik.",
+  "body": [
+   "NANO ot ilaçlama aparatı, düşük sürüklenmeli bir herbisit düzeninin temelidir. Sıvıyı traktör pülverizatörünüzün pompasından alır ve ürünlere ve komşu arazilere sürüklenen ince sise dönüştürmeden 2–5 bar ile uygular.",
+   "Püskürtme genişliği 2,5 ile 10 m arasında ayarlanabilir; böylece tek bir aparat ağaç altındaki dar bir şeridi de geniş bir tarla kenarını da ilaçlayabilir.",
+   "Bu versiyonda ayarlı bir damla önleyici valf bulunur. Sıra sonunda kapattığınızda ya da dönmek için durduğunuzda memeler tek bir noktaya herbisit damlatmak yerine temiz biçimde durur."
+  ],
+  "features": [
+   "Ayarlı damla önleyici valf",
+   "Düşük basınçlı 2–5 bar çalışma",
+   "2,5–10 m çalışma genişliği",
+   "İnce sis oluşturmadan ilaçlar"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ],
+   [
+    "Damla önleyici",
+    "Ayarlı valf"
+   ]
+  ]
+ },
+ "YC300B": {
+  "name": "NANO B Bahçe Tipi Ot İlaçlama Aparatı (Damla Önleyicili)",
+  "short": "Damla önleyici valfli NANO B bahçe tipi ot ilaçlama aparatı. Yalnızca ağaç diplerini ya da tüm şeridi 2–5 bar ile, 2,5–11 m çalışma genişliğinde ilaçlar.",
+  "body": [
+   "Meyve bahçelerinde herbisite çoğu zaman yalnızca ağaç gövdelerinin yakınında ihtiyaç duyulur. NANO B bahçe tipi ot ilaçlama aparatı size bu seçimi sunar: yalnızca ağaç diplerini ilaçlayabilir ya da standart NANO aparatı gibi tam kaplamaya geçebilir.",
+   "Tam kaplama modunda çalışma genişliği 2,5 m’den 11 m’ye kadar çıkar. Aparat pülverizatör pompanızdan 2–5 bar ile beslenir ve herbisiti ince sise dönüştürmeden uygular; bu da sürüklenmeyi düşük tutar.",
+   "Damla önleyici valf takılıdır; böylece memeler sıra sonlarında ve dönüşlerde temiz biçimde durur."
+  ],
+  "features": [
+   "Ağaç dibi veya tam kaplama ilaçlama",
+   "2,5–11 m çalışma genişliği",
+   "Damla önleyici valf takılı",
+   "Düşük basınçlı 2–5 bar çalışma"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–11 m"
+   ]
+  ]
+ },
+ "YC300BEKO": {
+  "name": "NANO B EKO Bahçe Tipi Ot İlaçlama Aparatı",
+  "short": "NANO B EKO bahçe tipi ot ilaçlama aparatı. Pülverizatörünüzden düşük 2–5 bar ile, 11 m’ye kadar genişlikte ağaç dibi ya da tam şerit herbisit uygulaması seçin.",
+  "body": [
+   "NANO B EKO, bahçe tipi NANO ot ilaçlama aparatının EKO versiyonudur. NANO B’yi ağaç ürünlerinde kullanışlı kılan iki çalışma modunu korur: yalnızca gövde diplerini ilaçlamak ya da standart bir NANO aparatı gibi tüm şeridi kaplamak.",
+   "Tam kaplamada çalışma genişliği 2,5 ile 11 m arasında ayarlanabilir. Aparat mevcut bir traktör pülverizatörünün pompasından 2–5 bar ile çalışır ve herbisiti sis oluşturmadan uygular.",
+   "Bahçe ilaçlama modlarını isteyip standart NANO B’deki damla önleyici valfe ihtiyaç duymadığınızda EKO’yu seçin."
+  ],
+  "features": [
+   "Ağaç dibi veya tam kaplama ilaçlama",
+   "11 m’ye kadar çalışma genişliği",
+   "Düşük basınçlı 2–5 bar çalışma",
+   "Damla önleyici valfsiz EKO versiyon"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–11 m"
+   ]
+  ]
+ },
+ "YC300EKO": {
+  "name": "NANO EKO Ot İlaçlama Aparatı",
+  "short": "NANO EKO ot ilaçlama aparatı. Herbisiti 2–5 bar ile ince ve düzgün bir yağmur gibi, 2,5–10 m genişlikte dağıtır; memeler 4 yıl garantilidir.",
+  "body": [
+   "NANO EKO ot ilaçlama aparatı, düşük basınçlı herbisit uygulamasına geçmenin sade bir yoludur. Mevcut traktör pülverizatörünüzün pompasına bağlanır ve 2–5 bar ile çalışır.",
+   "Aparat herbisiti atomize etmek yerine, ince bir yağmur gibi eşit dağıtır; böylece sıvı sis olarak uçup gitmek yerine otların üzerine düşer. Çalışma genişliği ağaç sıralarına, bağ sıralarına ya da açık kenarlara göre 2,5 ile 10 m arasında ayarlanabilir.",
+   "Memeler 4 yıl garantilidir ve uzun, güvenilir kullanım için üretilmiştir. Bu EKO versiyon damla önleyici valf ve hortumlar olmadan gönderilir."
+  ],
+  "features": [
+   "Eşit, yağmur gibi herbisit dağıtımı",
+   "2,5–10 m çalışma genişliği",
+   "Düşük basınçlı 2–5 bar çalışma",
+   "Memelere 4 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ]
+  ]
+ },
+ "YC300EKOH": {
+  "name": "NANO EKO Ot İlaçlama Aparatı (2 Metre Çift Hortumlu Set)",
+  "short": "İki adet 2 m hortumlu NANO EKO ot ilaçlama aparatı. Her traktör pülverizatöründen 2–5 bar ile sürüklenmeyi azaltan herbisit uygulaması, 2,5–10 m genişlik.",
+  "body": [
+   "Bu set NANO EKO ot ilaçlama aparatını iki adet 2 m hortumla birleştirir; böylece bir traktör pülverizatörüne bağlamak için gereken her şey tek kutuda gelir.",
+   "Aparat düşük basınçta, 2–5 bar ile çalışır ve sis oluşturmadan ilaçlar; bu da herbisitin sürüklenmek yerine otların üzerinde kalmasına yardımcı olur. Çalışma genişliği 2,5 ile 10 m arasında ayarlanabilir.",
+   "EKO model olduğu için damla önleyici valfi yoktur, bu da onu sade tutar. Kısa sıralarda sık sık durup dönen üreticiler hortumlu damla önleyicili versiyonu tercih edebilir; uzun ve düz sıralar için hortumlu EKO set işi görür."
+  ],
+  "features": [
+   "İki adet 2 m hortum dahil",
+   "Düşük basınçlı 2–5 bar çalışma",
+   "2,5–10 m çalışma genişliği",
+   "Damla önleyicisiz EKO versiyon"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ],
+   [
+    "Hortumlar",
+    "2 × 2 m dahil"
+   ]
+  ]
+ },
+ "YC300H": {
+  "name": "NANO Ot İlaçlama Aparatı (Damla Önleyicili) (2 Metre Çift Hortumlu Set)",
+  "short": "Damla önleyici valfli ve iki adet 2 m hortumlu NANO ot ilaçlama aparatı; 2–5 bar ile 2,5–10 m genişlikte düşük sürüklenmeli herbisit uygulaması için tam set.",
+  "body": [
+   "YC300H, eksiksiz NANO ot ilaçlama aparatı setidir: aparat, ayarlı bir damla önleyici valf ve traktör pülverizatörüne bağlantı için iki adet 2 m hortum.",
+   "Pülverizatör pompasıyla beslenen aparat 2–5 bar ile çalışır ve herbisiti, genellikle komşu ürünlere sürüklenen ince sise dönüştürmeden uygular. Püskürtme genişliği 2,5 ile 10 m arasında ayarlanır.",
+   "Damla önleyici valf, durduğunuzda ya da döndüğünüzde temiz biçimde kapanır; böylece tarla başına herbisit damlamaz. Bağlayıp hemen ilaçlamaya başlayacağı tek bir sipariş isteyen üreticiler için bu set yeterlidir."
+  ],
+  "features": [
+   "Damla önleyici valf dahil",
+   "İki adet 2 m hortum dahil",
+   "2,5–10 m çalışma genişliği",
+   "Düşük basınçlı 2–5 bar çalışma"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Pülverizatör pompası"
+   ],
+   [
+    "Çalışma basıncı",
+    "2–5 bar"
+   ],
+   [
+    "Çalışma genişliği",
+    "Yaklaşık 2,5–10 m"
+   ],
+   [
+    "Damla önleyici",
+    "Ayarlı valf"
+   ],
+   [
+    "Hortumlar",
+    "2 × 2 m dahil"
+   ]
+  ]
+ },
+ "YC300HER412": {
+  "name": "NANO Ot İlaçlama Aparatı ve Micron Herbi Ot İlaçlama Makinesi Seti (2’li Set Fiyatıdır)",
+  "short": "Ot ilaçlama seti: damla önleyicili NANO traktör aparatı ve traktörün ulaşamadığı yerler için 12 L depolu Micron Herbi-412 CDA diskli ilaçlama makinesi.",
+  "body": [
+   "Traktörle ilaçlama sıraları ve kenarları halleder, ama traktörün ulaşamadığı köşeler, ağaç gövdeleri, çit hatları ve dik alanlar hep kalır. Bu set ikisini birden karşılar.",
+   "Sette traktör pülverizatörü için damla önleyici valfli bir NANO ot ilaçlama aparatı ve noktasal ilaçlamada elle kullanılan, 12 L depolu, diskli, ekonomik bir CDA (kontrollü damla uygulaması) ot ilaçlama makinesi olan bir Micron Herbi-412 bulunur.",
+   "İkisini birlikte kullanan üretici, ana alanları NANO ile ilaçlayıp ulaşılması zor noktaları Herbi ile tamamlayabilir."
+  ],
+  "features": [
+   "Damla önleyici valfli NANO aparatı",
+   "Micron Herbi-412 CDA el tipi ilaçlama makinesi",
+   "El tipi makinede 12 L depo",
+   "Traktörle ve elle ilaçlama tek sette"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "NANO aparatı (damla önleyicili), 12 L depolu Micron Herbi-412"
+   ]
+  ]
+ },
+ "YC301AUC2": {
+  "name": "NANO İlaçlama Plastik Uç Yedekleri (2 Adet)",
+  "short": "NANO ve HERBA ot ilaçlama aparatı memeleri için 2 adetlik yedek plastik uç paketi. Tüm memelerde eşit püskürtme için aşınan uçları takım hâlinde değiştirin.",
+  "body": [
+   "Bunlar NANO ve HERBA ot ilaçlama aparatı memeleri için yedek plastik uçlardır ve 2 adetlik paket hâlinde gelir.",
+   "Uçlar zamanla aşınır ve aşınmış bir uç püskürtmeyi değiştirir. Kullanımdaki uç da aşınmış olabileceğinden, her memenin aynı şekilde püskürtmesi için uçların takım hâlinde değiştirilmesi önerilir. Bunun yalnızca bir yedek parça olduğunu ve tek başına çalışmadığını unutmayın."
+  ],
+  "features": [
+   "2 adet plastik uç",
+   "NANO ve HERBA memelerine uyar",
+   "Eşit püskürtme için takım hâlinde değiştirin",
+   "Yalnızca yedek parça"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "2 adet plastik uç"
+   ]
+  ]
+ }
+}

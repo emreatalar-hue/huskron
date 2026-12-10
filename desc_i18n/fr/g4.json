@@ -1,0 +1,2165 @@
+{
+ "YC301AUC4": {
+  "name": "Embouts plastiques de rechange NANO pour pulvérisateur désherbant (4 pièces)",
+  "short": "Embouts plastiques de rechange pour applicateurs de pulvérisateur désherbant NANO et HERBA, lot de 4. Changez le jeu complet pour une pulvérisation régulière.",
+  "body": [
+   "Ce lot contient 4 embouts de buse en plastique de rechange pour les applicateurs désherbants NANO et HERBA. Il s’agit d’une pièce détachée : les embouts ne fonctionnent pas seuls et remplacent ceux déjà montés sur votre applicateur.",
+   "Les embouts de buse s’usent progressivement, et un embout usé ne pulvérise plus comme un embout neuf. Les autres embouts du pulvérisateur désherbant étant probablement usés eux aussi, il est conseillé de les remplacer ensemble, en jeu complet plutôt qu’un par un, afin que le jet reste homogène sur toutes les sorties."
+  ],
+  "features": [
+   "Lot de 4 embouts de buse en plastique",
+   "Compatibles avec les applicateurs désherbants NANO et HERBA",
+   "Pièce détachée, ne fonctionne pas seule",
+   "À remplacer en jeu complet"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "4 embouts en plastique"
+   ]
+  ]
+ },
+ "YC401": {
+  "name": "Tête de pulvérisation oscillante Elektrojet modèle champ (2 bras, 2 rampes, anti-goutte)",
+  "short": "Tête de pulvérisateur oscillant Elektrojet modèle champ : 2 bras, 2 rampes horizontales, sorties anti-goutte. Jusqu’à 12–13 m de largeur avec une pompe 20–50 bar.",
+  "body": [
+   "Le modèle champ Elektrojet transforme une cuve de pulvérisation ordinaire en pulvérisateur oscillant pour grandes cultures. La tête tire son mouvement de balancier de la batterie 12 V du tracteur et sa pression de pulvérisation de la pompe déjà montée sur votre pulvérisateur, ce qui la rend simple à installer sur des cuves de toutes marques et de tous modèles.",
+   "Cette version porte 2 bras et 2 rampes de pulvérisation horizontales qui balaient la parcelle. La largeur de travail totale atteint 12–13 mètres. Une fois déduite la zone de recouvrement entre les deux côtés, la largeur de travail effective est de 9,5 mètres : c’est la valeur à retenir pour planifier vos passages.",
+   "Les sorties anti-goutte, mentionnées dans le nom du produit, la distinguent du modèle champ Eco YC401EKO. La pompe de votre pulvérisateur doit maintenir une pression stable de 20–50 bar pour que la tête fonctionne correctement. L’appareil est fabriqué en laiton et en acier inoxydable, avec une finition en peinture électrostatique."
+  ],
+  "features": [
+   "2 bras avec 2 rampes de pulvérisation horizontales",
+   "Oscillation alimentée par la batterie 12 V du tracteur",
+   "Jusqu’à 12–13 m de largeur de travail totale",
+   "9,5 m de largeur effective après recouvrement",
+   "Version anti-goutte du modèle champ",
+   "Pression de pompe stable de 20–50 bar requise"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de la pompe",
+    "20–50 bar"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable"
+   ]
+  ]
+ },
+ "YC401EKO": {
+  "name": "Tête de pulvérisation oscillante Elektrojet Eco modèle champ (2 bras, 2 rampes)",
+  "short": "Tête de pulvérisateur oscillant Elektrojet Eco modèle champ, 2 bras et 2 rampes horizontales, 9,5 m de largeur effective. Batterie 12 V et pompe de 20–50 bar.",
+  "body": [
+   "Quelle surface couvre-t-elle ? Avec 2 bras et 2 rampes horizontales qui oscillent d’un côté à l’autre, le modèle champ Elektrojet Eco atteint jusqu’à 12–13 mètres au total. Déduction faite du recouvrement central, la largeur de travail effective est de 9,5 mètres par passage.",
+   "Votre équipement actuel reste inchangé. Le mouvement oscillant est alimenté par la batterie 12 V du tracteur, tandis que la pression de pulvérisation provient de la pompe du pulvérisateur que vous utilisez déjà. Cette tête de pulvérisateur oscillant s’adapte aux cuves de toutes marques et de tous modèles, à condition que la pompe fournisse une pression régulière de 20–50 bar.",
+   "Elle reprend l’entraînement, l’exigence de pompe et la configuration à 2 bras et 2 rampes du modèle champ YC401, qui ajoute des sorties anti-goutte. Les matériaux sont le laiton et l’acier inoxydable, avec une finition en peinture électrostatique."
+  ],
+  "features": [
+   "Version Eco du modèle champ",
+   "2 bras et 2 rampes de pulvérisation horizontales",
+   "9,5 m de largeur de travail effective",
+   "Oscillation entraînée par une batterie 12 V",
+   "S’adapte aux cuves de toutes marques",
+   "Construction en laiton et acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de la pompe",
+    "20–50 bar"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable"
+   ]
+  ]
+ },
+ "YC6JETEKO": {
+  "name": "Tête de pulvérisation Elektrojet 6JET Eco type cigogne (6 jets, 2 bras)",
+  "short": "Tête de pulvérisateur oscillant Elektrojet 6JET Eco type cigogne : 6 jets sur 2 bras, batterie 12 V, pompe de 10–20 bar. Chaque zone est couverte 2 fois ou plus.",
+  "body": [
+   "Les têtes Elektrojet travaillent un peu comme un pinceau qui passe un badigeon de chaux : au lieu d’un seul passage fixe, les jets oscillants apportent la bouillie sur la même zone 2 fois ou plus. C’est autour de ce recouvrement répété qu’est conçue cette tête de pulvérisateur oscillant.",
+   "Le modèle cigogne 6JET Eco porte 6 jets répartis sur 2 bras. Son oscillation est entraînée par la batterie 12 V du tracteur, et la pression de pulvérisation provient de la pompe de votre propre pulvérisateur. Elle s’utilise avec toute cuve dont la pompe fournit une pression régulière de 10–20 bar, une plage plus basse que celle exigée par les modèles champ Elektrojet.",
+   "Les pièces en laiton et en acier inoxydable sont protégées par une peinture électrostatique, et la tête mobile bénéficie d’une garantie de 2 ans. Seule la tête s’ajoute à votre pulvérisateur existant : la cuve et la pompe restent telles quelles."
+  ],
+  "features": [
+   "6 jets sur 2 bras",
+   "Tête de pulvérisation oscillante type cigogne",
+   "Mouvement entraîné par la batterie 12 V du tracteur",
+   "Fonctionne avec des pompes de 10–20 bar",
+   "Garantie de 2 ans sur la tête mobile"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de la pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 6 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "BSP36S": {
+  "name": "BSP36S pressoir manuel 36 L pour fruits, raisin et légumes",
+  "short": "Pressoir manuel BSP36S avec cage inox de 36 L pour raisin, fruits et légumes. Pressage traditionnel à vis actionnée à la main pour un jus frais.",
+  "body": [
+   "Le BSP36S reprend la méthode de pressage employée depuis des siècles pour extraire le jus des fruits et des légumes. Sa cage de 36 litres convient aux producteurs qui pressent du raisin ou des fruits en lots plus importants que ce que permet un pressoir de cuisine.",
+   "L’utilisation de ce pressoir manuel est simple. Remplissez d’abord la cage en acier inoxydable de fruits ou de légumes coupés, ou de raisin dont les baies ont déjà été foulées. Tournez ensuite la manivelle supérieure dans le sens des aiguilles d’une montre : le plateau de pressage descend sur la pulpe et en extrait le jus.",
+   "Le bâti est revêtu d’une peinture de qualité alimentaire et la cage qui contient les fruits est en acier inoxydable, facile à rincer après chaque séance de pressage. Aucune électricité n’est nécessaire, ce qui en fait aussi un pressoir à raisin pratique pour un hangar agricole ou un espace de travail en plein air."
+  ],
+  "features": [
+   "Cage en acier inoxydable de 36 L",
+   "Vis actionnée à la main, sans électricité",
+   "Pour raisin, fruits et légumes",
+   "Bâti en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "36 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "CR18W": {
+  "name": "CR18W pressoir manuel 18 L pour fruits, raisin et légumes (base inox)",
+  "short": "Pressoir manuel CR18W de 18 L pour fruits et raisin, sur base en acier inoxydable. Pressage à vis à la main pour le jus de raisin, fruits et légumes en petits lots.",
+  "body": [
+   "Les petites récoltes d’une treille de jardin ou de quelques arbres fruitiers n’ont pas besoin d’une grosse machine. Le CR18W est un pressoir manuel à fruits de 18 litres qui fonctionne selon le principe de pressage classique et repose sur une base en acier inoxydable.",
+   "Placez dans la cage des fruits ou légumes coupés, ou du raisin aux baies déjà foulées. Lorsqu’on tourne la manivelle du pressoir dans le sens des aiguilles d’une montre, le plateau descend sur la pulpe et le jus s’écoule à travers la cage. Une fois la charge pressée, le marc peut être retiré et la cage remplie à nouveau.",
+   "Une peinture de qualité alimentaire protège le bâti, et la base en acier inoxydable résiste au jus acide du raisin et des fruits tout en restant facile à essuyer. Par rapport au FB18W de même taille, c’est cette base inox qui distingue ce pressoir à raisin."
+  ],
+  "features": [
+   "Cage de 18 L pour petits lots",
+   "Base en acier inoxydable",
+   "Vis manuelle, sans électricité",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "18 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "FB18W": {
+  "name": "FB18W pressoir manuel 18 L pour fruits, raisin et légumes",
+  "short": "Pressoir manuel FB18W de 18 L pour raisin, fruits et légumes. Un pressoir à vis traditionnel actionné à la main pour faire son jus maison en petites quantités.",
+  "body": [
+   "Le FB18W repose sur la méthode de pressage traditionnelle utilisée depuis longtemps pour extraire le jus des fruits et des légumes. Avec sa cage de 18 litres, ce pressoir manuel à fruits trouve sa place dans une cuisine, un jardin ou une petite exploitation.",
+   "Remplissez la cage de fruits ou de légumes coupés, ou de raisin préalablement foulé. Lorsqu’on tourne la manivelle située sur le dessus du pressoir dans le sens des aiguilles d’une montre, le plateau de pressage appuie sur la charge et le jus s’écoule. Un lot de raisin ou de pommes peut être traité en plusieurs fois, en vidant le marc entre deux charges.",
+   "Le pressage se fait entièrement à la main : le pressoir s’installe donc où vous en avez besoin, sans branchement électrique, et le bâti est fini avec une peinture de qualité alimentaire. Si vous préférez la même capacité sur une base en acier inoxydable, le CR18W est son modèle jumeau."
+  ],
+  "features": [
+   "Cage de 18 L pour un usage domestique",
+   "Mécanisme à vis actionné à la main",
+   "Presse raisin, fruits et légumes",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "18 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, bois"
+   ]
+  ]
+ },
+ "FP45B": {
+  "name": "FP45B mini-pressoir de cuisine 4,5 L",
+  "short": "Mini-pressoir de cuisine FP45B avec cage inox de 4,5 L. Un pressoir manuel à fruits compact qui presse environ 1–2 kg de fruits ou de légumes par charge.",
+  "body": [
+   "Tous les pressages ne concernent pas des cagettes de raisin. Le FP45B est un pressoir manuel à fruits compact pour la cuisine, doté d’une cage de 4,5 litres, à peu près la taille d’une bouteille d’eau de 5 litres. Chaque charge accepte en moyenne 1–2 kg de fruits et légumes coupés ou tranchés.",
+   "Mettez les fruits préparés dans la chambre en acier inoxydable et tournez la manivelle du pressoir dans le sens des aiguilles d’une montre. Le plateau de pressage descend sur les fruits et en extrait le jus, ce qui le rend pratique pour préparer de petites quantités de jus frais à la maison.",
+   "Il est fabriqué en acier inoxydable et en métal de qualité alimentaire et fonctionne entièrement à la main, sans prise électrique. Pour de plus grandes quantités, mieux vaut choisir l’un des pressoirs à vis manuels plus grands de la gamme."
+  ],
+  "features": [
+   "Cage en acier inoxydable de 4,5 L",
+   "Environ 1–2 kg par charge",
+   "Format compact pour la cuisine",
+   "Fonctionnement manuel, sans électricité"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "4,5 L"
+   ],
+   [
+    "Charge",
+    "Env. 1–2 kg"
+   ],
+   [
+    "Matériaux",
+    "Acier inoxydable, métal de qualité alimentaire"
+   ]
+  ]
+ },
+ "FSP12W": {
+  "name": "FSP12W pressoir manuel 12 L pour fruits, raisin et légumes",
+  "short": "Pressoir à raisin manuel FSP12W avec cage en bois de 12 L. Un pressoir à vis traditionnel pour extraire chez soi le jus du raisin, des fruits et des légumes.",
+  "body": [
+   "La cage à claies en bois est l’image classique du pressoir à raisin, et le FSP12W perpétue cette tradition en format 12 litres. Il convient aux particuliers et aux producteurs amateurs qui pressent des quantités modestes de raisin, de pommes ou d’autres fruits.",
+   "L’utilisation se fait en trois étapes. Remplissez la cage en bois de fruits et légumes coupés, ou de raisin aux baies foulées. Tournez la manivelle supérieure dans le sens des aiguilles d’une montre pour que le plateau appuie sur la pulpe. Lorsque le jus ne coule plus, retirez la cage, videz le marc dans un récipient séparé et préparez-le pour un nouveau pressage.",
+   "Le bois et la peinture de qualité alimentaire sont les principaux matériaux. Ce pressoir manuel ne demande aucune électricité, et sa capacité se situe entre le mini-pressoir de cuisine et les pressoirs à vis manuels plus grands de la gamme."
+  ],
+  "features": [
+   "Cage traditionnelle en bois de 12 L",
+   "Pressoir à vis actionné à la main",
+   "Le marc peut être pressé à nouveau",
+   "Construction en bois et peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "12 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, bois"
+   ]
+  ]
+ },
+ "HA80INOX": {
+  "name": "HA80INOX pressoir à membrane 90 L, hydropresse basculante",
+  "short": "Pressoir à membrane HA80INOX de 90 L à châssis basculant, alimenté par l’eau du réseau à 3 bar max. En inox SS304 pour un jus de fruits et de raisin clair.",
+  "body": [
+   "Un pressoir à membrane presse les fruits par la pression uniforme d’une membrane qui se gonfle, et non par un plateau qui descend d’en haut. Le HA80INOX utilise cette méthode à eau pour obtenir un jus de raisin et de fruits clair et aromatique, avec un volume utile de 90 litres.",
+   "La membrane se remplit à partir du réseau d’eau, avec une pression d’eau maximale de 3 bar. En se gonflant, elle repousse la pulpe vers l’extérieur contre la cage et le jus s’écoule. Une fois le pressage terminé, le châssis basculant permet d’incliner le pressoir pour vider le marc au lieu de le retirer à la main.",
+   "La plaque de base, la cage, le plateau de pressage et le châssis basculant sont en acier inoxydable SS304. Pour les caves, les cidreries et les arboriculteurs à l’étroit avec un pressoir à membrane plus petit, cette hydropresse basculante est l’étape suivante."
+  ],
+  "features": [
+   "Volume utile de 90 L",
+   "Fonctionne avec l’eau du réseau, 3 bar max.",
+   "Châssis basculant pour une vidange facile",
+   "Cage et plateaux en acier inoxydable SS304"
+  ],
+  "specs": [
+   [
+    "Volume utile",
+    "90 L"
+   ],
+   [
+    "Énergie",
+    "Eau du réseau, 3 bar max."
+   ],
+   [
+    "Matériaux",
+    "Acier inoxydable"
+   ]
+  ]
+ },
+ "HW40INOX": {
+  "name": "HW40INOX pressoir à membrane 40 L",
+  "short": "Pressoir à membrane HW40INOX de 40 L actionné par la pression de l’eau du réseau, jusqu’à 3 bar. Pièces en contact en inox SS304 pour un jus clair et aromatique.",
+  "body": [
+   "Le HW40INOX met le pressage à membrane à la portée des petits producteurs. Dans la cage de 40 litres, une membrane remplie avec l’eau du réseau repousse la pulpe vers l’extérieur avec une pression uniforme, ce qui aide à obtenir un jus de raisin et de fruits clair et aromatique.",
+   "C’est la pression d’une simple arrivée d’eau qui fait le travail, jusqu’à 3 bar maximum. Pas de vis à tourner ni de charge lourde à soulever : à mesure que la membrane se remplit, la pression monte de façon égale tout autour de la pulpe et le jus s’écoule de la cage.",
+   "Toutes les pièces en contact avec le jus sont en acier inoxydable SS304, ce qui facilite le nettoyage entre deux lots. Si vous avez besoin de plus de capacité et d’un châssis basculant pour la vidange, la gamme comprend aussi un pressoir à membrane basculant plus grand."
+  ],
+  "features": [
+   "Volume utile de 40 L",
+   "Entraînement par l’eau du réseau, 3 bar max.",
+   "Pièces en contact alimentaire en inox SS304",
+   "Pression uniforme pour un jus clair"
+  ],
+  "specs": [
+   [
+    "Volume utile",
+    "40 L"
+   ],
+   [
+    "Énergie",
+    "Eau du réseau, 3 bar max."
+   ],
+   [
+    "Matériaux",
+    "Acier inoxydable"
+   ]
+  ]
+ },
+ "KE20": {
+  "name": "Kriko20 pressoir à cric pour raisin et fruits",
+  "short": "Pressoir à raisin Kriko20 à cage de 20 L, actionné par un cric de 3 tonnes sur un bâti prévu pour 6 tonnes. Pièces en contact en inox pour jus de fruits et raisin.",
+  "body": [
+   "Au lieu d’une longue vis et d’une manivelle, le Kriko20 utilise un cric de 3 tonnes pour actionner le plateau de pressage. C’est une manière économique d’exercer une vraie force sur une cage de 20 litres remplie de raisin ou de fruits, et le bâti est construit avec des pièces robustes prévues pour une charge de 6 tonnes.",
+   "Remplissez la cage de fruits préparés, posez le plateau dessus et actionnez le cric pour presser. La préparation compte : si vous pressez le raisin sans avoir foulé les baies et retiré les rafles, 2–3 pressages successifs du même raisin peuvent être nécessaires pour en extraire le jus. Le passer d’abord dans un égrappoir-fouloir évite ce travail.",
+   "Toutes les pièces en contact avec le jus sont en acier inoxydable. Pour une petite cave ou un arboriculteur qui veut plus de force qu’avec un pressoir à vis manuel sans passer à une machine électrique, ce pressoir à raisin à cric est une étape intermédiaire pratique."
+  ],
+  "features": [
+   "Cage de 20 L",
+   "Pressage par cric de 3 tonnes",
+   "Bâti prévu pour des charges de 6 tonnes",
+   "Pièces en contact alimentaire en acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "20 L"
+   ],
+   [
+    "Fonctionnement",
+    "Cric hydraulique"
+   ],
+   [
+    "Cric",
+    "3 t (bâti prévu pour 6 t)"
+   ],
+   [
+    "Matériaux",
+    "Pièces en contact alimentaire en acier inoxydable"
+   ]
+  ]
+ },
+ "KP3000": {
+  "name": "KP3000 pressoir pneumatique vertical à membrane pour fruits et raisin (50 L)",
+  "short": "Pressoir à raisin pneumatique vertical KP3000 avec cage de 50 L. Un compresseur gonfle la membrane pour presser fruits et raisin avec une force d’environ 3 tonnes.",
+  "body": [
+   "Le KP3000 est un pressoir à raisin pneumatique vertical construit autour d’une membrane gonflable. L’air d’un compresseur gonfle la membrane à l’intérieur de la cage de 50 litres, et la pulpe est pressée contre les parois avec une force d’environ 3 tonnes, sans que l’utilisateur ait à tourner une vis ni à actionner un cric.",
+   "Cette méthode supprime l’effort physique du pressage. Une fois la cage chargée de raisin foulé ou de fruits broyés, le compresseur fait le travail et le jus s’écoule à mesure que la membrane se gonfle, avec une pression uniforme tout autour de la cage.",
+   "La source d’énergie étant l’air comprimé, vous aurez besoin d’un compresseur sur place. Pour les producteurs qui en possèdent déjà un à l’atelier, ce pressoir à membrane est une solution pratique pour traiter des lots de 50 litres de fruits et de raisin."
+  ],
+  "features": [
+   "Cage de 50 L",
+   "Pressage pneumatique par membrane",
+   "Force de pressage d’environ 3 tonnes",
+   "Alimenté par un compresseur d’air"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "50 L"
+   ],
+   [
+    "Énergie",
+    "Compresseur d’air"
+   ],
+   [
+    "Pression",
+    "Env. 3 t"
+   ]
+  ]
+ },
+ "PT650": {
+  "name": "PT650 Prestoo pressoir hydraulique avec broyeur à fruits (50 L)",
+  "short": "Pressoir hydraulique PT650 Prestoo avec broyeur à fruits intégré (400–600 kg par heure) et cage de 50 L. Piston réglable de 1 à 6 tonnes, fonctionne en 220 V.",
+  "body": [
+   "Broyer puis presser demande d’ordinaire deux machines et beaucoup de manutention entre les deux. Le PT650 Prestoo réunit les deux étapes en une seule unité : un broyeur à fruits qui broie fruits et légumes sans perte d’arômes ni écrasement des pépins, et un pressoir hydraulique qui extrait le jus.",
+   "Le broyeur traite 400–600 kg par heure, et les fruits broyés tombent dans une cage de 50 litres. Le pressage est assuré par un piston hydraulique dont la force se règle de 1 à 6 tonnes : vous pressez doucement les fruits tendres et appliquez plus de pression aux fruits fermes pour un rendement en jus élevé.",
+   "La machine fonctionne sur le courant domestique 220 V, ce qui facilite son installation dans un bâtiment agricole ou un petit local de transformation. Toutes les pièces en contact avec les aliments sont en acier inoxydable. Si vous possédez déjà un broyeur à fruits séparé, le PT650E propose le même pressoir sans broyeur intégré."
+  ],
+  "features": [
+   "Broyeur à fruits et pressoir hydraulique en un",
+   "Capacité du broyeur de 400–600 kg par heure",
+   "Force du piston réglable de 1 à 6 tonnes",
+   "Cage de 50 L",
+   "Fonctionne sur le courant domestique 220 V",
+   "Pièces en contact alimentaire en acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Capacité du broyeur",
+    "400–600 kg/h"
+   ],
+   [
+    "Volume de la cage",
+    "50 L"
+   ],
+   [
+    "Force de pressage",
+    "1–6 t réglable"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Pièces en contact alimentaire en acier inoxydable"
+   ]
+  ]
+ },
+ "PT650E": {
+  "name": "PT650E pressoir à piston pour fruits et raisin (50 L)",
+  "short": "Pressoir à raisin hydraulique à piston PT650E, cage de 50 L, force réglable de 1 à 6 tonnes. Électrique 220 V, pour un haut rendement en jus de fruits et légumes.",
+  "body": [
+   "Le raisin, les pommes, les baies et les légumes demandent chacun une pression différente pour livrer leur jus. Le PT650E est un pressoir hydraulique à piston conçu pour les fruits, les légumes et surtout le raisin, et la force de son piston se règle entre 1 et 6 tonnes selon le contenu de la cage.",
+   "La cage de 50 litres se charge de raisin foulé ou de fruits broyés, et le piston à entraînement électrique assure le pressage. Comparé à un pressoir à vis manuel, ce pressoir à raisin hydraulique exerce une force bien supérieure sans effort physique, ce qui augmente la quantité de jus obtenue à chaque lot.",
+   "Il fonctionne sur le courant domestique 220 V, et toutes les pièces en contact avec les aliments sont en acier inoxydable. Le PT650E est la version pressoir seul du PT650 Prestoo : il convient aux producteurs qui possèdent déjà un broyeur à fruits ou un égrappoir-fouloir."
+  ],
+  "features": [
+   "Piston hydraulique réglable de 1 à 6 tonnes",
+   "Cage de 50 L",
+   "Fonctionne sur le courant domestique 220 V",
+   "Conçu spécialement pour le pressage du raisin",
+   "Pièces en contact alimentaire en acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "50 L"
+   ],
+   [
+    "Force de pressage",
+    "1–6 t réglable"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Pièces en contact alimentaire en acier inoxydable"
+   ]
+  ]
+ },
+ "SH50": {
+  "name": "SH50 pressoir à cric 50 L pour raisin et fruits",
+  "short": "Pressoir à raisin à cric SH50 avec cage de 50 L et pièces en contact en inox. Livré avec bloc de bois et sac filtrant pour un pressage à haute pression.",
+  "body": [
+   "Certains fruits demandent tout simplement plus de force qu’une vis manuelle ne peut en fournir. Le SH50 est un pressoir à raisin à cric conçu pour les pressages exigeant une haute pression, avec un cric hydraulique qui pousse le plateau dans une cage de 50 litres.",
+   "Il est livré prêt à l’emploi, avec un bloc de bois et un sac filtrant inclus de série : vous pouvez commencer à presser dès que le raisin ou les fruits sont préparés. Le cric remplace la longue vis, si bien que la haute pression est atteinte sans tourner péniblement une manivelle.",
+   "Toutes les pièces en contact avec le jus sont en acier inoxydable, ce qui simplifie le nettoyage pendant les vendanges chargées. Avec sa cage de 50 litres, le SH50 offre aux petites caves et cidreries un pressage au cric sur un volume plus grand que le Kriko20."
+  ],
+  "features": [
+   "Cage de 50 L",
+   "Pressage au cric hydraulique pour une haute pression",
+   "Bloc de bois et sac filtrant inclus",
+   "Pièces en contact alimentaire en acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "50 L"
+   ],
+   [
+    "Fonctionnement",
+    "Cric hydraulique"
+   ],
+   [
+    "Matériaux",
+    "Pièces en contact alimentaire en acier inoxydable"
+   ]
+  ]
+ },
+ "SP18W": {
+  "name": "SP18W pressoir manuel 18 L pour fruits, raisin et légumes",
+  "short": "Pressoir manuel SP18W de 18 L avec cage en bois pour raisin, fruits et légumes. Un pressoir à vis actionné à la main pour de petits lots de jus frais à la maison.",
+  "body": [
+   "Pour quelques cagettes de raisin ou une récolte de pommes du jardin, un simple pressoir à vis suffit souvent. Le SP18W est un pressoir manuel à fruits de 18 litres, avec une cage traditionnelle en bois et un bâti fini en peinture de qualité alimentaire.",
+   "Chaque pressage commence par des fruits préparés : fruits et légumes coupés, ou raisin préalablement foulé, vont dans la chambre en bois. Un tour de manivelle dans le sens des aiguilles d’une montre fait descendre le plateau sur la charge. Quand le jus ne coule plus, la cage se retire et le marc peut être émietté dans un récipient séparé puis pressé une seconde fois pour un peu de jus supplémentaire.",
+   "Sans moteur ni câble d’alimentation, ce pressoir à raisin s’utilise au jardin, à la cave ou sur l’exploitation sans aucune installation."
+  ],
+  "features": [
+   "Cage traditionnelle en bois de 18 L",
+   "Mécanisme à vis actionné à la main",
+   "Le marc peut être pressé une seconde fois",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "18 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, bois"
+   ]
+  ]
+ },
+ "SP30S": {
+  "name": "SP30S pressoir manuel 30 L pour fruits, raisin et légumes",
+  "short": "Pressoir à raisin manuel SP30S avec cage de 30 L. Un pressoir à vis actionné à la main pour extraire le jus du raisin foulé, des fruits et des légumes.",
+  "body": [
+   "Une cage de 30 litres donne au SP30S assez de place pour de vrais lots familiaux tout en gardant la simplicité d’un pressoir à main. C’est un pressoir manuel à fruits pour raisin, fruits et légumes, qui fonctionne selon le principe éprouvé de la vis.",
+   "Le travail se fait en trois étapes. Remplissez la cage de fruits ou de légumes coupés, ou de raisin aux baies foulées. Tournez la manivelle supérieure dans le sens des aiguilles d’une montre pour que le plateau de pressage appuie sur la pulpe et que le jus s’écoule. Quand le débit s’arrête, sortez la cage, transférez le marc dans un autre récipient et préparez-le pour un second pressage si nécessaire.",
+   "Le pressoir est fini en peinture de qualité alimentaire et ne demande aucune électricité. Sa capacité de 30 litres en fait un pressoir à raisin bien adapté aux familles et aux petits producteurs qui pressent un volume régulier à chaque récolte."
+  ],
+  "features": [
+   "Cage de 30 L",
+   "Vis manuelle, sans électricité",
+   "Le marc peut être pressé à nouveau",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "30 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "SSP-14S": {
+  "name": "SSP-14S pressoir manuel 14 L pour fruits, raisin et légumes",
+  "short": "Pressoir manuel compact SSP-14S pour raisin, fruits et légumes. Un pressoir à vis actionné à la main, avec cage en acier inoxydable, pour du jus frais à la maison.",
+  "body": [
+   "Les particuliers et les producteurs amateurs qui veulent du jus frais de raisin, de pommes, de baies ou de légumes n’ont pas besoin d’un grand pressoir pour commencer. Le SSP-14S est un pressoir manuel à fruits compact, construit autour d’une cage en acier inoxydable et d’un bâti en peinture de qualité alimentaire.",
+   "Son fonctionnement est simple. Les fruits ou légumes coupés, ou le raisin aux baies foulées, vont dans la cage ; un tour de la manivelle supérieure dans le sens des aiguilles d’une montre fait descendre le plateau de pressage ; et quand le jus s’arrête, la cage se retire pour verser le marc dans un récipient séparé et le presser à nouveau.",
+   "La cage en acier inoxydable est la pièce en contact avec les fruits, ce qui rend le nettoyage rapide après chaque séance. Actionné à la main, ce petit pressoir à raisin s’utilise partout, de la table de cuisine à l’abri de jardin."
+  ],
+  "features": [
+   "Cage en acier inoxydable",
+   "Pressoir à vis compact actionné à la main",
+   "Pour raisin, fruits et légumes",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "15 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "SSP-18S": {
+  "name": "SSP-18S pressoir manuel 18 L pour fruits, raisin et légumes",
+  "short": "Pressoir à raisin manuel SSP-18S avec cage inox de 18 L. Tournez la vis pour presser à la main le jus frais du raisin foulé, des fruits et des légumes.",
+  "body": [
+   "Si vous voulez une cage en acier inoxydable dans le format courant de 18 litres, le SSP-18S est un choix évident. Ce pressoir à raisin manuel fonctionne selon le principe classique de la vis et traite le raisin, les fruits et les légumes.",
+   "L’essentiel du résultat se joue avant le pressage : le raisin donne beaucoup plus de jus lorsque les baies sont foulées, et les fruits ou légumes doivent être coupés. Une fois la cage chargée, tourner la manivelle dans le sens des aiguilles d’une montre fait descendre le plateau sur la pulpe, et le marc peut être pressé de nouveau après avoir été émietté.",
+   "Le bâti est revêtu d’une peinture de qualité alimentaire, et la cage en acier inoxydable se lave facilement après la saison. En tant que pressoir manuel à fruits, il ne demande aucune alimentation électrique et convient au jus maison, aux petits vergers et aux treilles de jardin."
+  ],
+  "features": [
+   "Cage en acier inoxydable de 18 L",
+   "Vis classique actionnée à la main",
+   "Le marc peut être pressé à nouveau",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Volume de la cage",
+    "18 L"
+   ],
+   [
+    "Fonctionnement",
+    "Vis manuelle"
+   ],
+   [
+    "Matériaux",
+    "Peinture de qualité alimentaire, acier inoxydable"
+   ]
+  ]
+ },
+ "TSP45F": {
+  "name": "TSP45F Tommy mini-pressoir de cuisine",
+  "short": "Mini-pressoir de cuisine TSP45F Tommy, 24 × 24 × 35 cm, avec cage inox. Ce pressoir manuel à fruits presse environ 1,5–2,5 kg de fruits par charge.",
+  "body": [
+   "Le Tommy est un petit pressoir manuel à fruits qui tient sur un plan de travail de cuisine et mesure 24 × 24 × 35 cm. Chaque charge accepte en moyenne 1,5–2,5 kg de fruits ou de légumes coupés ou tranchés.",
+   "Il s’utilise comme un pressoir à vis grand format, mais à l’échelle du plan de travail : les fruits préparés vont dans la cage en acier inoxydable, la manivelle supérieure se tourne dans le sens des aiguilles d’une montre et le plateau de pressage extrait le jus. Le marc peut ensuite être pressé à nouveau.",
+   "Avec sa cage en acier inoxydable et son bâti en peinture de qualité alimentaire, c’est un pressoir de cuisine pratique pour qui préfère faire son jus frais à la main, en petites quantités. Il ne demande aucune électricité et son faible encombrement permet de le ranger facilement entre deux utilisations."
+  ],
+  "features": [
+   "Environ 1,5–2,5 kg par charge",
+   "Encombrement compact de 24 × 24 × 35 cm",
+   "Cage en acier inoxydable",
+   "Fonctionnement manuel, sans électricité"
+  ],
+  "specs": [
+   [
+    "Charge",
+    "Env. 1,5–2,5 kg"
+   ],
+   [
+    "Dimensions",
+    "24 × 24 × 35 cm"
+   ],
+   [
+    "Matériaux",
+    "Acier inoxydable, peinture de qualité alimentaire"
+   ]
+  ]
+ },
+ "EFC1500": {
+  "name": "EFC1500 broyeur à fruits",
+  "short": "Broyeur à fruits électrique EFC1500, moteur de 1,5 kW à 2 800 tr/min en 220 V. Broie 500–800 kg de fruits et légumes par heure pour le pressage ou la fermentation.",
+  "body": [
+   "Un fruit entier ne donne que très peu de jus au pressoir. Il doit d’abord être broyé en pulpe : c’est le rôle de l’EFC1500, un broyeur à fruits de type industriel conçu pour préparer fruits et légumes au pressage ou à la mise directe en fermentation.",
+   "Un moteur de 1,5 kW tournant à 2 800 tr/min entraîne le broyeur, et la capacité horaire est de 500–800 kg selon les fruits. Comme il fonctionne sur le courant domestique 220 V, il s’installe dans un bâtiment agricole, une cidrerie ou un petit local de transformation sans alimentation triphasée.",
+   "La machine est finie en peinture de qualité alimentaire. Placé devant un pressoir à vis, à cric ou hydraulique, ce broyeur transforme un travail manuel lent en un flux régulier de pulpe prête pour la cage."
+  ],
+  "features": [
+   "Capacité de 500–800 kg par heure",
+   "Moteur de 1,5 kW à 2 800 tr/min",
+   "Fonctionne sur le courant domestique 220 V",
+   "Prépare les fruits au pressage ou à la fermentation",
+   "Finition en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "500–800 kg/h"
+   ],
+   [
+    "Moteur",
+    "1,5 kW, 2 800 tr/min"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "GCS": {
+  "name": "GCS fouloir à raisin manuel",
+  "short": "Fouloir à raisin manuel GCS à rouleaux en aluminium, qui foule en moyenne 500–1 000 kg de raisin frais par heure. Actionné à la main, sans électricité.",
+  "body": [
+   "Avant d’aller au pressoir ou en cuve de fermentation, les baies de raisin doivent être éclatées. Le GCS est un fouloir à raisin manuel qui réalise ce travail grâce à des rouleaux fouleurs en aluminium actionnés à la main.",
+   "Sa capacité moyenne est de 500–1 000 kg de raisin frais par heure, largement suffisante pour une cave familiale ou un petit vignoble au moment des vendanges. Comme il fonctionne à la main, le GCS s’utilise là où se trouve le raisin, dans la cour, à la cave ou à côté du pressoir, sans alimentation électrique.",
+   "Le corps est fini en peinture de qualité alimentaire et les rouleaux sont en aluminium. Notez que cette machine foule le raisin mais n’enlève pas les rafles ; pour garder les rafles hors du moût, choisissez plutôt l’un des modèles égrappoir-fouloir."
+  ],
+  "features": [
+   "500–1 000 kg de raisin frais par heure",
+   "Rouleaux fouleurs en aluminium",
+   "Actionné à la main, sans électricité",
+   "Corps en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "500–1 000 kg/h"
+   ],
+   [
+    "Énergie",
+    "Manuelle"
+   ],
+   [
+    "Rouleaux",
+    "Aluminium"
+   ]
+  ]
+ },
+ "LM30W": {
+  "name": "LM30W fouloir à raisin manuel (avec mélangeur)",
+  "short": "Fouloir à raisin manuel LM30W avec mélangeur et rouleaux en aluminium. Foule en moyenne 600–1 300 kg de raisin frais par heure, pour petites caves et amateurs.",
+  "body": [
+   "Le LM30W est un fouloir à raisin manuel compact, conçu pour les petites et moyennes exploitations comme pour les vinificateurs amateurs. La manivelle entraîne des rouleaux fouleurs en aluminium qui éclatent les baies pour libérer le jus au pressoir ou pendant la fermentation.",
+   "Comme son nom l’indique, ce modèle est équipé d’un mélangeur en plus des rouleaux fouleurs. Sa capacité moyenne est de 600–1 300 kg de raisin frais par heure, davantage que le fouloir de base GCS, ce qui en fait un choix judicieux quand la récolte est un peu plus importante.",
+   "La machine a un corps en peinture de qualité alimentaire et fonctionne entièrement à la main : vous pouvez l’emporter là où la vendange est traitée, sans câble ni prise. Comme les autres fouloirs de ce groupe, elle éclate les baies mais n’est pas un égrappoir."
+  ],
+  "features": [
+   "600–1 300 kg de raisin frais par heure",
+   "Équipé d’un mélangeur",
+   "Rouleaux fouleurs en aluminium",
+   "Fonctionnement manuel, sans électricité"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "600–1 300 kg/h"
+   ],
+   [
+    "Énergie",
+    "Manuelle"
+   ],
+   [
+    "Rouleaux",
+    "Aluminium"
+   ]
+  ]
+ },
+ "LM40W": {
+  "name": "LM40W égrappoir-fouloir à raisin",
+  "short": "Égrappoir-fouloir à raisin électrique LM40W, moteur de 750 W à 1 400 tr/min. Traite environ 1 500–2 000 kg de raisin frais par heure sur courant domestique 220 V.",
+  "body": [
+   "Égrapper à la main ralentit toutes les vendanges. L’égrappoir-fouloir à raisin LM40W sépare les baies des rafles et les éclate en un seul passage ; il est conçu pour répondre aux besoins de production des petites et moyennes exploitations.",
+   "Un moteur de 750 W tournant à 1 400 tr/min fournit une puissance stable et régulière, et la capacité moyenne est de 1 500–2 000 kg de raisin frais par heure. Il fonctionne sur le courant domestique 220 V : aucun branchement spécial n’est nécessaire à la cave ou dans le bâtiment agricole.",
+   "Le corps est fini en peinture de qualité alimentaire. Rafles retirées et baies déjà éclatées, le raisin part directement au pressoir ou en cuve de fermentation, ce qui supprime un travail manuel lent pendant les jours les plus chargés de la saison."
+  ],
+  "features": [
+   "Égrappe et foule en un seul passage",
+   "Environ 1 500–2 000 kg de raisin par heure",
+   "Moteur de 750 W à 1 400 tr/min",
+   "Fonctionne sur le courant domestique 220 V",
+   "Corps en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 1 500–2 000 kg/h de raisin frais"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Corps",
+    "Peinture de qualité alimentaire"
+   ]
+  ]
+ },
+ "LM50CAV": {
+  "name": "LM50CAV égrappoir-fouloir à raisin",
+  "short": "Ensemble égrappoir-fouloir LM50CAV : machine LM50SS sur support à trémie inox KSP1. Environ 2 000 kg de raisin frais par heure, moteur de 750 W en 220 V.",
+  "body": [
+   "Le LM50CAV est un ensemble complet : un égrappoir-fouloir à raisin LM50SS associé à un support de déchargement KSP1 avec trémie en acier inoxydable. Le raisin peut être versé dans la trémie au lieu d’être introduit à la main dans la machine, ce qui accélère l’alimentation pendant les vendanges.",
+   "La machine elle-même a un corps semi-inox, une grande partie de ses pièces en contact alimentaire étant en acier inoxydable. Un moteur de 750 W à 1 400 tr/min entraîne l’ensemble du mécanisme en douceur, et la capacité moyenne est de 2 000 kg de raisin frais par heure.",
+   "Elle fonctionne sur le courant domestique 220 V et est finie en acier inoxydable et en peinture plastique de qualité alimentaire. Pour les petites caves qui savent déjà qu’elles veulent le support, commander cet égrappoir-fouloir en ensemble évite de chercher les deux éléments séparément."
+  ],
+  "features": [
+   "Machine LM50SS et support à trémie KSP1",
+   "Environ 2 000 kg de raisin frais par heure",
+   "Moteur de 750 W à 1 400 tr/min",
+   "Corps de construction semi-inox",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 2 000 kg/h de raisin frais"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Corps",
+    "Semi-inox"
+   ]
+  ]
+ },
+ "LM50SS": {
+  "name": "LM50SS égrappoir-fouloir à raisin",
+  "short": "Égrappoir-fouloir à raisin LM50SS à corps semi-inox et moteur de 750 W à 1 400 tr/min. Traite environ 2 000 kg de raisin frais par heure en 220 V.",
+  "body": [
+   "L’égrappage et le foulage sont les premières étapes après la cueillette, et le LM50SS assure les deux à une moyenne de 2 000 kg de raisin frais par heure. Les rafles sont séparées des grappes et les baies éclatées, prêtes pour le pressoir ou la cuve de fermentation.",
+   "Sa robustesse vient d’une construction semi-inox : une grande partie des pièces en contact avec le raisin sont en acier inoxydable, et le reste du corps est fini en peinture plastique de qualité alimentaire. Le moteur de 750 W à 1 400 tr/min entraîne le mécanisme régulièrement, sans forcer.",
+   "La machine se branche sur le courant domestique 220 V. Si vous souhaitez aussi un support de déchargement avec trémie inox, le même égrappoir-fouloir est proposé en ensemble LM50CAV, et une version à corps entièrement en acier inoxydable existe également."
+  ],
+  "features": [
+   "Environ 2 000 kg de raisin frais par heure",
+   "Corps de construction semi-inox",
+   "Nombreuses pièces en contact alimentaire en inox",
+   "Moteur de 750 W à 1 400 tr/min",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 2 000 kg/h de raisin frais"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Corps",
+    "Semi-inox"
+   ]
+  ]
+ },
+ "LM50SS1": {
+  "name": "LM50SS1 égrappoir-fouloir à raisin",
+  "short": "Égrappoir-fouloir à raisin LM50SS1 tout inox, moteur de 750 W à 1 400 tr/min. Environ 2 000 kg de raisin frais par heure sur courant domestique 220 V.",
+  "body": [
+   "L’hygiène compte lorsque le raisin passe directement de la machine au moût. Sur le LM50SS1, le corps comme toutes les pièces en contact avec le raisin sont en acier inoxydable, gage d’un haut niveau d’hygiène et d’une longue durée de vie.",
+   "Cet égrappoir-fouloir à raisin sépare les baies des rafles et les éclate à un rythme moyen de 2 000 kg de raisin frais par heure. Un moteur de 750 W tournant à 1 400 tr/min entraîne chaque partie du mécanisme sans forcer, et la machine fonctionne sur le courant domestique 220 V.",
+   "C’est le membre professionnel tout inox de la famille LM50. Les caves qui nettoient leur matériel après chaque lot apprécieront des surfaces faciles à laver et résistantes à la corrosion."
+  ],
+  "features": [
+   "Corps entièrement en acier inoxydable",
+   "Toutes les pièces en contact alimentaire en inox",
+   "Environ 2 000 kg de raisin frais par heure",
+   "Moteur de 750 W à 1 400 tr/min",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 2 000 kg/h de raisin frais"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Corps",
+    "Entièrement en acier inoxydable"
+   ]
+  ]
+ },
+ "PRO2": {
+  "name": "PRO2 ensemble professionnel de pressage du raisin à haut rendement",
+  "short": "Ensemble de pressage PRO2 : égrappoir-fouloir DMCAV et pressoir hydraulique PT650E de 1 à 6 tonnes. Environ 250–500 kg de moût par heure en 220 V.",
+  "body": [
+   "Le PRO2 réunit les deux machines au cœur de la vinification à petite échelle. L’égrappoir-fouloir DMCAV sépare les baies des grappes et les éclate, puis le pressoir à piston PT650E extrait le moût avec jusqu’à 6 tonnes de pression, pour un rendement en jus très élevé.",
+   "En travaillant ensemble, les deux machines produisent en moyenne 250–500 kg de moût par heure, le chiffre réel variant selon l’utilisation. La force de pressage se règle entre 1 et 6 tonnes : vous pouvez travailler en douceur ou rechercher une extraction maximale.",
+   "Les deux machines fonctionnent sur le courant domestique 220 V, et toutes les pièces en contact avec le raisin et le moût sont en acier inoxydable. Pour les producteurs qui passent du matériel manuel à une ligne mécanisée de foulage et de pressage, cet ensemble couvre tout le processus, de la grappe au moût."
+  ],
+  "features": [
+   "Égrappoir-fouloir DMCAV et pressoir PT650E",
+   "Environ 250–500 kg de moût par heure",
+   "Force de pressage réglable de 1 à 6 tonnes",
+   "Fonctionne sur le courant domestique 220 V",
+   "Pièces en contact alimentaire en acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "Env. 250–500 kg de moût/h"
+   ],
+   [
+    "Force de pressage",
+    "1–6 t réglable"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Matériaux",
+    "Pièces en contact alimentaire en acier inoxydable"
+   ]
+  ]
+ },
+ "UT05": {
+  "name": "UT05 égrappoir-fouloir à raisin manuel",
+  "short": "Égrappoir-fouloir à raisin manuel UT05, qui sépare les baies des rafles puis les foule. Traite à la main 400–700 kg de raisin frais par heure.",
+  "body": [
+   "L’UT05 assure deux tâches sans moteur : il détache les baies des grappes et les foule, pour qu’elles soient prêtes au pressage ou à la fermentation.",
+   "Avec une capacité de 400–700 kg de raisin frais par heure, cet égrappoir-fouloir manuel convient aux vinificateurs amateurs et aux petits vignobles qui veulent écarter les rafles du moût sans avoir besoin d’une machine électrique. Actionné à la main, il s’installe n’importe où, même loin d’une prise de courant.",
+   "Le corps est fini en peinture de qualité alimentaire. Si vous avez seulement besoin de fouler le raisin et que les rafles ne vous gênent pas, un fouloir manuel plus simple suffira ; si vous voulez retirer les rafles du moût, l’UT05 est l’option manuelle qui assure les deux étapes."
+  ],
+  "features": [
+   "Égrappe et foule le raisin",
+   "400–700 kg de raisin frais par heure",
+   "Actionné à la main, sans électricité",
+   "Corps en peinture de qualité alimentaire"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "400–700 kg/h"
+   ],
+   [
+    "Énergie",
+    "Manuelle"
+   ]
+  ]
+ },
+ "C2": {
+  "name": "C2 casse-olives manuel",
+  "short": "Casse-olives manuel C2 au cassage réglable selon la taille des olives. Il sert aussi de casse-noix pour noix et noisettes dans la cuisine familiale.",
+  "body": [
+   "Le C2 est un casse-olives pratique et économique pour tous ceux qui préparent leurs olives à la maison. Le degré de cassage se règle selon la taille des olives, de sorte que les petits comme les gros fruits se traitent avec le même outil.",
+   "Le même outil sert aussi de casse-noix pour les noix et les noisettes, ce qui le rend utile bien au-delà de la saison des olives. Entièrement manuel et sans électricité, il s’utilise sur la table de cuisine comme dans l’oliveraie."
+  ],
+  "features": [
+   "Réglable selon la taille des olives",
+   "Casse aussi noix et noisettes",
+   "Outil manuel",
+   "Choix économique pour un usage domestique"
+  ],
+  "specs": [
+   [
+    "Énergie",
+    "Manuelle"
+   ]
+  ]
+ },
+ "C50": {
+  "name": "C50 casse-olives et inciseuse domestique 2 en 1",
+  "short": "Casse-olives électrique C50 avec fonction d’incision, en acier inoxydable, pour la maison. Casse 50–80 kg ou incise 90–130 kg d’olives par heure, en 2 en 1.",
+  "body": [
+   "Préparer des olives de table à la maison oblige généralement à casser ou inciser chaque olive à la main. Le C50 est un casse-olives électrique qui réunit les deux fonctions en une seule machine, conçu pour ceux qui veulent préparer eux-mêmes leurs olives.",
+   "En mode cassage, il traite 50–80 kg d’olives par heure ; en mode incision, 90–130 kg par heure. Les résultats dépendent du tri. Avec des olives non calibrées, le taux de réussite du cassage est d’environ 60–80 %, tandis qu’avec des olives calibrées et adaptées au cassage, il atteint 95 % et plus. Calibrer les olives au préalable en vaut donc largement la peine.",
+   "La machine est fabriquée en acier inoxydable et fonctionne sur le courant domestique ordinaire : elle s’utilise dans une cuisine, un garage ou une boutique à la ferme."
+  ],
+  "features": [
+   "Cassage et incision des olives en une machine",
+   "Casse 50–80 kg par heure",
+   "Incise 90–130 kg par heure",
+   "95 % de réussite et plus avec des olives calibrées",
+   "Construction en acier inoxydable",
+   "Fonctionne sur le courant domestique"
+  ],
+  "specs": [
+   [
+    "Cassage",
+    "50–80 kg/h"
+   ],
+   [
+    "Incision",
+    "90–130 kg/h"
+   ],
+   [
+    "Matériau",
+    "Acier inoxydable"
+   ],
+   [
+    "Alimentation",
+    "Courant domestique"
+   ]
+  ]
+ },
+ "ZY100": {
+  "name": "ZY100 effeuilleuse à olives",
+  "short": "Effeuilleuse à olives ZY100 à moteur essence 4 temps. Sépare les feuilles des olives ramassées sur les filets de récolte, directement dans l’oliveraie, sans secteur.",
+  "body": [
+   "Lorsque les olives tombent sur un filet de récolte, beaucoup de feuilles tombent avec elles. L’effeuilleuse à olives ZY100 est conçue pour ce tri : elle sépare les feuilles des olives rassemblées sur le filet pendant la récolte.",
+   "Des olives propres comptent, que la récolte parte au moulin pour l’huile ou soit préparée en olives de table, et retirer les feuilles à la main prend beaucoup de temps à une équipe. Si ce tri se fait à la machine en bordure d’oliveraie, les caisses quittent la parcelle plus propres et la récolte avance plus vite.",
+   "La machine est entraînée par un moteur essence 4 temps et ne dépend donc d’aucun branchement au secteur. Cette nettoyeuse à olives s’utilise ainsi facilement partout où l’on vide les filets."
+  ],
+  "features": [
+   "Sépare les feuilles des olives récoltées",
+   "Pour les olives ramassées sur filets de récolte",
+   "Moteur essence 4 temps",
+   "Aucun branchement électrique nécessaire au champ"
+  ],
+  "specs": [
+   [
+    "Énergie",
+    "Moteur essence 4 temps"
+   ]
+  ]
+ },
+ "S90": {
+  "name": "S90 mélangeur à concentré de tomate inox (avec foyer et chaudron en acier)",
+  "short": "Mélangeur à concentré de tomate S90 en inox, avec foyer et chaudron de 166 L en inox 304, 90 × 30 cm. Entraîné par un moteur de 1,0 ch en 220 V.",
+  "body": [
+   "Cuire du concentré de tomate dans un grand chaudron signifie des heures à remuer au-dessus d’un feu ouvert. Le mélangeur à concentré de tomate S90 prend en charge ce travail grâce à un agitateur motorisé ; il est conçu pour les petites et moyennes entreprises comme pour les familles qui font leur propre concentré à la maison.",
+   "Il est livré en ensemble complet : la machine de mélange, un foyer et un chaudron en acier. Le chaudron mesure 90 cm de diamètre et 30 cm de profondeur, contient 166 litres et est fabriqué en acier inoxydable 304. L’agitateur est entraîné par un moteur de 1,0 ch qui fonctionne sur le courant domestique 220 V.",
+   "Le concentré cuisant longtemps à haute température, le S90 est construit avec des matériaux industriels résistants à la chaleur. Le brassage étant assuré par la machine, la personne qui cuisine peut se concentrer sur le feu et la consistance du concentré au lieu de rester devant la marmite."
+  ],
+  "features": [
+   "Ensemble avec foyer et chaudron en acier",
+   "Chaudron de 166 L, 90 × 30 cm",
+   "Chaudron en acier inoxydable 304",
+   "Moteur de 1,0 ch en 220 V",
+   "Matériaux industriels résistants à la chaleur"
+  ],
+  "specs": [
+   [
+    "Chaudron",
+    "90 × 30 cm, 166 L, inox 304"
+   ],
+   [
+    "Moteur",
+    "1 ch"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "BG300": {
+  "name": "BG300 broyeur et concasseur à os",
+  "short": "Broyeur à os BG300 avec moteur de 5,5 kW en triphasé 380 V. Broie les os d’animaux frais ou secs à raison de 110–200 kg par heure, granulométrie 5–60 mm.",
+  "body": [
+   "Le BG300 est un broyeur à os conçu spécialement pour concasser les os d’animaux, qu’ils soient frais ou secs. Les os de bœuf, de volaille, de poisson et de mouton peuvent tous être traités, ainsi que d’autres os d’animaux.",
+   "Un moteur de 5,5 kW entraîne le mécanisme de broyage, et la capacité est de 110–200 kg par heure selon le type et l’état des os. La granulométrie obtenue va de 5 à 60 mm, ce qui permet d’adapter le produit à l’étape suivante de votre procédé.",
+   "Ce concasseur à os fonctionne en triphasé 380 V : sa place est dans un atelier, une unité de transformation à la ferme ou une boucherie disposant d’une alimentation industrielle. Pour les producteurs qui traitent régulièrement des os, il remplace un cassage manuel lent par un broyage régulier et maîtrisé."
+  ],
+  "features": [
+   "Broie les os d’animaux frais ou secs",
+   "Capacité de 110–200 kg par heure",
+   "Granulométrie entre 5 et 60 mm",
+   "Moteur de 5,5 kW",
+   "Fonctionne en triphasé 380 V"
+  ],
+  "specs": [
+   [
+    "Capacité",
+    "110–200 kg/h"
+   ],
+   [
+    "Moteur",
+    "5,5 kW"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ]
+  ]
+ },
+ "CTA1500": {
+  "name": "CTA1500 égreneuse à maïs (2 500 kg/h)",
+  "short": "Égreneuse à maïs électrique CTA1500 qui détache les grains des épis bien secs à raison de 2 500 kg par heure. Moteur de 1,5 kW sur courant domestique 220 V.",
+  "body": [
+   "Égrener à la main le maïs de toute une saison est un travail lent et pénible. L’égreneuse à maïs CTA1500 sépare les grains de l’épi à raison de 2 500 kg de maïs par heure, ce qui la rend idéale pour les périodes chargées où de grandes quantités doivent être traitées.",
+   "Son moteur de 1,5 kW assure un fonctionnement efficace et continu, et comme elle fonctionne sur le courant domestique 220 V, elle s’utilise dans les exploitations sans alimentation triphasée. Branchez-la là où sont stockés les épis séchés et l’égrenage se fait sur place.",
+   "Une condition est importante : la machine convient uniquement au maïs en épis parfaitement sec. Veillez à ce que les épis soient complètement séchés avant l’égrenage pour obtenir une séparation nette ; les épis humides ne sont pas prévus pour cette égreneuse."
+  ],
+  "features": [
+   "2 500 kg de maïs par heure",
+   "Moteur de 1,5 kW",
+   "Fonctionne sur le courant domestique 220 V",
+   "Uniquement pour épis de maïs bien secs"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,5 kW"
+   ],
+   [
+    "Capacité",
+    "Jusqu’à 2 500 kg/h"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "DFC9": {
+  "name": "DFC9 broyeur d’aliments à cyclone",
+  "short": "Broyeur d’aliments pour bétail DFC9 à cyclone, moteur de 3,0 kW sur courant domestique 220 V. Broie 400–600 kg par heure, 2 grilles pour 2 finesses de mouture.",
+  "body": [
+   "Le DFC9 est un broyeur d’aliments pour bétail équipé d’un cyclone, destiné aux exploitations qui concassent et broient elles-mêmes leurs aliments à partir de céréales et d’autres cultures au lieu d’acheter des aliments déjà broyés.",
+   "Deux grilles distinctes sont fournies pour broyer selon 2 finesses différentes : une grille fine de 2 mm et une grille plus grossière de 3 mm. En changeant de grille, la même machine produit une farine plus fine ou une mouture plus grossière, selon les animaux nourris et l’usage de l’aliment.",
+   "Un moteur de 3,0 kW fonctionnant sur le courant domestique 220 V entraîne le broyeur : aucun branchement triphasé n’est nécessaire. La capacité moyenne est de 400–600 kg par heure ; le débit réel varie selon le type et l’état de la culture broyée."
+  ],
+  "features": [
+   "400–600 kg par heure en moyenne",
+   "Moteur de 3,0 kW en 220 V",
+   "Récupération de l’aliment broyé par cyclone",
+   "2 grilles : 2 mm et 3 mm"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "3 kW"
+   ],
+   [
+    "Capacité",
+    "400–600 kg/h"
+   ],
+   [
+    "Grilles",
+    "2 mm et 3 mm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "DM1509": {
+  "name": "DM1509 moulin à farine (broyage d’aliments pour bétail)",
+  "short": "Moulin à farine DM1509 à meules en pierre et disques en acier, moteur de 0,9 kW en 220 V. Moud 40–60 kg/h de blé, maïs, riz, autres céréales et aliments du bétail.",
+  "body": [
+   "Le DM1509 est un moulin à farine de type domestique qui transforme les cultures en grains en farine. Blé, maïs, riz, sarrasin, pois chiches, soja, orge et seigle peuvent tous être moulus, ce qui convient aux foyers, aux boulangers et aux petites exploitations qui veulent une farine fraîche issue de leur propre grain.",
+   "Il est équipé à la fois de meules en pierre et de disques en acier ; les meules mesurent 14 cm de diamètre et 2 cm d’épaisseur. Comme son nom l’indique, la machine ne se limite pas à la farine : elle peut aussi servir à broyer des aliments pour le bétail.",
+   "Un moteur de 0,9 kW entraîne le moulin sur le courant domestique 220 V. La capacité est de 40–60 kg par heure selon la culture moulue. Pour de gros volumes d’aliments, un broyeur dédié est plus adapté, mais pour une cuisine de ferme, ce moulin à farine assure les deux tâches dans une seule machine compacte."
+  ],
+  "features": [
+   "Meules en pierre et disques en acier",
+   "Meules de 14 cm de diamètre, 2 cm d’épaisseur",
+   "40–60 kg par heure",
+   "Moteur de 0,9 kW en 220 V",
+   "Moud blé, maïs, riz, orge, seigle et plus"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "0,9 kW"
+   ],
+   [
+    "Disques",
+    "Pierre et acier"
+   ],
+   [
+    "Meules",
+    "14 cm × 2 cm"
+   ],
+   [
+    "Capacité",
+    "40–60 kg/h"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EM25": {
+  "name": "Euromill 25 moulin à céréales et légumineuses",
+  "short": "Moulin à céréales Euromill 25 avec trémie de 25 L et moteur de 1,0 kW à 19 000 tr/min. Moud 300 kg/h en grossier ou 100 kg/h en fin, avec 4 grilles.",
+  "body": [
+   "L’Euromill 25 est un moulin à céréales moderne pour les grains et les légumineuses, qui fonctionne sur le courant domestique 220 V ordinaire. Son moteur de 1,0 kW tourne à 19 000 tr/min et offre une capacité de 300 kg par heure en mouture grossière et de 100 kg par heure en mouture fine.",
+   "Quatre grilles sont fournies avec le moulin, de 2, 4, 6 et 8 mm : la même machine produit ainsi une farine fine ou un concassage grossier. Usages courants : farine de maïs, mouture ou concassage de blé, d’orge et d’avoine pour l’alimentation animale, et broyage de sucre, de sel ou de poivre noir.",
+   "Le grain est introduit par une trémie de 25 litres dans une entrée de 3 cm. Pour les exploitations et petites entreprises alimentaires qui ont besoin d’un moulin polyvalent sans courant triphasé, l’Euromill 25 est un point de départ pratique dans la série."
+  ],
+  "features": [
+   "Trémie de 25 L",
+   "300 kg/h en grossier, 100 kg/h en fin",
+   "Moteur de 1,0 kW à 19 000 tr/min",
+   "4 grilles : 2, 4, 6 et 8 mm",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,0 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "300 kg/h en grossier, 100 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Trémie de 25 L"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EM25P": {
+  "name": "Euromill 25P moulin à céréales et légumineuses (trémie plastique)",
+  "short": "Moulin à céréales Euromill 25P avec trémie plastique de 25 L. Moteur de 1,0 kW à 19 000 tr/min en 220 V : 300 kg/h en grossier ou 100 kg/h en fin, 4 grilles.",
+  "body": [
+   "Le 25P est le moulin à céréales Euromill 25 équipé d’une trémie en plastique. Sur le plan mécanique, c’est la même machine : un moteur de 1,0 kW à 19 000 tr/min, alimenté par le courant domestique 220 V, avec une capacité de 300 kg par heure en mouture grossière et de 100 kg par heure en mouture fine.",
+   "La matière est chargée dans une trémie en plastique de 25 litres et entre dans le moulin par une entrée de 3 cm. Quatre grilles de 2, 4, 6 et 8 mm permettent de choisir la finesse de la mouture.",
+   "À la ferme, il moud ou concasse le blé, l’orge et l’avoine pour les animaux et transforme le maïs en farine. Dans un atelier alimentaire, il peut aussi moudre du sucre, du sel ou du poivre noir. Si vous préférez une trémie dans une autre matière ou pas de trémie du tout, d’autres versions de l’Euromill 25 sont disponibles."
+  ],
+  "features": [
+   "Trémie en plastique de 25 L",
+   "300 kg/h en grossier, 100 kg/h en fin",
+   "Moteur de 1,0 kW à 19 000 tr/min",
+   "4 grilles de 2 à 8 mm",
+   "Moud céréales, légumineuses, sucre, sel et poivre"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,0 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "300 kg/h en grossier, 100 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Trémie en plastique de 25 L"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EM25WL": {
+  "name": "Euromill 25WL moulin à céréales et légumineuses sans trémie",
+  "short": "Moulin à céréales sans trémie Euromill 25WL, moteur de 1,0 kW à 19 000 tr/min et entrée de 3 cm. Moud 300 kg/h en grossier ou 100 kg/h en fin, 4 grilles incluses.",
+  "body": [
+   "Toutes les installations n’ont pas besoin d’une trémie sur le moulin. L’Euromill 25WL est la version sans trémie du moulin à céréales Euromill 25, destinée aux utilisateurs qui l’alimentent avec leur propre trémie, goulotte ou récipient, ou qui veulent simplement une machine plus compacte.",
+   "Les performances sont identiques : un moteur de 1,0 kW à 19 000 tr/min sur courant domestique 220 V, avec 300 kg par heure en mouture grossière et 100 kg par heure en mouture fine. La matière entre par une ouverture de 3 cm.",
+   "Quatre grilles de 2, 4, 6 et 8 mm donnent quatre finesses de mouture. Utilisez ce moulin sans trémie pour faire de la farine de maïs, moudre ou concasser blé, orge et avoine pour les animaux, ou moudre sucre, sel et poivre noir."
+  ],
+  "features": [
+   "Conception sans trémie, entrée de 3 cm",
+   "300 kg/h en grossier, 100 kg/h en fin",
+   "Moteur de 1,0 kW à 19 000 tr/min",
+   "4 grilles : 2, 4, 6 et 8 mm"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,0 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "300 kg/h en grossier, 100 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Sans trémie"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EM50": {
+  "name": "Euromill 50 moulin à céréales et légumineuses",
+  "short": "Moulin à céréales et légumineuses Euromill 50, trémie de 50 L et moteur de 1,3 kW à 19 000 tr/min. Moud 350 kg/h en grossier ou 120 kg/h en fin, en 220 V.",
+  "body": [
+   "Quand une exploitation moud de plus grandes quantités de grain d’un coup, une trémie plus grande et un moteur plus puissant font gagner du temps. L’Euromill 50 contient 50 litres dans sa trémie et utilise un moteur de 1,3 kW tournant à 19 000 tr/min, pour 350 kg par heure en mouture grossière ou 120 kg par heure en mouture fine.",
+   "Quatre grilles de 2, 4, 6 et 8 mm sont fournies : un seul moulin à céréales assure ainsi des tâches très différentes, farine de maïs, blé, orge et avoine moulus ou concassés pour les animaux, mais aussi sucre, sel et poivre noir.",
+   "Le moulin fonctionne sur le courant domestique 220 V et s’alimente par une entrée de 3 cm. Il convient aux éleveurs de volailles et de bétail, aux petits moulins et aux producteurs alimentaires qui moulent de plus gros lots et veulent une trémie plus grande que celle des petits modèles Euromill."
+  ],
+  "features": [
+   "Trémie de 50 L",
+   "350 kg/h en grossier, 120 kg/h en fin",
+   "Moteur de 1,3 kW à 19 000 tr/min",
+   "4 grilles : 2, 4, 6 et 8 mm",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,3 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "350 kg/h en grossier, 120 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Trémie de 50 L"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EM50P": {
+  "name": "Euromill 50P moulin à céréales et légumineuses (trémie plastique)",
+  "short": "Moulin à céréales Euromill 50P, trémie plastique de 50 L et moteur de 1,3 kW à 19 000 tr/min. Moud 350 kg/h en grossier ou 120 kg/h en fin, 4 grilles, en 220 V.",
+  "body": [
+   "L’Euromill 50P associe l’entraînement de 1,3 kW de l’Euromill 50 à une trémie en plastique de 50 litres. Le moteur tourne à 19 000 tr/min et fournit 350 kg par heure en mouture grossière et 120 kg par heure en mouture fine.",
+   "À vous de choisir ce que vous moulez. Le maïs devient farine ; le blé, l’orge et l’avoine peuvent être moulus ou concassés pour les animaux ; le sucre, le sel et le poivre noir peuvent être broyés pour la cuisine ou une petite entreprise alimentaire. Quatre grilles de 2, 4, 6 et 8 mm fixent la granulométrie.",
+   "La matière entre par une ouverture de 3 cm, et l’ensemble de ce moulin à céréales fonctionne sur le courant domestique 220 V : aucun branchement spécial n’est nécessaire à la grange ou à l’atelier."
+  ],
+  "features": [
+   "Trémie en plastique de 50 L",
+   "350 kg/h en grossier, 120 kg/h en fin",
+   "Moteur de 1,3 kW à 19 000 tr/min",
+   "4 grilles de 2 à 8 mm",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,3 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "350 kg/h en grossier, 120 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Trémie en plastique de 50 L"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EM60": {
+  "name": "Euromill 60 moulin à céréales et légumineuses",
+  "short": "Moulin à céréales et légumineuses Euromill 60, trémie de 60 L, moteur de 1,3 kW à 19 000 tr/min. Moud 350 kg/h en grossier ou 120 kg/h en fin, poivre compris.",
+  "body": [
+   "Moins de remplissages, c’est moins de temps passé devant la machine. L’Euromill 60 possède une trémie de 60 litres associée à un moteur de 1,3 kW tournant à 19 000 tr/min. Le débit est de 350 kg par heure en mouture grossière et de 120 kg par heure en mouture fine.",
+   "Quatre grilles donnent quatre finesses de mouture différentes. Usages typiques de ce moulin à céréales : farine de maïs, mouture ou concassage de blé, d’orge et d’avoine pour les animaux, broyage de sucre et de sel, et mouture de poivre noir ou de piment rouge, à condition que les piments aient une taille adaptée à l’entrée.",
+   "La matière est introduite par une entrée de 3 cm, et le moulin fonctionne sur le courant domestique 220 V. Il convient bien aux exploitations et petits producteurs qui moulent par longues séances et veulent remplir la trémie moins souvent."
+  ],
+  "features": [
+   "Trémie de 60 L",
+   "350 kg/h en grossier, 120 kg/h en fin",
+   "Moteur de 1,3 kW à 19 000 tr/min",
+   "4 grilles pour 4 finesses de mouture",
+   "Moud aussi poivre noir et piment rouge"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,3 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "350 kg/h en grossier, 120 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Trémie de 60 L"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "EMC": {
+  "name": "Euromill Compact moulin à céréales et légumineuses (sans trémie)",
+  "short": "Moulin à céréales sans trémie Euromill Compact, moteur de 1,0 kW à 19 000 tr/min en 220 V. Moud 300 kg/h en grossier ou 100 kg/h en fin, 2 grilles incluses.",
+  "body": [
+   "L’Euromill Compact réduit le moulin à céréales à l’essentiel. Il n’a pas de trémie et est livré avec 2 grilles pour 2 finesses de mouture, ce qui le rend simple pour les utilisateurs qui n’ont besoin que d’un réglage grossier et d’un réglage fin.",
+   "À l’intérieur, un moteur de 1,0 kW tournant à 19 000 tr/min assure 300 kg par heure en mouture grossière et 100 kg par heure en mouture fine, sur courant domestique 220 V. La matière est introduite par une entrée de 3 cm, depuis le récipient ou la goulotte de votre choix.",
+   "Il permet de faire de la farine de maïs, de moudre ou de concasser blé, orge et avoine pour les animaux, et de moudre sucre, sel, poivre noir ou piment rouge, à condition que les piments soient d’une taille adaptée."
+  ],
+  "features": [
+   "Conception compacte sans trémie",
+   "300 kg/h en grossier, 100 kg/h en fin",
+   "Moteur de 1,0 kW à 19 000 tr/min",
+   "2 grilles pour 2 finesses de mouture",
+   "Entrée de 3 cm"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "1,0 kW, 19 000 tr/min"
+   ],
+   [
+    "Capacité",
+    "300 kg/h en grossier, 100 kg/h en fin"
+   ],
+   [
+    "Trémie",
+    "Sans trémie"
+   ],
+   [
+    "Entrée",
+    "3 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "GM100": {
+  "name": "GM100 moulin à farine domestique à meule de pierre (370 W)",
+  "short": "Moulin à farine domestique à meule de pierre GM100, moteur de 370 W à 1 400 tr/min. Moud environ 100 g de farine par minute (5–6 kg/h), trémie de 1 000 g.",
+  "body": [
+   "Une farine fraîchement moulue a un autre goût, et le GM100 vous permet de moudre céréales et aliments secs à la maison, juste dans les quantités nécessaires. Ce moulin à farine domestique à meule de pierre accepte blé, maïs, riz, seigle et bien d’autres produits, et les moud à la finesse de votre choix.",
+   "Un moteur électrique de 370 W tournant à 1 400 tr/min entraîne les meules. Le débit est d’environ 100 grammes de farine par minute, soit 5–6 kg par heure, et la trémie supérieure contient 1 000 grammes : les petites quantités se moulent au fur et à mesure des besoins.",
+   "Avec ses 26 × 20 × 42 cm, le moulin tient sur un plan de travail de cuisine et fonctionne sur le courant domestique 220 V. C’est un choix pratique pour qui fait du pain ou des gâteaux de temps en temps ; pour une mouture quotidienne, le GM200 offre un moteur plus puissant."
+  ],
+  "features": [
+   "Mouture à la meule de pierre à la maison",
+   "Moteur de 370 W à 1 400 tr/min",
+   "Environ 5–6 kg de farine par heure",
+   "Trémie supérieure de 1 000 grammes",
+   "Format compact de 26 × 20 × 42 cm"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "370 W, 1 400 tr/min"
+   ],
+   [
+    "Capacité",
+    "Env. 5–6 kg/h"
+   ],
+   [
+    "Trémie",
+    "1 kg"
+   ],
+   [
+    "Dimensions",
+    "26 × 20 × 42 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "GM200": {
+  "name": "GM200 moulin à farine domestique à meule de pierre (550 W)",
+  "short": "Moulin à farine domestique à meule de pierre GM200, moteur de 550 W à 1 400 tr/min, pour un usage quotidien. Moud 150–180 g de farine par minute, environ 9–10 kg/h.",
+  "body": [
+   "Pour les foyers qui font du pain tous les jours, le GM200 est le plus puissant des deux moulins domestiques à meule de pierre. Son moteur de 550 W offre plus de puissance que le GM100, pour une mouture plus confortable et plus stable, avec le même encombrement de 26 × 20 × 42 cm.",
+   "Le moteur tourne à 1 400 tr/min et produit 150–180 grammes de farine par minute, soit environ 9–10 kg par heure. La trémie supérieure contient 1 000 grammes, et vous pouvez moudre différentes céréales et aliments secs à la demande, dans la quantité exacte nécessaire, sans stocker de farine pendant des semaines.",
+   "Ce moulin à farine domestique fonctionne sur le courant 220 V et convient à un usage quotidien en cuisine, dans une petite boulangerie ou dans une boutique à la ferme qui vend de la farine fraîchement moulue."
+  ],
+  "features": [
+   "Moteur de 550 W à 1 400 tr/min",
+   "150–180 grammes de farine par minute",
+   "Environ 9–10 kg par heure",
+   "Trémie supérieure de 1 000 grammes",
+   "Mouture à la meule de pierre pour un usage quotidien"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "550 W, 1 400 tr/min"
+   ],
+   [
+    "Capacité",
+    "Env. 9–10 kg/h"
+   ],
+   [
+    "Trémie",
+    "1 kg"
+   ],
+   [
+    "Dimensions",
+    "26 × 20 × 42 cm"
+   ],
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ]
+  ]
+ },
+ "KPM55": {
+  "name": "Pelletmaster presse à granulés",
+  "short": "Presse à granulés Pelletmaster avec moteur de 5,5 kW sur alimentation industrielle 380 V. Produit 70–80 kg de granulés par heure, bâti de 85 × 70 × 112 cm.",
+  "body": [
+   "La Pelletmaster est une presse à granulés destinée aux exploitations et ateliers qui veulent fabriquer leurs propres granulés sur place au lieu de les acheter.",
+   "Un moteur de 5,5 kW entraîne la machine, pour un débit de 70–80 kg par heure. Elle nécessite une alimentation industrielle 380 V : vérifiez qu’un branchement triphasé est disponible à l’endroit prévu ; un atelier ou un bâtiment agricole doté d’une alimentation industrielle est sa place naturelle.",
+   "La machine mesure 85 × 70 × 112 cm, à prévoir lors de l’aménagement de l’espace de travail. L’installer près du lieu de préparation de la matière première réduit les manutentions, aussi bien pour l’alimentation de la machine que pour la récupération des granulés finis."
+  ],
+  "features": [
+   "70–80 kg de granulés par heure",
+   "Moteur de 5,5 kW",
+   "Fonctionne sur alimentation industrielle 380 V",
+   "Encombrement de 85 × 70 × 112 cm"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "5,5 kW"
+   ],
+   [
+    "Capacité",
+    "70–80 kg/h"
+   ],
+   [
+    "Dimensions",
+    "85 × 70 × 112 cm"
+   ],
+   [
+    "Alimentation",
+    "380 V"
+   ]
+  ]
+ },
+ "MT100": {
+  "name": "MT100 égreneuse à maïs (séparateur d’épis)",
+  "short": "Égreneuse à maïs manuelle MT100 à corps en fonte, qui sépare les grains de l’épi. Traite à la main en moyenne 300–400 épis de maïs par heure.",
+  "body": [
+   "La MT100 est une égreneuse à maïs manuelle qui sépare les grains de l’épi sans moteur. Elle possède un corps en fonte et traite en moyenne 300–400 épis par heure.",
+   "Elle convient aux éleveurs de volailles, aux petits exploitants et à tous ceux qui égrènent du maïs en quantités modestes pour l’alimentation animale ou la farine. Sans besoin d’électricité, elle s’utilise à la grange, dans la cour ou au champ. Pour de plus grands volumes quotidiens, une égreneuse à maïs électrique est l’étape suivante."
+  ],
+  "features": [
+   "300–400 épis de maïs par heure",
+   "Corps en fonte",
+   "Actionnée à la main, sans électricité",
+   "Sépare les grains de l’épi"
+  ],
+  "specs": [
+   [
+    "Énergie",
+    "Manuelle"
+   ],
+   [
+    "Capacité",
+    "300–400 épis/h"
+   ],
+   [
+    "Corps",
+    "Fonte"
+   ]
+  ]
+ },
+ "MT50": {
+  "name": "MT50 égreneuse à maïs (séparateur d’épis)",
+  "short": "Égreneuse à maïs manuelle MT50 qui sépare les grains de l’épi. Un outil pratique, actionné à la main, pour faire sa farine de maïs ou nourrir ses volailles.",
+  "body": [
+   "La MT50 est une égreneuse à maïs manuelle simple qui sépare les grains de l’épi. C’est un outil utile pour tous ceux qui font leur farine de maïs à la maison, doivent égrener des épis ou élèvent des volailles nourries avec leur propre maïs.",
+   "Actionnée à la main, la MT50 ne demande aucune électricité et s’utilise là où le maïs est stocké, à la grange, dans l’abri ou dans la cour. Pour de plus grandes quantités, une égreneuse à maïs électrique ou de plus forte capacité viendra plus vite à bout de la récolte."
+  ],
+  "features": [
+   "Sépare les grains de maïs de l’épi",
+   "Actionnée à la main, sans électricité",
+   "Pour la farine de maïs ou l’alimentation des volailles",
+   "Utilisable partout où le maïs est stocké"
+  ],
+  "specs": [
+   [
+    "Énergie",
+    "Manuelle"
+   ]
+  ]
+ },
+ "OHFP150": {
+  "name": "OH-FP150 presse à granulés pour aliments du bétail 4 kW",
+  "short": "Presse à granulés pour aliments OH-FP150 en triphasé 380 V, entraînée par réducteur. Jusqu’à 150 kg de granulés par heure, filière de 150 mm à trous de 3,8 mm.",
+  "body": [
+   "Fabriquer ses propres granulés permet à une exploitation de transformer céréales broyées et autres ingrédients en un aliment compact et facile à manipuler. L’OH-FP150 est une presse à granulés pour aliments compacte, conçue pour les petites et moyennes exploitations qui veulent produire leurs granulés sur place.",
+   "L’énergie provient d’une alimentation triphasée 380 V, et l’entraînement est transmis par un réducteur. La capacité maximale est de 150 kg de granulés par heure. La filière standard mesure 150 mm avec des trous de 3,8 mm, ce qui détermine le diamètre des granulés finis.",
+   "L’utilisation reste simple grâce aux boutons marche et arrêt. Pour une ligne d’aliments complète, placez la presse après un broyeur afin que la matière broyée entre directement dans la machine, et assurez-vous qu’un branchement triphasé est disponible sur le lieu d’installation."
+  ],
+  "features": [
+   "Jusqu’à 150 kg de granulés par heure",
+   "Fonctionne en triphasé 380 V",
+   "Transmission par réducteur",
+   "Filière de 150 mm à trous de 3,8 mm",
+   "Commande par boutons marche et arrêt"
+  ],
+  "specs": [
+   [
+    "Moteur",
+    "4,5 kW"
+   ],
+   [
+    "Alimentation",
+    "380 V triphasé"
+   ]
+  ]
+ },
+ "ROCKET1": {
+  "name": "ROCKET1 goulotte de vidange pour big bag",
+  "short": "Goulotte de vidange pour big bag ROCKET1, 45 cm de haut et 14 cm de diamètre. Vide les sacs GRV à 150–400 kg par minute selon la densité de la matière.",
+  "body": [
+   "Vider un big bag en l’éventrant est salissant et difficile à maîtriser. La ROCKET1 est une goulotte de vidange pour big bag qui laisse plutôt la matière en vrac s’écouler du sac en un flux régulier et contrôlé.",
+   "Elle mesure 45 cm de haut pour un diamètre de 14 cm. Le débit est de 150–400 kg par minute selon la densité de la matière vidée : les matières légères s’écoulent vers le bas de la plage et les matières denses vers le haut. Une version un peu plus haute, la ROCKET1B, est également disponible."
+  ],
+  "features": [
+   "Hauteur 45 cm, diamètre 14 cm",
+   "Débit de 150–400 kg par minute",
+   "Débit selon la densité de la matière",
+   "Pour vider les sacs GRV en flux contrôlé"
+  ],
+  "specs": [
+   [
+    "Hauteur",
+    "45 cm"
+   ],
+   [
+    "Diamètre",
+    "14 cm"
+   ],
+   [
+    "Débit",
+    "150–400 kg/min (selon la matière)"
+   ]
+  ]
+ },
+ "ROCKET1B": {
+  "name": "ROCKET1B goulotte de vidange pour big bag",
+  "short": "Goulotte de vidange pour big bag ROCKET1B, 48 cm de haut et 14 cm de diamètre. Vide la matière en vrac à 150–400 kg par minute, selon sa densité.",
+  "body": [
+   "La ROCKET1B est une goulotte de vidange pour big bag qui permet de vider les sacs GRV sans les éventrer. Elle mesure 48 cm de haut et 14 cm de diamètre, un peu plus haute que la ROCKET1.",
+   "La matière s’écoule par la goulotte à 150–400 kg par minute. Le débit exact dépend de la densité de ce que vous videz : une matière légère s’écoule vers la valeur basse, une matière plus dense vers la valeur haute. Elle convient aussi bien pour remplir des contenants plus petits que pour alimenter l’étape suivante de votre procédé."
+  ],
+  "features": [
+   "Hauteur 48 cm, diamètre 14 cm",
+   "Débit de 150–400 kg par minute",
+   "Débit selon la densité de la matière",
+   "Vidange contrôlée des sacs GRV"
+  ],
+  "specs": [
+   [
+    "Hauteur",
+    "48 cm"
+   ],
+   [
+    "Diamètre",
+    "14 cm"
+   ],
+   [
+    "Débit",
+    "150–400 kg/min (selon la matière)"
+   ]
+  ]
+ },
+ "63230Y": {
+  "name": "63230Y sac filtrant pour pressoir à membrane 20 L",
+  "short": "Sac filtrant en nylon 63230Y pour pressoirs à membrane de 20 L. Un sac de rechange qui retient la pulpe de fruits pendant que le jus s’écoule à travers la maille.",
+  "body": [
+   "Ce sac filtrant de rechange est conçu pour les pressoirs à membrane de 20 litres. Il est en nylon et fabriqué en Turquie.",
+   "Dans un pressoir à membrane, le sac filtrant retient la pulpe pendant que la membrane se gonfle et que le jus traverse la maille, ce qui aide à garder pulpe et peaux hors du jus. Vérifiez la liste de compatibilité dans les caractéristiques avant de commander, et gardez un sac de réserve pour la saison des récoltes."
+  ],
+  "features": [
+   "Pour pressoirs à membrane de 20 L",
+   "Matière filtrante en nylon",
+   "Fabriqué en Turquie",
+   "Compatibilité indiquée dans les caractéristiques"
+  ],
+  "specs": [
+   [
+    "Matériau",
+    "Nylon"
+   ],
+   [
+    "Compatible avec",
+    "Pressoir à membrane Speidel / Grifo 20 L"
+   ]
+  ]
+ },
+ "63273Y": {
+  "name": "63273Y sac filtrant pour pressoir à membrane 40 L",
+  "short": "Sac filtrant de rechange en nylon 63273Y pour pressoirs à membrane de 40 L. Il retient pulpe et peaux et laisse passer le jus, pour aborder la prochaine récolte.",
+  "body": [
+   "Les sacs filtrants s’usent à chaque saison de pressage, et un sac déchiré laisse passer la pulpe dans le jus. Le 63273Y est un sac filtrant de rechange en nylon, dimensionné pour les pressoirs à membrane de 40 litres et fabriqué en Turquie.",
+   "Chargez la pulpe dans le sac et pressez comme d’habitude : la maille en nylon laisse passer le jus et retient les matières solides. Avec un sac de réserve à la cave, un sac abîmé n’arrête jamais la récolte. Consultez les caractéristiques pour connaître les pressoirs compatibles."
+  ],
+  "features": [
+   "Dimensionné pour pressoirs à membrane de 40 L",
+   "Matière filtrante en nylon",
+   "Fabriqué en Turquie",
+   "Retient pulpe et peaux"
+  ],
+  "specs": [
+   [
+    "Matériau",
+    "Nylon"
+   ],
+   [
+    "Compatible avec",
+    "Pressoir à membrane Speidel / Grifo 40 L"
+   ]
+  ]
+ },
+ "63286Y": {
+  "name": "63286Y sac filtrant pour pressoir à membrane 90 L",
+  "short": "Sac filtrant en nylon 63286Y pour pressoirs à membrane de 90 L. Un sac de rechange fabriqué en Turquie qui sépare le jus de la pulpe de fruits et de raisin.",
+  "body": [
+   "Pour les pressoirs à membrane plus grands, le 63286Y est un sac filtrant de rechange au format 90 litres. Il est en nylon et fabriqué en Turquie.",
+   "Le sac entoure la pulpe à l’intérieur du pressoir : lorsque la membrane se gonfle, le jus s’écoule à travers la maille et le marc reste dans le sac. À cette taille, c’est le sac des lots de raisin ou de fruits à l’échelle d’une cave ; les modèles de pressoirs compatibles sont indiqués dans les caractéristiques."
+  ],
+  "features": [
+   "Pour pressoirs à membrane de 90 L",
+   "Matière filtrante en nylon",
+   "Fabriqué en Turquie",
+   "Sépare le jus du marc"
+  ],
+  "specs": [
+   [
+    "Matériau",
+    "Nylon"
+   ],
+   [
+    "Compatible avec",
+    "Pressoir à membrane Speidel / Grifo 90 L"
+   ]
+  ]
+ },
+ "63840Y": {
+  "name": "63840Y sac filtrant pour pressoir à membrane 180 L",
+  "short": "Sac filtrant de rechange en nylon 63840Y pour pressoirs à membrane de 180 L. Fabriqué en Turquie pour les caves et transformateurs qui pressent de gros lots.",
+  "body": [
+   "Le 63840Y est un sac filtrant de rechange conçu pour les pressoirs à membrane de 180 litres. Comme les tailles plus petites, il est en nylon et fabriqué en Turquie.",
+   "Les pressoirs de cette taille servent à presser de gros lots de raisin et de fruits, si bien que le sac filtrant travaille dur toute la saison. Remplacer un sac usé garde le jus exempt de pulpe et de peaux. Vérifiez les modèles de pressoirs compatibles dans les caractéristiques avant de commander."
+  ],
+  "features": [
+   "Pour pressoirs à membrane de 180 L",
+   "Matière filtrante en nylon",
+   "Fabriqué en Turquie",
+   "Garde pulpe et peaux hors du jus"
+  ],
+  "specs": [
+   [
+    "Matériau",
+    "Nylon"
+   ],
+   [
+    "Compatible avec",
+    "Pressoir à membrane Speidel / Grifo 180 L"
+   ]
+  ]
+ },
+ "CKS130RN": {
+  "name": "CKS130 – jeu de râpes pour écaleuse à noix de la série CKS130 (9 pièces)",
+  "short": "Jeu de 9 râpes de rechange pour écaleuse à noix série CKS130 à tambour de 170 L. Compatible CKS130EKO, CKS130EKOD, CKS130 et CKS130D.",
+  "body": [
+   "Les râpes sont les surfaces de travail d’une écaleuse à noix : elles détachent le brou vert des noix par frottement pendant que le tambour tourne. Ce jeu de rechange contient 9 râpes pour les écaleuses à noix de la série CKS130, dont le tambour a un volume de 170 litres.",
+   "Le jeu est compatible avec les modèles CKS130EKO, CKS130EKOD, CKS130 et CKS130D. Remplacer les râpes usées en jeu complet garantit un écalage du brou vert homogène sur tout le tambour."
+  ],
+  "features": [
+   "Jeu de 9 râpes d’écaleuse",
+   "Pour la série CKS130 à tambour de 170 L",
+   "Compatible CKS130EKO, CKS130EKOD, CKS130, CKS130D",
+   "Restaure l’efficacité d’écalage du brou vert"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "9 râpes"
+   ],
+   [
+    "Compatible avec",
+    "Série CKS130 (EKO, EKOD, standard, D)"
+   ]
+  ]
+ },
+ "CKS130S": {
+  "name": "CKS130180 – support de criblage pour écaleuses à noix des séries CKS130 / CKS130180",
+  "short": "Support de criblage des noix pour écaleuses à noix de la série CKS130. Crible les noix écalées à la sortie ; le montage exige de percer un trou dans la sortie.",
+  "body": [
+   "Ce support de criblage est conçu pour fonctionner avec les écaleuses à noix de la série 130. Il se place à la sortie de l’écaleuse, de sorte que les noix écalées passent sur le crible en quittant la machine.",
+   "Attention, l’installation n’est pas immédiate : pour monter le support, un trou de dimension appropriée doit être percé dans la partie sortie de la machine."
+  ],
+  "features": [
+   "Support de criblage pour écaleuses série CKS130",
+   "Se monte à la sortie de l’écaleuse",
+   "Perçage d’un trou nécessaire au montage",
+   "Crible les noix après l’écalage"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Écaleuses séries CKS130 / CKS130180"
+   ]
+  ]
+ },
+ "CKS40RN": {
+  "name": "CKS40 jeu de râpes pour écaleuse à noix (6 pièces)",
+  "short": "Jeu de 6 râpes de rechange pour écaleuse à noix CKS40 à tambour de 40 L. Remplacez les râpes usées pour retrouver un écalage efficace du brou vert.",
+  "body": [
+   "La CKS40 est l’écaleuse à noix compacte à tambour de 40 litres, et ce jeu de rechange contient les 6 râpes qu’elle utilise pour retirer le brou vert des noix.",
+   "Les râpes s’usent au fil des récoltes, et des surfaces usées retirent le brou plus lentement. Monter un jeu neuf rend à la machine ses performances normales. Le jeu est compatible uniquement avec la CKS40."
+  ],
+  "features": [
+   "Jeu de 6 râpes d’écaleuse",
+   "Pour la CKS40 à tambour de 40 L",
+   "Restaure l’écalage du brou vert",
+   "Compatible uniquement avec la CKS40"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "6 râpes"
+   ],
+   [
+    "Compatible avec",
+    "CKS40"
+   ]
+  ]
+ },
+ "CKS80RN": {
+  "name": "CKS80 jeu de râpes pour écaleuse à noix (7 pièces)",
+  "short": "Jeu de 7 râpes de rechange pour écaleuses à noix CKS80 et CKS80D à tambour de 80 L. Garde un écalage du brou vert efficace sur votre machine.",
+  "body": [
+   "Ce jeu de rechange comprend 7 râpes pour l’écaleuse à noix CKS80, dont le tambour a un volume de 80 litres. Il convient aux machines CKS80 comme CKS80D.",
+   "Ce sont les râpes qui retirent réellement le brou vert : leur état influe directement sur la rapidité et la propreté de l’écalage des noix. Garder un jeu de rechange à l’atelier permet de changer les râpes usées avant la récolte plutôt qu’en pleine saison."
+  ],
+  "features": [
+   "Jeu de 7 râpes d’écaleuse",
+   "Pour la série CKS80 à tambour de 80 L",
+   "Compatible CKS80 et CKS80D",
+   "Jeu de rechange pour l’écalage du brou vert"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "7 râpes"
+   ],
+   [
+    "Compatible avec",
+    "CKS80, CKS80D"
+   ]
+  ]
+ },
+ "CKS90160S": {
+  "name": "CKS90160 – support de criblage pour écaleuses à noix de la série CKS90160",
+  "short": "Support de criblage des noix pour écaleuses à noix de la série CKS90160. Se monte à la sortie pour cribler les noix ; un trou doit être percé pour le fixer.",
+  "body": [
+   "Le CKS90160S est un support de criblage conçu pour les écaleuses à noix de la série CKS90160. Monté à la sortie de l’écaleuse, il permet de cribler les noix écalées à leur sortie de la machine.",
+   "Avant l’installation, notez qu’un trou de dimension adaptée doit être percé dans la partie sortie de la machine pour fixer le support. Prévoyez-le avant le début de la récolte afin que l’écaleuse et le support soient prêts à travailler ensemble dès l’arrivée des premières noix."
+  ],
+  "features": [
+   "Support de criblage pour écaleuses série CKS90160",
+   "Se monte à la sortie de l’écaleuse",
+   "Perçage d’un trou nécessaire au montage",
+   "Crible les noix après l’écalage"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Écaleuses série CKS90160"
+   ]
+  ]
+ },
+ "EM10": {
+  "name": "Moteur électrique pour Euromill-25",
+  "short": "Moteur électrique de rechange EM10 pour broyeurs d’aliments et moulins à farine de la série Euromill-25. 1,0 kW à 19 000 tr/min, compatible 110 V / 220 V.",
+  "body": [
+   "L’EM10 est un moteur électrique de rechange pour les broyeurs d’aliments et moulins à farine de la série Euromill-25. C’est la pièce à remplacer lorsque le moteur d’origine de votre moulin doit être renouvelé.",
+   "Il fournit 1,0 kW à 19 000 tr/min, la même puissance que les machines Euromill-25 : les performances restent équilibrées et efficaces après le remplacement. Le moteur est compatible avec les réseaux 110 V et 220 V, ce qui est utile lorsque le moulin est utilisé sur différentes alimentations électriques."
+  ],
+  "features": [
+   "Moteur de rechange pour la série Euromill-25",
+   "1,0 kW à 19 000 tr/min",
+   "Compatible 110 V / 220 V",
+   "Pour broyeurs d’aliments et moulins à farine"
+  ],
+  "specs": [
+   [
+    "Puissance",
+    "1,0 kW, 19 000 tr/min"
+   ],
+   [
+    "Compatible avec",
+    "Série Euromill 25"
+   ]
+  ]
+ },
+ "EM13": {
+  "name": "Moteur électrique pour Euromill-50",
+  "short": "Moteur électrique de rechange EM13 pour moulins à céréales Euromill-50 et Euromill-60. Moteur de 1,3 kW à 19 000 tr/min, adapté aux grands modèles Euromill.",
+  "body": [
+   "L’EM13 est le moteur électrique de rechange des grands moulins à céréales Euromill, les séries Euromill-50 et Euromill-60. Lorsque le moteur de l’un de ces moulins doit être renouvelé, c’est la pièce à commander.",
+   "Sa puissance est de 1,3 kW à 19 000 tr/min, identique à celle du moteur indiqué pour les machines Euromill 50 et 60 : le moulin conserve sa vitesse de mouture normale après le remplacement. Pour la série Euromill-25, plus petite, le moteur adapté est l’EM10."
+  ],
+  "features": [
+   "Moteur de rechange pour Euromill-50 et 60",
+   "1,3 kW à 19 000 tr/min",
+   "Même puissance que le moteur d’origine",
+   "Pas pour les machines de la série Euromill-25"
+  ],
+  "specs": [
+   [
+    "Puissance",
+    "1,3 kW, 19 000 tr/min"
+   ],
+   [
+    "Compatible avec",
+    "Séries Euromill 50 et 60"
+   ]
+  ]
+ },
+ "KA001": {
+  "name": "Tube de rangement pour outils et notice",
+  "short": "Tube de rangement pour outils et notice, 8,2 × 31 cm. Garde les petits outils, la notice d’utilisation et les documents avec votre machine pour ne pas les perdre.",
+  "body": [
+   "Les petits outils et la notice d’utilisation ont tendance à disparaître juste au moment où l’on en a besoin. Ce tube de rangement leur donne une place fixe, pour qu’ils restent avec la machine à laquelle ils appartiennent.",
+   "Le tube mesure 8,2 × 31 cm, une taille adaptée à une notice roulée, à des documents ou à des outils à main fins. C’est un accessoire simple, mais il évite de chercher des papiers ou un outil en pleine saison."
+  ],
+  "features": [
+   "Rangement pour outils et notices",
+   "Dimensions 8,2 × 31 cm",
+   "Garde les documents roulés et réunis",
+   "Accessoire de rangement simple"
+  ],
+  "specs": [
+   [
+    "Dimensions",
+    "8,2 × 31 cm"
+   ]
+  ]
+ },
+ "KA1300": {
+  "name": "KA1300 accessoire mélangeur pour séchoirs à noix (compatible 1300E)",
+  "short": "Mélangeur à noix KA1300 pour séchoirs à noix de la série 1300, compatible 1300E. Fonctionne en 220 V et se déplace librement sur plusieurs axes dans les noix.",
+  "body": [
+   "Pendant le séchage, les noix dans le séchoir doivent être retournées et maintenues en mouvement. Le KA1300 est un mélangeur additionnel pour les séchoirs à noix de la série 1300, dont le modèle 1300E, conçu pour cette tâche.",
+   "Il fonctionne sur le courant domestique 220 V et est conçu pour se déplacer librement sur plusieurs axes. Pour les producteurs qui possèdent déjà un séchoir à noix de la série 1300, c’est un complément simple qui s’adapte à leur machine."
+  ],
+  "features": [
+   "Pour séchoirs à noix de la série 1300",
+   "Compatible avec le modèle 1300E",
+   "Se déplace librement sur plusieurs axes",
+   "Fonctionne sur le courant domestique 220 V"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Compatible avec",
+    "Séchoirs de la série 1300"
+   ]
+  ]
+ },
+ "KE100": {
+  "name": "KE100 ensemble grille d’égrappage pour fouloirs Grifo",
+  "short": "Ensemble grille d’égrappage KE100 pour fouloirs Grifo série P : grille inox et caisse en plastique alimentaire pour séparer les rafles du raisin foulé.",
+  "body": [
+   "Le KE100 ajoute une étape d’égrappage aux fouloirs à raisin Grifo de la série P. L’ensemble se compose d’une grille d’égrappage en acier inoxydable et d’une caisse en plastique de qualité alimentaire.",
+   "À la sortie du fouloir, la grille retient les rafles tandis que les baies et le jus passent dans la caisse placée dessous. Les rafles restent ainsi hors du moût sans égrappoir séparé, et les deux éléments se rincent facilement après chaque lot."
+  ],
+  "features": [
+   "Grille d’égrappage en acier inoxydable",
+   "Caisse en plastique alimentaire incluse",
+   "Pour fouloirs Grifo série P",
+   "Garde les rafles hors du moût"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Grifo série P"
+   ]
+  ]
+ },
+ "KE1001": {
+  "name": "KE1001 grille d’égrappage pour fouloirs Grifo",
+  "short": "Grille d’égrappage inox KE1001 pour fouloirs Grifo série P, 51 × 71 × 12 cm avec trous de 3 cm. Sépare les rafles du raisin foulé.",
+  "body": [
+   "La KE1001 est une grille en acier inoxydable qui sépare les rafles du raisin après le foulage. Elle est conçue pour les fouloirs à raisin Grifo de la série P.",
+   "La grille mesure 51 cm de large, 71 cm de long et 12 cm de profondeur, avec des trous de 3 cm. Les baies et le jus tombent par les trous tandis que les rafles restent dessus et se retirent à la main. Cette grille d’égrappage s’utilise avec une caisse ou un récipient placé dessous pour recueillir le raisin foulé et le jus destinés au pressage ou à la fermentation."
+  ],
+  "features": [
+   "Grille en acier inoxydable",
+   "51 × 71 × 12 cm",
+   "Trous de 3 cm de diamètre",
+   "Pour fouloirs Grifo série P"
+  ],
+  "specs": [
+   [
+    "Dimensions",
+    "51 × 71 × 12 cm"
+   ],
+   [
+    "Compatible avec",
+    "Grifo série P"
+   ]
+  ]
+ },
+ "KE1002": {
+  "name": "KE1002 caisse en plastique pour l’égrappage du raisin",
+  "short": "Caisse en plastique PE alimentaire KE1002 pour l’égrappage du raisin, prévue sous la grille d’égrappage KE1001 pour recueillir le raisin foulé et le jus.",
+  "body": [
+   "La KE1002 est une caisse en plastique PE de qualité alimentaire, conçue pour fonctionner avec la grille d’égrappage KE1001. Placée sous la grille, elle recueille les baies foulées et le jus qui tombent, tandis que les rafles restent dessus.",
+   "Le PE alimentaire se lave facilement après chaque lot de raisin, et la caisse sert aussi à transporter le raisin foulé jusqu’au pressoir ou à la cuve de fermentation."
+  ],
+  "features": [
+   "Caisse en plastique PE alimentaire",
+   "Pour la grille d’égrappage KE1001",
+   "Recueille le raisin foulé et le jus",
+   "Se lave facilement après chaque lot"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "KE1001"
+   ]
+  ]
+ },
+ "KE201": {
+  "name": "KE201 sac filtrant pour pressoir Kriko20",
+  "short": "Sac filtrant KE201 pour le pressoir à raisin à cric Kriko20. Nylon résistant et facile à nettoyer, qui retient pulpe et peaux tandis que le jus s’écoule.",
+  "body": [
+   "Le KE201 est un sac filtrant conçu pour le pressoir à cric Kriko20. Il est fabriqué en nylon résistant, facile à nettoyer après chaque pressage.",
+   "Un sac filtrant dans la cage retient la pulpe et les peaux tout en laissant passer le jus : le jus sort plus propre et le marc se retire plus facilement à la fin de chaque pressage."
+  ],
+  "features": [
+   "Sac filtrant pour le pressoir Kriko20",
+   "Nylon résistant",
+   "Facile à nettoyer après le pressage",
+   "Retient pulpe et peaux"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Kriko20"
+   ]
+  ]
+ },
+ "KE202": {
+  "name": "KE202 filtre en acier pour pressoir Kriko20",
+  "short": "Filtre inox KE202 pour le pressoir à raisin Kriko20, compatible aussi avec les hydropresses de 20 L indiquées. Une alternative en acier au sac, facile à rincer.",
+  "body": [
+   "Le KE202 est un filtre en acier inoxydable pour le pressoir à cric Kriko20. Il est également compatible avec les hydropresses de 20 litres indiquées dans les caractéristiques.",
+   "L’acier inoxydable ne demande pas l’entretien d’un sac en tissu : il se rince entre deux lots de raisin ou de fruits et se remet aussitôt dans le pressoir. Il convient aux producteurs qui utilisent chaque année un pressoir à cric ou une hydropresse."
+  ],
+  "features": [
+   "Filtre en acier inoxydable",
+   "Pour le pressoir Kriko20",
+   "Compatible aussi avec les hydropresses de 20 L indiquées",
+   "Se rince facilement entre deux lots"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Kriko20, Speidel / Grifo 20 L"
+   ]
+  ]
+ },
+ "KSP1": {
+  "name": "KSP1 support de déchargement du raisin avec trémie inox",
+  "short": "Support de déchargement KSP1 avec trémie inox pour fouloirs à raisin des séries DM, SM, DEN et P. Versez les caisses directement pour accélérer l’alimentation.",
+  "body": [
+   "Alimenter un fouloir à raisin à la main, poignée par poignée, ralentit toutes les vendanges. Le KSP1 est un support de déchargement du raisin avec trémie en acier inoxydable, placé au-dessus de la machine : vous y versez des caisses pleines et le raisin descend dans le fouloir.",
+   "La partie trémie est en acier inoxydable. Le support est compatible avec les fouloirs et égrappoirs-fouloirs des séries DM, SM, DEN et P ; voir les caractéristiques pour le détail."
+  ],
+  "features": [
+   "Trémie en acier inoxydable",
+   "Pour machines des séries DM, SM, DEN et P",
+   "Permet de verser les caisses directement",
+   "Accélère l’alimentation pendant les vendanges"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Grifo séries DM, SM, DEN, P"
+   ]
+  ]
+ },
+ "MSK110": {
+  "name": "MSK110 boucheuse à bouteilles",
+  "short": "Boucheuse à bouteilles MSK110 pour enfoncer les bouchons droit et solidement. Un outil robuste pour bouteilles de vin ou de jus de 375 ml, 750 ml et 1,5 litre.",
+  "body": [
+   "Après le pressage et la fermentation, la dernière étape consiste à bien poser le bouchon. La MSK110 est une boucheuse robuste conçue pour enfoncer les bouchons en liège dans les bouteilles, bien droits et solidement.",
+   "Elle accepte les bouteilles de 375 ml, 750 ml et 1,5 litre : un seul outil couvre les demi-bouteilles, les bouteilles standard et les grands formats. Pour les vinificateurs amateurs et petits producteurs qui embouteillent du vin ou du jus, cette boucheuse aide chaque bouchon à entrer de la même façon."
+  ],
+  "features": [
+   "Boucheuse robuste",
+   "Pour bouteilles de 375 ml, 750 ml et 1,5 L",
+   "Enfonce les bouchons droit et solidement",
+   "Pour vinificateurs amateurs et petits producteurs"
+  ],
+  "specs": [
+   [
+    "Bouteilles",
+    "375 ml, 750 ml, 1,5 L"
+   ]
+  ]
+ },
+ "PF650F": {
+  "name": "PF650F sac filtrant renforcé pour pressoir PT650",
+  "short": "Sac filtrant renforcé PF650F pour le pressoir hydraulique PT650. Nylon enduit épais, fabriqué spécialement, résistant et facile à nettoyer entre deux pressages.",
+  "body": [
+   "Le PF650F est un sac de pressage et de filtration pour le pressoir PT650, produit spécialement dans une version épaisse et renforcée. Il est fabriqué en nylon enduit résistant, facile à nettoyer.",
+   "Un pressoir hydraulique exerce une force importante sur le sac filtrant : un sac plus épais supporte mieux les pressages répétés. Le sac retient pulpe et peaux pendant que le jus s’écoule, et un simple rinçage le prépare pour le lot suivant."
+  ],
+  "features": [
+   "Sac filtrant épais et renforcé",
+   "Nylon enduit résistant",
+   "Facile à nettoyer",
+   "Conçu pour le pressoir PT650"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "PT650"
+   ]
+  ]
+ },
+ "PL1900": {
+  "name": "Boost1900Z plateforme de rehausse pour trieuse à noix (sans roues)",
+  "short": "Plateforme de rehausse sans roues pour le séparateur de noix vides et pourries Boost1900Z, pour travailler en ligne avec la calibreuse à noix C200 2+1.",
+  "body": [
+   "Dans une ligne de tri des noix, les machines doivent être à la bonne hauteur pour que les noix passent de l’une à l’autre. Cette plateforme de rehausse surélève le séparateur de noix vides et pourries Boost1900Z afin qu’il travaille avec la calibreuse à noix C200 2+1.",
+   "Le colis contient uniquement la plateforme de rehausse, en version sans roues. C’est l’accessoire à choisir lorsque le séparateur et la calibreuse sont installés à poste fixe dans l’espace de transformation."
+  ],
+  "features": [
+   "Plateforme de rehausse sans roues",
+   "Pour le séparateur de noix Boost1900Z",
+   "S’aligne avec la calibreuse C200 2+1",
+   "Pour lignes de tri des noix fixes"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Boost 1900Z avec C200"
+   ]
+  ]
+ },
+ "SPDK1": {
+  "name": "Capot de protection et brosse pour pulvérisateur désherbant Speedy",
+  "short": "Ensemble capot de protection et brosse pour pulvérisateur désherbant Speedy. Pièces de rechange pour SPD1, SPD2 et SPDEKO : 1 capot et 1 brosse dans le colis.",
+  "body": [
+   "Cet ensemble contient un capot de protection de rechange et la brosse qui s’y adapte, pour le pulvérisateur désherbant Speedy. Le colis comprend 1 capot de protection et 1 brosse de capot de protection.",
+   "Les pièces sont compatibles avec les modèles SPD1, SPD2 et SPDEKO. Les deux étant livrés dans le même colis, le capot et sa brosse se remplacent en même temps. Si l’un ou l’autre est endommagé ou usé, cet ensemble rend au pulvérisateur sa configuration d’origine."
+  ],
+  "features": [
+   "1 capot de protection inclus",
+   "1 brosse de capot de protection incluse",
+   "Compatible SPD1, SPD2 et SPDEKO",
+   "Rend au pulvérisateur sa configuration d’origine"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "SPD1, SPD2, SPDEKO"
+   ]
+  ]
+ },
+ "YC301A": {
+  "name": "Buse d’applicateur NANO (1 pièce, avec embouts de rechange)",
+  "short": "Buse de pulvérisateur désherbant NANO avec embout et insert de rechange. Fonctionne à 2–5 bar avec la pompe, pour une largeur de 4,5–5 m par buse.",
+  "body": [
+   "Voici la buse de l’applicateur désherbant NANO, fournie en ensemble : 1 ensemble buse NANO, 1 embout NANO de rechange et 1 insert NANO de rechange à entrée étroite. Elle tire sa pression de la pompe du pulvérisateur.",
+   "Les buses NANO XN fonctionnent à 2–5 bar. Une seule buse offre une largeur de pulvérisation maximale de 4,5–5 mètres. Elles conviennent à des vitesses jusqu’à 16 km/h ; au-delà, le jet peut se déformer : respectez cette limite pour une application homogène avec votre pulvérisateur désherbant."
+  ],
+  "features": [
+   "1 ensemble buse, embout et insert de rechange",
+   "Fonctionne à 2–5 bar",
+   "Jusqu’à 4,5–5 m de largeur de pulvérisation par buse",
+   "Convient à des vitesses jusqu’à 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "1 ensemble buse, 1 embout de rechange, 1 insert de rechange"
+   ]
+  ]
+ }
+}

@@ -1,1732 +1,1883 @@
 {
-"YC300": {
-"short": "NANO low-pressure weed spraying applicator with anti-drip valve. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The NANO applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"An adjustable anti-drip valve stops the nozzles dripping when you stop or turn at the row end. "
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer",
-"Anti-drip valve"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-],
-[
-"Anti-drip",
-"Adjustable valve"
-]
-]
-},
-"YC300H": {
-"short": "NANO low-pressure weed spraying applicator with anti-drip valve and two 2 m hoses. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The NANO applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"An adjustable anti-drip valve stops the nozzles dripping when you stop or turn at the row end. Two 2 m hoses are included for quick hook-up."
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer",
-"Anti-drip valve",
-"2 × 2 m hoses"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-],
-[
-"Anti-drip",
-"Adjustable valve"
-],
-[
-"Hoses",
-"2 × 2 m included"
-]
-]
-},
-"YC300EKO": {
-"short": "NANO Eco low-pressure weed spraying applicator. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The NANO Eco applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"The Eco version keeps the same spray quality at a lower price."
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-]
-]
-},
-"YC300EKOH": {
-"short": "NANO Eco low-pressure weed spraying applicator and two 2 m hoses. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The NANO Eco applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"Two 2 m hoses are included for quick hook-up."
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer",
-"2 × 2 m hoses"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-],
-[
-"Hoses",
-"2 × 2 m included"
-]
-]
-},
-"KH100": {
-"short": "Nano HERBA low-pressure weed spraying applicator. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The Nano HERBA applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"The Eco version keeps the same spray quality at a lower price."
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-]
-]
-},
-"KH101": {
-"short": "Nano HERBA low-pressure weed spraying applicator and two 2 m hoses. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The Nano HERBA applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"Two 2 m hoses are included for quick hook-up."
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer",
-"2 × 2 m hoses"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-],
-[
-"Hoses",
-"2 × 2 m included"
-]
-]
-},
-"KH100D": {
-"short": "Nano HERBA 2 low-pressure weed spraying applicator with anti-drip valve and two 2 m hoses. Drift-free herbicide application up to 10 m wide from any tractor sprayer.",
-"body": [
-"The Nano HERBA 2 applicator turns an ordinary tractor sprayer into a precise herbicide boom. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 10 m.",
-"An adjustable anti-drip valve stops the nozzles dripping when you stop or turn at the row end. Two 2 m hoses are included for quick hook-up."
-],
-"features": [
-"Drift-free low-pressure spraying",
-"2.5–10 m working width",
-"Fits any tractor sprayer",
-"Anti-drip valve",
-"2 × 2 m hoses"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–10 m"
-],
-[
-"Anti-drip",
-"Adjustable valve"
-],
-[
-"Hoses",
-"2 × 2 m included"
-]
-]
-},
-"YC300B": {
-"short": "NANO B orchard weed applicator with anti-drip valve. Spray only around tree bases or the full strip, up to 11 m wide.",
-"body": [
-"Designed for orchards, the NANO B can target just the base of each tree row or cover the whole strip like the standard NANO. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 11 m."
-],
-"features": [
-"Tree-base or full-cover modes",
-"Up to 11 m width",
-"Low 2–5 bar pressure",
-"Anti-drip valve"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–11 m"
-]
-]
-},
-"YC300BEKO": {
-"short": "NANO B orchard weed applicator, Eco. Spray only around tree bases or the full strip, up to 11 m wide.",
-"body": [
-"Designed for orchards, the NANO B can target just the base of each tree row or cover the whole strip like the standard NANO. It mounts on any tractor sprayer and runs at a low 2–5 bar, laying herbicide as a fine, even film instead of mist, so it stays on the weeds and does not drift onto crops. Working width is adjustable from about 2.5 to 11 m."
-],
-"features": [
-"Tree-base or full-cover modes",
-"Up to 11 m width",
-"Low 2–5 bar pressure"
-],
-"specs": [
-[
-"Power",
-"Sprayer pump"
-],
-[
-"Working pressure",
-"2–5 bar"
-],
-[
-"Working width",
-"About 2.5–11 m"
-]
-]
-},
-"NANO1": {
-"short": "Pair of NANO weed-spray nozzle sets (standard), with spare tips and inserts. For speeds up to 16 km/h.",
-"body": [
-"Replacement or add-on NANO nozzles for herbicide booms. Each pack has two complete nozzle sets plus spare tips and narrow inserts. Use at up to 16 km/h; faster travel can distort the spray pattern."
-],
-"features": [
-"2 nozzle sets",
-"Spare tips and inserts",
-"Up to 16 km/h"
-],
-"specs": [
-[
-"Contents",
-"2 nozzle sets, 2 spare tips, 2 spare inserts"
-],
-[
-"Pressure",
-"2–5 bar"
-]
-]
-},
-"NANO2": {
-"short": "Pair of NANO weed-spray nozzle sets (ball-valve) with adjustable anti-drip valves and nipples, with spare tips and inserts. For speeds up to 16 km/h.",
-"body": [
-"Replacement or add-on NANO nozzles for herbicide booms. Each pack has two complete nozzle sets plus spare tips and narrow inserts. Use at up to 16 km/h; faster travel can distort the spray pattern."
-],
-"features": [
-"2 nozzle sets",
-"Spare tips and inserts",
-"Up to 16 km/h"
-],
-"specs": [
-[
-"Contents",
-"2 nozzle sets with adjustable anti-drip valves and nipples, 2 spare tips, 2 spare inserts"
-],
-[
-"Pressure",
-"2–5 bar"
-]
-]
-},
-"NANO3": {
-"short": "Pair of NANO weed-spray nozzle sets (anti-drip) with adjustable anti-drip valves and nipples, with spare tips and inserts. For speeds up to 16 km/h.",
-"body": [
-"Replacement or add-on NANO nozzles for herbicide booms. Each pack has two complete nozzle sets plus spare tips and narrow inserts. Use at up to 16 km/h; faster travel can distort the spray pattern."
-],
-"features": [
-"2 nozzle sets",
-"Spare tips and inserts",
-"Up to 16 km/h"
-],
-"specs": [
-[
-"Contents",
-"2 nozzle sets with adjustable anti-drip valves and nipples, 2 spare tips, 2 spare inserts"
-],
-[
-"Pressure",
-"2–5 bar"
-]
-]
-},
-"NANOKB2": {
-"short": "NANO nozzle set with quick-connect brackets and ball valve. Mounts on any metal boom in minutes.",
-"body": [
-"Two NANO nozzle sets with 3D-printed quick-connect brackets (left and right) that clamp onto any metal surface, plus spares and bolts."
-],
-"features": [
-"Quick-connect brackets",
-"Ball valve",
-"Spares included"
-],
-"specs": [
-[
-"Contents",
-"2 nozzle sets, 2 brackets, spare tip, 2 spare inserts, bolts"
-],
-[
-"Pressure",
-"2–5 bar"
-]
-]
-},
-"XN1": {
-"short": "NANO XN1 EXTRA boom extension nozzles (pair). Widen the spray width of an existing winged sprayer with new-generation fork nozzles.",
-"body": [
-"Fit an XN1 at each end of your winged sprayer boom to throw the spray further and cover a wider strip per pass."
-],
-"features": [
-"Extends boom width",
-"Fork-type nozzle",
-"Sold as pair"
-],
-"specs": [
-[
-"Contents",
-"2 nozzles"
-],
-[
-"Pressure",
-"2–5 bar"
-]
-]
-},
-"YC301AUC2": {
-"short": "Spare plastic tips for NANO and HERBA weed applicators, pack of 2.",
-"body": [
-"Worn tips change the spray pattern. Replace them in sets so every nozzle sprays the same."
-],
-"features": [
-"2 tips",
-"Fits NANO and HERBA"
-],
-"specs": [
-[
-"Contents",
-"2 plastic tips"
-]
-]
-},
-"YC301AUC4": {
-"short": "Spare plastic tips for NANO and HERBA weed applicators, pack of 4.",
-"body": [
-"Worn tips change the spray pattern. Replace them in sets so every nozzle sprays the same."
-],
-"features": [
-"4 tips",
-"Fits NANO and HERBA"
-],
-"specs": [
-[
-"Contents",
-"4 plastic tips"
-]
-]
-},
-"APT1": {
-"short": "Height-adjustable front tractor mount for NANO and HERBA applicators (applicator not included).",
-"body": [
-"The APT1 mounts a NANO or HERBA applicator on the front of the tractor, where the driver can see it, with adjustable working height."
-],
-"features": [
-"Front mounting",
-"Height adjustable"
-],
-"specs": [
-[
-"Contents",
-"Mount only"
-]
-]
-},
-"YC300HER412": {
-"short": "Weed spraying set: NANO applicator with anti-drip plus Micron Herbi-412 CDA disc sprayer with 12 L tank.",
-"body": [
-"Pair the tractor-mounted NANO applicator with the hand-held Micron Herbi CDA sprayer for spots the tractor cannot reach. Buying both together saves an extra 5%."
-],
-"features": [
-"Tractor and hand sprayer",
-"CDA disc technology",
-"Set discount"
-],
-"specs": [
-[
-"Contents",
-"NANO applicator (anti-drip), Micron Herbi-412 with 12 L tank"
-]
-]
-},
-"NANO600": {
-"short": "600 L orchard weed sprayer with 50 bar, 80 L/min piston-membrane pump and NANO B applicator. Ready to spray out of the box.",
-"body": [
-"A complete herbicide sprayer: a 600-litre Üntar mounted tank with a 3-piston membrane pump (80 L/min, 50 bar) and agitator, plus the NANO B orchard applicator, two 2 m hoses and the PTO shaft."
-],
-"features": [
-"600 L tank with agitator",
-"80 L/min, 50 bar pump",
-"NANO B applicator included",
-"PTO shaft included"
-],
-"specs": [
-[
-"Tank",
-"600 L"
-],
-[
-"Pump",
-"3-piston membrane, 80 L/min, 50 bar"
-],
-[
-"Power needed",
-"9.9 hp"
-],
-[
-"Included",
-"NANO B applicator, 2 × 2 m hoses, PTO shaft"
-]
-]
-},
-"SPDEKO": {
-"short": "Single-side tractor weed sprayer boom, manual boom, with angle-adjustable TeeJet nozzles.",
-"body": [
-"This boom sprays herbicide under trees and vines on one side of the tractor. The boom is extended and retracted by hand, keeping the price low.",
-"Fitted with angle-adjustable TeeJet nozzles; works with your tractor and existing sprayer."
-],
-"features": [
-"One side",
-"Manual boom",
-"angle-adjustable TeeJet nozzles"
-],
-"specs": [
-[
-"Drive",
-"Tractor and sprayer"
-],
-[
-"Sides",
-"1"
-],
-[
-"Cylinders",
-"0"
-],
-[
-"Nozzles",
-"angle-adjustable TeeJet nozzles"
-]
-]
-},
-"SPD1": {
-"short": "Single-side tractor weed sprayer boom, 2 hydraulic cylinders, with angle-adjustable TeeJet nozzles.",
-"body": [
-"This boom sprays herbicide under trees and vines on one side of the tractor. 2 hydraulic cylinders move it on four axes, so you can follow the row without stopping.",
-"Fitted with angle-adjustable TeeJet nozzles; works with your tractor and existing sprayer."
-],
-"features": [
-"One side",
-"2 cylinders",
-"angle-adjustable TeeJet nozzles"
-],
-"specs": [
-[
-"Drive",
-"Tractor and sprayer"
-],
-[
-"Sides",
-"1"
-],
-[
-"Cylinders",
-"2"
-],
-[
-"Nozzles",
-"angle-adjustable TeeJet nozzles"
-]
-]
-},
-"SPD2": {
-"short": "Double-side tractor weed sprayer boom, 3 hydraulic cylinders, with angle-adjustable TeeJet nozzles.",
-"body": [
-"This boom sprays herbicide under trees and vines on both sides of the tractor at once. 3 hydraulic cylinders move it on four axes from a single control lever, so you can follow the row without stopping.",
-"Fitted with angle-adjustable TeeJet nozzles; works with your tractor and existing sprayer."
-],
-"features": [
-"Both sides",
-"3 cylinders",
-"angle-adjustable TeeJet nozzles",
-"Hydraulic control lever"
-],
-"specs": [
-[
-"Drive",
-"Tractor and sprayer"
-],
-[
-"Sides",
-"2"
-],
-[
-"Cylinders",
-"3"
-],
-[
-"Nozzles",
-"angle-adjustable TeeJet nozzles"
-]
-]
-},
-"NANOM2": {
-"short": "Double-side tractor weed sprayer boom, 3 hydraulic cylinders, with NANO nozzles with pressure-adjustable anti-drip valves.",
-"body": [
-"This boom sprays herbicide under trees and vines on both sides of the tractor at once. 3 hydraulic cylinders move it on four axes from a single control lever, so you can follow the row without stopping.",
-"Fitted with NANO nozzles with pressure-adjustable anti-drip valves; works with your tractor and existing sprayer."
-],
-"features": [
-"Both sides",
-"3 cylinders",
-"NANO nozzles",
-"Hydraulic control lever"
-],
-"specs": [
-[
-"Drive",
-"Tractor and sprayer"
-],
-[
-"Sides",
-"2"
-],
-[
-"Cylinders",
-"3"
-],
-[
-"Nozzles",
-"NANO nozzles with pressure-adjustable anti-drip valves"
-]
-]
-},
-"YC101EKO": {
-"short": "Elektrojet oscillating sprayer head, 2 jets on 1 arm, Eco. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 2 jets on 1 arm. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"2 jets, 1 arm",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"1 arm, 2 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"YC102LITE": {
-"short": "Elektrojet LITE oscillating sprayer head, 2 jets on 2 arms. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 2 jets on 2 arms. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"2 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 2 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"YC102": {
-"short": "Elektrojet oscillating sprayer head, 4 jets on 2 arms, anti-drip. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 4 jets on 2 arms and anti-drip valves. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"4 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 4 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"YC102EKO": {
-"short": "Elektrojet oscillating sprayer head, 4 jets on 2 arms, Eco. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 4 jets on 2 arms. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"4 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 4 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"4JETDANSEKO": {
-"short": "Elektrojet cross-type oscillating sprayer head, 4 jets on 2 arms, Eco. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 4 jets on 2 arms. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"4 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 4 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"6JETDNS": {
-"short": "Elektrojet cross-type oscillating sprayer head, 6 jets on 2 arms, anti-drip. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 6 jets on 2 arms and anti-drip valves. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"6 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 6 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"6JETDANSEKO": {
-"short": "Elektrojet cross-type oscillating sprayer head, 6 jets on 2 arms, Eco. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 6 jets on 2 arms. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"6 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 6 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"YC6JETEKO": {
-"short": "Elektrojet stork-type oscillating sprayer head, 6 jets on 2 arms, Eco. Covers trees evenly from a 12 V battery.",
-"body": [
-"Elektrojet heads swing from side to side like a painter's brush, driven by a 12 V motor from the tractor battery, while your sprayer pump supplies 10–20 bar. The moving jets reach into the canopy from many angles for even coverage.",
-"This version has 6 jets on 2 arms. Brass and stainless steel construction, 2-year warranty."
-],
-"features": [
-"6 jets, 2 arms",
-"Oscillating spray",
-"12 V drive",
-"2-year warranty"
-],
-"specs": [
-[
-"Drive",
-"12 V tractor battery + sprayer pump"
-],
-[
-"Pump pressure",
-"10–20 bar"
-],
-[
-"Outlets",
-"2 arms, 6 jets"
-],
-[
-"Materials",
-"Brass, stainless steel, electrostatic paint"
-],
-[
-"Warranty",
-"2 years"
-]
-]
-},
-"YC401": {
-"short": "Elektrojet field model oscillating sprayer, 2 arms with horizontal booms, anti-drip. For field crops at 20–50 bar.",
-"body": [
-"The field model sweeps two horizontal spray booms across the crop, driven by the tractor battery while pressure comes from your sprayer's pump. Fits every make of sprayer tank."
-],
-"features": [
-"Field-crop version",
-"2 horizontal booms",
-"12 V drive",
-"Anti-drip"
-],
-"specs": [
-[
-"Drive",
-"12 V battery + sprayer pump"
-],
-[
-"Pump pressure",
-"20–50 bar"
-],
-[
-"Materials",
-"Brass, stainless steel"
-]
-]
-},
-"YC401EKO": {
-"short": "Elektrojet field model oscillating sprayer, 2 arms with horizontal booms, Eco. For field crops at 20–50 bar.",
-"body": [
-"The field model sweeps two horizontal spray booms across the crop, driven by the tractor battery while pressure comes from your sprayer's pump. Fits every make of sprayer tank."
-],
-"features": [
-"Field-crop version",
-"2 horizontal booms",
-"12 V drive"
-],
-"specs": [
-[
-"Drive",
-"12 V battery + sprayer pump"
-],
-[
-"Pump pressure",
-"20–50 bar"
-],
-[
-"Materials",
-"Brass, stainless steel"
-]
-]
-},
-"KDT100": {
-"short": "Ecoskid tractor line mower for orchards and vineyards. 160–260 cm telescopic boom cuts grass around trunks and posts with trimmer line.",
-"body": [
-"The Ecoskid uses ordinary brush-cutter line instead of blades, so it can touch trunks and vine posts without damaging them. A telescopic boom reaches 160–260 cm, and new line is fed easily (min. 4 mm recommended)."
-],
-"features": [
-"Trimmer line, safe for trunks",
-"160–260 cm telescopic",
-"Easy line feed",
-"20 L/min hydraulics"
-],
-"specs": [
-[
-"Boom",
-"160–260 cm telescopic"
-],
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended)"
-],
-[
-"Max reach",
-"200 cm right of tractor centre"
-],
-[
-"Line",
-"Standard trimmer line, min. 4 mm"
-]
-]
-},
-"KDT100M": {
-"short": "Ecoskid tractor mower plus 500 m of 4 mm square trimmer line. Ready for a full season of in-row mowing.",
-"body": [
-"The KDT100 Ecoskid supplied with a 500 m spool of 4 mm square line, enough for a long season of mowing around trees and vines."
-],
-"features": [
-"Includes 500 m line",
-"Safe for trunks",
-"160–260 cm boom"
-],
-"specs": [
-[
-"Boom",
-"160–260 cm telescopic"
-],
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended)"
-],
-[
-"Max reach",
-"200 cm right of tractor centre"
-],
-[
-"Included",
-"500 m 4 mm square line"
-]
-]
-},
-"KDT300": {
-"short": "Ecoskid tractor line mower with 3 cylinders, control lever and wheel. Moves the mowing head on 4 axes to follow uneven rows.",
-"body": [
-"Three hydraulic cylinders and a single lever move the mowing head on four axes, while a support wheel keeps the head at a steady height. Holds up to 100 m of line (3.5–4 mm recommended)."
-],
-"features": [
-"3 cylinders, 4 axes",
-"Hydraulic control lever",
-"Support wheel",
-"Holds 100 m of line"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended)"
-],
-[
-"Max reach",
-"200 cm right of tractor centre"
-],
-[
-"Line",
-"3.5–4 mm, up to 100 m"
-]
-]
-},
-"KCP80": {
-"short": "Tractor-driven pavement weed cleaner. Brushes weeds and dirt out of kerbs, paths and paved yards; 160–260 cm telescopic boom.",
-"body": [
-"A powerful rotating brush on a side boom clears weeds from pavement edges and paved areas. Mounts on the tractor's three-point linkage."
-],
-"features": [
-"Rotating weed brush",
-"160–260 cm boom",
-"3-point mounting"
-],
-"specs": [
-[
-"Boom",
-"160–260 cm telescopic"
-],
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-],
-[
-"Hydraulic outlets",
-"Min. 2 (4 recommended)"
-],
-[
-"Max reach",
-"200 cm right of tractor centre"
-]
-]
-},
-"KDMSETYAP2": {
-"short": "Build your own KDM505 carrier: choose mowers, sweepers or brushes for the single-cylinder chassis. Price on request.",
-"body": [
-"Configure the KDM505 carrier with the tractor mower, branch sweeper or brush attachments you need, and we will quote the set."
-],
-"features": [
-"Configured to order",
-"KDM505 chassis",
-"Quote on request"
-],
-"specs": [
-[
-"Chassis",
-"KDM505, single cylinder"
-]
-]
-},
-"KDT100S": {
-"short": "Rear-mounted branch sweeper for orchards and vineyards. Sweeps pruning waste from under trees into the alley; 15 L/min hydraulics.",
-"body": [
-"After pruning, the KDT100S brushes branches out from under the rows into the tractor lane, ready for a shredder."
-],
-"features": [
-"Sweeps prunings to the alley",
-"160–260 cm boom",
-"Only 15 L/min flow"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"15 L/min"
-],
-[
-"Boom",
-"160–260 cm telescopic"
-],
-[
-"Max reach",
-"200 cm right of tractor centre"
-]
-]
-},
-"KDT100SEKO": {
-"short": "Economical rear-mounted branch sweeper. Clears pruning wood from tree rows, 160–260 cm telescopic boom.",
-"body": [
-"The Eco version of the KDT100S for clearing prunings into the alley at a lower price."
-],
-"features": [
-"Lower-cost sweeper",
-"160–260 cm boom",
-"15 L/min flow"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"15 L/min"
-],
-[
-"Boom",
-"160–260 cm telescopic"
-],
-[
-"Max reach",
-"200 cm right of tractor centre"
-]
-]
-},
-"KDT110": {
-"short": "Front-mounted one-way branch sweeper with hydraulic lever. Sweeps prunings to the alley; 110–180 cm telescopic boom.",
-"body": [
-"Mounted on the front of the tractor, where the driver can see it, the KDT110 pushes pruning waste from the row into the centre of the alley."
-],
-"features": [
-"Front-mounted",
-"110–180 cm boom",
-"Hydraulic control lever",
-"15 L/min flow"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"15 L/min"
-],
-[
-"Boom",
-"110–180 cm telescopic"
-],
-[
-"Max reach",
-"180 cm right of tractor centre"
-]
-]
-},
-"KDT112": {
-"short": "Front-mounted two-way branch sweeper. Clears both rows towards the alley in a single pass; hydraulic control lever.",
-"body": [
-"The KDT112 sweeps prunings from both sides of the alley at once, halving passes compared with a one-way sweeper."
-],
-"features": [
-"Both sides in one pass",
-"Front-mounted",
-"Hydraulic control lever",
-"20 L/min flow"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Hydraulic flow",
-"20 L/min"
-]
-]
-},
-"DT230": {
-"short": "Branch collector for orchards and vineyards, 135–230 cm adjustable width. Gathers prunings into windrows behind the tractor.",
-"body": [
-"The DT230 hitches to the three-point linkage and gathers pruning wood into a windrow for shredding or removal. Side wings come off easily to change the width."
-],
-"features": [
-"135–230 cm width",
-"Removable side wings",
-"3-point hitch"
-],
-"specs": [
-[
-"Drive",
-"3-point linkage + tractor hydraulics"
-],
-[
-"Working width",
-"135–230 cm adjustable"
-]
-]
-},
-"DP220": {
-"short": "PTO-driven branch shredder and mulcher. Shreds branches up to 15 cm and mows grass; 217 cm working width, 740 kg.",
-"body": [
-"Hammer flails break up pruning branches up to 15 cm thick and also cut grass and crop stalks, leaving mulch that returns to the soil.",
-"Mounts on the three-point linkage and runs from the PTO."
-],
-"features": [
-"Branches up to 15 cm",
-"Hammer flails",
-"217 cm width",
-"740 kg"
-],
-"specs": [
-[
-"Drive",
-"Tractor PTO"
-],
-[
-"Working width",
-"217 cm"
-],
-[
-"Dimensions",
-"229 × 141 × 108 cm"
-],
-[
-"Flails",
-"Hammer"
-],
-[
-"Weight",
-"740 kg"
-]
-]
-},
-"DP220X": {
-"short": "PTO-driven branch shredder and mulcher with 60 cm hydraulic side extension. Shreds branches up to 15 cm and mows grass; 217 cm working width, 820 kg.",
-"body": [
-"Hammer flails break up pruning branches up to 15 cm thick and also cut grass and crop stalks, leaving mulch that returns to the soil.",
-"Mounts on the three-point linkage and runs from the PTO. A hydraulic side unit adds 60 cm to reach under the canopy."
-],
-"features": [
-"Branches up to 15 cm",
-"Hammer flails",
-"217 cm width + 60 cm",
-"820 kg"
-],
-"specs": [
-[
-"Drive",
-"Tractor PTO + 2 hydraulic outlets"
-],
-[
-"Working width",
-"217 cm + 60 cm"
-],
-[
-"Dimensions",
-"229 × 141 × 108 cm"
-],
-[
-"Flails",
-"Hammer"
-],
-[
-"Weight",
-"820 kg"
-]
-]
-},
-"ECR250": {
-"short": "Ecoroller weed and stubble crimper roller, 150–250 cm width, 900 kg. Flattens and crimps cover crops into a mulch without herbicide.",
-"body": [
-"Roller-crimping lays cover crops and weeds flat and breaks their stems, forming a mat that suppresses new weeds and holds moisture. The Ecoroller folds from 250 cm working width to 150 cm for transport."
-],
-"features": [
-"150 cm folded, 250 cm open",
-"900 kg",
-"Herbicide-free weed control"
-],
-"specs": [
-[
-"Drive",
-"Tractor"
-],
-[
-"Working width",
-"150 cm folded, 250 cm open"
-],
-[
-"Weight",
-"900 kg"
-]
-]
-},
-"SM1700": {
-"short": "Gubrematik twin-auger compost and manure spreader. Loads and spreads 1.4–1.5 m³ of solid organic fertilizer; for 40–80 hp tractors.",
-"body": [
-"The SM1700 loads itself and then spreads compost, farmyard manure, vermicompost or leonardite in a controlled band. Twin augers break lumps for an even application."
-],
-"features": [
-"Self-loading bucket",
-"Twin augers",
-"1.4–1.5 m³",
-"40–80 hp tractors"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Bucket volume",
-"About 1.4–1.5 m³"
-],
-[
-"Overall size",
-"2100 × 1310 mm"
-],
-[
-"Weight",
-"About 470 kg"
-],
-[
-"Tractor",
-"40–80 hp"
-],
-[
-"Origin",
-"Turkey"
-]
-]
-},
-"KBB1": {
-"short": "Single-side vineyard and dwarf-orchard shoot trimmer with 1 hydraulic cylinder. Clean cuts on shoots up to 2.5 cm.",
-"body": [
-"A reciprocating cutter bar trims summer shoots and light pruning wood in vineyards and high-density orchards, leaving smooth cuts without tearing.",
-"1 cylinder position the bar up and down, trimming one side per pass."
-],
-"features": [
-"One side",
-"1 cylinder",
-"Cuts up to 2–2.5 cm"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Cutting capacity",
-"Branches up to 2–2.5 cm"
-],
-[
-"Sides",
-"1"
-],
-[
-"Cylinders",
-"1"
-],
-[
-"Blade",
-"200 cm"
-]
-]
-},
-"KBB14": {
-"short": "Single-side vineyard and dwarf-orchard shoot trimmer with 2 hydraulic cylinders. Clean cuts on shoots up to 2.5 cm.",
-"body": [
-"A reciprocating cutter bar trims summer shoots and light pruning wood in vineyards and high-density orchards, leaving smooth cuts without tearing.",
-"2 cylinders position the bar on several axes, trimming one side per pass."
-],
-"features": [
-"One side",
-"2 cylinders",
-"Cuts up to 2–2.5 cm"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Cutting capacity",
-"Branches up to 2–2.5 cm"
-],
-[
-"Sides",
-"1"
-],
-[
-"Cylinders",
-"2"
-],
-[
-"Blade",
-"200 cm"
-]
-]
-},
-"KBB124": {
-"short": "Single-side vineyard and dwarf-orchard shoot trimmer with 4 hydraulic cylinders and two blades. Clean cuts on shoots up to 2.5 cm.",
-"body": [
-"A reciprocating cutter bar trims summer shoots and light pruning wood in vineyards and high-density orchards, leaving smooth cuts without tearing.",
-"4 cylinders position the bar on several axes, trimming one side per pass."
-],
-"features": [
-"One side",
-"4 cylinders",
-"Cuts up to 2–2.5 cm"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Cutting capacity",
-"Branches up to 2–2.5 cm"
-],
-[
-"Sides",
-"1"
-],
-[
-"Cylinders",
-"4"
-],
-[
-"Blade",
-"Made to order length"
-]
-]
-},
-"KBB2": {
-"short": "Double-side vineyard and dwarf-orchard shoot trimmer with 1 hydraulic cylinder. Clean cuts on shoots up to 2.5 cm.",
-"body": [
-"A reciprocating cutter bar trims summer shoots and light pruning wood in vineyards and high-density orchards, leaving smooth cuts without tearing.",
-"1 cylinder position the bar up and down, trimming both sides of the row at once."
-],
-"features": [
-"Both sides",
-"1 cylinder",
-"Cuts up to 2–2.5 cm"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Cutting capacity",
-"Branches up to 2–2.5 cm"
-],
-[
-"Sides",
-"2"
-],
-[
-"Cylinders",
-"1"
-],
-[
-"Blade",
-"200 cm"
-]
-]
-},
-"KBB24": {
-"short": "Double-side vineyard and dwarf-orchard shoot trimmer with 3 hydraulic cylinders. Clean cuts on shoots up to 2.5 cm.",
-"body": [
-"A reciprocating cutter bar trims summer shoots and light pruning wood in vineyards and high-density orchards, leaving smooth cuts without tearing.",
-"3 cylinders position the bar on several axes, trimming both sides of the row at once."
-],
-"features": [
-"Both sides",
-"3 cylinders",
-"Cuts up to 2–2.5 cm"
-],
-"specs": [
-[
-"Drive",
-"Tractor hydraulics"
-],
-[
-"Cutting capacity",
-"Branches up to 2–2.5 cm"
-],
-[
-"Sides",
-"2"
-],
-[
-"Cylinders",
-"3"
-],
-[
-"Blade",
-"200 cm"
-]
-]
-},
-"KS9000": {
-"short": "Tractor-mounted fruit tree and vine remover. Pulls out old trees and vines with roots when renewing an orchard or vineyard.",
-"body": [
-"When an orchard or vineyard is replanted, the KS9000 grips and lifts old trees and vines out with their roots, far faster than digging."
-],
-"features": [
-"Removes trees with roots",
-"Tractor-mounted"
-],
-"specs": [
-[
-"Drive",
-"Tractor"
-]
-]
-},
-"TR100X": {
-"short": "Manual sapling, bush and stake puller with crampon. Pulls stems from 1 to 5 cm; three angle settings, 130 cm tall.",
-"body": [
-"A lever puller for removing saplings, shrubs and old stakes without digging. Three angle settings and the included crampon give good grip."
-],
-"features": [
-"For 1–5 cm stems",
-"3 angle settings",
-"Crampon included"
-],
-"specs": [
-[
-"Power",
-"Manual"
-],
-[
-"Height",
-"130 cm"
-],
-[
-"Stem size",
-"1–5 cm"
-]
-]
-},
-"BURSA2046": {
-"short": "X-type professional offset disc harrow, 190 cm working width, 20 × 46 cm discs, 780 kg. For tractors from 35 hp (60 hp recommended).",
-"body": [
-"Heavy-duty disc harrow for primary and secondary tillage on tough ground. Hubs are purpose-made for the hardest conditions, and a hydraulic cylinder sliding 45 cm on Teflon bearings sets the gang angle.",
-"190 cm working width with 20 × 46 cm discs."
-],
-"features": [
-"190 cm width",
-"20 × 46 cm discs",
-"780 kg",
-"From 35 hp"
-],
-"specs": [
-[
-"Working width",
-"190 cm"
-],
-[
-"Discs",
-"20 × 46 cm"
-],
-[
-"Weight",
-"780 kg"
-],
-[
-"Tractor",
-"Min. 35 hp, 60 hp+ recommended"
-]
-]
-},
-"BURSA2051": {
-"short": "X-type professional offset disc harrow, 190 cm working width, 20 × 51 cm discs, 790 kg. For tractors from 40 hp (65 hp recommended).",
-"body": [
-"Heavy-duty disc harrow for primary and secondary tillage on tough ground. Hubs are purpose-made for the hardest conditions, and a hydraulic cylinder sliding 45 cm on Teflon bearings sets the gang angle.",
-"190 cm working width with 20 × 51 cm discs."
-],
-"features": [
-"190 cm width",
-"20 × 51 cm discs",
-"790 kg",
-"From 40 hp"
-],
-"specs": [
-[
-"Working width",
-"190 cm"
-],
-[
-"Discs",
-"20 × 51 cm"
-],
-[
-"Weight",
-"790 kg"
-],
-[
-"Tractor",
-"Min. 40 hp, 65 hp+ recommended"
-]
-]
-},
-"BURSA2446": {
-"short": "X-type professional offset disc harrow, 223 cm working width, 24 × 46 cm discs, 810 kg. For tractors from 45 hp (75 hp recommended).",
-"body": [
-"Heavy-duty disc harrow for primary and secondary tillage on tough ground. Hubs are purpose-made for the hardest conditions, and a hydraulic cylinder sliding 45 cm on Teflon bearings sets the gang angle.",
-"223 cm working width with 24 × 46 cm discs."
-],
-"features": [
-"223 cm width",
-"24 × 46 cm discs",
-"810 kg",
-"From 45 hp"
-],
-"specs": [
-[
-"Working width",
-"223 cm"
-],
-[
-"Discs",
-"24 × 46 cm"
-],
-[
-"Weight",
-"810 kg"
-],
-[
-"Tractor",
-"Min. 45 hp, 75 hp+ recommended"
-]
-]
-},
-"BURSA2451": {
-"short": "X-type professional offset disc harrow, 223 cm working width, 24 × 51 cm discs, 820 kg. For tractors from 50 hp (80 hp recommended).",
-"body": [
-"Heavy-duty disc harrow for primary and secondary tillage on tough ground. Hubs are purpose-made for the hardest conditions, and a hydraulic cylinder sliding 45 cm on Teflon bearings sets the gang angle.",
-"223 cm working width with 24 × 51 cm discs."
-],
-"features": [
-"223 cm width",
-"24 × 51 cm discs",
-"820 kg",
-"From 50 hp"
-],
-"specs": [
-[
-"Working width",
-"223 cm"
-],
-[
-"Discs",
-"24 × 51 cm"
-],
-[
-"Weight",
-"820 kg"
-],
-[
-"Tractor",
-"Min. 50 hp, 80 hp+ recommended"
-]
-]
-},
-"BURSA2851": {
-"short": "X-type professional offset disc harrow, 246 cm working width, 28 × 50 cm discs, 840 kg. For tractors from 60 hp (80 hp recommended).",
-"body": [
-"Heavy-duty disc harrow for primary and secondary tillage on tough ground. Hubs are purpose-made for the hardest conditions, and a hydraulic cylinder sliding 45 cm on Teflon bearings sets the gang angle.",
-"246 cm working width with 28 × 50 cm discs."
-],
-"features": [
-"246 cm width",
-"28 × 50 cm discs",
-"840 kg",
-"From 60 hp"
-],
-"specs": [
-[
-"Working width",
-"246 cm"
-],
-[
-"Discs",
-"28 × 50 cm"
-],
-[
-"Weight",
-"840 kg"
-],
-[
-"Tractor",
-"Min. 60 hp, 80 hp+ recommended"
-]
-]
-},
-"SE2": {
-"short": "Bay leaf stripping machine on 220 V. Separates bay leaves from branches quickly, cutting manual labour in harvesting.",
-"body": [
-"Feed harvested bay branches into the SE2 and the leaves are shaken and stripped off, ready for drying. It saves a large share of the hand labour in bay leaf production and gives a cleaner product."
-],
-"features": [
-"Strips leaves from branches",
-"220 V household power"
-],
-"specs": [
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Crop",
-"Bay laurel"
-]
-]
-}
+ "YC300": {
+  "short": "NANO weed spraying applicator with anti-drip valve. Low-pressure 2–5 bar herbicide application without misting, adjustable from 2.5 to 10 m wide.",
+  "body": [
+   "The NANO weed spraying applicator is the core of a low-drift herbicide setup. It takes liquid from the pump of your tractor sprayer and applies it at 2–5 bar, without breaking it into the fine mist that drifts onto crops and neighbouring land.",
+   "Spray width is adjustable from 2.5 to 10 m, so one applicator can treat a narrow strip under trees or a wide field margin.",
+   "This version includes an adjustable anti-drip valve. When you shut off at the end of a row or stop to turn, the nozzles stop cleanly instead of dripping herbicide onto one spot."
+  ],
+  "features": [
+   "Adjustable anti-drip valve",
+   "Low-pressure 2–5 bar operation",
+   "2.5–10 m working width",
+   "Sprays without fine misting"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ],
+   [
+    "Anti-drip",
+    "Adjustable valve"
+   ]
+  ]
+ },
+ "YC300H": {
+  "short": "NANO weed spraying applicator with anti-drip valve and two 2 m hoses, a full set for low-drift herbicide spraying at 2–5 bar over a 2.5–10 m width.",
+  "body": [
+   "The YC300H is the complete NANO weed spraying applicator set: the applicator, an adjustable anti-drip valve and two 2 m hoses for connection to the tractor sprayer.",
+   "Fed by the sprayer pump, the applicator works at 2–5 bar and puts herbicide down without fine mist, which is what usually drifts onto neighbouring crops. Spray width is set between 2.5 and 10 m.",
+   "The anti-drip valve shuts off cleanly when you stop or turn, so no herbicide dribbles onto the headland. For growers who want a single order that connects and sprays, this set covers it."
+  ],
+  "features": [
+   "Anti-drip valve included",
+   "Two 2 m hoses included",
+   "2.5–10 m working width",
+   "Low-pressure 2–5 bar operation"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ],
+   [
+    "Anti-drip",
+    "Adjustable valve"
+   ],
+   [
+    "Hoses",
+    "2 × 2 m included"
+   ]
+  ]
+ },
+ "YC300EKO": {
+  "short": "NANO Eco weed spraying applicator. Spreads herbicide like fine, even rain at 2–5 bar, over a 2.5–10 m width; nozzles carry a 4-year warranty.",
+  "body": [
+   "The NANO Eco weed spraying applicator is a straightforward way into low-pressure herbicide spraying. It connects to the pump of your existing tractor sprayer and works at 2–5 bar.",
+   "Rather than atomising the herbicide, the applicator distributes it evenly, much like a fine rain, so the liquid lands on the weeds instead of floating away as mist. The working width can be set between 2.5 and 10 m to suit tree rows, vine rows or open margins.",
+   "The nozzles are covered by a 4-year warranty and are made for long, reliable use. This Eco version is supplied without the anti-drip valve and hoses."
+  ],
+  "features": [
+   "Even, rain-like herbicide distribution",
+   "2.5–10 m working width",
+   "Low-pressure 2–5 bar operation",
+   "4-year warranty on the nozzles"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ]
+  ]
+ },
+ "YC300EKOH": {
+  "short": "NANO Eco weed spraying applicator with two 2 m hoses. Drift-reducing herbicide application at 2–5 bar from any tractor sprayer, 2.5–10 m working width.",
+  "body": [
+   "This set combines the NANO Eco weed spraying applicator with two 2 m hoses, so everything needed to connect it to a tractor sprayer comes in one box.",
+   "The applicator works at low pressure, 2–5 bar, and sprays without misting, helping the herbicide stay on the weeds rather than drift. Working width is adjustable from 2.5 to 10 m.",
+   "As an Eco model, it has no anti-drip valve, which keeps it simple. Growers who stop and turn often at short rows may prefer the anti-drip version with hoses; for long, straight rows, the Eco set with hoses does the job."
+  ],
+  "features": [
+   "Two 2 m hoses included",
+   "Low-pressure 2–5 bar operation",
+   "2.5–10 m working width",
+   "Eco version without anti-drip"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ],
+   [
+    "Hoses",
+    "2 × 2 m included"
+   ]
+  ]
+ },
+ "KH100": {
+  "short": "Nano HERBA weed spraying applicator for tractor sprayers. Applies herbicide at 2–5 bar without fine mist, over a 2.5–10 m working width for low drift.",
+  "body": [
+   "Herbicide that drifts as fine mist wastes product and can damage crops next to the target strip. The Nano HERBA weed spraying applicator is designed to avoid that. Fed by the pump of an ordinary tractor sprayer, it works at a low 2–5 bar and lays the herbicide down without atomising it into a cloud.",
+   "Working width can be set anywhere from 2.5 to 10 m, which covers narrow tree rows as well as wide field margins and open areas.",
+   "For growers moving from conventional boom nozzles to a low-pressure herbicide sprayer, it is a simple conversion: the existing tank and pump stay, and only the application point changes."
+  ],
+  "features": [
+   "Low-pressure herbicide application, 2–5 bar",
+   "Sprays without fine misting",
+   "2.5–10 m working width",
+   "Runs from the tractor sprayer pump"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ]
+  ]
+ },
+ "KH101": {
+  "short": "Nano HERBA weed spraying applicator supplied with two 2 m hoses. Low-pressure herbicide application at 2–5 bar, 2.5–10 m wide, from any tractor sprayer.",
+  "body": [
+   "This set pairs the Nano HERBA weed spraying applicator with two 2 m hoses, so it can be connected to your sprayer straight out of the box without sourcing hoses separately.",
+   "The applicator is designed for herbicide work at low pressure. It runs on 2–5 bar from the sprayer pump and delivers the spray without fine mist, which helps keep the herbicide on the weeds instead of drifting onto crops or neighbouring rows.",
+   "The spray width is adjustable from 2.5 to 10 m, wide enough for field margins and narrow enough for the strip under orchard trees. If you also want protection against dripping at stops and turns, the version with an anti-drip valve is available. Either way, the existing tank and pump stay in use."
+  ],
+  "features": [
+   "Two 2 m hoses included",
+   "Low-pressure 2–5 bar operation",
+   "2.5–10 m working width",
+   "Low-drift herbicide spraying"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ],
+   [
+    "Hoses",
+    "2 × 2 m included"
+   ]
+  ]
+ },
+ "KH100D": {
+  "short": "Nano HERBA 2 weed spraying applicator with anti-drip valve and two 2 m hoses. Low-drift herbicide application at 2–5 bar over a 2.5–10 m working width.",
+  "body": [
+   "The Nano HERBA 2 set is the fullest HERBA set in this listing: the low-pressure weed spraying applicator, an anti-drip valve and two 2 m hoses to connect it to the sprayer.",
+   "The anti-drip valve matters at the row end. When you stop or turn, the nozzles do not keep dripping herbicide onto one spot, which saves chemical and avoids burnt patches. The applicator itself runs on 2–5 bar from the sprayer pump and puts the herbicide down without turning it into fine mist.",
+   "Working width can be set between 2.5 and 10 m, from narrow strips under trees to wide headlands. With the hoses included, the set is ready to connect to an existing tractor sprayer and use straight away, with no extra fittings to source."
+  ],
+  "features": [
+   "Anti-drip valve included",
+   "Two 2 m hoses included",
+   "2.5–10 m working width",
+   "Low-pressure 2–5 bar operation",
+   "Sprays without fine misting"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–10 m"
+   ],
+   [
+    "Anti-drip",
+    "Adjustable valve"
+   ],
+   [
+    "Hoses",
+    "2 × 2 m included"
+   ]
+  ]
+ },
+ "YC300B": {
+  "short": "NANO B orchard weed spraying applicator with anti-drip valve. Sprays only the tree bases or the full strip, with a working width of 2.5–11 m at 2–5 bar.",
+  "body": [
+   "In orchards, herbicide is often only needed close to the trunks. The NANO B orchard-type weed spraying applicator gives you that choice: it can spray just the base of the trees, or switch to full coverage like the standard NANO applicator.",
+   "In full-coverage mode, working width runs from 2.5 up to 11 m. The applicator is fed by your sprayer pump at 2–5 bar and puts the herbicide down without turning it into fine mist, which keeps drift low.",
+   "An anti-drip valve is fitted, so the nozzles stop cleanly at row ends and turns."
+  ],
+  "features": [
+   "Tree-base or full-coverage spraying",
+   "2.5–11 m working width",
+   "Anti-drip valve fitted",
+   "Low-pressure 2–5 bar operation"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–11 m"
+   ]
+  ]
+ },
+ "YC300BEKO": {
+  "short": "NANO B Eco orchard weed spraying applicator. Choose base-of-tree or full-strip herbicide coverage up to 11 m wide, at a low 2–5 bar from your sprayer.",
+  "body": [
+   "The NANO B Eco is the Eco version of the orchard-type NANO weed spraying applicator. It keeps the two working modes that make the NANO B useful in tree crops: spraying only the trunk bases, or covering the full strip like a standard NANO applicator.",
+   "With full coverage, the working width can be set from 2.5 to 11 m. The applicator runs on 2–5 bar from the pump of an existing tractor sprayer and lays the herbicide down without misting.",
+   "Choose the Eco when you want the orchard spray modes but do not need the anti-drip valve of the standard NANO B."
+  ],
+  "features": [
+   "Tree-base or full-coverage spraying",
+   "Up to 11 m working width",
+   "Low-pressure 2–5 bar operation",
+   "Eco version without anti-drip valve"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Sprayer pump"
+   ],
+   [
+    "Working pressure",
+    "2–5 bar"
+   ],
+   [
+    "Working width",
+    "About 2.5–11 m"
+   ]
+  ]
+ },
+ "NANO1": {
+  "short": "NANO spray nozzle set for weed sprayers: 2 complete nozzle sets with 2 spare tips and 2 spare inserts. Works at 2–5 bar and speeds up to 16 km/h.",
+  "body": [
+   "Two complete NANO nozzle sets for herbicide spraying, supplied with 2 spare tips and 2 spare narrow-inlet inserts. Use them to replace worn nozzles or to build a low-pressure herbicide boom.",
+   "The nozzles work at 2–5 bar and are suitable for travel speeds up to 16 km/h; above that the spray pattern can shift. A single nozzle covers a maximum width of 4.5–5 m, and a pair can reach 10 m."
+  ],
+  "features": [
+   "2 nozzle sets with spares",
+   "2–5 bar working pressure",
+   "Suitable up to 16 km/h",
+   "4.5–5 m width per nozzle"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 nozzle sets, 2 spare tips, 2 spare inserts"
+   ],
+   [
+    "Pressure",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO2": {
+  "short": "NANO spray nozzle set, Ball Valve version: 2 nozzle sets with adjustable anti-drip valves, 2 nipples, spare tips and inserts. 2–5 bar, up to 16 km/h.",
+  "body": [
+   "This NANO spray nozzle set adds valves and fittings to the basic pack. It contains 2 NANO nozzle sets, 2 adjustable anti-drip valves, 2 nipples, 2 spare tips and 2 spare narrow-inlet inserts.",
+   "The nozzles are designed for 2–5 bar and travel speeds up to 16 km/h. One nozzle covers up to 4.5–5 m, and two nozzles together reach a maximum of 10 m. The anti-drip valves stop dripping when the sprayer is shut off at the row end."
+  ],
+  "features": [
+   "2 nozzle sets with anti-drip valves",
+   "Nipples, spare tips and inserts included",
+   "2–5 bar, up to 16 km/h",
+   "Up to 10 m with two nozzles"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 nozzle sets with adjustable anti-drip valves and nipples, 2 spare tips, 2 spare inserts"
+   ],
+   [
+    "Pressure",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO3": {
+  "short": "NANO anti-drip spray nozzle set: 2 nozzle sets with 2 adjustable anti-drip valves, 2 nipples and spare tips. For herbicide booms at 2–5 bar, to 16 km/h.",
+  "body": [
+   "Drips at the end of each row waste herbicide and can scorch the ground. This NANO set is built around anti-drip protection: 2 NANO nozzle sets, each with an adjustable anti-drip valve, plus 2 nipples, 2 spare tips and 2 spare narrow-inlet inserts.",
+   "Operate at 2–5 bar and keep speed at or below 16 km/h for a steady pattern. Width reaches 4.5–5 m from one nozzle and up to 10 m from a pair."
+  ],
+  "features": [
+   "2 adjustable anti-drip valves",
+   "2 nozzle sets with nipples",
+   "Spare tips and inserts included",
+   "2–5 bar, up to 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 nozzle sets with adjustable anti-drip valves and nipples, 2 spare tips, 2 spare inserts"
+   ],
+   [
+    "Pressure",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANOKB2": {
+  "short": "NANO spray nozzle set, Quick Connect / Ball Valve version. 3D-printed left and right brackets fix the nozzles to any metal surface quickly; works at 2–5 bar.",
+  "body": [
+   "Mounting nozzles on a home-made or existing boom is often the fiddly part of the job. This NANO set includes 3D-printed quick-connect brackets, left and right, made from durable, high-quality material, so the nozzles can be fixed to any metal surface quickly and neatly.",
+   "The pack contains 2 NANO nozzle sets, 2 brackets, 1 spare tip, 2 spare narrow-inlet inserts and the bolts and nuts for fitting. Working pressure is 2–5 bar."
+  ],
+  "features": [
+   "Quick-connect left and right brackets",
+   "Fits onto any metal surface",
+   "2 nozzle sets with spares",
+   "2–5 bar working pressure"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 nozzle sets, 2 brackets, spare tip, 2 spare inserts, bolts"
+   ],
+   [
+    "Pressure",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "XN1": {
+  "short": "Nano XN1 EXTRA boom extension nozzles, pair of 2. New-generation fork nozzles that widen the spray width of an existing winged sprayer at 2–5 bar.",
+  "body": [
+   "The XN1 EXTRA is a new-generation fork-type nozzle for the ends of a winged field sprayer. Fitted at each end of the boom, it extends the spray width you cover per pass.",
+   "The nozzles do not produce the micro-droplets that cause drift, and every part can be replaced separately. They work at 2–5 bar and are suited to speeds up to 16 km/h. Sold as a pair of 2."
+  ],
+  "features": [
+   "Extends the width of winged sprayers",
+   "New-generation fork nozzle design",
+   "No drift-prone micro-droplets",
+   "Every part replaceable separately",
+   "Suitable up to 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 nozzles"
+   ],
+   [
+    "Pressure",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "YC301AUC2": {
+  "short": "Spare plastic tips for NANO and HERBA weed spraying applicator nozzles, pack of 2. Replace worn tips as a set to keep the spray pattern even across nozzles.",
+  "body": [
+   "These are replacement plastic tips for NANO and HERBA weed spraying applicator nozzles, supplied as a pack of 2.",
+   "Tips wear over time, and a worn tip changes the spray. Because the tip in use may be worn, replacing them as a set is recommended so every nozzle sprays the same way. Note that this is a spare part only and does not work on its own."
+  ],
+  "features": [
+   "Pack of 2 plastic tips",
+   "Fits NANO and HERBA nozzles",
+   "Replace as a set for even spraying",
+   "Spare part only"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 plastic tips"
+   ]
+  ]
+ },
+ "YC301AUC4": {
+  "short": "Spare plastic nozzle tips for NANO and HERBA weed sprayer applicators, pack of 4. Change worn tips as a full set to keep every outlet spraying evenly.",
+  "body": [
+   "This pack contains 4 replacement plastic nozzle tips for the NANO and HERBA weed applicators. It is a spare part: the tips do not work on their own and are meant to replace the tips already on your applicator.",
+   "Nozzle tips wear gradually, and a worn tip no longer sprays the same way as a fresh one. Because the other tips on the weed sprayer are likely to be worn as well, it is recommended to change them together as a set rather than one at a time, so the spray pattern stays consistent across all outlets."
+  ],
+  "features": [
+   "Pack of 4 plastic nozzle tips",
+   "Compatible with NANO and HERBA weed applicators",
+   "Spare part, does not work on its own",
+   "Replace as a complete set"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "4 plastic tips"
+   ]
+  ]
+ },
+ "APT1": {
+  "short": "APT1 height-adjustable front tractor mount for NANO and HERBA weed spraying applicators. Mounts the applicator ahead of the driver; applicator not included.",
+  "body": [
+   "The APT1 is a mounting bracket that makes it easier to fit a NANO or HERBA weed spraying applicator to the front of the tractor, where the driver can see the spray pattern while driving.",
+   "Working height is adjustable, so the applicator can be set for the crop and ground. Only the bracket is supplied; the applicator is sold separately. Remember that NANO and HERBA applicators should be used at a maximum of 5 bar."
+  ],
+  "features": [
+   "Front tractor mounting for applicators",
+   "Adjustable working height",
+   "Fits NANO and HERBA applicators",
+   "Bracket only, applicator not included"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "Mount only"
+   ]
+  ]
+ },
+ "YC300HER412": {
+  "short": "Weed spraying set: NANO tractor applicator with anti-drip valve plus the Micron Herbi-412 CDA disc sprayer with 12 L tank for spots the tractor cannot reach.",
+  "body": [
+   "Tractor-mounted spraying handles the rows and margins, but there are always corners, trunks, fence lines and steep patches the tractor cannot reach. This set covers both.",
+   "It contains one NANO weed spraying applicator with anti-drip valve for the tractor sprayer, and one Micron Herbi-412, a disc-type, economical CDA (controlled droplet application) weed sprayer with a 12 L tank, used by hand for spot spraying.",
+   "Using both, a grower can treat the main areas with the NANO and finish the hard-to-reach spots with the Herbi."
+  ],
+  "features": [
+   "NANO applicator with anti-drip valve",
+   "Micron Herbi-412 CDA hand sprayer",
+   "12 L tank on the hand sprayer",
+   "Tractor and hand spraying in one set"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "NANO applicator (anti-drip), Micron Herbi-412 with 12 L tank"
+   ]
+  ]
+ },
+ "NANO600": {
+  "short": "NANO600 orchard weed sprayer with 600 L tank, 80 L/min 50 bar piston-membrane pump and NANO B anti-drip applicator, supplied ready to spray herbicide.",
+  "body": [
+   "The NANO600 is a complete orchard and vineyard weed sprayer rather than a kit. It combines a 600-litre mounted sprayer with the NANO B anti-drip orchard applicator, so it is ready for herbicide work without assembling parts from different suppliers.",
+   "The pump is a 3-piston membrane type with a maximum flow of 80 L/min and maximum pressure of 50 bar, and a 3–4 bar air chamber evens out the pressure. The tank has an agitator to keep the mixture uniform during spraying. The power figure given for the unit is 9.9 hp.",
+   "Supplied with the sprayer and the NANO B applicator are two 2 m spray hoses and the tractor PTO shaft. For growers who need a dedicated herbicide sprayer for tree and vine rows, this is a single package that covers tank, pump and low-drift application."
+  ],
+  "features": [
+   "600 L mounted tank with agitator",
+   "3-piston membrane pump, 80 L/min, 50 bar",
+   "NANO B anti-drip applicator included",
+   "Two 2 m hoses and PTO shaft included",
+   "3–4 bar air chamber"
+  ],
+  "specs": [
+   [
+    "Tank",
+    "600 L"
+   ],
+   [
+    "Pump",
+    "3-piston membrane, 80 L/min, 50 bar"
+   ],
+   [
+    "Power needed",
+    "9.9 hp"
+   ],
+   [
+    "Included",
+    "NANO B applicator, 2 × 2 m hoses, PTO shaft"
+   ]
+  ]
+ },
+ "SPDEKO": {
+  "short": "SPDEKO weed sprayer boom with a manual telescoping boom and no hydraulic cylinders. Angle-adjustable nozzles for simple herbicide spraying under trees.",
+  "body": [
+   "Not every farm needs hydraulic boom control. The SPDEKO is the simplest weed sprayer boom in the range: no cylinders, and a boom that you extend and retract by hand to match the row before you start.",
+   "Once set, it sprays herbicide on the strip under trees and vines, using liquid from your existing sprayer. Angle-adjustable nozzles let you direct the spray at the weed strip and away from trunks.",
+   "With no hydraulic connections to the tractor, it is easy to fit and suits growers with regular row spacing who want a simple entry into mechanised row spraying. If you later need to adjust the boom from the seat, the SPD1 and SPD2 add hydraulic cylinders to move the boom while you drive."
+  ],
+  "features": [
+   "No hydraulic cylinders needed",
+   "Manually telescoping boom",
+   "Nozzles with adjustable spray angle",
+   "Uses your tractor and existing sprayer"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor and sprayer"
+   ],
+   [
+    "Sides",
+    "1"
+   ],
+   [
+    "Cylinders",
+    "0"
+   ],
+   [
+    "Nozzles",
+    "Angle-adjustable nozzles"
+   ]
+  ]
+ },
+ "SPD1": {
+  "short": "SPD1 tractor weed sprayer boom with 2 hydraulic cylinders for 4-axis movement and angle-adjustable nozzles, for herbicide work under trees and vines.",
+  "body": [
+   "The SPD1 is a hydraulic weed sprayer boom for treating the strip under trees and vines It mounts on the tractor and is supplied with liquid by your existing sprayer, so you add precise row spraying without buying a new tank.",
+   "Two hydraulic cylinders move the boom on 4 axes. That lets the operator adjust reach and position as the row changes, keeping the spray on the weed strip rather than on trunks or the alley.",
+   "The nozzles are angle-adjustable, so the spray direction can be set for the height of the weeds and the shape of the row, and kept away from trunks. In the range, the SPD1 sits between the manually adjusted SPDEKO and the SPD2 with its control lever."
+  ],
+  "features": [
+   "Herbicide spraying under trees and vines",
+   "2 hydraulic cylinders",
+   "4-axis boom movement",
+   "Nozzles with adjustable spray angle",
+   "Uses your tractor and existing sprayer"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor and sprayer"
+   ],
+   [
+    "Sides",
+    "1"
+   ],
+   [
+    "Cylinders",
+    "2"
+   ],
+   [
+    "Nozzles",
+    "Angle-adjustable nozzles"
+   ]
+  ]
+ },
+ "SPD2": {
+  "short": "SPD2 double-side weed sprayer boom with 3 hydraulic cylinders and control lever. Sprays herbicide under trees on both sides of the tractor in one pass.",
+  "body": [
+   "For larger orchards and vineyards, spraying one side at a time doubles the work. The SPD2 weed sprayer boom treats the tree row on both sides of the tractor at once.",
+   "It has 3 hydraulic cylinders that move the boom on 4 axes, and a control lever that brings all movements to one hand. The operator can adjust reach and angle on the move to follow the row.",
+   "Angle-adjustable nozzles let you aim the spray at the weed strip, away from trunks. The SPD2 runs with your tractor and existing sprayer, so the investment is in the boom alone. Compared with the NANO MASTER, it uses angle-adjustable nozzles rather than NANO nozzles with anti-drip valves, which suits growers who already work with conventional herbicide nozzles."
+  ],
+  "features": [
+   "Sprays both sides in one pass",
+   "3 hydraulic cylinders, 4-axis movement",
+   "Hydraulic control lever",
+   "Nozzles with adjustable spray angle",
+   "Uses your tractor and existing sprayer"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor and sprayer"
+   ],
+   [
+    "Sides",
+    "2"
+   ],
+   [
+    "Cylinders",
+    "3"
+   ],
+   [
+    "Nozzles",
+    "Angle-adjustable nozzles"
+   ]
+  ]
+ },
+ "NANOM2": {
+  "short": "NANO MASTER double-side weed sprayer with 3 hydraulic cylinders and a control lever. NANO anti-drip nozzles spray under trees on both sides of the tractor.",
+  "body": [
+   "The NANO MASTER is the double-side NANO weed sprayer boom. It treats the strip under trees or vines on both sides of the tractor in the same pass, so a block needs fewer trips than with a single-side boom.",
+   "Three hydraulic cylinders move the boom on 4 axes, and all movements are handled from one control lever. The operator can follow changes in row width and ground without stopping. The boom is fitted with NANO nozzles that have pressure-adjustable anti-drip valves, so spraying stops cleanly at the row end.",
+   "It works with your tractor and existing sprayer. As a guide to water use: at 4 bar and 6 km/h with an 8 m spray width, consumption averages about 137 litres per 10 decares."
+  ],
+  "features": [
+   "Sprays both sides in one pass",
+   "3 cylinders, 4-axis movement",
+   "Single hydraulic control lever",
+   "NANO nozzles with anti-drip valves",
+   "About 137 L per 10 decares at 8 m"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor and sprayer"
+   ],
+   [
+    "Sides",
+    "2"
+   ],
+   [
+    "Cylinders",
+    "3"
+   ],
+   [
+    "Nozzles",
+    "NANO nozzles with pressure-adjustable anti-drip valves"
+   ]
+  ]
+ },
+ "YC101EKO": {
+  "short": "Elektrojet 2JET Eco sprayer head with 2 jets on a single arm. A moving spray head driven from a 12 V tractor battery, for sprayers giving a steady 10–20 bar.",
+  "body": [
+   "The 2JET Eco is the single-arm Elektrojet sprayer head, carrying 2 jets. It is the one to consider when a single arm with two outlets covers the job.",
+   "The principle is the same across the range. The head moves while spraying and reaches each area two or more times, the way a whitewash brush covers a wall in several strokes, instead of a fixed nozzle hitting it once. It is the same working principle as the multi-arm heads, applied here to a single arm.",
+   "The movement is powered from the 12 V tractor battery, and spray liquid comes from your own sprayer, which must give a steady 10–20 bar. The head is built from brass and stainless steel with an electrostatic paint finish, and it has a 2-year warranty."
+  ],
+  "features": [
+   "2 jets on a single arm",
+   "Moving head for repeated coverage",
+   "12 V tractor battery drive",
+   "Needs steady 10–20 bar pump pressure",
+   "2-year warranty on the head"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "1 arm, 2 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "YC102LITE": {
+  "short": "Elektrojet 2JET LITE sprayer head: 2 jets spread over 2 arms, one per arm. A moving spray head run from a 12 V battery, for sprayers with a steady 10–20 bar.",
+  "body": [
+   "The 2JET LITE spreads 2 jets over 2 arms, one jet per arm. It is the LITE version of the two-arm Elektrojet head, with a single jet on each arm.",
+   "The head moves while it sprays, so each area gets the liquid two or more times, similar to painting with a brush in overlapping strokes. That repeated pass is the Elektrojet working principle.",
+   "Fit it to any spray tank that can give a steady 10–20 bar; the movement is powered from the 12 V tractor battery. Brass and stainless steel parts and an electrostatic paint finish are used throughout, and the moving head has a 2-year warranty."
+  ],
+  "features": [
+   "2 jets on 2 arms",
+   "LITE version of the two-arm head",
+   "Moving head for repeated coverage",
+   "12 V tractor battery drive",
+   "2-year warranty on the head"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 2 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "YC102": {
+  "short": "Elektrojet 4JET sprayer head with anti-drip, 4 jets on 2 arms. A battery-driven moving spray head for any spray tank with a steady 10–20 bar pressure.",
+  "body": [
+   "The Elektrojet 4JET is a 4-jet sprayer head with anti-drip. Its 2 arms carry 4 jets, and the anti-drip feature stops liquid running from the outlets when spraying pauses, for example at headlands and turns.",
+   "Instead of a fixed spray line, the Elektrojet head keeps moving. Like a brush that goes over the same spot in several strokes, it applies the liquid to each area two or more times, which is the basis of its effective coverage.",
+   "It connects to the 12 V tractor battery for movement and to your sprayer for liquid. Any spray tank able to deliver a steady 10–20 bar is suitable. The head is made of brass and stainless steel, finished with electrostatic paint, and carries a 2-year warranty."
+  ],
+  "features": [
+   "4 jets on 2 arms",
+   "Anti-drip feature on the outlets",
+   "12 V tractor battery drive",
+   "Works with sprayers at 10–20 bar",
+   "Brass and stainless steel construction"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 4 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "YC102EKO": {
+  "short": "Elektrojet 4JET Eco sprayer head, 4 jets on 2 arms, without anti-drip. Moving spray head driven from a 12 V tractor battery, for sprayers giving 10–20 bar.",
+  "body": [
+   "The 4JET Eco has the same layout of 4 jets on 2 arms as the 4JET, but without the anti-drip feature named on that model. It suits growers who want the moving-head principle on a two-arm head and do not need drip control.",
+   "Elektrojet heads move continuously as they spray. Each area receives the liquid two or more times, like successive strokes of a whitewash brush, rather than a single pass from a fixed nozzle aimed in one direction.",
+   "Power for the movement comes from the 12 V tractor battery. The spray liquid comes from your existing sprayer, which must supply a steady 10–20 bar. Materials are brass, stainless steel and electrostatic paint, and the head is covered by a 2-year warranty."
+  ],
+  "features": [
+   "4 jets on 2 arms",
+   "Eco version without anti-drip",
+   "Moving head for repeated coverage",
+   "12 V tractor battery drive",
+   "For sprayers giving 10–20 bar"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 4 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "4JETDANSEKO": {
+  "short": "Elektrojet 4JET Eco cross-type sprayer head with 4 jets on 2 arms. A moving spray head powered by a 12 V tractor battery for sprayers giving 10–20 bar.",
+  "body": [
+   "A fixed nozzle sprays the same line every time. The Elektrojet sprayer head keeps moving instead, working much like a whitewash brush: it passes over the same area two or more times, so the spray reaches the target from more than one direction.",
+   "The 4JET Eco uses a cross-type layout with 2 arms carrying 4 jets. Its drive draws power from the 12 V tractor battery, and the liquid comes from your existing sprayer pump. It works with any spray tank that can deliver a steady pressure of 10–20 bar.",
+   "Construction is brass and stainless steel with an electrostatic paint finish, and the moving spray head carries a 2-year warranty."
+  ],
+  "features": [
+   "Cross-type, 4 jets on 2 arms",
+   "Moving head sprays each area repeatedly",
+   "12 V tractor battery drive",
+   "For sprayers with steady 10–20 bar",
+   "2-year warranty on the head"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 4 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "6JETDNS": {
+  "short": "Elektrojet 6JET cross-type sprayer head with anti-drip: 6 jets on 2 arms, driven from a 12 V battery and fed by any sprayer giving a steady 10–20 bar.",
+  "body": [
+   "This 6-jet cross-type Elektrojet is fitted with anti-drip protection. When spraying stops, dripping from the outlets is prevented, which keeps product where it is meant to go and avoids waste at turns and stops.",
+   "The 2 arms carry 6 jets, and the sprayer head moves while it works. Each area receives the spray two or more times, the same idea as painting with a brush rather than a single splash, which is how the Elektrojet aims for thorough coverage.",
+   "Connection is simple: the drive takes power from the 12 V tractor battery, and the liquid is supplied by your existing sprayer at a steady 10–20 bar. Materials are brass, stainless steel and electrostatic paint, and the moving head has a 2-year warranty."
+  ],
+  "features": [
+   "Cross-type, 6 jets on 2 arms",
+   "Anti-drip protection at stops",
+   "12 V tractor battery drive",
+   "Works with sprayers at 10–20 bar",
+   "2-year warranty on the head"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 6 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "6JETDANSEKO": {
+  "short": "Elektrojet 6JET Eco cross-type sprayer head, 6 jets on 2 arms. A battery-driven moving spray head for any spray tank with a steady 10–20 bar pressure.",
+  "body": [
+   "The 6JET Eco is the 6-jet model in the Elektrojet cross-type Eco range. With 6 jets spread over 2 arms, it puts more outlets to work on each pass than Eco heads with fewer jets.",
+   "Like every Elektrojet sprayer head, it does not stay still. It moves continuously while spraying, delivering the liquid to the same spot two or more times, in the way a brush lays down paint in several strokes. That repeated application is the working principle behind the even coverage.",
+   "Power for the movement comes from the 12 V tractor battery, while pressure comes from your sprayer pump, which must give a steady 10–20 bar. The head is built in brass and stainless steel with electrostatic paint and is covered by a 2-year warranty."
+  ],
+  "features": [
+   "Cross-type, 6 jets on 2 arms",
+   "Repeated application from a moving head",
+   "Runs on a 12 V tractor battery",
+   "Needs steady 10–20 bar pump pressure",
+   "Brass and stainless steel construction"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 6 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "YC6JETEKO": {
+  "short": "Elektrojet 6JET Eco stork-type oscillating sprayer head: 6 jets on 2 arms, 12 V drive and 10–20 bar pump pressure. Covers each area 2 or more times.",
+  "body": [
+   "Elektrojet heads work much like a brush applying whitewash: instead of a single fixed pass, the swinging jets deliver the spray mix to the same area 2 or more times. That repeated coverage is what this oscillating sprayer head is built around.",
+   "The 6JET Eco stork model carries 6 jets spread over 2 arms. Its oscillation is driven from the 12 V tractor battery, and the spraying pressure comes from your sprayer's own pump. It can be used with any spray tank whose pump delivers a regular 10–20 bar, a lower range than the Elektrojet field models need.",
+   "Brass and stainless steel parts are protected by an electrostatic paint finish, and the moving spray head carries a 2-year warranty. The head is the only part added to your existing sprayer, so the tank and pump stay as they are."
+  ],
+  "features": [
+   "6 jets on 2 arms",
+   "Stork-type oscillating sprayer head",
+   "12 V tractor battery drives the motion",
+   "Works with 10–20 bar sprayer pumps",
+   "2-year warranty on the moving head"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V tractor battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "10–20 bar"
+   ],
+   [
+    "Outlets",
+    "2 arms, 6 jets"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel, electrostatic paint"
+   ],
+   [
+    "Warranty",
+    "2 years"
+   ]
+  ]
+ },
+ "YC401": {
+  "short": "Elektrojet oscillating field sprayer head with 2 arms, 2 horizontal booms and anti-drip outlets. Up to 12–13 m total width from a 20–50 bar sprayer pump.",
+  "body": [
+   "The Elektrojet field model turns an ordinary tank sprayer into an oscillating field sprayer. The head takes its swinging motion from the 12 V tractor battery and its spraying pressure from the pump already fitted to your sprayer, which makes it straightforward to mount on sprayer tanks of any make and model.",
+   "This version carries 2 arms and 2 horizontal spray booms that sweep across the field. Total working width reaches up to 12–13 metres. Once the overlap zone between the two sides is subtracted, the effective working width is 9.5 metres, which is the figure to use when planning your passes.",
+   "Anti-drip outlets, named in the product title, set it apart from the YC401EKO Eco field model. Your sprayer's pump has to hold a steady pressure of 20–50 bar for the head to work as intended. The unit is built from brass and stainless steel and finished with electrostatic paint."
+  ],
+  "features": [
+   "2 arms with 2 horizontal spray booms",
+   "Oscillation driven by 12 V tractor battery",
+   "Up to 12–13 m total working width",
+   "9.5 m effective width after overlap",
+   "Anti-drip version of the field model",
+   "Needs steady 20–50 bar pump pressure"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "20–50 bar"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel"
+   ]
+  ]
+ },
+ "YC401EKO": {
+  "short": "Elektrojet Eco field sprayer head with 2 oscillating arms and 2 horizontal booms, 9.5 m effective working width. Runs on 12 V and your 20–50 bar pump.",
+  "body": [
+   "How much ground does it cover? With 2 arms and 2 horizontal booms swinging from side to side, the Elektrojet Eco field model reaches up to 12–13 metres in total. Take away the overlap in the middle and you get an effective working width of 9.5 metres per pass.",
+   "Nothing about your existing equipment needs to change. The oscillating motion is powered by the 12 V tractor battery, while spraying pressure comes from the pump of the sprayer you already use. The head fits sprayer tanks of all makes and models, provided the pump can deliver a regular 20–50 bar.",
+   "It shares the drive, pump requirement and 2-arm, 2-boom layout of the YC401 field model, which adds anti-drip outlets. Materials are brass and stainless steel with an electrostatic paint finish."
+  ],
+  "features": [
+   "Eco version of the field model",
+   "2 arms and 2 horizontal spray booms",
+   "9.5 m effective working width",
+   "12 V battery drives the oscillation",
+   "Fits sprayer tanks of all makes",
+   "Brass and stainless steel construction"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "12 V battery + sprayer pump"
+   ],
+   [
+    "Pump pressure",
+    "20–50 bar"
+   ],
+   [
+    "Materials",
+    "Brass, stainless steel"
+   ]
+  ]
+ },
+ "KDT100": {
+  "short": "KDT100 Ecoskid tractor mower for orchards and vineyards. Cuts grass around trunks and posts with trimmer line on a 160–260 cm telescopic boom.",
+  "body": [
+   "Blades and trunks do not mix. The KDT100 Ecoskid is a tractor mower that cuts with standard brush-cutter line instead, so it can work right up to trees, vines and posts and clear the grass a mulcher leaves behind.",
+   "The head sits on a telescopic boom adjustable from 160 to 260 cm, extended and retracted by a hydraulic cylinder, with a maximum reach of 200 cm to the right of the tractor centre. It can run at low or high speed to suit the grass.",
+   "It takes ordinary trimmer line, with a minimum of 4 mm recommended, and the line-feeding system is simple to reload; up to 100 m can be wound on at once. On the tractor side it needs 20 L/min of oil flow and at least 2 hydraulic outlets, with 4 recommended."
+  ],
+  "features": [
+   "Cuts with trimmer line, not blades",
+   "160–260 cm telescopic boom",
+   "Low and high speed operation",
+   "Holds up to 100 m of line",
+   "20 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Boom",
+    "160–260 cm telescopic"
+   ],
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended)"
+   ],
+   [
+    "Max reach",
+    "200 cm right of tractor centre"
+   ],
+   [
+    "Line",
+    "Standard trimmer line, min. 4 mm"
+   ]
+  ]
+ },
+ "KDT100M": {
+  "short": "KDT100M Ecoskid tractor mower supplied with a 500 m spool of 4 mm square trimmer line, ready for a long season of mowing around trees and vines.",
+  "body": [
+   "This is the KDT100 Ecoskid tractor mower supplied together with a 500 m spool of 4 mm square brush-cutter line, so you start the season with plenty of line on hand.",
+   "The Ecoskid cuts with line rather than blades, which lets it work close to trunks, vines and posts. The head is carried on a 160–260 cm telescopic boom with cylinder-driven extension, reaches up to 200 cm to the right of the tractor centre, and can run at low or high speed. Reloading is straightforward, with up to 100 m of line wound on at a time.",
+   "Tractor requirements are 20 L/min of hydraulic oil flow and at least 2 hydraulic outlets; 4 are recommended. Any standard trimmer line can be used later, with 4 mm as the recommended minimum."
+  ],
+  "features": [
+   "Includes 500 m of 4 mm square line",
+   "Line mowing close to trunks",
+   "160–260 cm telescopic boom",
+   "Holds up to 100 m of line",
+   "20 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Boom",
+    "160–260 cm telescopic"
+   ],
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended)"
+   ],
+   [
+    "Max reach",
+    "200 cm right of tractor centre"
+   ],
+   [
+    "Included",
+    "500 m 4 mm square line"
+   ]
+  ]
+ },
+ "KDT300": {
+  "short": "KDT300 Ecoskid wheeled tractor mower with 3 cylinders and a control lever. The line-mowing head moves on 4 axes to follow uneven orchard and vineyard rows.",
+  "body": [
+   "Uneven rows, slopes and varying trunk lines are where a fixed mower head struggles. The KDT300 Ecoskid gives the operator more control: three hydraulic cylinders, managed from a single hydraulic control lever, move the mowing head on 4 axes.",
+   "Those movements include extending and retracting the boom and adjusting the head angle up and down, so the line can be placed close to trees and vines along the whole row. The mower is wheeled, and it can run at low or high speed depending on the grass. Maximum reach is 200 cm to the right of the tractor centre.",
+   "It uses standard brush-cutter line, 3.5–4 mm recommended, and holds up to 100 m in one winding. The tractor needs at least 2 hydraulic outlets and 20 L/min of oil flow."
+  ],
+  "features": [
+   "3 hydraulic cylinders, 4-axis head movement",
+   "Single hydraulic control lever",
+   "Wheeled mower design",
+   "3.5–4 mm line, up to 100 m",
+   "20 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2"
+   ],
+   [
+    "Max reach",
+    "200 cm right of tractor centre"
+   ],
+   [
+    "Line",
+    "3.5–4 mm, up to 100 m"
+   ]
+  ]
+ },
+ "KCP80": {
+  "short": "KCP80 tractor-driven pavement weed cleaning machine. Brushes weeds and dirt from kerbs, paths and block paving on a 160–260 cm telescopic side boom.",
+  "body": [
+   "Weeds that grow in the joints of kerbs, pavements and interlocking paving blocks are slow to clear by hand and come back every season. The KCP80 is a tractor-mounted sweeper and weed-pulling machine built for exactly that problem, for municipalities, farm yards, estates and paved working areas.",
+   "The brush head works from a telescopic side boom adjustable from 160 to 260 cm, with a maximum reach of 200 cm to the right of the tractor centre. That lets the tractor stay on the road or yard while the head follows the kerb line or paved edge.",
+   "Mounting is quick: the machine attaches to the tractor three-point linkage and is ready to work. It runs on tractor hydraulics with 20 L/min of oil flow, and needs at least 2 hydraulic outlets, with 4 recommended."
+  ],
+  "features": [
+   "Sweeps and pulls weeds from paving",
+   "160–260 cm telescopic side boom",
+   "Up to 200 cm reach from tractor centre",
+   "Three-point linkage mounting",
+   "20 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Boom",
+    "160–260 cm telescopic"
+   ],
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ],
+   [
+    "Hydraulic outlets",
+    "Min. 2 (4 recommended)"
+   ],
+   [
+    "Max reach",
+    "200 cm right of tractor centre"
+   ]
+  ]
+ },
+ "KDMSETYAP2": {
+  "short": "Build your own machine on the KDM505 single-cylinder carrier chassis: choose tractor mower, branch sweeper or brush heads for orchard and vineyard rows.",
+  "body": [
+   "The KDM505 is a single-cylinder attachment carrier chassis, the same frame used on tractor mowers and branch sweepers in this range. This listing lets you order it as a complete machine built around the attachments you actually need.",
+   "A grower with grass in the tree row and prunings every winter can run a mower head in summer and a sweeper after pruning on one carrier. Others may want a single dedicated tool. Either way, the machine is assembled to your specification rather than sold as a fixed set.",
+   "Tell us your crop, row spacing and tractor, and the KDM505 set is configured with the heads that suit your work. Choosing one carrier for several jobs also keeps the number of frames, hoses and connections on the farm down."
+  ],
+  "features": [
+   "KDM505 single-cylinder carrier chassis",
+   "Built to order with chosen attachments",
+   "Takes tractor mower heads",
+   "Takes branch sweeper heads"
+  ],
+  "specs": [
+   [
+    "Chassis",
+    "KDM505, single cylinder"
+   ]
+  ]
+ },
+ "KDT100S": {
+  "short": "KDT100S rear-mounted branch sweeper for orchards and vineyards. Flexible PVC fingers sweep prunings from under the trees into the alley; 15 L/min hydraulics.",
+  "body": [
+   "Pruning wood that falls under the canopy is the hardest to reach with a shredder. The KDT100S branch sweeper brushes it out from the tree row into the tractor lane, where it can be shredded or collected.",
+   "Flexible PVC fingers do the work. They sweep fine twigs and leaves, and also thick branches up to 15 cm, out into the alley without damaging the trees. The sweeper mounts behind the tractor on a telescopic boom adjustable from 160 to 260 cm, with a maximum reach of 200 cm to the right of the tractor centre.",
+   "It runs on the tractor hydraulics and needs 15 L/min of oil flow. The tractor should have at least 2 hydraulic outlets; 4 are recommended. It is an economical way to clear rows before shredding."
+  ],
+  "features": [
+   "Flexible PVC sweeping fingers",
+   "Moves branches up to 15 cm thick",
+   "160–260 cm telescopic boom",
+   "Runs on 15 L/min tractor hydraulics",
+   "Min. 2 hydraulic outlets, 4 recommended"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "15 L/min"
+   ],
+   [
+    "Boom",
+    "160–260 cm telescopic"
+   ],
+   [
+    "Max reach",
+    "200 cm right of tractor centre"
+   ]
+  ]
+ },
+ "KDT100SEKO": {
+  "short": "KDT100SEKO rear-mounted branch sweeper, the Eco version. Clears pruning wood from under trees and vines into the alley on a 160–260 cm telescopic boom.",
+  "body": [
+   "The KDT100SEKO is the Eco model of the rear-mounted branch sweeper. It does the same job of moving prunings from the tree row into the alley, ready for the shredder, and suits growers who want a straightforward machine for this task.",
+   "The sweeper sits behind the tractor on a telescopic boom adjustable from 160 to 260 cm, reaching up to 200 cm to the right of the tractor centre, so it can be set for different row spacings.",
+   "Hydraulic demand is low: 15 L/min of oil flow from the tractor. At least 2 hydraulic outlets are required and 4 are recommended. Pair it with a branch shredder to clear and mulch prunings in two quick passes, leaving the tree row tidy for spring work."
+  ],
+  "features": [
+   "Eco rear-mounted branch sweeper",
+   "160–260 cm telescopic boom",
+   "Up to 200 cm reach from tractor centre",
+   "15 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "15 L/min"
+   ],
+   [
+    "Boom",
+    "160–260 cm telescopic"
+   ],
+   [
+    "Max reach",
+    "200 cm right of tractor centre"
+   ]
+  ]
+ },
+ "KDT110": {
+  "short": "KDT110 front-mounted one-way branch sweeper with hydraulic control lever. PVC brushes sweep pruning wood into the alley; 110–180 cm telescopic boom.",
+  "body": [
+   "Mounting a branch sweeper on the front of the tractor puts the brushes where the driver can watch them. The KDT110 works this way: it sweeps pruned branches out of vineyard and orchard rows and gathers them in the middle of the alley.",
+   "Its brushes are made from a specially produced PVC material. The working boom extends and retracts between 110 cm and 180 cm, measured from the tractor centre, so the brushes can be set to the row and pulled in at the headland or around obstacles. Front mounting also leaves the rear linkage free for other equipment. A hydraulic control lever handles the movements.",
+   "The KDT110 is a one-way sweeper and runs on the tractor hydraulics with a requirement of 15 L/min of oil flow."
+  ],
+  "features": [
+   "Front-mounted for good visibility",
+   "One-way sweeping action",
+   "110–180 cm telescopic boom",
+   "Hydraulic control lever",
+   "15 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "15 L/min"
+   ],
+   [
+    "Boom",
+    "110–180 cm telescopic"
+   ],
+   [
+    "Max reach",
+    "180 cm right of tractor centre"
+   ]
+  ]
+ },
+ "KDT112": {
+  "short": "KDT112 front-mounted two-way branch sweeper with hydraulic control lever. PVC brushes clear prunings from both sides into the alley; 20 L/min hydraulics.",
+  "body": [
+   "The KDT112 is the two-way member of the front-mounted branch sweeper family. Fitted to the front of the tractor and driven by its hydraulics, it gathers pruned branches from vineyard and orchard rows into the centre of the alley, clearing both sides as you drive.",
+   "The brushes are made from specially produced PVC. The working boom extends and retracts between 220 cm and 330 cm, measured from the tractor centre, which makes it suitable for wider row spacing. All movements are made with a hydraulic control lever.",
+   "The machine needs 20 L/min of hydraulic oil flow. For growers with long rows of prunings, working both sides in one pass cuts the number of trips through the block and gets the shredder in sooner."
+  ],
+  "features": [
+   "Front-mounted two-way sweeper",
+   "Clears both sides into the alley",
+   "220–330 cm working boom",
+   "Hydraulic control lever",
+   "20 L/min hydraulic flow"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Hydraulic flow",
+    "20 L/min"
+   ]
+  ]
+ },
+ "DT230": {
+  "short": "DT230 branch collector for orchards and vineyards with an adjustable 135–230 cm working width. Gathers pruning wood into a windrow for the shredder.",
+  "body": [
+   "Prunings scattered across the alley slow down shredding and make removal harder. The DT230 branch collector gathers that wood into a line behind the tractor, ready for a branch shredder or for loading out.",
+   "It attaches to the tractor three-point linkage, and its hydraulic hoses connect to the tractor outlets. The side wings can be removed and refitted easily, which lets you work at 135 cm or 230 cm wide to suit the row spacing.",
+   "For orchards and vineyards that shred prunings every year, collecting first means the shredder works a single tidy line instead of chasing branches across the alley. It also keeps branches out of the tree row before spring work begins, when cultivators and sprayers need a clear path."
+  ],
+  "features": [
+   "135–230 cm adjustable working width",
+   "Removable side wings",
+   "Three-point linkage mounting",
+   "Uses tractor hydraulics"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "3-point linkage + tractor hydraulics"
+   ],
+   [
+    "Working width",
+    "135–230 cm adjustable"
+   ]
+  ]
+ },
+ "DP220": {
+  "short": "DP220 tractor-driven branch shredder with hammer flails and a 217 cm working width. PTO-powered mulcher for pruning wood, grass and crop stalks, 740 kg.",
+  "body": [
+   "After winter pruning, the wood left in the alleys has to go somewhere. The DP220 branch shredder turns it into mulch where it lies, so there is no hauling or burning and the organic matter goes back to the soil.",
+   "It is a multipurpose machine: the hammer flails break up branches, but they also cut grass, weeds and crop stalks, so the same unit can be used as a flail mower through the season.",
+   "The DP220 attaches to the tractor three-point linkage and takes its power from the PTO. Working width is 217 cm, overall dimensions are 229 cm wide, 141 cm long and 108 cm high, and total weight is 740 kg. With one machine handling both pruning waste and alley vegetation, there is one less implement to hitch and maintain."
+  ],
+  "features": [
+   "Hammer flails for branches, grass and stalks",
+   "217 cm working width",
+   "PTO drive, three-point linkage mounting",
+   "740 kg total weight"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Working width",
+    "217 cm"
+   ],
+   [
+    "Dimensions",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Flails",
+    "Hammer"
+   ],
+   [
+    "Weight",
+    "740 kg"
+   ]
+  ]
+ },
+ "DP220X": {
+  "short": "DP220X branch shredder and mower with a hydraulic side unit on a sliding cylinder. Shreds branches up to 15 cm and cuts weeds at trunk bases; 820 kg.",
+  "body": [
+   "The DP220X does two jobs in one pass. Its main rotor with hammer flails grinds pruning branches up to 15 cm thick, and the same machine works as a grass mower in the alley.",
+   "What sets it apart from the standard DP220 is the hydraulic mowing attachment on a sliding cylinder. It extends the cut beyond the main rotor and reaches in towards the trees to cut the weeds growing at the base of the trunks, where a fixed mulcher leaves an uncut strip. The sliding cylinder lets the operator move the side unit in and out around the trunks.",
+   "The DP220X runs from the tractor PTO and needs 2 hydraulic outlets for the side unit. Overall dimensions are 229 cm wide, 141 cm long and 108 cm high, and it weighs 820 kg."
+  ],
+  "features": [
+   "Shreds branches up to 15 cm",
+   "Hammer flails on the main rotor",
+   "Hydraulic side unit for trunk bases",
+   "PTO drive plus 2 hydraulic outlets",
+   "820 kg total weight"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO + 2 hydraulic outlets"
+   ],
+   [
+    "Working width",
+    "217 cm + 60 cm"
+   ],
+   [
+    "Dimensions",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Flails",
+    "Hammer"
+   ],
+   [
+    "Weight",
+    "820 kg"
+   ]
+  ]
+ },
+ "ECR250": {
+  "short": "ECOROLLER roller crimper for weed mulching and stubble breaking, folding from 250 cm working width to 150 cm. A 900 kg tractor roller for cover crops.",
+  "body": [
+   "Roller-crimping is a way to control cover crops and weeds without cultivation or herbicide. The ECOROLLER is pulled over the field by the tractor, laying the plants flat and crushing their stems so they form a mulch layer on the surface.",
+   "That mat shades the soil, suppresses new weed growth and helps hold moisture. The same roller also breaks down stubble after harvest, so it fits into both orchard floor management and arable rotations.",
+   "Working width is 250 cm when open, and the machine closes to 150 cm for moving between fields and through gates. The machine weighs 900 kg. It suits growers who manage cover crops and weeds mechanically and want a mulch layer left on the soil surface rather than bare ground."
+  ],
+  "features": [
+   "Weed mulching and stubble breaking",
+   "250 cm open, 150 cm closed",
+   "900 kg weight",
+   "Tractor-drawn crimping roller"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor"
+   ],
+   [
+    "Working width",
+    "150 cm folded, 250 cm open"
+   ],
+   [
+    "Weight",
+    "900 kg"
+   ]
+  ]
+ },
+ "SM1700": {
+  "short": "SM1700 Gubrematik twin-auger compost and manure spreader that loads and spreads 1.4–1.5 m³ of organic fertiliser. Hydraulic, for 40–80 hp tractors.",
+  "body": [
+   "Applying compost or farmyard manure usually means one machine to load and another to spread. The SM1700 Gubrematik does both: its bucket loads the material, and twin augers then spread it, all from the tractor hydraulics.",
+   "It handles the organic fertilisers growers actually use, including compost, farmyard manure, vermicompost and leonardite. The bucket holds about 1.4–1.5 m³, a size that suits orchards, vineyards and smaller fields.",
+   "Overall dimensions are 2100 × 1310 mm and the machine weighs about 470 kg. The ideal tractor is in the 40–80 hp range. The SM1700 is made in Türkiye."
+  ],
+  "features": [
+   "Loads and spreads with one machine",
+   "Twin augers for spreading",
+   "About 1.4–1.5 m³ bucket volume",
+   "For 40–80 hp tractors",
+   "About 470 kg, 2100 × 1310 mm"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Bucket volume",
+    "About 1.4–1.5 m³"
+   ],
+   [
+    "Overall size",
+    "2100 × 1310 mm"
+   ],
+   [
+    "Weight",
+    "About 470 kg"
+   ],
+   [
+    "Tractor",
+    "40–80 hp"
+   ],
+   [
+    "Origin",
+    "Türkiye"
+   ]
+  ]
+ },
+ "KBB1": {
+  "short": "KBB1 single-side vineyard trimmer and dwarf orchard pruning machine with 1 hydraulic cylinder and a 200 cm cutter bar. Clean cuts on shoots up to 2–2.5 cm.",
+  "body": [
+   "The KBB1 is the simplest bar-type trimmer in the range: one side, one cylinder, one 200 cm cutter bar. It is designed for vine rows and dwarf orchards, where summer shoots and light wood up to 2–2.5 cm thick need trimming quickly and neatly.",
+   "The reciprocating bar cuts cleanly, without leaving ragged or burred ends, which matters for the health of the plant after trimming. The single cylinder positions the bar, and the machine trims one side of the row per pass.",
+   "It runs from the tractor hydraulics. The 200 cm blade is standard, but the KBB1 can also be produced in other lengths or with special features to order, so it can be matched to unusual canopy shapes. It is a sensible choice for smaller vineyards that want mechanical trimming without a complex machine."
+  ],
+  "features": [
+   "Single-side shoot trimmer",
+   "1 hydraulic cylinder",
+   "200 cm cutter bar, other sizes to order",
+   "Clean cuts up to 2–2.5 cm",
+   "Runs on tractor hydraulics"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Cutting capacity",
+    "Branches up to 2–2.5 cm"
+   ],
+   [
+    "Sides",
+    "1"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ],
+   [
+    "Blade",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB14": {
+  "short": "KBB14 single-side vineyard shoot trimmer with 2 hydraulic cylinders for up-down and left-right movement. 200 cm bar, clean cuts on wood up to 2–2.5 cm.",
+  "body": [
+   "The KBB14 adds a second hydraulic cylinder to the single-side trimmer, and with it a second direction of movement. The bar can be moved up and down and also left and right, which makes it easier to trim at different angles along a vine row or a hedge of dwarf fruit trees.",
+   "It cuts shoots and branches up to 2–2.5 cm thick, leaving smooth cuts without burrs. The standard bar length is 200 cm, a practical size for summer trimming of trellised crops.",
+   "The machine runs on the tractor hydraulics and trims one side of the row per pass. It sits between the basic one-cylinder model and the four-cylinder version, for growers who need more positioning than the entry model offers."
+  ],
+  "features": [
+   "Single-side shoot trimmer",
+   "2 cylinders: up-down and left-right",
+   "200 cm standard cutter bar",
+   "Clean cuts up to 2–2.5 cm",
+   "Runs on tractor hydraulics"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Cutting capacity",
+    "Branches up to 2–2.5 cm"
+   ],
+   [
+    "Sides",
+    "1"
+   ],
+   [
+    "Cylinders",
+    "2"
+   ],
+   [
+    "Blade",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB124": {
+  "short": "KBB124 single-side vineyard trimmer with 4 hydraulic cylinders and two double-action blades. Smooth, clean cuts on shoots and branches up to 2–2.5 cm.",
+  "body": [
+   "For growers who want maximum control on one side of the row, the KBB124 combines 4 hydraulic cylinders with two cutting blades. The cylinders move the cutter in four directions, all handled from a hydraulic control lever, so the bars can be shaped to the canopy rather than the other way round.",
+   "Both blades are double-acting, and the machine gives smooth, burr-free cuts on shoots and branches up to 2–2.5 cm thick in vineyards and dwarf orchards.",
+   "Blade length is set to order, so the trimmer can be matched to your trellis height. Tractor connection is also chosen when ordering: it can be supplied to fit the three-point linkage or the front weight carrier of the tractor. Power comes from the tractor hydraulics."
+  ],
+  "features": [
+   "4 hydraulic cylinders, hydraulic control lever",
+   "Two double-acting blades",
+   "Cuts shoots up to 2–2.5 cm",
+   "Blade length made to order",
+   "Three-point or front weight mounting"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Cutting capacity",
+    "Branches up to 2–2.5 cm"
+   ],
+   [
+    "Sides",
+    "1"
+   ],
+   [
+    "Cylinders",
+    "4"
+   ],
+   [
+    "Blade",
+    "Made to order length"
+   ]
+  ]
+ },
+ "KBB2": {
+  "short": "KBB2 double-side vineyard trimmer and pruner with 1 hydraulic cylinder for up-down movement. Trims both sides of the row with clean cuts up to 2–2.5 cm.",
+  "body": [
+   "Trimming both sides of a vine row in a single pass saves trips along every row compared with working one side at a time. The KBB2 is the double-side bar trimmer for vineyards and dwarf orchards, built around a single hydraulic cylinder that raises and lowers the cutter.",
+   "It is designed to cut branches up to 2–2.5 cm thick cleanly and without burrs, so trimming leaves tidy wounds on the plant. The standard bar length is 200 cm.",
+   "If your rows need a different size or a special setup, the KBB2 can be produced in custom dimensions and specifications on request. It runs from the tractor hydraulics. With only one cylinder to manage, it is straightforward to set up and operate, which suits vineyards that want two-sided trimming at the simplest level."
+  ],
+  "features": [
+   "Trims both sides of the row",
+   "1 cylinder for up-down movement",
+   "200 cm standard cutter bar",
+   "Clean cuts up to 2–2.5 cm",
+   "Custom sizes available"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Cutting capacity",
+    "Branches up to 2–2.5 cm"
+   ],
+   [
+    "Sides",
+    "2"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ],
+   [
+    "Blade",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB24": {
+  "short": "KBB24 double-side vineyard shoot trimmer with 3 hydraulic cylinders and Italian-made double-action blades. 200 cm bar, clean cuts up to 2–2.5 cm thick.",
+  "body": [
+   "The KBB24 is the double-side bar trimmer for growers who want both throughput and control. It trims both sides of a vine row or dwarf orchard row in one pass, and 3 hydraulic cylinders move the cutter right and left as well as up and down.",
+   "The double-acting blades are high-quality units made in Italy. Combined with the three-way cylinder system, they give clean, burr-free cuts on shoots and branches up to 2–2.5 cm thick, even when the bar has to follow an uneven canopy. Both movements are hydraulic, so the bar can be adjusted from the tractor seat.",
+   "Bar length is 200 cm as standard, and the machine runs from the tractor hydraulics. It suits large trellised plantings where summer trimming has to keep pace with growth."
+  ],
+  "features": [
+   "Trims both sides in one pass",
+   "3 cylinders: right-left and up-down",
+   "Italian-made double-acting blades",
+   "200 cm standard cutter bar",
+   "Clean cuts up to 2–2.5 cm"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor hydraulics"
+   ],
+   [
+    "Cutting capacity",
+    "Branches up to 2–2.5 cm"
+   ],
+   [
+    "Sides",
+    "2"
+   ],
+   [
+    "Cylinders",
+    "3"
+   ],
+   [
+    "Blade",
+    "200 cm"
+   ]
+  ]
+ },
+ "KS9000": {
+  "short": "KS9000 tractor-mounted fruit tree and vine remover. Lifts old trees and vines out with their roots when an orchard or vineyard is cleared for replanting.",
+  "body": [
+   "Every orchard and vineyard reaches the point where old, unproductive or diseased plants have to come out before a new planting can go in. Digging them out by hand is slow, heavy work. The KS9000 fruit tree and vine remover is a tractor-powered machine built for this clearing job.",
+   "It grips the plant and lifts it out together with its roots, so the stump and root ball are cleared from the ground rather than left behind. Clearing the root system also makes it easier to cultivate and replant the block.",
+   "Because it runs from the tractor, the same operator who prepares the land can also clear it, without bringing in separate earth-moving equipment. It suits fruit growers, vineyards and contractors renewing plantations."
+  ],
+  "features": [
+   "Removes fruit trees and vines",
+   "Lifts plants out with their roots",
+   "Powered by the tractor",
+   "For orchard and vineyard renewal"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor"
+   ]
+  ]
+ },
+ "TR100X": {
+  "short": "Manual sapling, bush and stake puller set with crampon included. Pulls stems from 1 to 5 cm thick without digging; 130 cm tall, 3 angle settings.",
+  "body": [
+   "Unwanted saplings, shrubs and old stakes are tedious to dig out. This sapling puller grips the stem and uses lever action to pull it from the ground with nothing more than human power.",
+   "It handles stems from 1 to 5 cm thick. The tool stands 130 cm tall and has 3 angle settings to suit the plant and the ground, and the included crampon gives secure footing while you pull. Useful for orchard edges, fence lines and clearing self-sown growth."
+  ],
+  "features": [
+   "Pulls stems from 1 to 5 cm",
+   "3 angle settings",
+   "130 cm tall",
+   "Crampon included for grip",
+   "Manual, no fuel or power needed"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Manual"
+   ],
+   [
+    "Height",
+    "130 cm"
+   ],
+   [
+    "Stem size",
+    "1–5 cm"
+   ]
+  ]
+ },
+ "BURSA2046": {
+  "short": "BURSA2046 X-type professional disc harrow: 190 cm working width, 20 discs of 46 cm, 780 kg. Suits tractors from 35 hp, with 60 hp or more recommended.",
+  "body": [
+   "The BURSA2046 is the entry point to the X-type professional disc harrow series and the model for smaller tractors. It can be pulled by tractors from 35 hp, although 60 hp or more is recommended for comfortable work.",
+   "The harrow carries 20 discs of 46 cm diameter across a 190 cm working width, with a total weight of 780 kg. Disc hubs are specially made to cope with the heaviest field conditions, and the hydraulic cylinder works by sliding 45 cm on Teflon bearings.",
+   "With its compact width, it is a good fit for smaller fields, orchard alleys and farms where the tractor is in the lower power class but the ground still needs a heavy-built disc harrow for primary and secondary tillage."
+  ],
+  "features": [
+   "190 cm working width",
+   "20 discs of 46 cm diameter",
+   "780 kg weight",
+   "From 35 hp, 60 hp+ recommended",
+   "Cylinder slides 45 cm on Teflon bearings"
+  ],
+  "specs": [
+   [
+    "Working width",
+    "190 cm"
+   ],
+   [
+    "Discs",
+    "20 × 46 cm"
+   ],
+   [
+    "Weight",
+    "780 kg"
+   ],
+   [
+    "Tractor",
+    "Min. 35 hp, 60 hp+ recommended"
+   ]
+  ]
+ },
+ "BURSA2051": {
+  "short": "BURSA2051 X-type professional disc harrow with 20 × 51 cm discs over a 190 cm working width. Weighs 790 kg; for tractors from 40 hp, 65 hp recommended.",
+  "body": [
+   "The BURSA2051 keeps the compact 190 cm frame of the smallest model but moves up to larger discs: 20 of them, each 51 cm in diameter. It is the option for growers who want a bigger disc without a wider, heavier disc harrow behind a mid-sized tractor.",
+   "Weight is 790 kg. The model can be used with tractors from 40 hp, and 65 hp or more is recommended. Like the rest of the series, it has disc hubs made specifically for the toughest conditions, and its hydraulic cylinder slides 45 cm on Teflon bearings.",
+   "Choose this version if your fields are narrow or your tractor is mid-sized, but the soil is hard, cloddy or covered in heavy residue and you want the larger disc diameter."
+  ],
+  "features": [
+   "20 discs of 51 cm diameter",
+   "190 cm working width",
+   "790 kg weight",
+   "From 40 hp, 65 hp+ recommended",
+   "Hubs built for heavy conditions"
+  ],
+  "specs": [
+   [
+    "Working width",
+    "190 cm"
+   ],
+   [
+    "Discs",
+    "20 × 51 cm"
+   ],
+   [
+    "Weight",
+    "790 kg"
+   ],
+   [
+    "Tractor",
+    "Min. 40 hp, 65 hp+ recommended"
+   ]
+  ]
+ },
+ "BURSA2446": {
+  "short": "BURSA2446 X-type professional disc harrow covering 223 cm with 24 discs of 46 cm. 810 kg; works with tractors from 45 hp, 75 hp or more recommended.",
+  "body": [
+   "Stepping up in width, the BURSA2446 covers 223 cm per pass with 24 discs of 46 cm diameter. More width means fewer passes per field.",
+   "The harrow weighs 810 kg. Minimum tractor power is 45 hp, with 75 hp or more recommended. Its disc hubs are purpose-built for heavy ground, and the hydraulic cylinder operates by sliding 45 cm on Teflon bearings.",
+   "This model suits farms that want a wider seedbed or stubble pass than the narrower models give, without moving to the larger disc size. It handles both primary and secondary tillage."
+  ],
+  "features": [
+   "223 cm working width",
+   "24 discs of 46 cm diameter",
+   "810 kg weight",
+   "From 45 hp, 75 hp+ recommended",
+   "Cylinder slides 45 cm on Teflon bearings"
+  ],
+  "specs": [
+   [
+    "Working width",
+    "223 cm"
+   ],
+   [
+    "Discs",
+    "24 × 46 cm"
+   ],
+   [
+    "Weight",
+    "810 kg"
+   ],
+   [
+    "Tractor",
+    "Min. 45 hp, 75 hp+ recommended"
+   ]
+  ]
+ },
+ "BURSA2451": {
+  "short": "BURSA2451 X-type professional disc harrow: 223 cm width, 24 discs of 51 cm diameter, 820 kg. For tractors from 50 hp, with 80 hp or more recommended.",
+  "body": [
+   "The BURSA2451 pairs the 223 cm frame with the larger 51 cm discs, 24 of them, for growers who need a disc harrow with both width and bite. It is aimed at harder soils and heavier residue, where a bigger disc diameter helps.",
+   "Total weight is 820 kg. Tractors from 50 hp can pull it, but 80 hp or more is recommended. The disc hubs are made specifically for the heaviest working conditions, and the hydraulic cylinder slides 45 cm on Teflon bearings.",
+   "If you are deciding between this and the smaller-disc version of the same width, the choice usually comes down to soil type and the power of the tractor that will pull it. Both share the same heavy-duty construction and the same 223 cm frame."
+  ],
+  "features": [
+   "223 cm working width",
+   "24 discs of 51 cm diameter",
+   "820 kg weight",
+   "From 50 hp, 80 hp+ recommended",
+   "Hubs built for heavy conditions"
+  ],
+  "specs": [
+   [
+    "Working width",
+    "223 cm"
+   ],
+   [
+    "Discs",
+    "24 × 51 cm"
+   ],
+   [
+    "Weight",
+    "820 kg"
+   ],
+   [
+    "Tractor",
+    "Min. 50 hp, 80 hp+ recommended"
+   ]
+  ]
+ },
+ "BURSA2851": {
+  "short": "BURSA2851 X-type professional disc harrow, the widest in the series at 246 cm, with 28 discs and a weight of 840 kg. For tractors from 60 hp, 80 hp advised.",
+  "body": [
+   "The BURSA2851 is the widest model in the X-type professional disc harrow series. A 246 cm working width with 28 discs covers more ground per pass, making it the choice for larger fields and higher-power tractors.",
+   "The harrow weighs 840 kg in total. Minimum tractor power is 60 hp, and 80 hp or more is recommended. As on the other models, the disc hubs are specially built for the heaviest ground, and the hydraulic cylinder slides 45 cm on Teflon bearings.",
+   "For farms with a strong tractor and large areas to prepare, the extra width reduces passes and time in the field compared with the narrower models in the series. It is built for primary and secondary tillage on large, open fields."
+  ],
+  "features": [
+   "246 cm working width",
+   "28 discs across the working width",
+   "840 kg weight",
+   "From 60 hp, 80 hp+ recommended",
+   "Cylinder slides 45 cm on Teflon bearings"
+  ],
+  "specs": [
+   [
+    "Working width",
+    "246 cm"
+   ],
+   [
+    "Discs",
+    "28 × 50 cm"
+   ],
+   [
+    "Weight",
+    "840 kg"
+   ],
+   [
+    "Tractor",
+    "Min. 60 hp, 80 hp+ recommended"
+   ]
+  ]
+ },
+ "SE2": {
+  "short": "SE2 bay leaf stripping machine running on 220 V household power. Separates bay leaves from harvested branches so one operator replaces several workers.",
+  "body": [
+   "Stripping bay laurel leaves from cut branches by hand is one of the slowest steps in bay leaf production. The SE2 bay leaf stripping machine mechanises that step: harvested branches go in, and the machine shakes and separates the leaves from the wood.",
+   "The practical gain is labour. One person can do, without tiring, the work that would otherwise need several hand workers, and the stripped leaf comes out more consistent, which improves the quality of the batch going to drying and sorting.",
+   "The SE2 runs on ordinary 220 V single-phase household electricity, so it can be set up in a farm shed or packing area without a three-phase supply or a tractor. The machine is supplied with a 2-year warranty."
+  ],
+  "features": [
+   "Strips bay leaves from branches",
+   "One operator replaces several hand workers",
+   "Runs on 220 V household power",
+   "Supplied with a 2-year warranty"
+  ],
+  "specs": [
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Crop",
+    "Bay laurel"
+   ]
+  ]
+ }
 }

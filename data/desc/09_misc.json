@@ -1,847 +1,964 @@
 {
-"TY190": {
-"short": "190 L stainless steel poultry plucker, 1,500 W, 60 cm drum with EU-standard 164 A-type rubber fingers. Plucks chickens, ducks and turkeys in seconds.",
-"body": [
-"Scalded birds go into the spinning drum, where rubber fingers rub the feathers off in seconds while water rinses them away. The stainless body cleans easily, and wheels make it easy to move.",
-"Equipped with 164 A-type rubber fingers to EU standards and a waterproof on/off switch."
-],
-"features": [
-"190 L drum, 60 cm",
-"1,500 W",
-"164 A-type rubber fingers",
-"Stainless steel, on wheels"
-],
-"specs": [
-[
-"Power",
-"1,500 W"
-],
-[
-"Drum",
-"60 cm diameter, 190 L"
-],
-[
-"Fingers",
-"EU-standard 164 A rubber"
-],
-[
-"Material",
-"Stainless steel"
-],
-[
-"Switch",
-"Waterproof"
-]
-]
-},
-"TY190B": {
-"short": "190 L stainless steel poultry plucker, 1,500 W, 60 cm drum with EU-standard 164 B-type rubber fingers. Plucks chickens, ducks and turkeys in seconds.",
-"body": [
-"Scalded birds go into the spinning drum, where rubber fingers rub the feathers off in seconds while water rinses them away. The stainless body cleans easily, and wheels make it easy to move.",
-"Equipped with 164 B-type rubber fingers to EU standards and a waterproof on/off switch."
-],
-"features": [
-"190 L drum, 60 cm",
-"1,500 W",
-"164 B-type rubber fingers",
-"Stainless steel, on wheels"
-],
-"specs": [
-[
-"Power",
-"1,500 W"
-],
-[
-"Drum",
-"60 cm diameter, 190 L"
-],
-[
-"Fingers",
-"EU-standard 164 B rubber"
-],
-[
-"Material",
-"Stainless steel"
-],
-[
-"Switch",
-"Waterproof"
-]
-]
-},
-"EU10": {
-"short": "Drill-powered poultry plucker with EU A-type rubber fingers. Fit it to your drill to pluck chickens, ducks, geese and turkeys.",
-"body": [
-"A finger drum that chucks into an ordinary electric drill (drill not included). An affordable way for backyard keepers to pluck birds quickly."
-],
-"features": [
-"Runs on your drill",
-"A-type rubber fingers",
-"For all poultry"
-],
-"specs": [
-[
-"Power",
-"Electric drill (not included)"
-],
-[
-"Fingers",
-"EU-standard A rubber"
-]
-]
-},
-"KM12S": {
-"short": "12-egg incubator for chicken and quail eggs on 220 V. Automatic turning with countdown.",
-"body": [
-"A compact incubator for 12 chicken or quail eggs. Automatic turning with countdown, automatic humidity control, large LCD and smart species modes, with battery back-up."
-],
-"features": [
-"12 eggs",
-"Chicken or quail",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"12 chicken or 12 quail eggs"
-],
-[
-"Power supply",
-"220 V"
-]
-]
-},
-"KM52": {
-"short": "52-egg incubator for chicken and quail eggs on 220 V. Built-in hygrometer and thermometer for close monitoring..",
-"body": [
-"A compact incubator for 52 chicken or quail eggs. Built-in hygrometer and thermometer for close monitoring."
-],
-"features": [
-"52 eggs",
-"Chicken or quail",
-"220 V"
-],
-"specs": [
-[
-"Capacity",
-"52 chicken or 52 quail eggs"
-],
-[
-"Power supply",
-"220 V"
-]
-]
-},
-"N2530": {
-"short": "Chick brooder heating plate, 25 × 30 cm, 20 W. Safe radiant warmth for growing chicks.",
-"body": [
-"Chicks shelter under the plate just as they would under a hen, which is safer and more natural than a heat lamp and uses far less energy. It runs at a fixed, safe temperature."
-],
-"features": [
-"25 × 30 cm",
-"20 W",
-"Fixed temperature"
-],
-"specs": [
-[
-"Size",
-"25 × 30 cm"
-],
-[
-"Power",
-"20 W"
-],
-[
-"Temperature",
-"Fixed"
-]
-]
-},
-"N3040": {
-"short": "Chick brooder heating plate, 30 × 40 cm, 30 W. Safe radiant warmth for growing chicks.",
-"body": [
-"Chicks shelter under the plate just as they would under a hen, which is safer and more natural than a heat lamp and uses far less energy. It runs at a fixed, safe temperature."
-],
-"features": [
-"30 × 40 cm",
-"30 W",
-"Fixed temperature"
-],
-"specs": [
-[
-"Size",
-"30 × 40 cm"
-],
-[
-"Power",
-"30 W"
-],
-[
-"Temperature",
-"Fixed"
-]
-]
-},
-"EU PROFI": {
-"short": "Chick brooder heating plate, 30 × 40 × 3 cm, adjustable temperature. Safe radiant warmth for growing chicks.",
-"body": [
-"Chicks shelter under the plate just as they would under a hen, which is safer and more natural than a heat lamp and uses far less energy. Temperature is adjustable, and it can be used flat, on legs or wall-mounted."
-],
-"features": [
-"30 × 40 × 3 cm",
-"Adjustable temperature"
-],
-"specs": [
-[
-"Size",
-"30 × 40 × 3 cm"
-],
-[
-"Temperature",
-"Adjustable"
-]
-]
-},
-"Vip1": {
-"short": "Aluminium automatic coop door with light sensor, on AA batteries. Opens at dawn, closes at dusk.",
-"body": [
-"The door lets hens out in the morning and shuts them safely in at night, so you do not have to be there and predators stay out."
-],
-"features": [
-"Automatic open/close",
-"Weatherproof"
-],
-"specs": [
-[
-"Size",
-"24 × 35 cm"
-]
-]
-},
-"KF77": {
-"short": "Automatic coop door with light sensor and timer, 3.3 W solar panel and 2,000 mAh battery. Opens at dawn, closes at dusk.",
-"body": [
-"The door lets hens out in the morning and shuts them safely in at night, so you do not have to be there and predators stay out. If something blocks it, the door stops and reopens."
-],
-"features": [
-"Automatic open/close",
-"Weatherproof",
-"Anti-pinch auto-reverse"
-],
-"specs": [
-[
-"Size",
-"28 × 37.9 cm"
-],
-[
-"Safety",
-"Anti-pinch auto-reverse"
-]
-]
-},
-"KF93": {
-"short": "Automatic coop door with light sensor and timer, solar-charged 2,000 mAh battery. Opens at dawn, closes at dusk.",
-"body": [
-"The door lets hens out in the morning and shuts them safely in at night, so you do not have to be there and predators stay out. If something blocks it, the door stops and reopens."
-],
-"features": [
-"Automatic open/close",
-"Weatherproof",
-"Anti-pinch auto-reverse"
-],
-"specs": [
-[
-"Size",
-"36.3 × 27.4 cm"
-],
-[
-"Safety",
-"Anti-pinch auto-reverse"
-]
-]
-},
-"KF85B": {
-"short": "Centre-opening automatic coop door with light sensor, timer and manual modes, solar-charged. Opens at dawn, closes at dusk.",
-"body": [
-"The door lets hens out in the morning and shuts them safely in at night, so you do not have to be there and predators stay out. If something blocks it, the door stops and reopens."
-],
-"features": [
-"Automatic open/close",
-"Weatherproof",
-"Anti-pinch auto-reverse"
-],
-"specs": [
-[
-"Size",
-"28 × 37.9 cm"
-],
-[
-"Safety",
-"Anti-pinch auto-reverse"
-]
-]
-},
-"KF01": {
-"short": "Side-opening automatic coop door with light sensor, timer, manual and app control, 7 W solar panel, 5,000 mAh battery. Opens at dawn, closes at dusk.",
-"body": [
-"The door lets hens out in the morning and shuts them safely in at night, so you do not have to be there and predators stay out. If something blocks it, the door stops and reopens."
-],
-"features": [
-"Automatic open/close",
-"Weatherproof",
-"Anti-pinch auto-reverse"
-],
-"specs": [
-[
-"Size",
-"34 × 31 cm"
-],
-[
-"Safety",
-"Anti-pinch auto-reverse"
-]
-]
-},
-"KF90": {
-"short": "Automatic ventilation fan with infrared animal sensor, 12 × 12 cm, 12 V with 2,500 mAh battery. For coops, kennels and caravans.",
-"body": [
-"The fan switches on when it senses animals inside, refreshing the air in coops and small shelters."
-],
-"features": [
-"IR animal sensor",
-"12 V / battery",
-"12 × 12 cm"
-],
-"specs": [
-[
-"Power",
-"12 V adapter, 2,500 mAh battery"
-],
-[
-"Size",
-"12 × 12 × 2.5 cm"
-],
-[
-"Sensor",
-"Infrared"
-]
-]
-},
-"KF100B": {
-"short": "Solar automatic ventilation system for coops, kennels and caravans. Continuous, timer or sensor modes.",
-"body": [
-"Solar panel and 2,500 mAh battery keep the air moving without wiring. In sensor mode it runs for 10 minutes after detecting an animal."
-],
-"features": [
-"Solar powered",
-"3 operating modes",
-"IR sensor"
-],
-"specs": [
-[
-"Power",
-"Solar + 2,500 mAh battery + 12 V adapter"
-],
-[
-"Size",
-"24 × 35 cm"
-],
-[
-"Modes",
-"Continuous, timer, sensor"
-]
-]
-},
-"MG3L": {
-"short": "3-compartment roll-away nest box in galvanized steel and PP. Eggs roll into a collection tray, clean and unpecked.",
-"body": [
-"Eggs roll gently out of the nest into a covered tray, so they stay clean and hens cannot peck or brood them."
-],
-"features": [
-"3 compartments",
-"Roll-away tray",
-"Galvanized steel + PP",
-"Metal legs"
-],
-"specs": [
-[
-"Compartments",
-"3"
-],
-[
-"Material",
-"Galvanized steel, PP"
-],
-[
-"Ventilation",
-"Yes"
-]
-]
-},
-"MG03-S": {
-"short": "3-compartment roll-away nest box in galvanized steel and PP, mounted outside the coop. Eggs roll into a collection tray, clean and unpecked.",
-"body": [
-"Eggs roll gently out of the nest into a covered tray, so they stay clean and hens cannot peck or brood them. It mounts on the outside wall, so you collect eggs without entering the coop."
-],
-"features": [
-"3 compartments",
-"Roll-away tray",
-"Galvanized steel + PP",
-"External mount"
-],
-"specs": [
-[
-"Compartments",
-"3"
-],
-[
-"Material",
-"Galvanized steel, PP"
-],
-[
-"Ventilation",
-"Yes"
-]
-]
-},
-"MG05L": {
-"short": "5-compartment roll-away nest box in galvanized steel and PP. Eggs roll into a collection tray, clean and unpecked.",
-"body": [
-"Eggs roll gently out of the nest into a covered tray, so they stay clean and hens cannot peck or brood them."
-],
-"features": [
-"5 compartments",
-"Roll-away tray",
-"Galvanized steel + PP",
-"Metal legs"
-],
-"specs": [
-[
-"Compartments",
-"5"
-],
-[
-"Material",
-"Galvanized steel, PP"
-],
-[
-"Ventilation",
-"Yes"
-]
-]
-},
-"NG7": {
-"short": "Hanging plastic nest box with roll-away egg collection.",
-"body": [
-"A light ABS and PP nest that hangs on the coop wall; eggs roll into a separate compartment."
-],
-"features": [
-"Hanging",
-"Roll-away"
-],
-"specs": [
-[
-"Material",
-"ABS, PP"
-]
-]
-},
-"MGF1": {
-"short": "Replacement nest insert for MG series nest boxes.",
-"body": [
-"Roll-away nest pan for MG series boxes."
-],
-"features": [
-"Fits MG series"
-],
-"specs": [
-[
-"Material",
-"ABS, PP"
-]
-]
-},
-"CGT17": {
-"short": "Ready-to-assemble chicken coop, 2 × 1 m, 1–1.7 m high. Protects hens and other poultry.",
-"body": [
-"A quick-to-build coop for a small flock."
-],
-"features": [
-"2 × 1 m footprint",
-"Easy assembly"
-],
-"specs": [
-[
-"Size",
-"2 × 1 × 1/1.7 m"
-]
-]
-},
-"S4532": {
-"short": "4.5 × 3 m ready-to-assemble tunnel greenhouse, 13.5 m². Galvanized steel frame, UV4 140 g/m² reinforced film, insect-screened windows.",
-"body": [
-"Grow vegetables, seedlings and flowers longer each season. The 13.5 m² tunnel uses 25 mm galvanized tubes and a reinforced UV-stabilised polyethylene cover; large insect-screened windows control ventilation."
-],
-"features": [
-"13.5 m²",
-"2 m high",
-"Galvanized steel frame",
-"UV4 reinforced film"
-],
-"specs": [
-[
-"Size",
-"4.5 × 3 × 2 m"
-],
-[
-"Area",
-"13.5 m²"
-],
-[
-"Frame",
-"Galvanized steel, 25 × 0.7 mm"
-],
-[
-"Cover",
-"Reinforced PE, 140 g/m², UV4"
-],
-[
-"Ventilation",
-"Insect-screened windows"
-]
-]
-},
-"S632": {
-"short": "6 × 3 m ready-to-assemble tunnel greenhouse, 18 m². Galvanized steel frame, UV4 140 g/m² reinforced film, insect-screened windows.",
-"body": [
-"Grow vegetables, seedlings and flowers longer each season. The 18 m² tunnel uses 25 mm galvanized tubes and a reinforced UV-stabilised polyethylene cover; large insect-screened windows control ventilation."
-],
-"features": [
-"18 m²",
-"2 m high",
-"Galvanized steel frame",
-"UV4 reinforced film"
-],
-"specs": [
-[
-"Size",
-"6 × 3 × 2 m"
-],
-[
-"Area",
-"18 m²"
-],
-[
-"Frame",
-"Galvanized steel, 25 × 0.7 mm"
-],
-[
-"Cover",
-"Reinforced PE, 140 g/m², UV4"
-],
-[
-"Ventilation",
-"Insect-screened windows"
-]
-]
-},
-"S8425": {
-"short": "8 × 4 m ready-to-assemble tunnel greenhouse, 32 m². Galvanized steel frame, UV4 140 g/m² reinforced film, insect-screened windows.",
-"body": [
-"Grow vegetables, seedlings and flowers longer each season. The 32 m² tunnel uses 25 mm galvanized tubes and a reinforced UV-stabilised polyethylene cover; large insect-screened windows control ventilation."
-],
-"features": [
-"32 m²",
-"2.5 m high",
-"Galvanized steel frame",
-"UV4 reinforced film"
-],
-"specs": [
-[
-"Size",
-"8 × 4 × 2.5 m"
-],
-[
-"Area",
-"32 m²"
-],
-[
-"Frame",
-"Galvanized steel, 25 × 0.7 mm"
-],
-[
-"Cover",
-"Reinforced PE, 140 g/m², UV4"
-],
-[
-"Ventilation",
-"Insect-screened windows"
-]
-]
-},
-"GMG1": {
-"short": "Briefcase camping grill with lid, 1.5 mm galvanized steel. Folds into a 45 × 28.5 × 18.5 cm case.",
-"body": [
-"Folds shut like a briefcase for carrying, opens into a lidded charcoal grill. Grill cleaning tool included."
-],
-"features": [
-"Folds into case",
-"Lid",
-"Galvanized steel"
-],
-"specs": [
-[
-"Folded size",
-"45 × 28.5 × 18.5 cm"
-],
-[
-"Material",
-"1.5 mm galvanized steel"
-]
-]
-},
-"KS45": {
-"short": "Portable wood stove for tents, camping and caravans, with grill function. 42 × 29 × 45 cm, 16.5 kg, flue pipe and cap included.",
-"body": [
-"Heat your tent and cook at the same time. Compact enough to carry, with grill function. Comes with four flue sections and a rain cap (8 cm flue)."
-],
-"features": [
-"Heating and cooking",
-"With grill function",
-"16.5 kg",
-"Flue kit included"
-],
-"specs": [
-[
-"Size",
-"42 × 29 × 45 cm"
-],
-[
-"Weight",
-"16.5 kg"
-],
-[
-"Flue",
-"8 cm"
-]
-]
-},
-"KS45F": {
-"short": "Portable wood stove for tents, camping and caravans, with oven and water heating. 42 × 29 × 45 cm, 17 kg, flue pipe and cap included.",
-"body": [
-"Heat your tent and cook at the same time. Compact enough to carry, with oven and water heating. Comes with four flue sections and a rain cap (8 cm flue)."
-],
-"features": [
-"Heating and cooking",
-"With oven and water heating",
-"17 kg",
-"Flue kit included"
-],
-"specs": [
-[
-"Size",
-"42 × 29 × 45 cm"
-],
-[
-"Weight",
-"17 kg"
-],
-[
-"Flue",
-"8 cm"
-]
-]
-},
-"KS70F": {
-"short": "Cast-top wood cooking stove, 67 × 37 × 47 cm, 27 kg. Heats the room and cooks on the hob.",
-"body": [
-"A compact, efficient kitchen range for cabins and workshops."
-],
-"features": [
-"Cast-iron top",
-"Heating and cooking",
-"13 cm flue"
-],
-"specs": [
-[
-"Size",
-"67 × 37 × 47 cm"
-],
-[
-"Weight",
-"27 kg"
-],
-[
-"Flue",
-"13 cm"
-]
-]
-},
-"KTE1": {
-"short": "Caravan carrier for e-bikes and light motorcycles, for Fiat Ducato, Citroën Jumper and Peugeot Boxer 2007–2024. Easy fitting.",
-"body": [
-"Carry an e-bike or a light motorcycle on the back of your motorhome. Designed for the 2007–2024 PSA-platform vans."
-],
-"features": [
-"For Ducato, Jumper, Boxer",
-"E-bike or light motorcycle"
-],
-"specs": [
-[
-"Fits",
-"Fiat Ducato, Citroën Jumper, Peugeot Boxer 2007–2024"
-]
-]
-},
-"KHM10": {
-"short": "Hitchmax trailer hitch for the tractor three-point linkage. Tow trailers from the lift arms.",
-"body": [
-"Turns the three-point linkage into a solid trailer coupling."
-],
-"features": [
-"3-point mounted",
-"Robust steel"
-],
-"specs": [
-[
-"Mounting",
-"Tractor 3-point linkage"
-]
-]
-},
-"EKO15": {
-"short": "PTO-driven tractor log splitter. Splits firewood fast using the tractor's power.",
-"body": [
-"Mount it on the tractor and split logs with PTO power."
-],
-"features": [
-"Tractor PTO",
-"Fast splitting"
-],
-"specs": [
-[
-"Drive",
-"Tractor PTO"
-]
-]
-},
-"SMARTHOLDER": {
-"short": "Smartholder log holder for safe chainsaw cutting.",
-"body": [
-"Holds logs firmly at a comfortable height while you cut them to length."
-],
-"features": [
-"Holds logs securely"
-],
-"specs": [
-[
-"Use",
-"Firewood cutting"
-]
-]
-},
-"CS050": {
-"short": "50 cm lawn and soil roller, 16 kg empty, up to about 95 kg filled with sand. Firms seedbeds for even lawns.",
-"body": [
-"Fill the drum with water or sand to set the weight, then roll after sowing to press seed into the soil."
-],
-"features": [
-"50 cm width",
-"Water or sand ballast"
-],
-"specs": [
-[
-"Width",
-"50 cm"
-],
-[
-"Empty weight",
-"16 kg"
-],
-[
-"Filled",
-"Water 65 ± 8 kg, sand 95 ± 15 kg"
-]
-]
-},
-"CS070": {
-"short": "70 cm lawn and soil roller, 20 kg empty, up to about 125 kg filled with sand. Firms seedbeds for even lawns.",
-"body": [
-"Fill the drum with water or sand to set the weight, then roll after sowing to press seed into the soil."
-],
-"features": [
-"70 cm width",
-"Water or sand ballast"
-],
-"specs": [
-[
-"Width",
-"70 cm"
-],
-[
-"Empty weight",
-"20 kg"
-],
-[
-"Filled",
-"Water 90 ± 8 kg, sand 125 ± 15 kg"
-]
-]
-},
-"X500": {
-"short": "X500 lawn aerator roller, 50 cm, 45 steel spikes of 7.5 cm. 40 kg empty, up to 100 kg with sand.",
-"body": [
-"Spikes punch holes into compacted soil, letting air, water and nutrients reach grass roots. Add sand to sink the spikes deeper."
-],
-"features": [
-"45 spikes, 7.5 cm",
-"40–100 kg",
-"50 cm width"
-],
-"specs": [
-[
-"Weight",
-"40 kg empty, up to 100 kg with sand"
-],
-[
-"Spikes",
-"45 × 7.5 cm steel"
-],
-[
-"Drum",
-"35 cm (50 cm with spikes)"
-]
-]
-},
-"BA.033S": {
-"short": "Lawn and leaf rakes with handles, pack of 3.",
-"body": [
-"Light, wide rakes for leaves and grass clippings."
-],
-"features": [
-"3 rakes",
-"Handles included"
-],
-"specs": [
-[
-"Contents",
-"3 rakes with handles"
-]
-]
-},
-"BA.033": {
-"short": "Lawn and leaf rake heads without handles, pack of 3.",
-"body": [
-"Replacement rake heads."
-],
-"features": [
-"3 heads"
-],
-"specs": [
-[
-"Contents",
-"3 rake heads"
-]
-]
-}
+ "TY190": {
+  "short": "TY190 190 L stainless poultry plucker: 1500 W motor, 60 cm drum, 164 EU-standard A-type rubber fingers. Plucks chickens and ducks in seconds.",
+  "body": [
+   "For small farms and poultry keepers processing more than a few birds at a time, hand plucking quickly becomes the bottleneck. The TY190 poultry plucker is built to make that step fast and practical.",
+   "Scalded birds go into the 190 L drum, 60 cm in diameter, where a 1500 W motor drives the action and 164 A-type rubber fingers made to European Union standards rub off the feathers. Chickens, ducks and similar poultry come out clean in a short time, and running water helps rinse the feathers away.",
+   "The body is stainless steel, which is easy to clean after each session, and the machine sits on wheels so it can be moved between the scalding area and the wash-down point. A waterproof on/off switch adds safety in a wet working environment. A B-finger version is available as the TY190B."
+  ],
+  "features": [
+   "190 L drum, 60 cm diameter",
+   "1500 W motor",
+   "164 EU-standard A-type rubber fingers",
+   "Stainless steel body",
+   "On wheels for easy moving",
+   "Waterproof on/off switch"
+  ],
+  "specs": [
+   [
+    "Power",
+    "1,500 W"
+   ],
+   [
+    "Drum",
+    "60 cm diameter, 190 L"
+   ],
+   [
+    "Fingers",
+    "EU-standard 164 A rubber"
+   ],
+   [
+    "Material",
+    "Stainless steel"
+   ],
+   [
+    "Switch",
+    "Waterproof"
+   ]
+  ]
+ },
+ "TY190B": {
+  "short": "TY190B stainless steel poultry plucker, 190 L, 1500 W, 60 cm drum fitted with 164 EU-standard B-type rubber fingers. On wheels, waterproof switch.",
+  "body": [
+   "The TY190B shares the frame, motor and drum of the TY190; the difference is in the fingers. This model is fitted with 164 B-type rubber fingers made to European Union standards.",
+   "Its 1500 W motor drives a 60 cm diameter, 190 L drum. Once scalded, chickens, ducks and other poultry are placed inside and the spinning fingers strip the feathers in a short time while water carries them away. The result is a quick, consistent finish for farm processing.",
+   "The stainless steel body resists corrosion and washes down easily, the wheels make it easy to move around the yard, and the waterproof on/off switch is designed for the wet conditions of plucking work. Choose between the A- and B-finger versions based on the finger type you prefer for your birds."
+  ],
+  "features": [
+   "164 EU-standard B-type rubber fingers",
+   "1500 W motor",
+   "60 cm, 190 L drum",
+   "Stainless steel construction",
+   "Wheeled for mobility",
+   "Waterproof on/off switch"
+  ],
+  "specs": [
+   [
+    "Power",
+    "1,500 W"
+   ],
+   [
+    "Drum",
+    "60 cm diameter, 190 L"
+   ],
+   [
+    "Fingers",
+    "EU-standard 164 B rubber"
+   ],
+   [
+    "Material",
+    "Stainless steel"
+   ],
+   [
+    "Switch",
+    "Waterproof"
+   ]
+  ]
+ },
+ "EU10": {
+  "short": "EU10 drill-powered poultry plucker with EU-standard A-type rubber fingers. Fit it to an electric drill to pluck chickens, ducks, geese and turkeys.",
+  "body": [
+   "Hand-plucking a few birds takes most of an afternoon. The EU10 poultry plucker speeds it up using a tool most farms already own: an electric drill. The finger drum fits into the drill chuck, and the spinning rubber fingers strip feathers quickly. The drill is not included.",
+   "It is fitted with A-type rubber fingers made to European Union standards and is designed for chickens, turkeys, ducks, geese and guinea fowl. A practical choice for backyard keepers and small farms that process birds a few at a time."
+  ],
+  "features": [
+   "Runs on an electric drill",
+   "Drill not included",
+   "EU-standard A-type rubber fingers",
+   "For chickens, turkeys, ducks, geese, guinea fowl"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Electric drill (not included)"
+   ],
+   [
+    "Fingers",
+    "EU-standard A rubber"
+   ]
+  ]
+ },
+ "KM12S": {
+  "short": "KM12S 12-egg incubator for chicken or quail eggs on 220 V, with automatic turning, countdown, automatic humidity control and a large LCD screen.",
+  "body": [
+   "Hatching a small batch at home is much easier when the incubator does the routine work. The KM12S is a fully automatic incubator for 12 chicken eggs or 12 quail eggs, aimed at households and small-scale producers.",
+   "Eggs are turned automatically, and a countdown shows how far the hatch has progressed. Humidity is managed automatically too, with the unit able to raise or lower it, while a built-in hygrometer and thermometer show the conditions on a large LCD screen.",
+   "You can set it manually or choose from smart species modes. It runs on 220 V household power through an adapter and has back-up battery support. For a first hatch with chickens or quail, it takes most of the guesswork out of the process."
+  ],
+  "features": [
+   "Holds 12 chicken or 12 quail eggs",
+   "Automatic egg turning with countdown",
+   "Automatic humidity control",
+   "Large LCD with hygrometer and thermometer",
+   "Manual and smart species modes",
+   "220 V with back-up battery support"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "12 chicken or 12 quail eggs"
+   ],
+   [
+    "Power supply",
+    "220 V"
+   ]
+  ]
+ },
+ "KM52": {
+  "short": "KM52 52-egg incubator for chicken or quail eggs, running on 220 V household power, with a built-in hygrometer and thermometer for close monitoring.",
+  "body": [
+   "When a backyard flock grows into a small breeding project, hatching a dozen eggs at a time is no longer enough. The KM52 egg incubator holds 52 chicken eggs or 52 quail eggs in one batch.",
+   "Successful incubation depends on keeping temperature and humidity steady for the whole cycle. The KM52 has a built-in thermometer and hygrometer, so you can check both readings at a glance and adjust conditions as needed.",
+   "It runs on standard 220 V household electricity, which makes it easy to set up in a farmhouse, utility room or poultry shed. Place it where room temperature is stable and away from direct sunlight and drafts, and check readings daily through the hatch. It suits poultry keepers, quail breeders and small farms producing their own replacement birds."
+  ],
+  "features": [
+   "Capacity: 52 chicken or 52 quail eggs",
+   "Built-in thermometer for temperature checks",
+   "Built-in hygrometer for humidity checks",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "52 chicken or 52 quail eggs"
+   ],
+   [
+    "Power supply",
+    "220 V"
+   ]
+  ]
+ },
+ "N2530": {
+  "short": "N2530 chick brooder plate, 25 × 30 cm and 20 W, with fixed temperature. Gives chicks steady warmth using less energy than infrared heat bulbs.",
+  "body": [
+   "Chicks shelter under a brooder plate the way they would under a hen. The N2530 provides the warmth they need through their early growth stage, at a plate size of 25 × 30 cm suited to a small batch.",
+   "It draws just 20 W and uses less energy than infrared bulbs, and compared with open heat sources it helps reduce fire risk. The temperature is fixed, so there is nothing to set. The plate has a plastic surface."
+  ],
+  "features": [
+   "25 × 30 cm plate",
+   "Low 20 W power draw",
+   "Fixed temperature, nothing to set",
+   "Less energy than infrared bulbs"
+  ],
+  "specs": [
+   [
+    "Size",
+    "25 × 30 cm"
+   ],
+   [
+    "Power",
+    "20 W"
+   ],
+   [
+    "Temperature",
+    "Fixed"
+   ]
+  ]
+ },
+ "N3040": {
+  "short": "N3040 chick brooder plate, 30 × 40 cm, 30 W, fixed temperature. A larger heated plate that keeps more chicks warm with less fire risk than open heat.",
+  "body": [
+   "For bigger batches of chicks, the N3040 offers a 30 × 40 cm heated plate with room for more chicks underneath. Chicks gather under it for warmth during their growth period.",
+   "Running at 30 W, it uses less energy than infrared bulbs and helps reduce the fire risk associated with open heat sources. The temperature is fixed, so set-up is simple, and the plastic surface is practical for brooder use."
+  ],
+  "features": [
+   "30 × 40 cm plate",
+   "30 W power consumption",
+   "Fixed temperature, simple set-up",
+   "Lower fire risk than open heat sources"
+  ],
+  "specs": [
+   [
+    "Size",
+    "30 × 40 cm"
+   ],
+   [
+    "Power",
+    "30 W"
+   ],
+   [
+    "Temperature",
+    "Fixed"
+   ]
+  ]
+ },
+ "EU PROFI": {
+  "short": "EU PROFI chick brooder plate, 30 × 40 × 3 cm, with adjustable temperature. Use it flat, on legs or wall-mounted to give chicks warmth as they grow.",
+  "body": [
+   "Young chicks need steady warmth until their feathers come in. The EU PROFI chick brooder plate provides it from above: chicks huddle underneath it much as they would under a hen.",
+   "The plate measures 30 × 40 × 3 cm, has an ABS plastic surface and offers adjustable temperature, so you can reduce the heat as the chicks grow. It can be used horizontally, standing on its legs, or mounted on a wall, which makes it easy to fit into brooding boxes and small pens."
+  ],
+  "features": [
+   "30 × 40 × 3 cm plate",
+   "Adjustable temperature as chicks grow",
+   "ABS plastic surface",
+   "Use flat, on legs or wall-mounted"
+  ],
+  "specs": [
+   [
+    "Size",
+    "30 × 40 × 3 cm"
+   ],
+   [
+    "Temperature",
+    "Adjustable"
+   ]
+  ]
+ },
+ "Vip1": {
+  "short": "VIP aluminium automatic coop door with light sensor, running on AA batteries. It opens at dawn and closes at dusk, with no wiring or solar panel needed.",
+  "body": [
+   "The VIP automatic coop door is a straightforward way to stop worrying about letting hens out and locking them in. Its light sensor opens the door in the morning and closes it at dusk, keeping predators out overnight.",
+   "The door is made of aluminium and runs on standard AA batteries, so it needs no wiring or solar panel. That makes it easy to fit on a coop at the far end of a garden or orchard; check the door size against your coop entrance before ordering."
+  ],
+  "features": [
+   "Aluminium automatic coop door",
+   "Light sensor opens at dawn, closes at dusk",
+   "Runs on AA batteries",
+   "No wiring or solar panel needed"
+  ],
+  "specs": [
+   [
+    "Power supply",
+    "AA batteries"
+   ]
+  ]
+ },
+ "KF77": {
+  "short": "KF77 automatic coop door with light sensor and timer, powered by a 2000 mAh battery and 3.3 W solar panel. Anti-pinch auto-reverse keeps hens safe.",
+  "body": [
+   "The KF77 is a compact automatic coop door for keepers who want hens let out in the morning and closed in at night without being there in person. It can work automatically by light sensor, opening at dawn and closing at dusk, or on set times.",
+   "A 2000 mAh lithium battery runs the door, topped up by a 3.3 W solar panel, so it works on coops with no electricity supply. An anti-pinch system reverses the door automatically if a bird or object blocks it, and the construction is weather-resistant.",
+   "Sizes for fitting: the wall cut-out is 30 × 25.4 cm, the door opening is 28.7 × 22.1 cm and the complete door measures 28 × 37.9 × 4.68 cm. Measure your coop wall before ordering so the cut-out fits."
+  ],
+  "features": [
+   "Light sensor and timer modes",
+   "2000 mAh battery, 3.3 W solar panel",
+   "Anti-pinch automatic reverse",
+   "Weather-resistant construction for outdoor coops",
+   "Door opening 28.7 × 22.1 cm"
+  ],
+  "specs": [
+   [
+    "Size",
+    "28 × 37.9 cm"
+   ],
+   [
+    "Safety",
+    "Anti-pinch auto-reverse"
+   ]
+  ]
+ },
+ "KF93": {
+  "short": "KF93 automatic coop door with light sensor and timer. A 2000 mAh battery charged by a 3.3 W solar panel runs it with no mains wiring at the coop.",
+  "body": [
+   "Ask any poultry keeper about the hardest part of the routine and many will say being home at dusk to close the coop. The KF93 automatic coop door handles that job, combining a light sensor with a timer to decide when to open and close.",
+   "Its 2000 mAh internal battery is charged through a 3.3 W solar panel, which suits coops in orchards and fields far from a power socket. If a hen or an object is in the doorway, the anti-pinch system stops the door and reopens it automatically.",
+   "The door measures 36.32 × 27.4 × 3.77 cm and is built to resist the weather. Check the space on your coop wall against these dimensions before fitting, and mount the solar panel where it gets daylight."
+  ],
+  "features": [
+   "Light sensor plus timer control",
+   "2000 mAh battery",
+   "3.3 W solar panel",
+   "Anti-pinch automatic reverse",
+   "Door size 36.32 × 27.4 × 3.77 cm"
+  ],
+  "specs": [
+   [
+    "Size",
+    "36.3 × 27.4 cm"
+   ],
+   [
+    "Safety",
+    "Anti-pinch auto-reverse"
+   ]
+  ]
+ },
+ "KF85B": {
+  "short": "KF85B centre-opening automatic coop door with light sensor, timer and manual modes, 2000 mAh battery and 3.3 W solar charging. Opens at dawn.",
+  "body": [
+   "The KF85B is the centre-opening model among the automatic coop doors: the door parts in the middle rather than sliding to one side. Like the other doors in the range, it automates the daily routine of letting hens out and shutting them in.",
+   "You can run it on a timer, let the light sensor follow sunrise and sunset, or operate it manually. Power comes from a built-in 2000 mAh battery charged through a 3.3 W solar panel, so no mains cable is needed at the coop.",
+   "An anti-pinch system makes the door reverse automatically if something gets in the way. The body is ABS and aluminium alloy with a weather-resistant build, and the overall size is 4.7 × 28 × 37.9 cm."
+  ],
+  "features": [
+   "Door opens from the centre",
+   "Timer, light sensor or manual mode",
+   "2000 mAh battery, 3.3 W solar charging",
+   "Anti-pinch automatic reverse",
+   "ABS and aluminium alloy body"
+  ],
+  "specs": [
+   [
+    "Size",
+    "28 × 37.9 cm"
+   ],
+   [
+    "Safety",
+    "Anti-pinch auto-reverse"
+   ]
+  ]
+ },
+ "KF01": {
+  "short": "KF01 side-opening automatic coop door with light sensor, timer, manual and app control, 7 W solar panel and 5000 mAh battery. Opens at dawn, shuts at dusk.",
+  "body": [
+   "Letting hens out at sunrise and shutting them in before foxes come round ties a keeper to the coop twice a day. The KF01 automatic coop door takes over that routine with a side-opening door that runs on its own schedule.",
+   "You can choose how it works: by timer, by light sensor so it follows dawn and dusk, manually, or through app control. Power comes from a 5000 mAh lithium battery supported by a 7 W solar panel, so it needs no mains wiring at the coop.",
+   "Safety is built in with an anti-pinch system that reverses the door automatically if something is in the way. The body is made from ABS and aluminium alloy, with a weather-resistant construction for outdoor use. The door unit measures 34 × 31 × 3.7 cm."
+  ],
+  "features": [
+   "Side-opening automatic door",
+   "Timer, light sensor, manual or app control",
+   "5000 mAh battery with 7 W solar panel",
+   "Anti-pinch automatic reverse",
+   "ABS and aluminium alloy body",
+   "Weather-resistant build for outdoor use"
+  ],
+  "specs": [
+   [
+    "Size",
+    "34 × 31 cm"
+   ],
+   [
+    "Safety",
+    "Anti-pinch auto-reverse"
+   ]
+  ]
+ },
+ "KF90": {
+  "short": "KF90 automatic ventilation fan with infrared animal sensor, 12 × 12 × 2.5 cm, 12 V with a 2500 mAh battery. For coops, kennels and caravans.",
+  "body": [
+   "The KF90 is a small automatic fan for moving air in chicken coops, other poultry houses, small animal shelters and similar enclosed spaces, including dog kennels and caravans. An infrared sensor detects animals and switches the fan on when needed.",
+   "The fan measures 12 × 12 × 2.5 cm. It has a built-in 2500 mAh battery and can run from a 12 V solar panel or a 12 V adapter rated 1500 mA, with charging in about 1 hour."
+  ],
+  "features": [
+   "Infrared animal-detection sensor",
+   "12 × 12 × 2.5 cm fan",
+   "2500 mAh built-in battery",
+   "12 V solar panel or adapter power"
+  ],
+  "specs": [
+   [
+    "Power",
+    "12 V adapter, 2,500 mAh battery"
+   ],
+   [
+    "Size",
+    "12 × 12 × 2.5 cm"
+   ],
+   [
+    "Sensor",
+    "Infrared"
+   ]
+  ]
+ },
+ "KF100B": {
+  "short": "KF100B solar automatic ventilation for coops, kennels and caravans. 2500 mAh battery, solar or 12 V charging, and continuous, timer or IR sensor modes.",
+  "body": [
+   "Stale, humid air in a coop leads to ammonia build-up and unhappy birds. The KF100B is a solar-powered automatic ventilation system designed to keep air moving inside chicken coops and other poultry houses, as well as dog kennels and caravans.",
+   "It runs from a built-in 2500 mAh lithium battery that can be charged by the solar panel or by a 12 V adapter. Charging takes around 1 hour, so the unit is quickly ready to use again, and there is no need to run mains power to the shelter.",
+   "Three operating modes cover different situations: continuous running, timer control, or sensor control. In sensor mode an infrared (IR) animal-detection sensor switches the fan on when an animal is inside, and it keeps running for 10 minutes after detection."
+  ],
+  "features": [
+   "Solar, battery and 12 V adapter power",
+   "2500 mAh lithium battery",
+   "Continuous, timer or sensor mode",
+   "Infrared animal-detection sensor",
+   "Runs 10 minutes after detection"
+  ],
+  "specs": [
+   [
+    "Power",
+    "Solar + 2,500 mAh battery + 12 V adapter"
+   ],
+   [
+    "Modes",
+    "Continuous, timer, sensor"
+   ]
+  ]
+ },
+ "MG3L": {
+  "short": "MG3L 3-compartment roll-away nest box for laying hens, in galvanized steel and PP. Eggs roll into a tray so they stay clean and away from the birds.",
+  "body": [
+   "A hygienic, orderly place to lay makes life easier for hens and keepers alike. The MG3L nest box gives laying hens three compartments to share.",
+   "Its roll-away system sends each egg into a collection tray, so eggs are not soiled or pecked. Built from galvanized steel and PP plastic, it stands on metal legs, is ventilated and is easy to assemble."
+  ],
+  "features": [
+   "3 nesting compartments",
+   "Roll-away egg tray",
+   "Galvanized steel and PP plastic",
+   "Stands on metal legs",
+   "Easy to assemble and set up"
+  ],
+  "specs": [
+   [
+    "Compartments",
+    "3"
+   ],
+   [
+    "Material",
+    "Galvanized steel, PP"
+   ],
+   [
+    "Ventilation",
+    "Yes"
+   ]
+  ]
+ },
+ "MG03-S": {
+  "short": "MG03-S 3-compartment roll-away nest box in galvanized steel and PP, mounted outside the coop. Eggs roll into a collection tray, clean and unpecked.",
+  "body": [
+   "The MG03-S lets you collect eggs without stepping into the coop. It mounts on the outside of the coop, so the egg tray can be emptied from outside.",
+   "Eggs roll from the nest into a collection tray, so they stay clean and out of reach of the hens. The body combines galvanized steel and PP plastic, sits on metal legs and has ventilation built in."
+  ],
+  "features": [
+   "3 nesting compartments",
+   "Mounts outside the coop",
+   "Roll-away egg collection tray",
+   "Galvanized steel and PP plastic",
+   "Ventilated, on metal legs"
+  ],
+  "specs": [
+   [
+    "Compartments",
+    "3"
+   ],
+   [
+    "Material",
+    "Galvanized steel, PP"
+   ],
+   [
+    "Ventilation",
+    "Yes"
+   ]
+  ]
+ },
+ "MG05L": {
+  "short": "For larger flocks, the MG05L roll-away nest box has 5 compartments in galvanized steel and PP. Eggs roll into a tray, clean and away from the hens.",
+  "body": [
+   "With five compartments, the MG05L gives several hens a place to lay at the same time, which makes it the choice for larger flocks in the MG series of nest boxes.",
+   "Eggs roll from the nest into a collection tray, keeping them clean and away from the birds. The body is galvanized steel and PP plastic on metal legs, with ventilation and easy assembly."
+  ],
+  "features": [
+   "5 nesting compartments",
+   "Roll-away collection tray",
+   "Galvanized steel and PP plastic",
+   "Metal legs, easy assembly",
+   "Ventilated design for laying hens"
+  ],
+  "specs": [
+   [
+    "Compartments",
+    "5"
+   ],
+   [
+    "Material",
+    "Galvanized steel, PP"
+   ],
+   [
+    "Ventilation",
+    "Yes"
+   ]
+  ]
+ },
+ "NG7": {
+  "short": "NG7 hanging chicken nest box in ABS and PP plastic, with a roll-away chamber that moves eggs into a separate compartment for clean, safe collection.",
+  "body": [
+   "Floor space in a small coop is precious. The NG7 hanging nest box mounts on the coop wall, leaving the floor clear while giving laying hens a hygienic, safe place to lay.",
+   "It is made of ABS and PP plastic, a practical material for the coop. A special chambered roll-away system moves each egg into a separate compartment, so eggs stay clean and out of reach of the hens until you collect them."
+  ],
+  "features": [
+   "Hangs on the coop wall",
+   "ABS and PP plastic body",
+   "Roll-away egg chamber",
+   "Hygienic egg collection"
+  ],
+  "specs": [
+   [
+    "Material",
+    "ABS, PP"
+   ]
+  ]
+ },
+ "MGF1": {
+  "short": "MGF1 nest for MG series nest boxes, in ABS and PP plastic. A roll-away insert with a special egg chamber that keeps egg collection clean and orderly.",
+  "body": [
+   "The MGF1 is a complementary part for MG series chicken nest box systems. It is the nest insert itself, made from ABS and PP plastic, with a special chambered roll-away system that guides eggs away from the hen.",
+   "Use it to replace a worn or damaged nest in an MG series box, or to keep a spare. Egg collection stays orderly and hygienic, which saves time on cleaning."
+  ],
+  "features": [
+   "Fits MG series nest boxes",
+   "ABS and PP plastic",
+   "Roll-away system with egg chamber",
+   "For hygienic egg collection"
+  ],
+  "specs": [
+   [
+    "Material",
+    "ABS, PP"
+   ]
+  ]
+ },
+ "CGT17": {
+  "short": "CGT17 ready-to-assemble chicken coop with a 2 × 1 m footprint. A simple, quick-build shelter that protects hens and other poultry in a garden or smallholding.",
+  "body": [
+   "Starting a small flock is easier when the housing arrives ready to put together. The CGT17 chicken coop is supplied ready to assemble and gives hens and other poultry a protected place to shelter.",
+   "Its 2 × 1 m footprint fits into a garden corner, orchard or smallholding yard. Pair it with nest boxes and an automatic coop door for a complete small-flock setup."
+  ],
+  "features": [
+   "Ready-to-assemble chicken coop",
+   "2 × 1 m footprint",
+   "Simple, quick-to-build structure",
+   "Protects hens and other poultry"
+  ],
+  "specs": [
+   [
+    "Size",
+    "2 × 1 × 1/1.7 m"
+   ]
+  ]
+ },
+ "S4532": {
+  "short": "4.5 × 3 m ready-to-assemble tunnel greenhouse, 13.5 m² and 2 m high, with a galvanized steel frame, UV4 140 g/m² film and insect-screened windows.",
+  "body": [
+   "The S4532 is the compact size in the tunnel greenhouse range: 4.5 m long, 3 m wide and 2 m high, giving 13.5 m² of growing area. That is enough for a home vegetable plot, seedling production or a few rows of herbs and flowers, without taking over the garden.",
+   "The frame is built from galvanized steel tube measuring 25 × 0.7 mm, which resists rust and holds its shape. Over it goes a reinforced polyethylene film with a density of 140 g/m² and UV4 protection, so the cover stands up to sun and changing weather.",
+   "Ventilation comes through large windows fitted with insect screens. Open them on warm days to release heat and humidity while keeping pests out. The greenhouse arrives ready to assemble, so you can put it up yourself and start growing earlier in the season."
+  ],
+  "features": [
+   "4.5 × 3 m footprint, 2 m high",
+   "13.5 m² growing area",
+   "Galvanized steel tube, 25 × 0.7 mm",
+   "Reinforced PE film, 140 g/m², UV4",
+   "Large insect-screened windows"
+  ],
+  "specs": [
+   [
+    "Size",
+    "4.5 × 3 × 2 m"
+   ],
+   [
+    "Area",
+    "13.5 m²"
+   ],
+   [
+    "Frame",
+    "Galvanized steel, 25 × 0.7 mm"
+   ],
+   [
+    "Cover",
+    "Reinforced PE, 140 g/m², UV4"
+   ],
+   [
+    "Ventilation",
+    "Insect-screened windows"
+   ]
+  ]
+ },
+ "S632": {
+  "short": "S632 6 × 3 m tunnel greenhouse with 18 m² of space, ready to assemble. Galvanized steel frame, UV4 reinforced 140 g/m² film and insect-screened windows.",
+  "body": [
+   "When a small greenhouse fills up after one season, the S632 is the next step. At 6 m long, 3 m wide and 2 m high, this tunnel greenhouse offers 18 m² of space for vegetables, fruit seedlings and other plants.",
+   "Its frame uses galvanized steel tubes of 25 × 0.7 mm. The cover is a reinforced polyethylene film, 140 g/m² in density, with UV4 protection to resist sunlight and different weather conditions.",
+   "Large windows with insect screens let you control airflow and humidity through the day without letting pests in, which matters for tomatoes, peppers and seedlings in warm weather. It comes ready to assemble, making it a practical choice for allotments, smallholdings and farm shops that raise their own plants each year."
+  ],
+  "features": [
+   "6 × 3 m, 2 m high",
+   "18 m² growing space",
+   "Galvanized steel tube frame, 25 × 0.7 mm",
+   "UV4 reinforced PE film, 140 g/m²",
+   "Insect-screened ventilation windows"
+  ],
+  "specs": [
+   [
+    "Size",
+    "6 × 3 × 2 m"
+   ],
+   [
+    "Area",
+    "18 m²"
+   ],
+   [
+    "Frame",
+    "Galvanized steel, 25 × 0.7 mm"
+   ],
+   [
+    "Cover",
+    "Reinforced PE, 140 g/m², UV4"
+   ],
+   [
+    "Ventilation",
+    "Insect-screened windows"
+   ]
+  ]
+ },
+ "S8425": {
+  "short": "8 × 4 m ready-to-assemble tunnel greenhouse with 32 m² of space and 2.5 m height. Galvanized steel frame, UV4 140 g/m² film, insect-screened windows.",
+  "body": [
+   "The S8425 is the 8 × 4 m model in the tunnel greenhouse range, a step up from the 4.5 × 3 m and 6 × 3 m versions. It measures 8 m by 4 m, gives 32 m² of floor area and stands 2.5 m high, so there is room to work upright between beds and to grow taller crops on supports.",
+   "The structure is built from galvanized steel tube, 25 × 0.7 mm, covered with a reinforced polyethylene film of 140 g/m² with UV4 protection. Together they give the tunnel durability against sun and changing weather.",
+   "For growers raising vegetables, fruit plants or nursery plants under controlled conditions, the wide insect-screened windows are a key feature: they let you vent heat and moisture while keeping insects outside. The kit is supplied ready to assemble, so the frame and cover can be put up on your own site."
+  ],
+  "features": [
+   "8 × 4 m footprint",
+   "32 m² floor area",
+   "2.5 m height",
+   "Galvanized steel frame, 25 × 0.7 mm tube",
+   "Reinforced PE film, 140 g/m², UV4",
+   "Large insect-screened windows"
+  ],
+  "specs": [
+   [
+    "Size",
+    "8 × 4 × 2.5 m"
+   ],
+   [
+    "Area",
+    "32 m²"
+   ],
+   [
+    "Frame",
+    "Galvanized steel, 25 × 0.7 mm"
+   ],
+   [
+    "Cover",
+    "Reinforced PE, 140 g/m², UV4"
+   ],
+   [
+    "Ventilation",
+    "Insect-screened windows"
+   ]
+  ]
+ },
+ "GMG1": {
+  "short": "GMG1 briefcase camping grill with lid, made of 1.5 mm galvanized steel. It folds to 45 × 28.5 × 18.5 cm for carrying; cleaning tool included.",
+  "body": [
+   "Closed, the GMG1 looks like a metal briefcase you can carry by hand; open, it becomes a lidded charcoal grill for camping, picnics and the orchard lunch break. Folded size is 45 × 28.5 × 18.5 cm.",
+   "The body is made from 1.5 mm galvanized steel sheet for a sturdy, practical build. A grill wire cleaning tool is included in the box. Because the steel is galvanized, read the product warnings supplied before first use."
+  ],
+  "features": [
+   "Folds into a carry case",
+   "Lid for covered grilling",
+   "1.5 mm galvanized steel",
+   "Grill cleaning tool included"
+  ],
+  "specs": [
+   [
+    "Folded size",
+    "45 × 28.5 × 18.5 cm"
+   ],
+   [
+    "Material",
+    "1.5 mm galvanized steel"
+   ]
+  ]
+ },
+ "KS45": {
+  "short": "KS45 portable tent stove for camping and caravans with grill function. 42 × 29 × 45 cm, 16.5 kg, with an 8 cm flue, four pipe sections and a cap.",
+  "body": [
+   "Cold nights in a hunting tent, a mountain hut or a caravan call for a heat source you can carry. The KS45 is a compact, multi-purpose tent stove designed for camping and outdoor use, combining heating, cooking and grilling in one unit.",
+   "At 42 × 29 × 45 cm and 16.5 kg, it is small enough to load into a vehicle and position easily on site. The metal body is built to last, and the combustion design is made for efficient burning. The grill function lets you cook directly on the stove, so one fire covers warmth and meals.",
+   "The package includes four flue pipe sections and a flue cap, sized for the 8 cm flue outlet. Plan a safe flue route through the tent or caravan wall before use."
+  ],
+  "features": [
+   "Heating, cooking and grill in one",
+   "42 × 29 × 45 cm, 16.5 kg",
+   "8 cm flue diameter",
+   "Four flue pipe sections and cap included",
+   "Durable metal body"
+  ],
+  "specs": [
+   [
+    "Size",
+    "42 × 29 × 45 cm"
+   ],
+   [
+    "Weight",
+    "16.5 kg"
+   ],
+   [
+    "Flue",
+    "8 cm"
+   ]
+  ]
+ },
+ "KS45F": {
+  "short": "KS45F camping and tent cooking stove with oven and water heating. 42 × 29 × 45 cm, 17 kg, 8 cm flue; four pipe sections and a cap come in the box.",
+  "body": [
+   "The KS45F takes the compact KS45 format and adds an oven and water heating, turning a tent stove into a small field kitchen. It is designed for camping, tents and other outdoor use where you need warmth, hot water and baked food from one fire.",
+   "Dimensions are 42 × 29 × 45 cm and the stove weighs 17 kg, so it can still be moved and positioned without much effort. The durable metal body and efficient combustion design make it suitable for regular use at camps, seasonal shelters and field sites.",
+   "In the box you get four flue pipe sections and a flue cap for the 8 cm flue. Choose the KS45F over the KS45 when baking and hot water matter more than grilling."
+  ],
+  "features": [
+   "Built-in oven for baking",
+   "Water heating function",
+   "42 × 29 × 45 cm, 17 kg",
+   "8 cm flue, four pipe sections and cap"
+  ],
+  "specs": [
+   [
+    "Size",
+    "42 × 29 × 45 cm"
+   ],
+   [
+    "Weight",
+    "17 kg"
+   ],
+   [
+    "Flue",
+    "8 cm"
+   ]
+  ]
+ },
+ "KS70F": {
+  "short": "KS70F cast-top wood cooking stove, 67 × 37 × 47 cm and 27 kg with a 13 cm flue. Heats the room and cooks on the hob for cabins and farm workshops.",
+  "body": [
+   "Plenty of farm buildings sit far from a gas line. The KS70F is a kitchen range-style stove that heats the room and cooks at the same time, making it a practical fit for village and highland houses, orchard and garden buildings, detached homes, workshops and other places without natural gas.",
+   "Despite compact dimensions of 67 × 37 × 47 cm, it is built for efficient heating. Pots and kettles go straight onto the cast top, so the same fire warms the space and prepares meals. It weighs 27 kg and connects to a 13 cm flue.",
+   "For a grower overwintering in a field house or a workshop that needs heat during pruning season, it covers both needs with a single appliance."
+  ],
+  "features": [
+   "Heating and cooking in one stove",
+   "Cast cooking top",
+   "67 × 37 × 47 cm, 27 kg",
+   "13 cm flue diameter",
+   "For homes and workshops without natural gas"
+  ],
+  "specs": [
+   [
+    "Size",
+    "67 × 37 × 47 cm"
+   ],
+   [
+    "Weight",
+    "27 kg"
+   ],
+   [
+    "Flue",
+    "13 cm"
+   ]
+  ]
+ },
+ "KTE1": {
+  "short": "KTE1 caravan carrier for e-bikes and light motorcycles, for Fiat Ducato, Citroën Jumper and Peugeot Boxer 2007–2024. 200–250 kg carrying capacity.",
+  "body": [
+   "Motorhome owners who want a small bike at their destination need a carrier that fits the van properly. The KTE1 is made for PSA-group vans built between 2007 and 2024: Fiat Ducato, Citroën Jumper and Peugeot Boxer.",
+   "It carries an electric bicycle or a light motorcycle on the back of the vehicle, with a carrying capacity of 200–250 kg. Fitting is straightforward. Check the weight of your bike and your vehicle's permitted rear load before use."
+  ],
+  "features": [
+   "Fits Ducato, Jumper and Boxer 2007–2024",
+   "Carries an e-bike or light motorcycle",
+   "200–250 kg carrying capacity",
+   "Easy to fit"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Fiat Ducato, Citroën Jumper, Peugeot Boxer 2007–2024"
+   ]
+  ]
+ },
+ "KHM10": {
+  "short": "Hitchmax trailer hitch for the tractor 3-point linkage. It turns the three-point lift arms into a solid, practical coupling for towing farm trailers.",
+  "body": [
+   "Many small tractors have a three-point linkage but no convenient drawbar for a trailer. The Hitchmax is a sturdy attachment designed for exactly that situation: it lets you use the tractor's three-point lift arms as a trailer connection.",
+   "Mounted on the linkage, it gives a solid coupling point for towing trailers around the farm, orchard or yard. It suits growers who want to move fruit bins, firewood or materials without adding a separate drawbar."
+  ],
+  "features": [
+   "Mounts on the tractor 3-point linkage",
+   "Turns lift arms into a trailer coupling",
+   "Sturdy steel construction",
+   "For towing farm trailers"
+  ],
+  "specs": [
+   [
+    "Mounting",
+    "Tractor 3-point linkage"
+   ]
+  ]
+ },
+ "EKO15": {
+  "short": "EKO15 tractor log splitter driven by the PTO. Uses the tractor's own power to split firewood on the farm, with no separate engine or motor to run.",
+  "body": [
+   "Orchards and farms produce a steady supply of wood: pruned branches, removed trees and storm damage. The EKO15 log splitter turns that wood into firewood using the power you already have in the yard, the tractor.",
+   "The machine is driven from the tractor's power take-off (PTO) shaft. It is mounted on the tractor and draws its energy from the PTO, so there is no separate petrol engine or electric motor to buy, fuel or maintain. That makes it a practical match for growers who already run a tractor for spraying, mowing or transport.",
+   "Working from the tractor also means the splitter can go where the wood is, rather than hauling logs back to a workshop. Before ordering, check that your tractor's PTO is suitable for the machine, and contact us with your tractor model if you need help confirming compatibility. Always follow PTO safety rules: guards in place, loose clothing kept clear, and the PTO switched off before clearing any jam."
+  ],
+  "features": [
+   "Driven by the tractor PTO shaft",
+   "Mounted on the tractor",
+   "No separate engine or motor needed",
+   "Splits firewood with tractor power"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ]
+  ]
+ },
+ "SMARTHOLDER": {
+  "short": "Smartholder log holder for safe chainsaw cutting. It holds logs firmly at a comfortable working height while you cut firewood to length in the yard.",
+  "body": [
+   "Cutting short logs on the ground is slow, hard on the back and risky, because the wood rolls and the chain can hit the soil. The Smartholder log holder grips logs firmly at a comfortable height, so you can cut firewood to length with a chainsaw in a steadier, safer position.",
+   "It is a simple yard tool for anyone processing their own firewood from prunings, fallen trees or delivered lengths. Load the holder, cut, and stack."
+  ],
+  "features": [
+   "Holds logs securely while cutting",
+   "Comfortable working height",
+   "For chainsaw firewood cutting",
+   "Reduces rolling of logs during cuts"
+  ],
+  "specs": [
+   [
+    "Use",
+    "Firewood cutting"
+   ]
+  ]
+ },
+ "CS050": {
+  "short": "CS050 lawn roller with 50 cm width, 16 kg empty. Fill with water or sand to about 65 or 95 kg and firm the seedbed after sowing for even lawn growth.",
+  "body": [
+   "Seed that sits loose on the surface dries out or washes away. Rolling after sowing presses it into contact with the soil, and the CS050 lawn roller is built for that job on home lawns and small plots.",
+   "The 50 cm drum weighs about 16 kg empty, so it is easy to move and store. For more pressure, fill it: with water it reaches 65 kg ± 8 kg, and with sand 95 kg ± 15 kg. You choose the weight to suit the soil and the task.",
+   "Firming the seedbed this way helps seeds hold to the surface and supports even emergence across the lawn."
+  ],
+  "features": [
+   "50 cm working width",
+   "16 kg empty weight",
+   "Water-filled: 65 kg ± 8 kg",
+   "Sand-filled: 95 kg ± 15 kg",
+   "Firms seedbeds after sowing"
+  ],
+  "specs": [
+   [
+    "Width",
+    "50 cm"
+   ],
+   [
+    "Empty weight",
+    "16 kg"
+   ],
+   [
+    "Filled",
+    "Water 65 ± 8 kg, sand 95 ± 15 kg"
+   ]
+  ]
+ },
+ "CS070": {
+  "short": "CS070 70 cm lawn and soil roller, 20 kg empty and about 90 kg with water or 125 kg with sand. Firms soil after sowing for even, healthy lawn growth.",
+  "body": [
+   "For bigger lawns, sports areas and landscaping jobs, the 70 cm width of the CS070 covers more ground on each pass than a narrower roller. It is designed to compact soil after sowing, so seed stays in contact with the surface and germinates evenly.",
+   "Empty, the roller weighs about 20 kg. Filled with water it reaches 90 kg ± 8 kg, and with sand 125 kg ± 15 kg, giving you the pressure the ground needs. Start light on soft soil and add ballast where the surface is firmer.",
+   "It is a straightforward tool for landscapers, groundskeepers and homeowners preparing new lawns, and it can be emptied again for easier handling and storage between jobs, then refilled for the next lawn."
+  ],
+  "features": [
+   "70 cm working width",
+   "About 20 kg empty",
+   "Water ballast: 90 kg ± 8 kg",
+   "Sand ballast: 125 kg ± 15 kg",
+   "Compacts soil after sowing"
+  ],
+  "specs": [
+   [
+    "Width",
+    "70 cm"
+   ],
+   [
+    "Empty weight",
+    "20 kg"
+   ],
+   [
+    "Filled",
+    "Water 90 ± 8 kg, sand 125 ± 15 kg"
+   ]
+  ]
+ },
+ "X500": {
+  "short": "X500 lawn aerator roller, 50 cm wide, with 45 steel spikes of 7.5 cm each. 40 kg empty and up to 100 kg with sand to set how deep the spikes go.",
+  "body": [
+   "Compacted soil starves grass roots of air, water and nutrients. The X500 lawn aerator roller loosens it by pushing steel spikes into the turf as you roll, opening channels that let air, water and feed reach the roots.",
+   "The drum carries 45 steel spikes, each 7.5 cm long. It is 35 cm in diameter without the spikes and 50 cm with them, and the working width is 50 cm, which suits small and medium-sized areas. Empty, the roller weighs 40 kg.",
+   "Penetration depth is controlled by weight. Fill the drum with sand to add up to 60 kg more, for a total of 100 kg, and the spikes sink deeper into hard ground. Use it on lawns, sports turf and grassed orchard alleys that see regular foot or vehicle traffic."
+  ],
+  "features": [
+   "45 steel spikes, 7.5 cm long",
+   "50 cm working width",
+   "40 kg empty, up to 100 kg with sand",
+   "Spike depth set by added weight",
+   "Drum 35 cm, 50 cm with spikes"
+  ],
+  "specs": [
+   [
+    "Weight",
+    "40 kg empty, up to 100 kg with sand"
+   ],
+   [
+    "Spikes",
+    "45 × 7.5 cm steel"
+   ],
+   [
+    "Drum",
+    "35 cm (50 cm with spikes)"
+   ]
+  ]
+ },
+ "BA.033S": {
+  "short": "Lawn and leaf rakes with handles, pack of 3. Light, wide rakes for gathering leaves and grass clippings, ready to use straight out of the box.",
+  "body": [
+   "Autumn leaf fall and lawn mowing leave plenty to gather up, and a few extra rakes mean several people can work at once. This pack contains 3 lawn and leaf rakes supplied with handles, ready to use.",
+   "The wide, light heads move leaves and grass clippings quickly across lawns, orchard floors and yards. If you only need replacement heads, they are also sold separately without handles."
+  ],
+  "features": [
+   "Pack of 3 rakes",
+   "Supplied with handles, ready to use",
+   "Light, wide rake heads",
+   "For leaves and grass clippings"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "3 rakes with handles"
+   ]
+  ]
+ },
+ "BA.033": {
+  "short": "Lawn and leaf rake heads without handles, pack of 3. Replacement rake heads for gathering leaves and grass clippings; fit them to your own handles.",
+  "body": [
+   "Rake heads wear and break long before a good handle does. This pack contains 3 lawn and leaf rake heads supplied without handles, ready to fit to handles you already have.",
+   "Use them to gather fallen leaves, grass clippings and light debris on lawns, in orchards and around farm buildings. Buying heads alone is a practical way to keep several rakes working through autumn clean-up."
+  ],
+  "features": [
+   "Pack of 3 rake heads",
+   "Supplied without handles",
+   "For leaves and grass clippings",
+   "Replacement heads for existing handles"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "3 rake heads"
+   ]
+  ]
+ }
 }

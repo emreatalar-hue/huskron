@@ -1,157 +1,1102 @@
 {
-"CKS40": {"short": "Compact 40-litre walnut huller for hobby growers and small family orchards. Takes 20–25 kg of fresh walnuts per batch and runs on ordinary 220 V household power.",
- "body": ["The CKS40 is the entry point into mechanical walnut hulling. Its drum is lined with 1.2 mm ST37 steel graters that strip the green husk from the shell without scratching it, so the nuts keep a clean, light colour that sells better at market.",
-  "Because it plugs into a normal 220 V socket and fits through a standard door, the CKS40 suits backyard trees, small orchards and farm shops that hull a few hundred kilos per season."],
- "features": ["40 L drum, 20–25 kg of walnuts per batch", "Steel grater lining for a clean shell finish", "220 V single-phase, works from a household socket", "Motor protection against overload"],
- "specs": [["Drum volume", "40 L (approx. 20–25 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]},
-"CKS80": {"short": "80-litre grater walnut huller that hulls 50–60 kg of green walnuts per batch on 220 V household power. A popular choice for family orchards.",
- "body": ["The CKS80 doubles the batch size of a hobby huller while keeping the simple plug-in setup. Fresh walnuts go into the drum, the steel graters work the green husk loose, and clean nuts come out ready for washing and drying.",
-  "It is one of the most widely used walnut hulling machines in Turkey and handles both local and imported walnut varieties. A good fit for orchards of roughly 50 to 150 trees."],
- "features": ["80 L drum, 50–60 kg per batch", "1.2 mm ST37 steel graters", "Runs on 220 V household power", "Motor protection"],
- "specs": [["Drum volume", "80 L (approx. 50–60 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]},
-"CKS80D": {"short": "80-litre walnut huller with electronic variable speed. Set the drum speed to match the husk, hull 50–60 kg per batch and protect thin-shelled varieties.",
- "body": ["Not every walnut crop behaves the same. Early-harvest husks are tight, late ones are soft, and thin-shelled varieties mark easily. The CKS80D lets you dial in the drum speed with an electronic drive, so you can run fast on tough husks and gently on delicate shells.",
-  "Torque control protects the motor when the drum is fully loaded. Typical cycle time is 5 to 13 minutes per batch, depending on how ripe the husk is."],
- "features": ["Electronic variable speed control", "80 L drum, 50–60 kg per batch", "Torque control and motor protection", "Gentle on thin-shelled walnut varieties", "220 V household power"],
- "specs": [["Drum volume", "80 L (approx. 50–60 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Speed control", "Electronic variable speed drive"], ["Cycle time", "5–13 min per batch, depending on the husk"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"CKS90D": {"short": "90-litre variable-speed walnut huller with a 0.75 kW motor. Adjustable drum speed for clean hulling of any walnut variety on household power.",
- "body": ["The CKS90D sits between the 80-litre and 100-litre models and adds an electronic speed drive. Lower the speed for thin-shelled or early walnuts, raise it for thick, late-season husks, and keep shell damage to a minimum.",
-  "A 0.75 kW motor drives the steel-grater drum on standard 220 V power, with torque control to protect it under full load."],
- "features": ["Electronic variable speed", "0.75 kW motor", "Steel grater drum", "Torque control and motor protection"],
- "specs": [["Drum volume", "90 L"], ["Motor power", "0.75 kW"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Speed control", "Electronic variable speed drive"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"CKS100": {"short": "100-litre walnut huller with a built-in mixer. Hulls 70–75 kg of fresh walnuts per batch and keeps the load turning for an even, clean finish.",
- "body": ["A mixer inside the 100-litre drum keeps the walnuts moving across the steel graters, so every nut gets the same treatment and fewer come out half-hulled. That means less hand finishing after each batch.",
-  "The CKS100 runs on 220 V household power and is sized for growers who have outgrown an 80-litre machine but do not need a tractor-driven unit."],
- "features": ["100 L drum, 70–75 kg per batch", "Built-in mixer for even hulling", "Steel grater lining", "220 V household power"],
- "specs": [["Drum volume", "100 L (approx. 70–75 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters with mixer, ST37 steel"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]},
-"CKS130180EKO": {"short": "Economical 180-litre grater walnut huller. Processes 100–120 kg of green walnuts per batch on 220 V power, ideal for mid-size orchards.",
- "body": ["The CKS130180EKO gives you a large 180-litre drum at the lowest price in the series. It is built for growers who want high batch capacity with simple, robust controls.",
-  "Steel graters remove the green husk without scoring the shell, and the machine runs from a standard household socket, so it can work in a barn, a courtyard or right at the orchard edge."],
- "features": ["180 L drum, 100–120 kg per batch", "Lowest-cost 180 L model", "Steel grater lining", "220 V household power"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]},
-"CKS130180": {"short": "180-litre grater walnut huller on a sieving stand. Hulls 100–120 kg per batch and lets you sort husk debris straight from the drum.",
- "body": ["This version of the 180-litre huller comes on a stand with a sieve, so hulled walnuts drop onto a screen where loose husk and small debris fall through. You get cleaner nuts with less handling between hulling and washing.",
-  "It runs on 220 V household power and uses the same durable steel grater drum as the rest of the CKS130 series."],
- "features": ["180 L drum, 100–120 kg per batch", "Integrated sieving stand", "Steel grater lining", "220 V household power"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Stand", "Sieving stand included"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]},
-"CKS130180EKOD": {"short": "180-litre walnut huller with electronic speed and timer. Hull 100–120 kg per batch at the speed your walnut variety needs.",
- "body": ["The EKOD model adds an electronic drive and a timer to the economical 180-litre huller. Set the speed for your crop, set the cycle time, and the machine stops on its own while you load the next crate.",
-  "Torque control protects the motor when the drum is full, and steel graters give a clean shell even on thin-skinned varieties."],
- "features": ["Electronic variable speed", "Cycle timer", "180 L drum, 100–120 kg per batch", "Torque control and motor protection"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Controls", "Electronic variable speed, timer"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"CKS130180EKODF": {"short": "180-litre walnut huller with a Fuji electronic drive, variable speed and timer. Precise, repeatable hulling for 100–120 kg per batch.",
- "body": ["This model uses a Fuji Electric drive for smooth speed control and dependable long-term operation. Choose the drum speed, set the timer and get the same result batch after batch.",
-  "The 180-litre steel-grater drum takes 100–120 kg of fresh walnuts and runs on ordinary 220 V power."],
- "features": ["Fuji electronic speed drive", "Variable speed and timer", "180 L drum, 100–120 kg per batch", "Torque control and motor protection"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Controls", "Fuji electronic drive, variable speed, timer"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"CKS130180D": {"short": "180-litre variable-speed walnut huller with timer and sieving stand. Hull, time and pre-sort 100–120 kg of walnuts per batch.",
- "body": ["The CKS130180D combines everything in the 180-litre grater range: electronic speed control, a cycle timer and a sieving stand that separates loose husk as the walnuts leave the drum.",
-  "It is a complete small-farm hulling station that runs on 220 V household power."],
- "features": ["Electronic variable speed and timer", "Sieving stand included", "180 L drum, 100–120 kg per batch", "Torque control and motor protection"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters, ST37 steel"], ["Controls", "Electronic variable speed, timer"], ["Stand", "Sieving stand included"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"CKS90160": {"short": "180-litre steel-blade walnut huller. Blade hulling works fast on firm husks and takes 100–120 kg of walnuts per batch.",
- "body": ["Instead of graters, the CKS90160 uses hardened steel blades that cut through firm, early-season husks quickly. Growers who harvest before the husk has softened often prefer the blade system for its speed.",
-  "Typical cycle time is 6 to 15 minutes depending on the husk. The machine runs on standard 220 V power."],
- "features": ["Steel-blade hulling system", "180 L drum, 100–120 kg per batch", "Fast on firm, early husks", "220 V household power"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "Steel blades"], ["Cycle time", "6–15 min per batch, depending on the husk"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]},
-"CKS90161": {"short": "180-litre steel-blade walnut huller on a sieving stand. Fast blade hulling plus pre-sorting of husk debris, 100–120 kg per batch.",
- "body": ["The CKS90161 pairs the fast steel-blade drum with a sieving stand. Hulled walnuts land on the screen, loose husk falls away and you can pick out any nuts that need a second pass.",
-  "Cycle time is typically 6 to 15 minutes. Runs on 220 V household power."],
- "features": ["Steel-blade hulling", "Sieving stand included", "180 L drum, 100–120 kg per batch", "220 V household power"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "Steel blades"], ["Stand", "Sieving stand included"], ["Cycle time", "6–15 min per batch"], ["Power supply", "220 V single-phase"]]},
-"CKS90160D": {"short": "180-litre steel-blade walnut huller with Fuji variable-speed drive and timer. Fast, controlled hulling of 100–120 kg per batch.",
- "body": ["Blade hulling is quick, and with the Fuji electronic drive it is also controllable. Slow the drum down for delicate walnuts, speed it up for tough husks and let the timer end each cycle.",
-  "Suitable for small and mid-size producers who want professional control on 220 V household power."],
- "features": ["Fuji electronic variable-speed drive", "Cycle timer", "Steel-blade hulling", "Torque control and motor protection"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "Steel blades"], ["Controls", "Fuji electronic drive, variable speed, timer"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"CKS90161D": {"short": "Top 180-litre blade huller: Fuji variable-speed drive, timer and sieving stand. Hull and pre-sort 100–120 kg of walnuts per batch.",
- "body": ["The CKS90161D is the most complete 180-litre model. It combines the steel-blade drum, a Fuji electronic speed drive, a timer and a sieving stand in one machine.",
-  "Running on 220 V household power, it gives small and mid-size growers the controls of a professional hulling line without three-phase electricity."],
- "features": ["Fuji electronic variable-speed drive", "Timer", "Sieving stand included", "Steel-blade hulling, 100–120 kg per batch"],
- "specs": [["Drum volume", "180 L (approx. 100–120 kg walnuts per batch)"], ["Hulling system", "Steel blades"], ["Controls", "Fuji electronic drive, variable speed, timer"], ["Stand", "Sieving stand included"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"Master350": {"short": "Professional 350-litre walnut huller with mixer. Hulls 200–250 kg of green walnuts per batch on three-phase power for mid-size farms.",
- "body": ["The Master350 is built for farms that hull several tonnes a season. A 350-litre grater drum with an internal mixer takes 200–250 kg of fresh walnuts at once and keeps them tumbling for an even finish.",
-  "It runs on 380 V three-phase power, with motor protection for long working days during harvest."],
- "features": ["350 L drum, 200–250 kg per batch", "Internal mixer for even hulling", "Steel grater lining", "380 V three-phase"],
- "specs": [["Drum volume", "350 L (approx. 200–250 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters with mixer, ST37 steel"], ["Power supply", "380 V three-phase"], ["Protection", "Motor overload protection"]]},
-"Master350S": {"short": "350-litre professional walnut huller with mixer and sieving stand. Hull and pre-sort 200–250 kg of walnuts per batch.",
- "body": ["The Master350S adds a sieving stand to the 350-litre Master. Walnuts leave the drum onto a screen, loose husk drops through, and workers can pull any unfinished nuts for a second pass.",
-  "Three-phase 380 V power and a mixer-equipped grater drum make it a strong fit for professional orchards and small processing units."],
- "features": ["350 L drum, 200–250 kg per batch", "Mixer and sieving stand", "Steel grater lining", "380 V three-phase"],
- "specs": [["Drum volume", "350 L (approx. 200–250 kg walnuts per batch)"], ["Hulling system", "1.2 mm steel graters with mixer, ST37 steel"], ["Stand", "Sieving stand included"], ["Power supply", "380 V three-phase"], ["Protection", "Motor overload protection"]]},
-"Nutmec180": {"short": "190-litre tractor-driven walnut huller. Powered from the tractor PTO, it hulls 110–130 kg per batch right in the orchard, no electricity needed.",
- "body": ["The Nutmec180 takes its power from the tractor PTO, so you can hull where you harvest, even in orchards with no mains supply. Steel blades remove the green husk quickly; a typical cycle takes 3 to 10 minutes.",
-  "Hulling in the field saves hauling wet, heavy husk back to the farm and gets the nuts to the dryer faster."],
- "features": ["Tractor PTO drive, no electricity needed", "190 L drum, 110–130 kg per batch", "Steel-blade hulling", "3–10 min per cycle"],
- "specs": [["Drum volume", "190 L (approx. 110–130 kg walnuts per batch)"], ["Hulling system", "Steel blades"], ["Drive", "Tractor PTO"], ["Cycle time", "3–10 min per batch"]]},
-"Nutmec180ED": {"short": "190-litre walnut huller at double speed. Electric drive with variable speed and timer, 110–130 kg per batch, 220 V or optional 380 V.",
- "body": ["The Nutmec180ED is the electric, high-speed version of the Nutmec180. Its drive runs the blade drum at up to twice the speed of standard models, cutting cycle times on large harvests.",
-  "Variable speed, a timer and torque control give you full command of the process, and a sieving stand helps sort the nuts as they come out. Runs on 220 V, with 380 V available on request."],
- "features": ["Up to 2× hulling speed", "Variable speed and timer", "190 L drum, 110–130 kg per batch", "220 V standard, 380 V optional"],
- "specs": [["Drum volume", "190 L (approx. 110–130 kg walnuts per batch)"], ["Hulling system", "Steel blades"], ["Controls", "Electronic variable speed, timer"], ["Power supply", "220 V single-phase, 380 V optional"], ["Protection", "Torque control and motor protection"]]},
-"Nutmec280": {"short": "280-litre tractor-driven walnut huller with mixer. Runs from the PTO and hulls 110–130 kg per batch in 3 to 10 minutes.",
- "body": ["For larger orchards without power at the field, the Nutmec280 brings a 280-litre blade drum with an internal mixer to the tractor PTO. The mixer keeps the load turning so the whole batch hulls evenly.",
-  "Hull at the edge of the orchard and move clean walnuts straight on to washing and drying."],
- "features": ["Tractor PTO drive", "280 L drum with mixer", "Steel-blade hulling", "3–10 min per cycle"],
- "specs": [["Drum volume", "280 L (approx. 110–130 kg walnuts per batch)"], ["Hulling system", "Steel blades with mixer"], ["Drive", "Tractor PTO"], ["Cycle time", "3–10 min per batch"]]},
-"Nutmec280ED2": {"short": "280-litre professional walnut huller, double speed, Fuji drive. Hulls 160–200 kg per batch on 220 V for high-volume growers.",
- "body": ["The Nutmec280ED2 is designed for growers who hull large volumes every day of the season. Its steel-blade drum with mixer takes 160–200 kg per batch and runs at up to twice the speed of standard hullers.",
-  "A Fuji electronic drive handles variable speed, a timer ends each cycle and torque control protects the motor. All of this works on 220 V household power."],
- "features": ["160–200 kg per batch", "Up to 2× hulling speed", "Fuji drive, variable speed, timer", "Runs on 220 V"],
- "specs": [["Drum volume", "280 L (approx. 160–200 kg walnuts per batch)"], ["Hulling system", "Steel blades with mixer"], ["Controls", "Fuji electronic drive, variable speed, timer"], ["Power supply", "220 V single-phase"], ["Protection", "Torque control and motor protection"]]},
-"Nutmec280ED3": {"short": "280-litre double-speed walnut huller for three-phase sites. Fuji drive, timer and 160–200 kg per batch on 380 V.",
- "body": ["The ED3 is the three-phase sibling of the Nutmec280ED2, for farms and processing units with 380 V supply. Same 280-litre blade drum with mixer, same double speed, same Fuji electronic control.",
-  "A sieving stand helps operators spot and return any walnuts that need a second pass."],
- "features": ["160–200 kg per batch", "Up to 2× hulling speed", "Fuji drive, variable speed, timer", "380 V three-phase"],
- "specs": [["Drum volume", "280 L (approx. 160–200 kg walnuts per batch)"], ["Hulling system", "Steel blades with mixer"], ["Controls", "Fuji electronic drive, variable speed, timer"], ["Power supply", "380 V three-phase"], ["Protection", "Torque control and motor protection"]]},
-"MAGNUM2": {"short": "Continuous horizontal walnut huller with twin drums and 950 L outer drum. Built-in sorting table and Fuji drive for processing plants.",
- "body": ["Magnum 2 moves away from batch hulling. Walnuts flow continuously through a horizontal outer drum while a second inner drum turns in the opposite direction, rubbing the husk away from two sides at once.",
-  "It works as a stand-alone machine or as the hulling unit in a walnut processing line. A built-in inspection table, Fuji electronic speed control and torque protection make it ready for long production shifts. Runs on 220 V."],
- "features": ["Continuous flow, not batch", "Twin counter-rotating drums", "Built-in inspection table", "Fuji electronic drive"],
- "specs": [["Outer drum volume", "950 L"], ["Hulling system", "Twin horizontal drums, continuous"], ["Controls", "Fuji electronic drive, variable speed"], ["Power supply", "220 V single-phase"], ["Protection", "Motor and torque protection"]]},
-"MAGNUM3": {"short": "Industrial horizontal walnut huller with 1,350 L twin drums. Holds 600–700 kg of walnuts and hulls continuously for processing plants.",
- "body": ["Magnum 3 is the largest walnut huller in the range. Its 1,350-litre outer drum holds roughly 600 to 700 kg of fresh walnuts while an inner drum works the husk from the inside.",
-  "Designed as the heart of a turnkey walnut processing plant, it is usually fed by an intake conveyor and pre-washer and followed by empty-nut separation and drying. Three-phase 380 V."],
- "features": ["1,350 L outer drum, 600–700 kg load", "Twin-drum continuous hulling", "Variable speed", "Plant-grade, 380 V three-phase"],
- "specs": [["Outer drum volume", "1,350 L (approx. 600–700 kg walnuts)"], ["Hulling system", "Twin horizontal drums, continuous"], ["Controls", "Variable speed"], ["Power supply", "380 V three-phase"], ["Protection", "Motor and torque protection"]]},
-"PRE3": {"short": "Horizontal walnut pre-washer for processing lines. Softens the green husk and removes leaves, stones and twigs before the huller.",
- "body": ["Fresh walnuts arrive with leaves, small stones and twigs. The PRE 3 washes them out and soaks the husk at the same time, so the huller that follows works faster and wears less.",
-  "Its 1,350-litre horizontal drum is designed to feed the Magnum 2 or Magnum 3 hullers in a continuous processing line. Three-phase 380 V."],
- "features": ["Removes leaves, stones and twigs", "Softens the husk before hulling", "1,350 L horizontal drum", "Feeds Magnum 2 and Magnum 3"],
- "specs": [["Drum volume", "1,350 L"], ["Function", "Pre-washing and husk softening"], ["Compatible with", "Magnum 2, Magnum 3"], ["Power supply", "380 V three-phase"], ["Protection", "Motor and torque protection"]]},
-"VB180": {"short": "Walnut harvest-and-hull set: Vibrope rope tree shaker plus CKS130180EKO 180-litre huller. Shake the trees, hull 100–120 kg per batch.",
- "body": ["This set covers the first two steps of the walnut season. The Vibrope rope shaker runs from the tractor PTO and brings the crop down in seconds per tree; the 180-litre grater huller then removes the green husk on 220 V power.",
-  "Buying them together costs less than buying each machine on its own."],
- "features": ["Rope tree shaker, tractor PTO", "180 L grater huller, 100–120 kg per batch", "Set price below single prices", "220 V for the huller"],
- "specs": [["Huller", "CKS130180EKO, 180 L, 1.2 mm steel graters"], ["Huller power", "220 V single-phase"], ["Shaker", "Vibrope rope shaker"], ["Shaker drive", "Tractor PTO"], ["Shaking stroke", "10 cm"]]},
-"USTA1": {"short": "Professional walnut set: Vibrope Master adjustable tree shaker plus Nutmec280ED2 double-speed huller (160–200 kg per batch).",
- "body": ["The pro set pairs the heavy Vibrope Master shaker, with three stroke settings for different tree sizes, and the Nutmec280ED2, a 280-litre double-speed huller with Fuji drive and timer.",
-  "Together they let a single team shake, collect and hull a large orchard quickly during the short harvest window."],
- "features": ["Vibrope Master shaker, 6–8–12 cm stroke", "Nutmec280ED2 huller, 160–200 kg per batch", "Fuji drive, variable speed, timer", "Set price below single prices"],
- "specs": [["Huller", "Nutmec280ED2, 280 L, steel blades, 2× speed"], ["Huller power", "220 V single-phase"], ["Shaker", "Vibrope Master HM600M"], ["Shaker drive", "Tractor PTO"], ["Shaking stroke", "6 / 8 / 12 cm adjustable"], ["Shaker weight", "76 kg"]]},
-"BKS130E": {"short": "Electric almond huller for 400–800 kg per hour. Rubber and steel scrapers remove the green almond hull from local and imported varieties.",
- "body": ["The BKS130E separates the green outer hull from fresh almonds using a combination of rubber and metal scrapers. The mix of soft and hard contact strips the hull cleanly while protecting the shell.",
-  "At 400 to 800 kg per hour on 220 V power, it suits small and mid-size almond farms and works with both local and imported varieties."],
- "features": ["400–800 kg/h", "Rubber and metal scrapers", "Works with all common almond varieties", "220 V household power"],
- "specs": [["Capacity", "400–800 kg/h"], ["Hulling system", "Rubber and metal scrapers"], ["Varieties", "Local and imported almonds"], ["Power supply", "220 V single-phase"]]},
-"BKS130T": {"short": "Tractor-driven almond huller, 600–900 kg per hour. Compact, easy to maintain and powered from the PTO in the orchard.",
- "body": ["The BKS130T takes its power from the tractor PTO, so you can hull almonds in the orchard straight after harvest. It removes the green hull from 600 to 900 kg of almonds per hour.",
-  "A compact frame and simple mechanics keep maintenance easy during the busy season."],
- "features": ["600–900 kg/h", "Tractor PTO drive", "Compact and easy to service", "No electricity needed"],
- "specs": [["Capacity", "600–900 kg/h (depends on the crop)"], ["Drive", "Tractor PTO"]]},
-"BKS3000": {"short": "Twin-drum almond huller for 2,500–3,500 kg per hour. 5.5 kW, three-phase, built for almond processing plants.",
- "body": ["Two hulling drums work in parallel in the BKS3000, giving it the capacity of a processing plant: 2,500 to 3,500 kg of green almonds per hour.",
-  "It handles a wide range of almond varieties and is driven by a 5.5 kW motor on 380 V three-phase power."],
- "features": ["2,500–3,500 kg/h", "Twin hulling drums", "5.5 kW motor", "380 V three-phase"],
- "specs": [["Capacity", "2,500–3,500 kg/h (depends on the crop)"], ["Hulling system", "Twin drums"], ["Motor power", "5.5 kW"], ["Power supply", "380 V three-phase"]]},
-"FAM350": {"short": "Electric hazelnut thresher and cleaner, 150–350 kg per hour. Separates hazelnuts from husks, stones and dust and removes empty nuts.",
- "body": ["After harvest, hazelnuts come in mixed with husks, small stones and dust. The FAM350 separates the clean nuts from all of it and also blows out empty hazelnuts.",
-  "It handles 150 to 350 kg per hour on 220 V power. The machine is 140 cm high, 93 cm wide, 80 cm long and weighs 140 kg."],
- "features": ["150–350 kg/h", "Removes husk, stones and dust", "Separates empty hazelnuts", "220 V household power"],
- "specs": [["Capacity", "150–350 kg/h"], ["Power supply", "220 V single-phase"], ["Dimensions (H × W × L)", "140 × 93 × 80 cm"], ["Weight", "140 kg"]]},
-"FKS100": {"short": "Compact pistachio hulling machine with an 80-litre steel-grater drum. Removes the red outer skin from fresh Antep and Siirt pistachios.",
- "body": ["The FKS100 strips the soft red outer skin from fresh pistachios, including clustered and green (boz) nuts. Its compact frame fits small farms and processing rooms.",
-  "An 80-litre drum lined with steel graters does the work on 220 V household power."],
- "features": ["80 L steel-grater drum", "For red, clustered and green pistachios", "Compact design", "220 V household power"],
- "specs": [["Drum volume", "80 L"], ["Hulling system", "Steel graters"], ["Power supply", "220 V single-phase"], ["Protection", "Motor overload protection"]]}
+ "CKS40": {
+  "short": "Compact 40-litre walnut huller (Pratiko 40) for hobby growers. Hulls about 20–25 kg of green walnuts per batch on ordinary 220 V household power.",
+  "body": [
+   "The CKS40, also sold as the Pratiko 40, is the smallest grater walnut huller in the range and the easiest way into mechanical walnut hulling. It is meant for backyard trees, small family orchards and anyone tired of peeling green husk by hand.",
+   "Its 40-litre drum is lined with 1.2 mm ST37 steel graters and takes about 20 to 25 kg of walnuts per batch. Drum speed is set to suit walnuts in general, and the graters remove the green husk gently, even from thin-shelled local and imported varieties.",
+   "This walnut peeling machine plugs into a normal 220 V socket and has motor protection against overload. If your harvest grows, the same grater system is available in larger drums, so the way you work stays familiar."
+  ],
+  "features": [
+   "40 L drum, about 20–25 kg per batch",
+   "1.2 mm ST37 steel graters",
+   "Plugs into a 220 V household socket",
+   "Motor overload protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "40 L (approx. 20–25 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "CKS80": {
+  "short": "80-litre grater walnut huller machine that hulls about 50–60 kg of green walnuts per batch. Runs on 220 V household power with motor protection.",
+  "body": [
+   "The CKS80 is a common choice for family orchards for a simple reason: it is large enough for a real harvest and still plugs into a household socket.",
+   "Fresh walnuts go into the 80-litre drum, which takes about 50 to 60 kg per batch. The 1.2 mm ST37 steel graters lining the drum work the green husk loose, and the drum turns at a speed set to suit walnuts in general, so local and imported varieties are hulled without rough treatment.",
+   "This walnut huller machine runs on 220 V household electricity, and motor protection guards against overload. For growers moving up from a hobby huller, it more than doubles the batch size without changing the simple plug-in setup. Variable-speed and larger versions are available when green husk removal needs more control or more volume."
+  ],
+  "features": [
+   "80 L drum, about 50–60 kg per batch",
+   "1.2 mm ST37 steel graters",
+   "220 V single-phase household power",
+   "Motor overload protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "80 L (approx. 50–60 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "CKS80D": {
+  "short": "80-litre walnut huller with electronic variable speed. Hulls about 50–60 kg per batch in 5–13 minutes and is gentle on thin-shelled walnut varieties.",
+  "body": [
+   "Walnut husks change through the season. Early ones are tight, late ones are soft, and thin-shelled varieties scratch easily. The CKS80D answers that with an electronic drive and precise speed adjustment, so you can run the drum harder on stubborn husks and slower on delicate shells.",
+   "The 80-litre drum takes about 50 to 60 kg of walnuts per batch and is lined with 1.2 mm ST37 steel graters. A typical cycle lasts 5 to 13 minutes, depending on the condition of the green husk.",
+   "Torque control and motor protection keep the drive safe under a full load. The machine runs on 220 V household power, so this walnut huller gives small growers speed control without any change to their electrical setup."
+  ],
+  "features": [
+   "Electronic variable speed control",
+   "80 L drum, about 50–60 kg per batch",
+   "5–13 minutes per batch",
+   "Torque control and motor protection",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "80 L (approx. 50–60 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Speed control",
+    "Electronic variable speed drive"
+   ],
+   [
+    "Cycle time",
+    "5–13 min per batch, depending on the husk"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "CKS90D": {
+  "short": "Variable-speed walnut huller with an electronic drive and a 0.75 kW motor. 1.2 mm steel graters remove the green husk gently on 220 V household power.",
+  "body": [
+   "The CKS90D is a mid-size grater machine with an electronic drive. Precise speed adjustment lets you match the drum to the crop, which helps with thin-shelled varieties that mark easily and with husks that are still tight early in the season.",
+   "Its drum is lined with 1.2 mm ST37 steel graters that remove the green husk gently from local and imported walnut varieties. Power comes from a 0.75 kW motor, and torque control with motor protection guards the drive when the drum is loaded.",
+   "Running on 220 V household electricity, this walnut huller suits family orchards that want variable speed without moving to a larger drum or a three-phase supply. With the electronic drive, the 0.75 kW motor can be run at whatever drum speed the current lot of walnuts needs, from the first picking to the last."
+  ],
+  "features": [
+   "1.2 mm ST37 steel graters",
+   "Electronic variable speed control",
+   "0.75 kW motor",
+   "Torque control and motor protection",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "90 L"
+   ],
+   [
+    "Motor power",
+    "0.75 kW"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Speed control",
+    "Electronic variable speed drive"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "CKS100": {
+  "short": "100-litre walnut huller machine with a built-in mixer and 1.2 mm steel graters. A full drum is hulled in about 3–9 minutes on 220 V household power.",
+  "body": [
+   "The CKS100 adds one important element to the grater drum: a mixer. As the drum turns, the mixer keeps the walnuts moving across the 1.2 mm ST37 steel graters, so the whole load is worked evenly and fewer nuts come out with patches of green husk still attached.",
+   "Depending on the condition of the husk, a full 100-litre drum is hulled in roughly 3 to 9 minutes, and the machine handles local and imported walnut varieties gently.",
+   "As a walnut huller machine it sits between the compact 80-litre models and the larger drums. It still plugs into a 220 V household socket, so it can be set up in a barn or yard without new wiring, and motor protection guards against overload when the drum is fully loaded."
+  ],
+  "features": [
+   "3–9 minutes per full drum",
+   "Built-in mixer for even hulling",
+   "1.2 mm ST37 steel graters",
+   "Motor protection, 220 V single-phase"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "100 L (approx. 70–75 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters with mixer, ST37 steel"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "CKS130180EKO": {
+  "short": "Economy 180-litre grater walnut huller for about 100–120 kg of green walnuts per batch. Steel graters, motor protection and 220 V household power.",
+  "body": [
+   "Not every grower needs electronic controls or a stand. The CKS130180EKO keeps the large 180-litre drum and leaves out the extras, giving a straightforward walnut huller machine for farms that want batch capacity first.",
+   "The drum is lined with 1.2 mm ST37 steel graters and takes about 100 to 120 kg of fresh walnuts at a time. Drum speed is fixed at a rate suited to walnuts in general, and the graters lift the green husk gently, including on thin-shelled local and imported varieties.",
+   "It plugs into a standard 220 V household socket and has motor overload protection, so it can work in a barn, a yard or at the orchard edge. Growers who later want speed control or a sieving stand can look at the D and stand versions of the same drum."
+  ],
+  "features": [
+   "180 L drum, about 100–120 kg per batch",
+   "1.2 mm ST37 steel graters",
+   "Motor overload protection",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "CKS130180": {
+  "short": "180-litre grater walnut huller with a sieving stand. Hulls about 100–120 kg of green walnuts per batch and screens loose husk as nuts leave the drum.",
+  "body": [
+   "Hulling is only half the job; the other half is getting clean walnuts out of the wet husk. The CKS130180 comes on a sieving stand, so the hulled nuts drop onto a screen where loose husk and small debris fall through before the walnuts go on to washing and drying.",
+   "The 180-litre drum is lined with 1.2 mm ST37 steel graters and takes about 100 to 120 kg of walnuts per batch. Drum speed is set to suit walnuts in general, and the graters remove the green husk gently even from thin-shelled local and imported varieties.",
+   "This walnut huller machine runs on 220 V household power with motor overload protection. It suits growers who already hull in volume and want fewer handling steps between the drum and the drying area."
+  ],
+  "features": [
+   "180 L drum, about 100–120 kg per batch",
+   "Sieving stand included",
+   "1.2 mm ST37 steel graters",
+   "220 V single-phase, motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Stand",
+    "Sieving stand included"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "CKS130180EKOD": {
+  "short": "180-litre walnut hulling machine with electronic variable speed and timer. Hulls about 100–120 kg per batch on 220 V, with torque control built in.",
+  "body": [
+   "The EKOD version takes the economy 180-litre drum and adds an electronic drive with precise speed adjustment and a cycle timer. Set the speed for the variety and husk condition, set the time, and the machine finishes the cycle without anyone standing over it.",
+   "In practice the timer is what saves labour: one person can load the drum, start the cycle and wash or sort the previous batch while it runs. Torque control and motor protection keep the drive safe when the drum is fully loaded.",
+   "The 180-litre drum is lined with 1.2 mm ST37 steel graters and holds about 100 to 120 kg of walnuts per batch. Like the rest of the series, this walnut hulling machine runs on 220 V household power. It has no sieving stand; if you want one, see the CKS130180D."
+  ],
+  "features": [
+   "Electronic variable speed drive",
+   "Cycle timer that ends each batch automatically",
+   "180 L drum, about 100–120 kg per batch",
+   "Torque control and motor protection",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Controls",
+    "Electronic variable speed, timer"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "CKS130180EKODF": {
+  "short": "180-litre walnut huller with a Fuji electronic drive, variable speed and timer. Hulls about 100–120 kg of green walnuts per batch on 220 V power.",
+  "body": [
+   "What sets the CKS130180EKODF apart from its siblings is the drive: speed is controlled by a Fuji electronic drive. It still gives you precise speed adjustment and a cycle timer, so each batch can be run at the speed the husk needs and for exactly the time you choose.",
+   "The drum holds 180 litres, or about 100 to 120 kg of walnuts per batch, and is lined with 1.2 mm ST37 steel graters that remove the green husk gently from local and imported varieties. Torque control and motor protection guard the drive under full load.",
+   "For growers comparing models, this walnut huller has the same drum and capacity as the EKOD, with the Fuji drive as the difference. It runs on 220 V household power and does not include a sieving stand."
+  ],
+  "features": [
+   "Fuji electronic speed drive",
+   "Variable speed and cycle timer",
+   "180 L drum, about 100–120 kg per batch",
+   "1.2 mm ST37 steel graters",
+   "Torque control and motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Controls",
+    "Fuji electronic drive, variable speed, timer"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "CKS130180D": {
+  "short": "180-litre walnut huller with electronic speed control, timer and sieving stand. Hulls about 100–120 kg of walnuts per batch on 220 V household power.",
+  "body": [
+   "The CKS130180D brings together the main options of the 180-litre grater range. An electronic drive lets you set the drum speed precisely, a timer ends each cycle on its own, and a sieving stand screens out loose husk as the walnuts leave the drum.",
+   "Why does speed control matter? Early-season husks hold tight, late ones are soft, and thin-shelled varieties mark easily. With adjustable speed you can match the walnut huller to the crop in front of you rather than run every batch the same way. Torque control and motor protection look after the drive when the drum is full.",
+   "The drum holds about 100 to 120 kg of walnuts per batch and is lined with 1.2 mm ST37 steel graters. Everything runs on 220 V household power, which makes it a complete hulling station for farms without three-phase supply."
+  ],
+  "features": [
+   "Electronic variable speed control",
+   "Cycle timer that ends each batch automatically",
+   "Sieving stand included",
+   "180 L drum, about 100–120 kg per batch",
+   "Torque control and motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters, ST37 steel"
+   ],
+   [
+    "Controls",
+    "Electronic variable speed, timer"
+   ],
+   [
+    "Stand",
+    "Sieving stand included"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "CKS90160": {
+  "short": "180-litre steel-blade walnut huller machine for about 100–120 kg of green walnuts per batch. Typical cycle of 6–15 minutes on 220 V household power.",
+  "body": [
+   "Instead of graters, the CKS90160 uses steel blades to remove the green husk. It is a professional walnut huller with a drum speed set to suit walnuts in general, and it is built from industrial-grade materials for long service.",
+   "The 180-litre drum takes about 100 to 120 kg of walnuts per batch. A single cycle usually lasts 6 to 15 minutes, depending on the condition of the husk, so a grower can plan a steady rhythm of loading, hulling and unloading through the day.",
+   "It runs on 220 V household electricity with motor overload protection, which keeps installation simple on farms without three-phase supply. Choose it over the grater models if you prefer a blade-type walnut hulling machine; choose the D version if you also want speed control and a timer."
+  ],
+  "features": [
+   "Steel-blade hulling system",
+   "180 L drum, about 100–120 kg per batch",
+   "6–15 minutes per batch",
+   "220 V single-phase, motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades"
+   ],
+   [
+    "Cycle time",
+    "6–15 min per batch, depending on the husk"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "CKS90161": {
+  "short": "180-litre steel-blade walnut huller on a sieving stand. Hulls about 100–120 kg of green walnuts per batch, with a typical cycle of 6–15 minutes.",
+  "body": [
+   "Think of the CKS90161 as the blade-type 180-litre huller with a place to put the nuts. It stands on a sieving stand, so hulled walnuts leave the drum onto a screen where loose husk and small debris drop away before washing.",
+   "Steel blades remove the green husk, and the drum turns at a speed set to suit walnuts in general. Each batch is about 100 to 120 kg of walnuts, and a single cycle takes 6 to 15 minutes depending on how ripe and firm the husk is.",
+   "The machine runs on 220 V household power. For growers who want a blade system and less handling between hulling and drying, this walnut huller machine is a practical step up from the version without a stand. If you need speed control and a timer as well, look at the CKS90161D."
+  ],
+  "features": [
+   "Steel-blade hulling system",
+   "Sieving stand included",
+   "180 L drum, about 100–120 kg per batch",
+   "6–15 minutes per batch",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades"
+   ],
+   [
+    "Stand",
+    "Sieving stand included"
+   ],
+   [
+    "Cycle time",
+    "6–15 min per batch"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "CKS90160D": {
+  "short": "180-litre steel-blade walnut huller with a Fuji variable-speed drive and timer. Controlled hulling of about 100–120 kg of walnuts per batch on 220 V.",
+  "body": [
+   "The CKS90160D is the blade-type 180-litre huller with full electronic control. A Fuji electronic drive gives precise adjustment of drum speed, and a timer lets you fix the length of each cycle, so results stay consistent from the first batch of the day to the last.",
+   "Steel blades remove the green husk quickly and safely. Because blades act more directly on the husk than graters, the ability to reduce speed is useful when a lot contains thin-shelled nuts. Torque control and motor protection guard the drive under a full load.",
+   "The drum takes about 100 to 120 kg of walnuts per batch. Because this walnut huller runs on 220 V household electricity, it fits small and mid-size producers alike, with no need for a three-phase connection. A sieving stand is not part of this model."
+  ],
+  "features": [
+   "Fuji electronic variable-speed drive",
+   "Timer for repeatable cycle length",
+   "Steel blades remove the green husk",
+   "180 L drum, about 100–120 kg per batch",
+   "Torque control and motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades"
+   ],
+   [
+    "Controls",
+    "Fuji electronic drive, variable speed, timer"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "CKS90161D": {
+  "short": "180-litre blade walnut huller with Fuji variable-speed drive, timer and sieving stand. Hulls and pre-sorts about 100–120 kg of walnuts per batch.",
+  "body": [
+   "The CKS90161D carries every option offered on the 180-litre blade-type huller. A Fuji electronic drive gives precise speed adjustment, a timer controls the cycle length, and a sieving stand separates loose husk as the walnuts come out of the drum.",
+   "Steel blades strip the green husk quickly. Because the drum empties onto the stand, an operator can see straight away whether the speed and time suit the lot, and adjust the next batch accordingly. Torque control and motor protection keep the drive safe when the drum is full.",
+   "Each batch is about 100 to 120 kg of walnuts. It runs on 220 V household electricity, so it can be set up almost anywhere on the farm. For a grower who wants one walnut huller that hulls, times and pre-sorts in a single station, it brings all three options together on one machine."
+  ],
+  "features": [
+   "Fuji electronic variable-speed drive",
+   "Timer for repeatable cycle length",
+   "Sieving stand included",
+   "Steel-blade hulling, about 100–120 kg per batch",
+   "Torque control and motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "180 L (approx. 100–120 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades"
+   ],
+   [
+    "Controls",
+    "Fuji electronic drive, variable speed, timer"
+   ],
+   [
+    "Stand",
+    "Sieving stand included"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "Master350": {
+  "short": "Professional 350-litre walnut huller machine with mixer. Hulls about 200–250 kg of green walnuts per batch on 380 V three-phase industrial power.",
+  "body": [
+   "The Master350 is built for mid-size farms and businesses where a smaller drum no longer keeps up. Its 350-litre drum takes about 200 to 250 kg of walnuts per batch, which cuts the number of loading cycles on a busy harvest day.",
+   "Inside, the drum is lined with 1.2 mm ST37 steel graters, and a mixer keeps the load turning so that walnuts at the bottom of a heavy batch are hulled as evenly as those on top. That matters more as batch weight increases.",
+   "The machine runs on 380 V three-phase industrial power and has motor overload protection. It is a sound choice for growers who have a three-phase supply and want a durable, professional walnut huller machine. A version with a sieving stand, the Master350S, is also available."
+  ],
+  "features": [
+   "350 L drum, about 200–250 kg per batch",
+   "Internal mixer for even hulling",
+   "1.2 mm ST37 steel graters",
+   "Motor overload protection",
+   "380 V three-phase industrial power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "350 L (approx. 200–250 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters with mixer, ST37 steel"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "Master350S": {
+  "short": "350-litre professional walnut huller with mixer and sieving stand. Hulls about 200–250 kg per batch in 6–15 minutes on 380 V three-phase power.",
+  "body": [
+   "Fast, gentle and efficient: the Master350S gives mid-size producers a 350-litre drum together with a sieving stand. Hulled walnuts drop onto the screen, where loose husk falls away, so the nuts that reach the washing stage are already cleaner.",
+   "Each batch holds about 200 to 250 kg of walnuts. Depending on the husk, a cycle is usually complete in 6 to 15 minutes. A mixer turns the load against the 1.2 mm ST37 steel graters for an even result across the whole drum.",
+   "Power comes from a 380 V three-phase industrial supply, with motor overload protection. For farms processing their own crop and buying in from neighbours, this walnut huller machine combines high batch capacity with an easier route from drum to dryer."
+  ],
+  "features": [
+   "350 L drum, about 200–250 kg per batch",
+   "6–15 minutes per batch",
+   "Mixer and sieving stand",
+   "1.2 mm ST37 steel graters",
+   "380 V three-phase, motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "350 L (approx. 200–250 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "1.2 mm steel graters with mixer, ST37 steel"
+   ],
+   [
+    "Stand",
+    "Sieving stand included"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ },
+ "Nutmec180": {
+  "short": "190-litre tractor-driven walnut huller powered from the PTO. Hulls about 110–130 kg of green walnuts per batch in 3–10 minutes, no electricity needed.",
+  "body": [
+   "Orchards without a reliable power supply can still hull walnuts by machine. The Nutmec180 takes its power from the tractor PTO, so the walnut huller can be parked next to the trees and run wherever the tractor goes.",
+   "The 190-litre drum takes about 110 to 130 kg of walnuts per batch and uses steel blades to remove the green husk. Depending on the condition of the husk, a single cycle takes between 3 and 10 minutes.",
+   "Because hulling can happen in the orchard, walnuts move from tree to drum quickly, without hauling green fruit back to a barn first. For growers who already own a tractor, it is a straightforward way to add a professional walnut hulling machine without any electrical work."
+  ],
+  "features": [
+   "Driven from the tractor PTO",
+   "190 L drum, about 110–130 kg per batch",
+   "Steel blades remove the green husk",
+   "3–10 minutes per batch",
+   "No mains electricity required"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "190 L (approx. 110–130 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades"
+   ],
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Cycle time",
+    "3–10 min per batch"
+   ]
+  ]
+ },
+ "Nutmec180ED": {
+  "short": "190-litre electric walnut huller with 2× speed, variable speed and timer. Hulls about 110–130 kg per batch on 220 V, with 380 V as an option.",
+  "body": [
+   "The Nutmec180ED is the electric, double-speed counterpart of the tractor-driven 190-litre huller. Instead of a PTO, an electronic drive turns the drum, with precise speed adjustment and a timer so each batch runs at the right speed for the right length of time.",
+   "Steel blades do the hulling, and the 190-litre drum takes about 110 to 130 kg of walnuts per batch. Being able to set the speed lets you clean every walnut variety carefully, from firm early husks to soft late ones. Torque control and motor protection guard the drive under load.",
+   "Standard supply is 220 V household electricity, and a 380 V version is available as an option for farms with a three-phase connection. It suits growers who want a fast walnut huller on the farm's own power rather than a tractor."
+  ],
+  "features": [
+   "2× speed blade hulling",
+   "Electronic variable speed and timer",
+   "190 L drum, about 110–130 kg per batch",
+   "220 V standard, 380 V optional",
+   "Torque control and motor protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "190 L (approx. 110–130 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades"
+   ],
+   [
+    "Controls",
+    "Electronic variable speed, timer"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase, 380 V optional"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "Nutmec280": {
+  "short": "280-litre tractor-driven walnut huller with mixer. Runs from the PTO and hulls about 110–130 kg of walnuts per batch in 3 to 10 minutes per cycle.",
+  "body": [
+   "The Nutmec280 combines a larger 280-litre drum with tractor PTO drive. A mixer inside keeps the walnuts turning against the steel blades, which helps the whole load hull evenly instead of leaving nuts at the bottom of the drum untouched.",
+   "The specified batch is about 110 to 130 kg of walnuts, and one cycle takes between 3 and 10 minutes depending on the condition of the green husk. Because the power comes from the tractor, the machine can work at the orchard edge or in a yard with no electrical supply at all.",
+   "For growers who harvest with a tractor and want green husk removal on the spot, this walnut huller machine keeps the process close to the trees and avoids extra handling of heavy, wet fruit."
+  ],
+  "features": [
+   "Driven from the tractor PTO",
+   "280 L drum with mixer",
+   "Steel blades remove the green husk",
+   "3–10 minutes per batch"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "280 L (approx. 110–130 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades with mixer"
+   ],
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Cycle time",
+    "3–10 min per batch"
+   ]
+  ]
+ },
+ "Nutmec280ED2": {
+  "short": "280-litre walnut huller with mixer and steel blades at 2× speed. Fuji drive, variable speed and timer; hulls about 160–200 kg per batch on 220 V.",
+  "body": [
+   "The Nutmec280ED2 is a professional walnut huller with mixer and steel blades that still runs on 220 V household electricity, so high-volume growers can work with a large batch without a three-phase connection.",
+   "Its 280-litre drum hulls about 160 to 200 kg of walnuts per batch. The mixer keeps the load moving against the blades, and a Fuji electronic control drive provides precise speed adjustment and a timer, so you can tune each batch to the husk condition and variety.",
+   "Torque control and motor protection guard the drive when the drum is full. The timer lets one operator prepare the next load while the current cycle runs, which keeps the drum working steadily through a long harvest. Steel blades suit growers who prefer a blade-type huller to graters."
+  ],
+  "features": [
+   "280 L drum, about 160–200 kg per batch",
+   "Mixer with steel-blade hulling, 2× speed",
+   "Fuji drive with variable speed and timer",
+   "Torque control and motor protection",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "280 L (approx. 160–200 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades with mixer"
+   ],
+   [
+    "Controls",
+    "Fuji electronic drive, variable speed, timer"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "Nutmec280ED3": {
+  "short": "280-litre double-speed walnut huller for three-phase sites. Mixer, steel blades, Fuji drive and timer; hulls about 160–200 kg per batch on 380 V.",
+  "body": [
+   "The Nutmec280ED3 is the three-phase version of the 280-litre blade huller with mixer. It suits farms, cooperatives and small processing plants that already run equipment on 380 V industrial power.",
+   "The 280-litre drum takes about 160 to 200 kg of walnuts per batch. Steel blades and an internal mixer work the green husk loose across the whole load, and the Fuji electronic control drive gives precise speed adjustment plus a timer, so the machine can be set for each variety and stage of the harvest.",
+   "Torque control and motor protection keep the drive safe under heavy loads. For a large-batch walnut huller on an industrial connection, this is the model to look at. Running on three-phase power also suits sites where several machines already share an industrial supply."
+  ],
+  "features": [
+   "280 L drum, about 160–200 kg per batch",
+   "Mixer with steel-blade hulling, 2× speed",
+   "Fuji drive with variable speed and timer",
+   "Torque control and motor protection",
+   "380 V three-phase industrial power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "280 L (approx. 160–200 kg walnuts per batch)"
+   ],
+   [
+    "Hulling system",
+    "Steel blades with mixer"
+   ],
+   [
+    "Controls",
+    "Fuji electronic drive, variable speed, timer"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Protection",
+    "Torque control and motor protection"
+   ]
+  ]
+ },
+ "MAGNUM2": {
+  "short": "Horizontal twin-drum walnut huller with a 950 L outer drum, Fuji variable-speed drive and built-in inspection table. Runs on 220 V household power.",
+  "body": [
+   "The MAGNUM 2 moves walnut hulling from batch work to a horizontal, continuous process. It hulls with two drums: the outer drum does the hulling while a second drum turns inside it.",
+   "The outer drum has a volume of 950 litres. A Fuji electronic control drive allows precise speed adjustment, and motor and torque protection guard the drive. A built-in inspection table lets an operator check the walnuts by eye as they leave the machine and pick out any that need attention.",
+   "It can be used as a stand-alone walnut huller machine or as one unit within a walnut processing line, for example with a feed conveyor in front and an inspection belt after it. Despite its size, it runs on 220 V household electricity."
+  ],
+  "features": [
+   "Horizontal twin-drum hulling, continuous",
+   "950 L outer drum",
+   "Fuji electronic drive with variable speed",
+   "Built-in inspection table",
+   "Motor and torque protection, 220 V"
+  ],
+  "specs": [
+   [
+    "Outer drum volume",
+    "950 L"
+   ],
+   [
+    "Hulling system",
+    "Twin horizontal drums, continuous"
+   ],
+   [
+    "Controls",
+    "Fuji electronic drive, variable speed"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor and torque protection"
+   ]
+  ]
+ },
+ "MAGNUM3": {
+  "short": "Industrial horizontal walnut huller with a 1,350 L twin-drum system. Holds about 600–700 kg of walnuts and hulls continuously on 380 V three-phase.",
+  "body": [
+   "The MAGNUM 3 is the larger of the two horizontal walnut hullers and is aimed at processing plants and high-volume growers. Like the MAGNUM 2, it hulls with twin drums: the outer drum strips the green husk while a second drum rotates inside it.",
+   "The outer drum holds 1,350 litres, which is about 600 to 700 kg of walnuts when completely full. Processing time depends on the condition of the husk and the working speed you choose, and the speed is adjustable to suit the crop.",
+   "Motor and torque protection guard the drive, and the machine runs on 380 V three-phase industrial power. In a walnut processing line, the PRE 3 pre-washer can sit in front to soften the husk and remove leaves and stones, while the MAGNUM 3 handles continuous green husk removal at plant scale."
+  ],
+  "features": [
+   "1,350 L outer drum, about 600–700 kg",
+   "Twin horizontal drums, continuous hulling",
+   "Variable speed adjustment",
+   "Motor and torque protection",
+   "380 V three-phase industrial power"
+  ],
+  "specs": [
+   [
+    "Outer drum volume",
+    "1,350 L (approx. 600–700 kg walnuts)"
+   ],
+   [
+    "Hulling system",
+    "Twin horizontal drums, continuous"
+   ],
+   [
+    "Controls",
+    "Variable speed"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Protection",
+    "Motor and torque protection"
+   ]
+  ]
+ },
+ "PRE3": {
+  "short": "PRE 3 horizontal walnut pre-washer with a 1,350 L drum. Softens the green husk and removes leaves, stones and twigs before the huller, on 380 V power.",
+  "body": [
+   "Clean input makes for better hulling. The PRE 3 is a horizontal walnut washing unit that sits in front of the huller in a processing line. It softens the green husk before hulling and cleans off leaves, small stones and twigs that come in with the harvest.",
+   "It is designed as the pre-treatment unit for the MAGNUM 3 and MAGNUM 2 horizontal walnut hullers. The drum has a volume of 1,350 litres, and motor and torque protection guard the drive. Power comes from a 380 V three-phase industrial supply.",
+   "For plants running continuous green husk removal, this walnut pre-washer helps the huller downstream work on softer husk and less foreign material, so the hulling stage receives a cleaner, more uniform feed."
+  ],
+  "features": [
+   "1,350 L horizontal drum",
+   "Softens the green husk before hulling",
+   "Removes leaves, small stones and twigs",
+   "Pre-treatment unit for MAGNUM 2 and MAGNUM 3",
+   "380 V three-phase, motor and torque protection"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "1,350 L"
+   ],
+   [
+    "Function",
+    "Pre-washing and husk softening"
+   ],
+   [
+    "Compatible with",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Protection",
+    "Motor and torque protection"
+   ]
+  ]
+ },
+ "VB180": {
+  "short": "Walnut harvest and hulling set: Vibrope rope tree shaker on tractor PTO plus CKS130180EKO 180-litre walnut huller for about 100–120 kg per batch.",
+  "body": [
+   "This set pairs a walnut harvester with a walnut huller, so a grower can bring the crop down and remove the green husk with matched equipment. It consists of two separate machines.",
+   "The Vibrope is a rope-type tree shaker that takes its power from the tractor PTO, with a shaking stroke of 10 cm. It shakes the walnuts from the tree without anyone having to climb or beat the branches.",
+   "The second machine is the CKS130180EKO, a 180-litre grater walnut huller. Its drum is lined with 1.2 mm ST37 steel graters, takes about 100 to 120 kg of walnuts per batch and turns at a speed suited to walnuts in general, so local and imported varieties are hulled gently. It runs on 220 V household power with motor protection. Together they suit family orchards that want to mechanise both harvesting and green husk removal."
+  ],
+  "features": [
+   "Vibrope rope tree shaker on tractor PTO",
+   "Shaker stroke of 10 cm",
+   "CKS130180EKO huller, 180 L drum",
+   "About 100–120 kg of walnuts per batch",
+   "Huller on 220 V with motor protection"
+  ],
+  "specs": [
+   [
+    "Huller",
+    "CKS130180EKO, 180 L, 1.2 mm steel graters"
+   ],
+   [
+    "Huller power",
+    "220 V single-phase"
+   ],
+   [
+    "Shaker",
+    "Vibrope rope shaker"
+   ],
+   [
+    "Shaker drive",
+    "Tractor PTO"
+   ],
+   [
+    "Shaking stroke",
+    "10 cm"
+   ]
+  ]
+ },
+ "USTA1": {
+  "short": "Walnut harvest and hulling set: Vibrope Master HM600M tree shaker with 6/8/12 cm stroke and Nutmec280ED2 walnut huller, about 160–200 kg per batch.",
+  "body": [
+   "This set covers the two main jobs of the walnut harvest. The first machine is the Vibrope Master HM600M, a heavy-model rope tree shaker driven from the tractor PTO. Its shaking stroke can be set to 6, 8 or 12 cm, and it weighs 76 kg.",
+   "The second machine is the Nutmec280ED2, a professional walnut huller with a 280-litre drum, mixer and steel blades. It hulls about 160 to 200 kg of walnuts per batch, with a Fuji electronic control drive for precise speed adjustment, a timer, and torque control with motor protection. The huller runs on 220 V household electricity.",
+   "Shake the trees, collect the walnuts and hull them on the same day: buying both together gives a professional grower a matched harvest-to-hulling setup for green husk removal at scale."
+  ],
+  "features": [
+   "Vibrope Master HM600M rope tree shaker",
+   "Shaking stroke adjustable to 6, 8 or 12 cm",
+   "Nutmec280ED2 huller, about 160–200 kg per batch",
+   "Fuji drive, variable speed and timer",
+   "Shaker on tractor PTO, huller on 220 V"
+  ],
+  "specs": [
+   [
+    "Huller",
+    "Nutmec280ED2, 280 L, steel blades, 2× speed"
+   ],
+   [
+    "Huller power",
+    "220 V single-phase"
+   ],
+   [
+    "Shaker",
+    "Vibrope Master HM600M"
+   ],
+   [
+    "Shaker drive",
+    "Tractor PTO"
+   ],
+   [
+    "Shaking stroke",
+    "6 / 8 / 12 cm adjustable"
+   ],
+   [
+    "Shaker weight",
+    "76 kg"
+   ]
+  ]
+ },
+ "BKS130E": {
+  "short": "Electric almond hulling machine rated at 400–800 kg per hour. Rubber and metal scrapers strip the green hull from local and imported almond varieties.",
+  "body": [
+   "Fresh almonds come off the tree wrapped in a green hull that has to go before the nuts can dry. The BKS130E almond huller handles this step on ordinary 220 V household power, so it can stand in a barn, a packing shed or a courtyard without any three-phase installation.",
+   "Inside, the hulling system pairs rubber scrapers with metal scrapers, and the two work together to separate the green hull from the almond quickly and reliably. Rubber gives a softer contact and metal a firmer one, so the hull is removed while the almond itself is handled with care.",
+   "Average capacity is 400 to 800 kg per hour, depending on the crop. That range suits small and mid-size growers as well as professional producers who want a plug-in almond hulling machine for local and imported varieties alike."
+  ],
+  "features": [
+   "400–800 kg per hour average capacity",
+   "Rubber and metal scrapers working together",
+   "Suits local and imported almond varieties",
+   "Runs on 220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "400–800 kg/h"
+   ],
+   [
+    "Hulling system",
+    "Rubber and metal scrapers"
+   ],
+   [
+    "Varieties",
+    "Local and imported almonds"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "BKS130T": {
+  "short": "Tractor-driven almond huller that removes the green hull from 600–900 kg of almonds per hour, powered from the PTO with no electrical connection needed.",
+  "body": [
+   "Many almond orchards have a tractor at hand long before they have a power line. The BKS130T takes its drive from the tractor PTO, which means the almond huller can work wherever the tractor can reach, including the edge of the orchard on harvest day.",
+   "Average throughput is 600 to 900 kg of green almonds per hour. As with any huller, the real figure depends on the condition of the crop: ripeness and how firmly the hull sits on the shell both play a part.",
+   "The design is compact and mechanically simple, which keeps day-to-day handling and maintenance easy during the short, busy hulling season. For growers who want green hull removal without investing in electrical infrastructure, it is a practical way to move from hand work to a machine."
+  ],
+  "features": [
+   "600–900 kg per hour, depending on the crop",
+   "Driven from the tractor PTO",
+   "Compact frame, easy to maintain",
+   "No mains electricity required"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "600–900 kg/h (depends on the crop)"
+   ],
+   [
+    "Drive",
+    "Tractor PTO"
+   ]
+  ]
+ },
+ "BKS3000": {
+  "short": "Twin-drum almond hulling machine for 2,500–3,500 kg of green almonds per hour, driven by a 5.5 kW motor on 380 V three-phase industrial power.",
+  "body": [
+   "The BKS3000 is built for volume. Two hulling drums work at the same time, and flexible rubber fingers inside them peel the green hull away from the almond. The result is an almond hulling machine with an average capacity of 2,500 to 3,500 kg per hour, with the exact figure depending on the crop.",
+   "It handles a wide range of almond varieties, local and imported, which matters for processors who buy in from several growers during the season. Power comes from a 5.5 kW motor on 380 V three-phase supply, so it belongs in a processing plant, a cooperative or a large farm with an industrial connection.",
+   "In a processing line, the BKS3000 sits at the front: green almonds go in, and hulled nuts come out ready for drying and further handling. Its twin-drum layout is the key difference from the single-phase and tractor-driven models in the range."
+  ],
+  "features": [
+   "2,500–3,500 kg per hour average capacity",
+   "Two hulling drums working simultaneously",
+   "Flexible rubber fingers for hull removal",
+   "5.5 kW motor, 380 V three-phase"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "2,500–3,500 kg/h (depends on the crop)"
+   ],
+   [
+    "Hulling system",
+    "Twin drums"
+   ],
+   [
+    "Motor power",
+    "5.5 kW"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ]
+  ]
+ },
+ "FAM350": {
+  "short": "Electric hazelnut thresher and cleaning machine for 150–350 kg per hour. Separates hazelnuts from husk, stones and dust and removes empty nuts.",
+  "body": [
+   "Harvested hazelnuts often arrive mixed with husk, small stones and dust, and a share of them are empty. The FAM350 hazelnut cleaning machine separates all of that, leaving clean nuts ready for drying or sale.",
+   "Average working capacity is 150 to 350 kg per hour. It runs on 220 V household electricity, so a grower can set it up in a shed or yard without an industrial connection.",
+   "The machine is compact: 140 cm high, 93 cm wide and 80 cm long, with a weight of 140 kg. Because it takes up little floor space, it is a sensible hazelnut thresher for family orchards and small producers who want to replace hand sorting with a machine that also removes empty hazelnuts reliably."
+  ],
+  "features": [
+   "150–350 kg per hour average capacity",
+   "Removes husk, stones and dust",
+   "Separates empty hazelnuts",
+   "220 V single-phase household power",
+   "140 × 93 × 80 cm, 140 kg"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "150–350 kg/h"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Dimensions (H × W × L)",
+    "140 × 93 × 80 cm"
+   ],
+   [
+    "Weight",
+    "140 kg"
+   ]
+  ]
+ },
+ "FKS100": {
+  "short": "Compact pistachio hulling machine with an 80-litre steel-grater drum. Removes the red outer skin from Antep and Siirt pistachios on 220 V power.",
+  "body": [
+   "Pistachios need their soft red outer skin removed soon after harvest. The FKS100 pistachio hulling machine does this in an 80-litre drum lined with steel graters, working on red-skinned nuts as well as clustered pistachios still on the stem and green (boz) pistachios.",
+   "It runs on 220 V household electricity and has motor protection built in, so it can be used in a farm building or a small processing room without special wiring. The compact design keeps the footprint small and the machine easy to handle.",
+   "This makes it a good match for growers of Antep and Siirt type pistachios who currently hull by hand or rely on a contractor, and who want their own pistachio huller to process the crop on their own schedule."
+  ],
+  "features": [
+   "80 L drum with steel graters",
+   "For red, clustered and green pistachios",
+   "Motor overload protection",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Drum volume",
+    "80 L"
+   ],
+   [
+    "Hulling system",
+    "Steel graters"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor overload protection"
+   ]
+  ]
+ }
 }

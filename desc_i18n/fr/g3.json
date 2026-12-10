@@ -1,0 +1,2450 @@
+{
+ "KDM505P": {
+  "name": "KDM505P – Châssis porte-outil léger pour tondeuse et balayeuse (deux vérins)",
+  "short": "Châssis porte-outil léger KDM505P à deux vérins hydrauliques, conçu pour porter une tondeuse et une balayeuse de branches dans les rangs de verger et de vigne.",
+  "body": [
+   "Le KDM505P est la version à deux vérins du châssis porte-outil léger KDM505. Il maintient une tondeuse ou une balayeuse sur le côté du tracteur : un seul châssis gère ainsi l’herbe en été et les bois de taille après la taille d’hiver.",
+   "Le second vérin hydraulique apporte un mouvement supplémentaire pour placer la tête de travail. Ce réglage en plus compte dans les rangs où l’écartement des troncs, le niveau du sol ou la hauteur de la végétation varient, et où la tondeuse ou la brosse doit être positionnée plus finement qu’avec un châssis à un seul vérin."
+  ],
+  "features": [
+   "Deux vérins hydrauliques pour positionner la tête",
+   "Châssis porte-outil léger",
+   "Porte les tondeuses pour tracteur",
+   "Porte les balayeuses de branches"
+  ],
+  "specs": [
+   [
+    "Vérins",
+    "2"
+   ]
+  ]
+ },
+ "KDM505T": {
+  "name": "KDM505T – Jeu de roues de stabilisation en acier pour châssis KDM505 et ROTO",
+  "short": "Jeu de roues de stabilisation en acier pour châssis KDM505 et ROTO : il soutient l’extrémité du châssis pour que l’outil garde une hauteur de travail régulière.",
+  "body": [
+   "Ce jeu de roues de stabilisation en acier s’adapte aux châssis porte-outils KDM505 et ROTO. Il soutient l’extrémité extérieure du châssis, là où travaille l’outil, et permet à celui-ci de suivre le sol à hauteur constante au lieu de piquer ou de se soulever dans les rangs irréguliers.",
+   "Monter ces roues est une amélioration pratique pour les producteurs qui travaillent de longs rangs au sol variable, ou qui veulent un résultat plus régulier avec la tondeuse, la balayeuse ou la tête de binage."
+  ],
+  "features": [
+   "Roues de stabilisation en acier",
+   "Compatible avec le châssis KDM505",
+   "Compatible avec le châssis ROTO",
+   "Aide à garder une hauteur de travail régulière"
+  ],
+  "specs": [
+   [
+    "Compatible avec",
+    "Châssis KDM505, ROTO"
+   ]
+  ]
+ },
+ "KDM600": {
+  "name": "Capamatik – Module intercep pour chisels et cultivateurs",
+  "short": "Capamatik, module intercep pour chisels et cultivateurs : une lame de 50 cm guidée par palpeur qui travaille entre les arbres, avec un débit hydraulique de 15 L/min.",
+  "body": [
+   "La plupart des producteurs possèdent déjà un chisel ou un cultivateur qui travaille bien l’inter-rang mais ne peut pas s’approcher des troncs. Capamatik comble ce manque. Ce module intercep se fixe sur l’outil existant et ajoute une lame de 50 cm pour la bande entre les arbres : l’inter-rang et le rang sont ainsi travaillés en un seul passage.",
+   "Un bras palpeur détecte chaque tronc et un vérin hydraulique simple effet écarte la lame, puis la laisse revenir dans le rang. L’énergie vient de l’hydraulique du tracteur, avec un besoin modeste : 15 L/min de débit d’huile. Il s’adapte donc à pratiquement toutes les marques et tous les modèles de tracteurs, sans pompe supplémentaire.",
+   "Dans les vergers où le binage manuel autour des arbres demande trop de main-d’œuvre, cette lame de désherbage intercep permet de mécaniser le travail avec le matériel dont vous disposez déjà."
+  ],
+  "features": [
+   "Se monte sur les chisels et cultivateurs existants",
+   "Lame de binage intercep de 50 cm",
+   "Vérin de palpeur simple effet",
+   "Fonctionne avec un débit hydraulique tracteur de 15 L/min",
+   "Travaille le rang et l’inter-rang ensemble"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "15 L/min"
+   ],
+   [
+    "Palpeur",
+    "Vérin simple effet"
+   ],
+   [
+    "Longueur de lame",
+    "50 cm"
+   ]
+  ]
+ },
+ "KDMSETYAP": {
+  "name": "Intercep Eco (à composer avec les outils de votre choix)",
+  "short": "Composez votre intercep Eco : un châssis à palpeur de 160–260 cm de portée, équipé des disques, buttoirs, lames de désherbage ou charrue dont vos rangs ont besoin.",
+  "body": [
+   "Il n’existe pas deux vergers organisés de la même façon. L’écartement des arbres, les piquets de vigne, le type de sol et la taille du tracteur changent les outils pertinents. Cet intercep Eco se configure à la commande : on part du châssis à palpeur et on choisit les outils adaptés à ses rangs.",
+   "Les options comprennent des trains de 3, 4 et 5 disques, des buttoirs à 2 et 3 corps, des lames courtes et longues de coupe des racines d’adventices et un jeu de charrue. Le bras travaille de 160 à 260 cm à droite de l’axe du tracteur, et un vérin de palpeur double effet fait contourner chaque tronc à l’outil puis le ramène dans le rang : vous travaillez le sol au plus près des plants sans qu’une seconde personne marche à côté.",
+   "Côté tracteur, il faut au moins 2 sorties hydrauliques ; 4 sont recommandées pour utiliser la fonction vérin. La valve du palpeur hydraulique est garantie 4 ans et les pièces mécaniques 1 an."
+  ],
+  "features": [
+   "Configuré avec les outils que vous choisissez",
+   "Palpeur hydraulique double effet",
+   "Portée du bras de 160–260 cm depuis l’axe du tracteur",
+   "2 sorties hydrauliques minimum, 4 recommandées",
+   "Garantie 4 ans sur la valve du palpeur, 1 an sur la mécanique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ]
+  ]
+ },
+ "KDR100": {
+  "name": "ROTO KDR100 – Châssis à palpeur pour intercep (sans outils)",
+  "short": "Châssis à palpeur ROTO KDR100 pour intercep, livré sans outils. Palpeur double effet, portée du bras de 160–260 cm et besoin hydraulique de 30 L/min.",
+  "body": [
+   "Le KDR100 est le châssis à palpeur ROTO nu, la base sur laquelle se construit un intercep complet. Il convient aux producteurs qui savent déjà quels outils ils veulent, ou qui prévoient d’ajouter des outils au fil du temps plutôt que d’acheter un ensemble figé.",
+   "Le bras atteint 160–260 cm à droite de l’axe du tracteur. Lorsque le bras palpeur touche un tronc ou un piquet, le vérin double effet écarte l’outil et le ramène dans le rang une fois l’obstacle passé. Le travail du sol peut donc se faire au plus près des plants sans blesser l’écorce ni les racines.",
+   "Côté tracteur, le châssis demande un débit d’huile hydraulique de 30 L/min et au moins 2 sorties hydrauliques ; 4 sont recommandées pour le vérin d’extension. Le système de palpeur est garanti 4 ans."
+  ],
+  "features": [
+   "Châssis à palpeur nu, outils non inclus",
+   "Palpeur hydraulique double effet",
+   "Portée de 160–260 cm depuis l’axe du tracteur",
+   "Débit hydraulique requis de 30 L/min",
+   "Garantie 4 ans sur le système de palpeur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Besoin hydraulique",
+    "180 bar, 30 L/min, 2 sorties"
+   ],
+   [
+    "Palpeur",
+    "Vérin double effet"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Outils",
+    "Non inclus"
+   ]
+  ]
+ },
+ "KDR101": {
+  "name": "Intercep Roto (ensemble avec fraise à disques)",
+  "short": "Intercep ROTO livré avec un module de fraise à disques. Palpeur double effet, levier de commande à 3 fonctions et portée de 160–260 cm pour les rangs de verger.",
+  "body": [
+   "Cet ensemble ROTO arrive prêt à travailler : le châssis d’intercep à palpeur est livré équipé d’une fraise à disques pour ameublir le sol et couper les adventices sur le rang.",
+   "La commande se fait par un levier à 3 fonctions, qui donne à l’opérateur un pilotage simple et précis de la machine. Le bras atteint 160–260 cm à droite de l’axe du tracteur, et le vérin de palpeur double effet fait contourner chaque tronc au disque avant de le ramener dans le rang.",
+   "Le tracteur doit fournir 180 bar de pression, 30 L/min de débit d’huile et 2 sorties hydrauliques. Le châssis accepte aussi d’autres outils en option, dont des trains de 3 et 4 disques, des buttoirs à 2 et 3 corps, un module à lame et une tondeuse pour tracteur. La valve du palpeur hydraulique est garantie 4 ans et les pièces mécaniques 1 an."
+  ],
+  "features": [
+   "Fraise à disques incluse",
+   "Levier de commande à 3 fonctions",
+   "Vérin de palpeur double effet",
+   "Demande 180 bar, 30 L/min, 2 sorties",
+   "Garantie 4 ans sur la valve du palpeur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Besoin hydraulique",
+    "180 bar, 30 L/min, 2 sorties"
+   ],
+   [
+    "Palpeur",
+    "Vérin double effet"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ]
+  ]
+ },
+ "KDR101S": {
+  "name": "Ensemble intercep rotatif Roto et tondeuse pour tracteur",
+  "short": "Intercep rotatif ROTO avec tondeuse pour tracteur KDR203 : un seul châssis à palpeur pour travailler le sol au printemps et maîtriser l’herbe sur le rang.",
+  "body": [
+   "Beaucoup de vergers demandent deux travaux différents sur le rang : le travail du sol en début de saison, puis la tonte quand l’herbe prend le dessus. Cet ensemble couvre les deux avec un seul châssis à palpeur. Il associe l’intercep ROTO KDR101 et la tondeuse pour tracteur KDR203.",
+   "Changez d’outil sur le même châssis en gardant les mêmes commandes. Un levier à 3 fonctions pilote la machine, le bras atteint 160–260 cm à droite de l’axe du tracteur, et le palpeur double effet fait contourner les troncs et les piquets à la tête de travail.",
+   "Le tracteur doit fournir 180 bar, 30 L/min de débit d’huile et 2 sorties hydrauliques. Le châssis accepte en option des trains de 3 et 4 disques, des buttoirs et un module à lame. La garantie est de 4 ans sur la valve du palpeur hydraulique et de 1 an sur les pièces mécaniques."
+  ],
+  "features": [
+   "Intercep KDR101 et tondeuse KDR203 en un seul ensemble",
+   "Travaille le sol et tond avec un seul châssis",
+   "Levier de commande à 3 fonctions",
+   "Portée du bras de 160–260 cm",
+   "Garantie 4 ans sur la valve du palpeur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Besoin hydraulique",
+    "180 bar, 30 L/min, 2 sorties"
+   ],
+   [
+    "Palpeur",
+    "Vérin double effet"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ],
+   [
+    "Inclus",
+    "Intercep ROTO KDR101, tondeuse KDR203"
+   ]
+  ]
+ },
+ "KDR20140": {
+  "name": "KDR20140 – Fraise verticale pour châssis à palpeur Roto (diamètre 40 cm)",
+  "short": "Fraise rotative verticale KDR20140 avec rotor de 40 cm pour le châssis à palpeur ROTO. Recommandée pour les tracteurs de moins de 70 ch dans les rangs de verger.",
+  "body": [
+   "Le KDR20140 est un module de fraise rotative verticale pour le châssis d’intercep à palpeur ROTO. Ses dents tournent autour d’un axe vertical pour émietter le sol et enfouir les adventices autour des arbres et des ceps.",
+   "Il s’agit de la version de 40 cm de diamètre. C’est le modèle à choisir si votre tracteur fait moins de 70 ch ; à partir de 70 ch, le modèle à rotor plus grand de la même série est recommandé. Le module fonctionne uniquement sur le châssis ROTO."
+  ],
+  "features": [
+   "Rotor de 40 cm de diamètre",
+   "Dents verticales pour le travail du sol sur le rang",
+   "Recommandée pour les tracteurs de moins de 70 ch",
+   "Compatible avec le châssis à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Diamètre du rotor",
+    "40 cm"
+   ],
+   [
+    "Tracteur recommandé",
+    "Tracteurs de moins de 70 ch"
+   ],
+   [
+    "Compatible avec",
+    "Châssis à palpeur ROTO"
+   ]
+  ]
+ },
+ "KDR20150": {
+  "name": "KDR20150 – Fraise verticale pour châssis à palpeur Roto (diamètre 50 cm)",
+  "short": "Fraise rotative verticale KDR20150 avec rotor de 50 cm pour le châssis à palpeur ROTO. Émiette le sol autour des troncs ; recommandée à partir de 70 ch.",
+  "body": [
+   "Les tracteurs plus puissants peuvent entraîner un rotor plus large, et le KDR20150 est conçu pour eux. Cette fraise rotative verticale se monte sur le châssis à palpeur ROTO et travaille le sol autour des arbres et des ceps, en cassant les mottes et en enfouissant les adventices.",
+   "Le modèle de 50 cm de diamètre est recommandé pour les tracteurs de 70 ch et plus. Si votre tracteur est moins puissant, choisissez plutôt la version de 40 cm."
+  ],
+  "features": [
+   "Rotor de 50 cm de diamètre",
+   "Dents verticales pour travailler autour des troncs",
+   "Recommandée pour les tracteurs de 70 ch et plus",
+   "Compatible avec le châssis à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Diamètre du rotor",
+    "50 cm"
+   ],
+   [
+    "Tracteur recommandé",
+    "Tracteurs de 70 ch et plus"
+   ],
+   [
+    "Compatible avec",
+    "Châssis à palpeur ROTO"
+   ]
+  ]
+ },
+ "KDR202": {
+  "name": "KDR202 – Jeu de lames pour intercep Roto",
+  "short": "Jeu de lames bineuses KDR202 pour l’intercep ROTO. Les lames coupent les adventices juste sous la surface sur le rang, sans retourner le sol.",
+  "body": [
+   "Quand les adventices sont jeunes et que le sol n’a pas besoin d’un travail profond, une lame suffit souvent sur le rang. Le jeu de lames KDR202 se monte sur l’intercep à palpeur ROTO et tranche les adventices juste sous la surface.",
+   "La lame travaille sous la surface sans retourner le sol. Le palpeur ROTO guide la lame autour des troncs et la ramène dans le rang."
+  ],
+  "features": [
+   "Jeu de lames bineuses",
+   "Coupe superficielle des adventices",
+   "Ne retourne pas le sol",
+   "Compatible avec l’intercep à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Lame bineuse"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur ROTO"
+   ]
+  ]
+ },
+ "KDR203": {
+  "name": "KDR203 – Tondeuse pour tracteur compatible Roto et KM1",
+  "short": "Tondeuse intercep KDR203 pour porte-outils ROTO et KM1. Tondeuse hydraulique qui coupe l’herbe et les adventices le long des rangs de verger et de vigne.",
+  "body": [
+   "La KDR203 transforme un porte-outil ROTO ou KM1 en tondeuse hydraulique pour le rang. Elle coupe l’herbe et les adventices le long et entre les arbres et les ceps, là où une tondeuse d’inter-rang classique ne peut pas aller.",
+   "Elle fonctionne avec l’hydraulique du tracteur, ou avec un châssis porte-outil équipé de son propre distributeur hydraulique. Les producteurs qui possèdent un intercep ROTO peuvent utiliser le même châssis pour la tonte une fois la saison de travail du sol terminée."
+  ],
+  "features": [
+   "Tondeuse hydraulique pour le rang",
+   "Compatible avec le châssis ROTO",
+   "Compatible avec le châssis KM1",
+   "Fonctionne avec l’hydraulique du tracteur ou du porte-outil"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur ou châssis porte-outil avec distributeur hydraulique"
+   ],
+   [
+    "Compatible avec",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDRS4": {
+  "name": "KDRS4 – Machine à 2 vérins pour buttage et désherbage sur le rang",
+  "short": "Machine KDRS4 de buttage et de désherbage sur le rang à 2 vérins hydrauliques. Buttes régulières le long des rangs de verger et de vigne, portée 160–260 cm.",
+  "body": [
+   "La KDRS4 a été développée pour deux travaux souvent liés en verger et en vigne : former une butte de terre le long du rang et y maîtriser les adventices. Un buttoir à 4 disques ramène la terre vers les plants et forme une butte régulière et uniforme, tandis qu’une roue de réglage de profondeur aide à garder une profondeur de travail constante.",
+   "Deux vérins hydrauliques déplacent l’unité de travail, et le bras travaille de 160 à 260 cm à droite de l’axe du tracteur. Le tracteur doit disposer d’au moins 2 sorties hydrauliques ; 4 sont recommandées pour la fonction vérin.",
+   "Le châssis accepte aussi des outils en option, pour utiliser la même machine en dehors de la saison de buttage : la tondeuse pour tracteur KDR203, les balayeuses de branches KDM300 et KDM300EKO et la bineuse à étoiles KS100 Star."
+  ],
+  "features": [
+   "Buttage et désherbage en un seul passage",
+   "Buttoir à 4 disques pour des buttes uniformes",
+   "2 vérins hydrauliques",
+   "Portée de 160–260 cm depuis l’axe du tracteur",
+   "Tondeuse, balayeuse de branches et bineuse à étoiles en option"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées)"
+   ],
+   [
+    "Portée",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Options",
+    "Tondeuse KDR203, balayeuse KDM300 / KDM300EKO, bineuse à étoiles KS100"
+   ]
+  ]
+ },
+ "KRD2": {
+  "name": "KRD2 – Module à 2 disques pour intercep ROTO",
+  "short": "Module à 2 disques KRD2 pour l’intercep à palpeur ROTO. Un train de disques étroit pour les vergers nains et les vignes à rangs serrés.",
+  "body": [
+   "Le KRD2 est le module à disques le plus étroit de la gamme ROTO : un train de 2 disques qui ameublit le sol et coupe les adventices dans la bande entre les arbres ou les ceps.",
+   "Sa largeur de travail compacte explique pourquoi il est recommandé pour les vergers nains et les vignes à faible distance de plantation, où un train plus large serrerait les plants. Il se monte sur l’intercep à palpeur ROTO."
+  ],
+  "features": [
+   "Train de 2 disques pour rangs étroits",
+   "Ameublit le sol et coupe les adventices sur le rang",
+   "Pour vergers nains et vignes serrées",
+   "Compatible avec l’intercep à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "2"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Roto"
+   ],
+   [
+    "Utilisation",
+    "Vergers nains et rangs de vigne serrés"
+   ]
+  ]
+ },
+ "KRD3": {
+  "name": "KRD3 – Module à 3 disques pour intercep ROTO",
+  "short": "Module à 3 disques KRD3 pour l’intercep à palpeur ROTO. Il ameublit le sol et coupe les adventices dans les vergers nains et les vignes à rangs étroits.",
+  "body": [
+   "Avec ses 3 disques, le KRD3 est le module à disques de taille intermédiaire pour l’intercep à palpeur ROTO. Il travaille la bande de sol sous les arbres, en cassant la croûte de surface et en coupant les adventices au passage.",
+   "Le KRD3 est recommandé pour les vergers nains et les vignes à plantation serrée, lorsque l’on veut un peu plus de largeur de travail que le plus petit train sans serrer les plants."
+  ],
+  "features": [
+   "Train de 3 disques pour plantations serrées",
+   "Casse la croûte et coupe les adventices",
+   "Pour vergers nains et vignes étroites",
+   "Compatible avec l’intercep à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "3"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Roto"
+   ],
+   [
+    "Utilisation",
+    "Vergers nains et vignes étroites"
+   ]
+  ]
+ },
+ "KRD5": {
+  "name": "KRD5 – Module à 5 disques pour intercep ROTO",
+  "short": "Module à 5 disques KRD5 pour l’intercep ROTO. Un train large pour vergers classiques, oliveraies et plantations de noyers, d’amandiers et de pistachiers.",
+  "body": [
+   "Des arbres largement espacés laissent une bande large à travailler, et le KRD5 est dimensionné pour cela. Ce train de 5 disques se monte sur l’intercep à palpeur ROTO et ameublit le sol tout en coupant les adventices autour des arbres.",
+   "C’est le module à disques recommandé pour les vergers en plantation classique, les oliveraies et les vergers de fruits à coque comme le noyer, l’amandier et le pistachier, où les disques supplémentaires couvrent plus de surface à chaque passage."
+  ],
+  "features": [
+   "Train de 5 disques pour une bande plus large",
+   "Pour oliviers, noyers, amandiers et pistachiers",
+   "Adapté aux écartements classiques",
+   "Compatible avec l’intercep à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Disques",
+    "5"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Roto"
+   ],
+   [
+    "Utilisation",
+    "Vergers classiques, oliviers, noyers, amandiers et pistachiers"
+   ]
+  ]
+ },
+ "KRDK2": {
+  "name": "KRDK2 – Buttoir à 2 corps pour intercep ROTO",
+  "short": "Buttoir à 2 corps KRDK2 pour l’intercep à palpeur ROTO. Il ramène la terre vers le rang pour former une butte autour de chaque arbre ou de chaque cep.",
+  "body": [
+   "Le buttage ramène la terre meuble du côté de l’inter-rang vers les plants et l’accumule au pied des arbres et des ceps. Le buttoir KRDK2 réalise ce travail avec 2 corps de buttage montés sur l’intercep à palpeur ROTO.",
+   "Le palpeur ROTO permet au buttoir de travailler près des troncs et de les contourner : la butte est ainsi formée sur toute la longueur du rang, et pas seulement entre les plants."
+  ],
+  "features": [
+   "2 corps de buttage",
+   "Forme des buttes le long du rang",
+   "Travaille près des troncs grâce au palpeur",
+   "Compatible avec l’intercep à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Corps",
+    "2"
+   ],
+   [
+    "Compatible avec",
+    "Intercep à palpeur Roto"
+   ]
+  ]
+ },
+ "KS100": {
+  "name": "KS100 Star – Bineuse à étoiles pour verger et vigne",
+  "short": "Bineuse à étoiles KS100 Star pour verger et vigne, avec bras télescopique de 160–260 cm. Elle nettoie le rang et couvre environ 8–14 ha par jour.",
+  "body": [
+   "La KS100 Star est une bineuse à étoiles autonome pour les producteurs qui veulent garder propres les rangs d’arbres et de vigne sans châssis à palpeur complet. Elle se monte sur le tracteur et travaille la bande sous les plants pendant que vous roulez dans l’inter-rang.",
+   "Les roues en étoile roulent dans la couche superficielle du sol, la remuent et arrachent les jeunes adventices avant qu’elles ne s’installent. Le travail étant superficiel, elle convient à des passages réguliers pendant la saison plutôt qu’à un seul travail profond.",
+   "Le bras est télescopique, réglable de 160 à 260 cm : la même machine s’adapte à différents écartements de rangs, en verger comme en vigne. Le rendement journalier dépend de la longueur des rangs et de la vitesse, mais environ 80–140 décares (soit 8–14 ha) par jour est une valeur courante."
+  ],
+  "features": [
+   "Binage du rang par roues en étoile",
+   "Bras télescopique de 160–260 cm",
+   "Environ 8–14 ha (80–140 décares) par jour",
+   "Machine autonome portée par le tracteur"
+  ],
+  "specs": [
+   [
+    "Portée",
+    "160–260 cm, télescopique"
+   ],
+   [
+    "Rendement journalier",
+    "Environ 8–14 ha"
+   ],
+   [
+    "Entraînement",
+    "Tracteur"
+   ]
+  ]
+ },
+ "KS101": {
+  "name": "KS101 – Module bineuse à étoiles compatible Roto",
+  "short": "Module bineuse à étoiles KS101 pour le châssis ROTO. Ses roues en étoile cassent la croûte et arrachent les jeunes adventices sur le rang, en verger et en vigne.",
+  "body": [
+   "Le module bineuse à étoiles KS101 s’adapte au châssis d’intercep ROTO et ajoute le désherbage par roues en étoile à la machine qui porte déjà vos disques, buttoirs ou fraise.",
+   "Les roues en étoile roulent le long du rang et remuent la couche superficielle : elles déracinent les jeunes adventices et cassent la croûte sans travail profond. C’est un bon outil pour des passages légers et fréquents entre des travaux plus lourds sur le même châssis ROTO."
+  ],
+  "features": [
+   "Module bineuse à roues en étoile",
+   "Casse la croûte de surface",
+   "Déracine les jeunes adventices",
+   "Compatible avec le châssis à palpeur ROTO"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Bineuse à étoiles"
+   ],
+   [
+    "Compatible avec",
+    "Châssis à palpeur ROTO"
+   ]
+  ]
+ },
+ "ROTOSETYAP": {
+  "name": "Intercep Roto (à composer avec les outils de votre choix)",
+  "short": "Composez votre intercep ROTO : un châssis à palpeur de 160–260 cm de portée, équipé des disques, buttoirs, lames ou du jeu de charrue dont votre verger a besoin.",
+  "body": [
+   "Le châssis ROTO sert de plateforme aussi bien aux outils passifs, comme les disques et les buttoirs, qu’aux outils animés comme les fraises rotatives et les tondeuses. Au lieu d’acheter un ensemble figé, vous définissez votre intercep en fonction de votre culture, de la largeur des rangs et de votre tracteur.",
+   "Les outils disponibles comprennent des trains de 3, 4 et 5 disques, des buttoirs à 2 et 3 corps, des lames courtes et longues de coupe des racines d’adventices et un jeu de charrue. Quel que soit l’outil monté, le palpeur hydraulique suit le rang : lorsqu’il touche un tronc ou un piquet, l’outil s’écarte puis revient, et le sol est travaillé au plus près de chaque plant.",
+   "Le bras atteint 160–260 cm à droite de l’axe du tracteur. Le tracteur doit disposer d’au moins 2 sorties hydrauliques, et 4 sont recommandées pour la fonction vérin. La garantie est de 4 ans sur la valve du palpeur hydraulique et de 1 an sur les pièces mécaniques."
+  ],
+  "features": [
+   "Fabriqué à la commande avec les outils de votre choix",
+   "Porte des outils passifs et animés",
+   "Palpeur hydraulique de tronc",
+   "Portée de 160–260 cm depuis l’axe du tracteur",
+   "Garantie 4 ans sur la valve du palpeur, 1 an sur la mécanique"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées pour le vérin d’extension)"
+   ],
+   [
+    "Portée du bras",
+    "160–260 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Garantie",
+    "4 ans sur la valve du palpeur hydraulique, 1 an sur la mécanique"
+   ]
+  ]
+ },
+ "X75L": {
+  "name": "X75L – Tarière de plantation pour perceuse, modèle long",
+  "short": "Tarière de plantation longue X75L pour perceuse sans fil. 7,5 cm de large et 45 cm de long pour des trous plus profonds : plants, jeunes arbres et bulbes au jardin.",
+  "body": [
+   "Fixez la X75L dans le mandrin d’une perceuse sans fil et vous obtenez une tarière de plantation qui creuse des trous nets avec moins d’effort qu’un transplantoir. Elle mesure 7,5 cm de large et 45 cm de long : elle va plus profond que la version courte, ce qui aide pour les jeunes arbres et les gros bulbes.",
+   "Utilisez-la pour les plants, les légumes, les fleurs et d’autres végétaux lorsqu’il y a beaucoup de trous à faire. Une perceuse sans fil de 14 V ou plus est recommandée pour un travail fluide. Fabriquée en Turquie."
+  ],
+  "features": [
+   "7,5 cm de diamètre",
+   "45 cm de long pour des trous plus profonds",
+   "Pour perceuses sans fil, 14 V ou plus recommandé",
+   "Pour plants, légumes et fleurs"
+  ],
+  "specs": [
+   [
+    "Diamètre",
+    "7,5 cm"
+   ],
+   [
+    "Longueur",
+    "45 cm"
+   ],
+   [
+    "Alimentation",
+    "Perceuse, 14 V ou plus recommandé"
+   ]
+  ]
+ },
+ "X75S": {
+  "name": "X75S – Tarière de plantation pour perceuse, modèle court",
+  "short": "Tarière de plantation courte X75S pour perceuse sans fil. 7,5 cm de large, 25 cm de long : des trous nets pour plants, fleurs et légumes en massif et en pot.",
+  "body": [
+   "Repiquer une plaque de plants à la main est un travail lent. La tarière de plantation X75S se monte sur une perceuse sans fil et perce un trou net de 7,5 cm à chaque poussée : les rangs de légumes, de fleurs et de jeunes plants se plantent plus vite et avec moins d’effort.",
+   "La longueur de 25 cm est pratique dans les carrés surélevés, les pots et les bordures où la profondeur n’est pas nécessaire. Utilisez une perceuse sans fil de 14 V ou plus pour un travail fluide. Fabriquée en Turquie."
+  ],
+  "features": [
+   "7,5 cm de diamètre",
+   "25 cm de long pour massifs et pots",
+   "Pour perceuses sans fil, 14 V ou plus recommandé",
+   "Accélère la plantation des plants"
+  ],
+  "specs": [
+   [
+    "Diamètre",
+    "7,5 cm"
+   ],
+   [
+    "Longueur",
+    "25 cm"
+   ],
+   [
+    "Alimentation",
+    "Perceuse, 14 V ou plus recommandé"
+   ]
+  ]
+ },
+ "SE2": {
+  "name": "SE2 – Machine à effeuiller le laurier",
+  "short": "Machine à effeuiller le laurier SE2 sur 220 V domestique. Elle sépare les feuilles de laurier des branches récoltées : un seul opérateur remplace plusieurs ouvriers.",
+  "body": [
+   "Détacher à la main les feuilles de laurier-sauce des branches coupées est l’une des étapes les plus lentes de la production. La machine à effeuiller le laurier SE2 mécanise cette étape : les branches récoltées entrent, et la machine secoue et sépare les feuilles du bois.",
+   "Le gain concret porte sur la main-d’œuvre. Une seule personne peut faire, sans se fatiguer, le travail qui demanderait sinon plusieurs ouvriers, et la feuille effeuillée sort plus homogène, ce qui améliore la qualité du lot destiné au séchage et au tri.",
+   "La SE2 fonctionne sur le courant domestique ordinaire 220 V monophasé : elle s’installe dans un hangar ou un local de conditionnement sans alimentation triphasée ni tracteur. La machine est livrée avec une garantie de 2 ans."
+  ],
+  "features": [
+   "Détache les feuilles de laurier des branches",
+   "Un opérateur remplace plusieurs ouvriers",
+   "Fonctionne sur 220 V domestique",
+   "Livrée avec une garantie de 2 ans"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "220 V monophasé"
+   ],
+   [
+    "Culture",
+    "Laurier-sauce"
+   ]
+  ]
+ },
+ "DP220": {
+  "name": "DP220 – Broyeur de branches pour tracteur",
+  "short": "Broyeur de branches DP220 pour tracteur, à marteaux, largeur de travail 217 cm. Broyeur sur prise de force pour bois de taille, herbe et tiges de culture, 740 kg.",
+  "body": [
+   "Après la taille d’hiver, le bois laissé dans les inter-rangs doit bien finir quelque part. Le broyeur de branches DP220 le transforme en paillis sur place : pas de transport ni de brûlage, et la matière organique retourne au sol.",
+   "C’est une machine polyvalente : les marteaux broient les branches, mais coupent aussi l’herbe, les adventices et les tiges de culture ; la même machine sert donc de broyeur à fléaux tout au long de la saison.",
+   "Le DP220 s’attelle à l’attelage trois points du tracteur et prend sa puissance sur la prise de force. La largeur de travail est de 217 cm, l’encombrement de 229 cm de large, 141 cm de long et 108 cm de haut, et le poids total de 740 kg. Une seule machine gère les bois de taille et la végétation de l’inter-rang : un outil de moins à atteler et à entretenir."
+  ],
+  "features": [
+   "Marteaux pour branches, herbe et tiges",
+   "Largeur de travail de 217 cm",
+   "Entraînement par prise de force, attelage trois points",
+   "Poids total de 740 kg"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur"
+   ],
+   [
+    "Largeur de travail",
+    "217 cm"
+   ],
+   [
+    "Dimensions",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Fléaux",
+    "Marteaux"
+   ],
+   [
+    "Poids",
+    "740 kg"
+   ]
+  ]
+ },
+ "DT230": {
+  "name": "DT230 – Andaineur à branches pour vergers et vignes",
+  "short": "Andaineur à branches DT230 pour vergers et vignes, largeur de travail réglable de 135 à 230 cm. Il rassemble les bois de taille en andain pour le broyeur.",
+  "body": [
+   "Les bois de taille éparpillés dans l’inter-rang ralentissent le broyage et compliquent l’évacuation. L’andaineur à branches DT230 rassemble ce bois en une ligne derrière le tracteur, prête pour un broyeur de branches ou pour le chargement.",
+   "Il s’attelle à l’attelage trois points du tracteur, et ses flexibles hydrauliques se branchent sur les sorties du tracteur. Les ailes latérales se démontent et se remontent facilement, ce qui permet de travailler sur 135 cm ou 230 cm de large selon l’écartement des rangs.",
+   "Pour les vergers et les vignes qui broient leurs bois de taille chaque année, andainer d’abord permet au broyeur de travailler une seule ligne propre au lieu de courir après les branches dans l’inter-rang. Cela dégage aussi le rang avant les travaux de printemps, quand les interceps et les pulvérisateurs ont besoin d’un passage libre."
+  ],
+  "features": [
+   "Largeur de travail réglable de 135 à 230 cm",
+   "Ailes latérales démontables",
+   "Attelage trois points",
+   "Utilise l’hydraulique du tracteur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Attelage 3 points + hydraulique du tracteur"
+   ],
+   [
+    "Largeur de travail",
+    "135–230 cm, réglable"
+   ]
+  ]
+ },
+ "KDT100S": {
+  "name": "KDT100S – Balayeuse de branches pour vergers et vignes (brosse arrière)",
+  "short": "Balayeuse de branches arrière KDT100S pour vergers et vignes. Des doigts souples en PVC sortent les bois de taille du rang vers l’inter-rang ; hydraulique 15 L/min.",
+  "body": [
+   "Le bois de taille tombé sous la frondaison est le plus difficile à atteindre avec un broyeur. La balayeuse de branches KDT100S le balaie du rang vers la voie du tracteur, où il peut être broyé ou ramassé.",
+   "Ce sont des doigts souples en PVC qui font le travail. Ils balaient les brindilles et les feuilles, mais aussi les grosses branches jusqu’à 15 cm, vers l’inter-rang sans abîmer les arbres. La balayeuse se monte à l’arrière du tracteur sur un bras télescopique réglable de 160 à 260 cm, avec une portée maximale de 200 cm à droite de l’axe du tracteur.",
+   "Elle fonctionne avec l’hydraulique du tracteur et demande 15 L/min de débit d’huile. Le tracteur doit disposer d’au moins 2 sorties hydrauliques ; 4 sont recommandées. C’est une solution économique pour dégager les rangs avant le broyage."
+  ],
+  "features": [
+   "Doigts de balayage souples en PVC",
+   "Déplace des branches jusqu’à 15 cm d’épaisseur",
+   "Bras télescopique de 160–260 cm",
+   "Débit hydraulique tracteur de 15 L/min",
+   "2 sorties hydrauliques minimum, 4 recommandées"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "15 L/min"
+   ],
+   [
+    "Bras",
+    "160–260 cm, télescopique"
+   ],
+   [
+    "Portée max.",
+    "200 cm à droite de l’axe du tracteur"
+   ]
+  ]
+ },
+ "KDT100SEKO": {
+  "name": "KDT100SEKO – Balayeuse de branches arrière",
+  "short": "Balayeuse de branches arrière KDT100SEKO, version Eco : elle sort les bois de taille du rang vers l’inter-rang, sur un bras télescopique de 160–260 cm.",
+  "body": [
+   "La KDT100SEKO est le modèle Eco de la balayeuse de branches arrière. Elle fait le même travail, déplacer les bois de taille du rang vers l’inter-rang pour le broyeur, et convient aux producteurs qui veulent une machine simple pour cette tâche.",
+   "La balayeuse se place derrière le tracteur sur un bras télescopique réglable de 160 à 260 cm, avec une portée jusqu’à 200 cm à droite de l’axe du tracteur ; elle se règle ainsi pour différents écartements de rangs.",
+   "Le besoin hydraulique est faible : 15 L/min de débit d’huile fourni par le tracteur. Au moins 2 sorties hydrauliques sont nécessaires et 4 sont recommandées. Associez-la à un broyeur de branches pour dégager et broyer les bois de taille en deux passages rapides, et laisser le rang propre pour les travaux de printemps."
+  ],
+  "features": [
+   "Balayeuse de branches arrière Eco",
+   "Bras télescopique de 160–260 cm",
+   "Portée jusqu’à 200 cm depuis l’axe du tracteur",
+   "Débit hydraulique de 15 L/min"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "15 L/min"
+   ],
+   [
+    "Bras",
+    "160–260 cm, télescopique"
+   ],
+   [
+    "Portée max.",
+    "200 cm à droite de l’axe du tracteur"
+   ]
+  ]
+ },
+ "KDT110": {
+  "name": "KDT110 – Balayeuse de branches frontale à sens unique",
+  "short": "Balayeuse de branches frontale KDT110 à sens unique, levier hydraulique. Brosses PVC qui rejettent le bois vers l’inter-rang ; bras 110–180 cm.",
+  "body": [
+   "Monter une balayeuse de branches à l’avant du tracteur place les brosses sous les yeux du conducteur. La KDT110 fonctionne ainsi : elle sort les branches taillées des rangs de vigne et de verger et les rassemble au milieu de l’inter-rang.",
+   "Ses brosses sont fabriquées dans un matériau PVC spécialement conçu. Le bras de travail sort et rentre entre 110 cm et 180 cm, mesurés depuis l’axe du tracteur : les brosses se règlent sur le rang et se replient en bout de rang ou autour des obstacles. Le montage frontal laisse aussi l’attelage arrière libre pour un autre équipement. Un levier de commande hydraulique gère les mouvements.",
+   "La KDT110 est une balayeuse à sens unique ; elle fonctionne avec l’hydraulique du tracteur et demande un débit d’huile de 15 L/min."
+  ],
+  "features": [
+   "Montage frontal pour une bonne visibilité",
+   "Balayage à sens unique",
+   "Bras télescopique de 110–180 cm",
+   "Levier de commande hydraulique",
+   "Débit hydraulique de 15 L/min"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "15 L/min"
+   ],
+   [
+    "Bras",
+    "110–180 cm, télescopique"
+   ],
+   [
+    "Portée max.",
+    "180 cm à droite de l’axe du tracteur"
+   ]
+  ]
+ },
+ "KDT112": {
+  "name": "KDT112 – Balayeuse de branches frontale à double sens",
+  "short": "Balayeuse de branches frontale KDT112 à double sens, levier hydraulique. Brosses PVC qui dégagent les deux côtés vers l’inter-rang ; hydraulique 20 L/min.",
+  "body": [
+   "La KDT112 est la version à double sens de la famille des balayeuses de branches frontales. Montée à l’avant du tracteur et entraînée par son hydraulique, elle rassemble les branches taillées des rangs de vigne et de verger au centre de l’inter-rang, en dégageant les deux côtés pendant que vous avancez.",
+   "Les brosses sont fabriquées en PVC spécialement conçu. Le bras de travail sort et rentre entre 220 cm et 330 cm, mesurés depuis l’axe du tracteur, ce qui le destine aux écartements de rangs plus larges. Tous les mouvements se commandent par un levier de commande hydraulique.",
+   "La machine demande un débit d’huile hydraulique de 20 L/min. Pour les producteurs qui ont de longs rangs de bois de taille, travailler les deux côtés en un passage réduit le nombre d’allers-retours dans la parcelle et permet de passer le broyeur plus tôt."
+  ],
+  "features": [
+   "Balayeuse frontale à double sens",
+   "Dégage les deux côtés vers l’inter-rang",
+   "Bras de travail de 220–330 cm",
+   "Levier de commande hydraulique",
+   "Débit hydraulique de 20 L/min"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ]
+  ]
+ },
+ "DP220X": {
+  "name": "DP220X – Broyeur de branches pour tracteur",
+  "short": "Broyeur de branches et tondeuse DP220X avec module latéral hydraulique sur vérin coulissant. Broie les branches jusqu’à 15 cm et fauche au pied des troncs ; 820 kg.",
+  "body": [
+   "Le DP220X fait deux travaux en un passage. Son rotor principal à marteaux broie les bois de taille jusqu’à 15 cm d’épaisseur, et la même machine sert de tondeuse à herbe dans l’inter-rang.",
+   "Ce qui le distingue du DP220 standard, c’est le module de tonte hydraulique monté sur un vérin coulissant. Il prolonge la coupe au-delà du rotor principal et va vers les arbres pour couper les adventices qui poussent au pied des troncs, là où un broyeur fixe laisse une bande non fauchée. Le vérin coulissant permet à l’opérateur de rentrer et sortir le module latéral autour des troncs.",
+   "Le DP220X est entraîné par la prise de force du tracteur et demande 2 sorties hydrauliques pour le module latéral. L’encombrement est de 229 cm de large, 141 cm de long et 108 cm de haut, pour un poids de 820 kg."
+  ],
+  "features": [
+   "Broie les branches jusqu’à 15 cm",
+   "Marteaux sur le rotor principal",
+   "Module latéral hydraulique pour le pied des troncs",
+   "Prise de force et 2 sorties hydrauliques",
+   "Poids total de 820 kg"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Prise de force du tracteur + 2 sorties hydrauliques"
+   ],
+   [
+    "Largeur de travail",
+    "217 cm + 60 cm"
+   ],
+   [
+    "Dimensions",
+    "229 × 141 × 108 cm"
+   ],
+   [
+    "Fléaux",
+    "Marteaux"
+   ],
+   [
+    "Poids",
+    "820 kg"
+   ]
+  ]
+ },
+ "ECR250": {
+  "name": "ECOROLLER – Rouleau écraseur pour paillage des adventices et des chaumes",
+  "short": "Rouleau écraseur ECOROLLER pour coucher les adventices en paillis et casser les chaumes, repliable de 250 cm à 150 cm. Rouleau de 900 kg pour couverts végétaux.",
+  "body": [
+   "Le roulage au rouleau écraseur permet de maîtriser les couverts végétaux et les adventices sans travail du sol ni herbicide. L’ECOROLLER est tiré sur la parcelle par le tracteur : il couche les plantes et écrase leurs tiges pour qu’elles forment un paillis en surface.",
+   "Ce tapis ombrage le sol, freine la levée de nouvelles adventices et aide à conserver l’humidité. Le même rouleau casse aussi les chaumes après la récolte : il trouve sa place aussi bien dans l’entretien du sol des vergers que dans les rotations de grandes cultures.",
+   "La largeur de travail est de 250 cm ouvert, et la machine se replie à 150 cm pour passer d’une parcelle à l’autre et franchir les portails. La machine pèse 900 kg. Elle convient aux producteurs qui gèrent mécaniquement couverts et adventices et veulent laisser un paillis à la surface du sol plutôt qu’un sol nu."
+  ],
+  "features": [
+   "Paillage des adventices et cassage des chaumes",
+   "250 cm ouvert, 150 cm replié",
+   "Poids de 900 kg",
+   "Rouleau écraseur traîné par le tracteur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Tracteur"
+   ],
+   [
+    "Largeur de travail",
+    "150 cm replié, 250 cm ouvert"
+   ],
+   [
+    "Poids",
+    "900 kg"
+   ]
+  ]
+ },
+ "KCP80": {
+  "name": "KCP80 – Machine de désherbage de trottoirs pour tracteur",
+  "short": "Machine de désherbage de trottoirs KCP80 pour tracteur. Elle brosse herbes et saletés des bordures, allées et pavés sur un bras latéral télescopique de 160–260 cm.",
+  "body": [
+   "Les herbes qui poussent dans les joints des bordures, des trottoirs et des pavés autobloquants sont longues à enlever à la main et reviennent chaque saison. La KCP80 est une balayeuse-désherbeuse portée par le tracteur, conçue exactement pour ce problème, pour les communes, les cours de ferme, les domaines et les aires de travail pavées.",
+   "La tête de brossage travaille au bout d’un bras latéral télescopique réglable de 160 à 260 cm, avec une portée maximale de 200 cm à droite de l’axe du tracteur. Le tracteur reste ainsi sur la route ou dans la cour pendant que la tête suit la bordure ou le bord pavé.",
+   "Le montage est rapide : la machine s’attelle à l’attelage trois points du tracteur et est prête à travailler. Elle fonctionne avec l’hydraulique du tracteur à 20 L/min de débit d’huile et demande au moins 2 sorties hydrauliques, 4 étant recommandées."
+  ],
+  "features": [
+   "Balaie et arrache les herbes des surfaces pavées",
+   "Bras latéral télescopique de 160–260 cm",
+   "Portée jusqu’à 200 cm depuis l’axe du tracteur",
+   "Attelage trois points",
+   "Débit hydraulique de 20 L/min"
+  ],
+  "specs": [
+   [
+    "Bras",
+    "160–260 cm, télescopique"
+   ],
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées)"
+   ],
+   [
+    "Portée max.",
+    "200 cm à droite de l’axe du tracteur"
+   ]
+  ]
+ },
+ "KDMSETYAP2": {
+  "name": "Châssis KDM505 configurable (à composer avec les outils de votre choix)",
+  "short": "Composez votre machine sur le châssis porte-outil KDM505 à un vérin : tondeuse pour tracteur, balayeuse de branches ou brosses pour rangs de verger et de vigne.",
+  "body": [
+   "Le KDM505 est un châssis porte-outil à un seul vérin, le même châssis que celui des tondeuses pour tracteur et des balayeuses de branches de cette gamme. Cette offre permet de le commander comme une machine complète, construite autour des outils dont vous avez réellement besoin.",
+   "Un producteur qui a de l’herbe sur le rang et des bois de taille chaque hiver peut utiliser une tête de tonte en été et une balayeuse après la taille sur un même porte-outil. D’autres préféreront un seul outil dédié. Dans tous les cas, la machine est assemblée selon vos besoins au lieu d’être vendue en ensemble figé.",
+   "Indiquez-nous votre culture, l’écartement de vos rangs et votre tracteur, et l’ensemble KDM505 est configuré avec les têtes adaptées à votre travail. Choisir un seul porte-outil pour plusieurs travaux limite aussi le nombre de châssis, de flexibles et de raccords sur l’exploitation."
+  ],
+  "features": [
+   "Châssis porte-outil KDM505 à un vérin",
+   "Fabriqué à la commande avec les outils choisis",
+   "Accepte des têtes de tonte pour tracteur",
+   "Accepte des têtes de balayeuse de branches"
+  ],
+  "specs": [
+   [
+    "Châssis",
+    "KDM505, un vérin"
+   ]
+  ]
+ },
+ "KDT100": {
+  "name": "KDT100 Ecoskid – Tondeuse intercep pour tracteur",
+  "short": "Tondeuse intercep Ecoskid KDT100 pour vergers et vignes. Elle coupe l’herbe autour des troncs et des piquets au fil, sur un bras télescopique de 160–260 cm.",
+  "body": [
+   "Lames et troncs ne font pas bon ménage. La KDT100 Ecoskid est une tondeuse pour tracteur qui coupe avec un fil de débroussailleuse standard : elle peut travailler au ras des arbres, des ceps et des piquets et faucher l’herbe laissée par un broyeur.",
+   "La tête est montée sur un bras télescopique réglable de 160 à 260 cm, sorti et rentré par un vérin hydraulique, avec une portée maximale de 200 cm à droite de l’axe du tracteur. Elle peut tourner à vitesse lente ou rapide selon l’herbe.",
+   "Elle utilise du fil de débroussailleuse ordinaire, de 4 mm minimum recommandé, et le système d’alimentation en fil se recharge simplement ; jusqu’à 100 m peuvent être enroulés en une fois. Côté tracteur, elle demande 20 L/min de débit d’huile et au moins 2 sorties hydrauliques, 4 étant recommandées."
+  ],
+  "features": [
+   "Coupe au fil, sans lames",
+   "Bras télescopique de 160–260 cm",
+   "Fonctionnement à vitesse lente et rapide",
+   "Contient jusqu’à 100 m de fil",
+   "Débit hydraulique de 20 L/min"
+  ],
+  "specs": [
+   [
+    "Bras",
+    "160–260 cm, télescopique"
+   ],
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées)"
+   ],
+   [
+    "Portée max.",
+    "200 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Fil",
+    "Fil de débroussailleuse standard, 4 mm min."
+   ]
+  ]
+ },
+ "KDT100M": {
+  "name": "KDT100M Ecoskid – Tondeuse intercep pour tracteur avec 500 m de fil",
+  "short": "Tondeuse intercep Ecoskid KDT100M livrée avec une bobine de 500 m de fil carré de 4 mm, prête pour une longue saison de tonte autour des arbres et des ceps.",
+  "body": [
+   "Il s’agit de la tondeuse pour tracteur KDT100 Ecoskid livrée avec une bobine de 500 m de fil de débroussailleuse carré de 4 mm : vous commencez la saison avec une bonne réserve de fil.",
+   "L’Ecoskid coupe au fil plutôt qu’à la lame, ce qui lui permet de travailler près des troncs, des ceps et des piquets. La tête est portée par un bras télescopique de 160–260 cm à extension par vérin, atteint jusqu’à 200 cm à droite de l’axe du tracteur et peut tourner à vitesse lente ou rapide. Le rechargement est simple, avec jusqu’à 100 m de fil enroulés à la fois.",
+   "Le tracteur doit fournir 20 L/min de débit d’huile hydraulique et au moins 2 sorties hydrauliques ; 4 sont recommandées. Tout fil de débroussailleuse standard peut ensuite être utilisé, 4 mm étant le minimum recommandé."
+  ],
+  "features": [
+   "500 m de fil carré de 4 mm inclus",
+   "Tonte au fil près des troncs",
+   "Bras télescopique de 160–260 cm",
+   "Contient jusqu’à 100 m de fil",
+   "Débit hydraulique de 20 L/min"
+  ],
+  "specs": [
+   [
+    "Bras",
+    "160–260 cm, télescopique"
+   ],
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum (4 recommandées)"
+   ],
+   [
+    "Portée max.",
+    "200 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Inclus",
+    "500 m de fil carré de 4 mm"
+   ]
+  ]
+ },
+ "KDT300": {
+  "name": "KDT300 Ecoskid – Tondeuse intercep à roue, 3 vérins et levier de commande",
+  "short": "Tondeuse intercep Ecoskid KDT300 sur roue, à 3 vérins et levier de commande. Sa tête de coupe à fil bouge sur 4 axes pour suivre les rangs irréguliers.",
+  "body": [
+   "Rangs irréguliers, pentes et alignements de troncs variables : c’est là qu’une tête de tonte fixe montre ses limites. La KDT300 Ecoskid donne plus de contrôle à l’opérateur : trois vérins hydrauliques, pilotés depuis un seul levier de commande hydraulique, déplacent la tête de tonte sur 4 axes.",
+   "Ces mouvements comprennent la sortie et la rentrée du bras et le réglage de l’angle de la tête vers le haut et vers le bas, pour placer le fil près des arbres et des ceps sur toute la longueur du rang. La tondeuse est montée sur roue et peut tourner à vitesse lente ou rapide selon l’herbe. La portée maximale est de 200 cm à droite de l’axe du tracteur.",
+   "Elle utilise du fil de débroussailleuse standard, 3,5–4 mm recommandé, et contient jusqu’à 100 m en un seul enroulement. Le tracteur doit disposer d’au moins 2 sorties hydrauliques et fournir 20 L/min de débit d’huile."
+  ],
+  "features": [
+   "3 vérins hydrauliques, tête mobile sur 4 axes",
+   "Un seul levier de commande hydraulique",
+   "Tondeuse montée sur roue",
+   "Fil de 3,5–4 mm, jusqu’à 100 m",
+   "Débit hydraulique de 20 L/min"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Débit hydraulique",
+    "20 L/min"
+   ],
+   [
+    "Sorties hydrauliques",
+    "2 minimum"
+   ],
+   [
+    "Portée max.",
+    "200 cm à droite de l’axe du tracteur"
+   ],
+   [
+    "Fil",
+    "3,5–4 mm, jusqu’à 100 m"
+   ]
+  ]
+ },
+ "KBB1": {
+  "name": "KBB1 – Rogneuse unilatérale à 1 vérin pour vigne et verger nain",
+  "short": "Rogneuse unilatérale KBB1 pour vigne et verger nain, à 1 vérin hydraulique et barre de coupe de 200 cm. Coupe nette des rameaux jusqu’à 2–2,5 cm.",
+  "body": [
+   "La KBB1 est la rogneuse à barre la plus simple de la gamme : un côté, un vérin, une barre de coupe de 200 cm. Elle est conçue pour les rangs de vigne et les vergers nains, où les pousses d’été et le bois léger jusqu’à 2–2,5 cm d’épaisseur doivent être rognés vite et proprement.",
+   "La barre à mouvement alternatif coupe net, sans laisser d’extrémités déchiquetées ni de bavures, ce qui compte pour la santé de la plante après la taille. Le vérin unique positionne la barre, et la machine rogne un côté du rang à chaque passage.",
+   "Elle fonctionne avec l’hydraulique du tracteur. La lame de 200 cm est standard, mais la KBB1 peut aussi être fabriquée dans d’autres longueurs ou avec des caractéristiques spéciales sur commande, pour s’adapter à des formes de végétation particulières. C’est un choix judicieux pour les petits vignobles qui veulent rogner mécaniquement sans machine complexe."
+  ],
+  "features": [
+   "Rogneuse unilatérale",
+   "1 vérin hydraulique",
+   "Barre de coupe de 200 cm, autres tailles sur commande",
+   "Coupe nette jusqu’à 2–2,5 cm",
+   "Fonctionne avec l’hydraulique du tracteur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Capacité de coupe",
+    "Branches jusqu’à 2–2,5 cm"
+   ],
+   [
+    "Côtés",
+    "1"
+   ],
+   [
+    "Vérins",
+    "1"
+   ],
+   [
+    "Lame",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB124": {
+  "name": "KBB124 – Rogneuse unilatérale à 4 vérins et 2 lames pour vigne et verger nain",
+  "short": "Rogneuse de vigne unilatérale KBB124 à 4 vérins hydrauliques et deux lames à double action. Coupe lisse et nette des rameaux et branches jusqu’à 2–2,5 cm.",
+  "body": [
+   "Pour les producteurs qui veulent un contrôle maximal d’un côté du rang, la KBB124 associe 4 vérins hydrauliques à deux lames de coupe. Les vérins déplacent l’outil de coupe dans quatre directions, le tout piloté depuis un levier de commande hydraulique : ce sont les barres qui s’adaptent à la végétation, et non l’inverse.",
+   "Les deux lames sont à double action, et la machine assure des coupes lisses et sans bavure sur les rameaux et les branches jusqu’à 2–2,5 cm d’épaisseur, en vigne comme en verger nain.",
+   "La longueur de lame est définie à la commande, pour adapter la rogneuse à la hauteur de votre palissage. Le raccordement au tracteur se choisit aussi à la commande : elle peut être livrée pour l’attelage trois points ou pour le porte-masses avant du tracteur. L’énergie vient de l’hydraulique du tracteur."
+  ],
+  "features": [
+   "4 vérins hydrauliques, levier de commande hydraulique",
+   "Deux lames à double action",
+   "Coupe les rameaux jusqu’à 2–2,5 cm",
+   "Longueur de lame sur commande",
+   "Montage trois points ou sur porte-masses avant"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Capacité de coupe",
+    "Branches jusqu’à 2–2,5 cm"
+   ],
+   [
+    "Côtés",
+    "1"
+   ],
+   [
+    "Vérins",
+    "4"
+   ],
+   [
+    "Lame",
+    "Longueur sur commande"
+   ]
+  ]
+ },
+ "KBB14": {
+  "name": "KBB14 – Rogneuse unilatérale à 2 vérins pour vigne et verger nain",
+  "short": "Rogneuse de vigne unilatérale KBB14 à 2 vérins hydrauliques pour les mouvements haut-bas et gauche-droite. Barre de 200 cm, coupe nette jusqu’à 2–2,5 cm.",
+  "body": [
+   "La KBB14 ajoute un second vérin hydraulique à la rogneuse unilatérale, et avec lui une seconde direction de mouvement. La barre se déplace vers le haut et le bas mais aussi vers la gauche et la droite, ce qui facilite la coupe sous différents angles le long d’un rang de vigne ou d’une haie d’arbres fruitiers nains.",
+   "Elle coupe les rameaux et les branches jusqu’à 2–2,5 cm d’épaisseur en laissant des coupes lisses, sans bavures. La longueur de barre standard est de 200 cm, une taille pratique pour le rognage d’été des cultures palissées.",
+   "La machine fonctionne avec l’hydraulique du tracteur et rogne un côté du rang à chaque passage. Elle se situe entre le modèle de base à un vérin et la version à quatre vérins, pour les producteurs qui ont besoin de plus de réglages que le modèle d’entrée de gamme."
+  ],
+  "features": [
+   "Rogneuse unilatérale",
+   "2 vérins : haut-bas et gauche-droite",
+   "Barre de coupe standard de 200 cm",
+   "Coupe nette jusqu’à 2–2,5 cm",
+   "Fonctionne avec l’hydraulique du tracteur"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Capacité de coupe",
+    "Branches jusqu’à 2–2,5 cm"
+   ],
+   [
+    "Côtés",
+    "1"
+   ],
+   [
+    "Vérins",
+    "2"
+   ],
+   [
+    "Lame",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB2": {
+  "name": "KBB2 – Rogneuse bilatérale à 1 vérin pour vigne et verger nain",
+  "short": "Rogneuse de vigne bilatérale KBB2 à 1 vérin hydraulique pour le mouvement haut-bas. Elle rogne les deux côtés du rang avec une coupe nette jusqu’à 2–2,5 cm.",
+  "body": [
+   "Rogner les deux côtés d’un rang de vigne en un seul passage évite des allers-retours dans chaque rang par rapport à un travail côté par côté. La KBB2 est la rogneuse à barres bilatérale pour vignes et vergers nains, construite autour d’un seul vérin hydraulique qui monte et descend l’outil de coupe.",
+   "Elle est conçue pour couper net et sans bavure les branches jusqu’à 2–2,5 cm d’épaisseur : le rognage laisse des plaies propres sur la plante. La longueur de barre standard est de 200 cm.",
+   "Si vos rangs demandent une autre taille ou un montage particulier, la KBB2 peut être fabriquée sur demande avec des dimensions et des caractéristiques sur mesure. Elle fonctionne avec l’hydraulique du tracteur. Avec un seul vérin à gérer, elle se règle et s’utilise simplement, ce qui convient aux vignobles qui veulent un rognage des deux côtés au niveau le plus simple."
+  ],
+  "features": [
+   "Rogne les deux côtés du rang",
+   "1 vérin pour le mouvement haut-bas",
+   "Barre de coupe standard de 200 cm",
+   "Coupe nette jusqu’à 2–2,5 cm",
+   "Tailles sur mesure disponibles"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Capacité de coupe",
+    "Branches jusqu’à 2–2,5 cm"
+   ],
+   [
+    "Côtés",
+    "2"
+   ],
+   [
+    "Vérins",
+    "1"
+   ],
+   [
+    "Lame",
+    "200 cm"
+   ]
+  ]
+ },
+ "KBB24": {
+  "name": "KBB24 – Rogneuse bilatérale à 3 vérins pour vigne et verger nain",
+  "short": "Rogneuse de vigne bilatérale KBB24 à 3 vérins hydrauliques et lames italiennes à double action. Barre de 200 cm, coupe nette jusqu’à 2–2,5 cm d’épaisseur.",
+  "body": [
+   "La KBB24 est la rogneuse à barres bilatérale pour les producteurs qui veulent à la fois du débit de chantier et du contrôle. Elle rogne les deux côtés d’un rang de vigne ou de verger nain en un passage, et 3 vérins hydrauliques déplacent l’outil de coupe à droite et à gauche ainsi que vers le haut et le bas.",
+   "Les lames à double action sont des éléments de haute qualité fabriqués en Italie. Associées au système de vérins à trois mouvements, elles assurent des coupes nettes et sans bavure sur les rameaux et les branches jusqu’à 2–2,5 cm d’épaisseur, même lorsque la barre doit suivre une végétation irrégulière. Les deux mouvements sont hydrauliques : la barre se règle depuis le siège du tracteur.",
+   "La longueur de barre standard est de 200 cm, et la machine fonctionne avec l’hydraulique du tracteur. Elle convient aux grandes plantations palissées où le rognage d’été doit suivre le rythme de la pousse."
+  ],
+  "features": [
+   "Rogne les deux côtés en un passage",
+   "3 vérins : droite-gauche et haut-bas",
+   "Lames à double action fabriquées en Italie",
+   "Barre de coupe standard de 200 cm",
+   "Coupe nette jusqu’à 2–2,5 cm"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Capacité de coupe",
+    "Branches jusqu’à 2–2,5 cm"
+   ],
+   [
+    "Côtés",
+    "2"
+   ],
+   [
+    "Vérins",
+    "3"
+   ],
+   [
+    "Lame",
+    "200 cm"
+   ]
+  ]
+ },
+ "BURSA2046": {
+  "name": "BURSA2046 – Pulvériseur à disques professionnel en X, largeur 190 cm, 20 disques de 46 cm, 780 kg",
+  "short": "Pulvériseur à disques professionnel en X BURSA2046 : 190 cm de largeur de travail, 20 disques de 46 cm, 780 kg. Dès 35 ch, 60 ch et plus recommandés.",
+  "body": [
+   "Le BURSA2046 est le modèle d’entrée de la série de pulvériseurs à disques professionnels en X, celui des petits tracteurs. Il peut être tracté dès 35 ch, mais 60 ch ou plus sont recommandés pour travailler confortablement.",
+   "Le pulvériseur porte 20 disques de 46 cm de diamètre sur 190 cm de largeur de travail, pour un poids total de 780 kg. Les moyeux de disques sont spécialement conçus pour les conditions de terrain les plus dures, et le vérin hydraulique travaille en coulissant sur 45 cm sur des paliers en téflon.",
+   "Avec sa largeur compacte, il convient aux petites parcelles, aux inter-rangs de verger et aux exploitations dont le tracteur est de faible puissance, mais dont le sol demande tout de même un pulvériseur robuste pour le travail principal et la reprise."
+  ],
+  "features": [
+   "190 cm de largeur de travail",
+   "20 disques de 46 cm de diamètre",
+   "Poids de 780 kg",
+   "Dès 35 ch, 60 ch et plus recommandés",
+   "Vérin coulissant sur 45 cm sur paliers en téflon"
+  ],
+  "specs": [
+   [
+    "Largeur de travail",
+    "190 cm"
+   ],
+   [
+    "Disques",
+    "20 × 46 cm"
+   ],
+   [
+    "Poids",
+    "780 kg"
+   ],
+   [
+    "Tracteur",
+    "35 ch minimum, 60 ch et plus recommandés"
+   ]
+  ]
+ },
+ "BURSA2051": {
+  "name": "BURSA2051 – Pulvériseur à disques professionnel en X, largeur 190 cm, 20 disques de 51 cm, 790 kg",
+  "short": "Pulvériseur à disques professionnel en X BURSA2051, 20 disques de 51 cm sur 190 cm de largeur de travail. Poids 790 kg ; dès 40 ch, 65 ch recommandés.",
+  "body": [
+   "Le BURSA2051 garde le châssis compact de 190 cm du plus petit modèle mais passe à des disques plus grands : 20 disques de 51 cm de diamètre chacun. C’est l’option pour les producteurs qui veulent un disque plus grand sans atteler un pulvériseur plus large et plus lourd derrière un tracteur de puissance moyenne.",
+   "Le poids est de 790 kg. Le modèle s’utilise avec des tracteurs à partir de 40 ch, et 65 ch ou plus sont recommandés. Comme le reste de la série, il dispose de moyeux de disques conçus pour les conditions les plus difficiles, et son vérin hydraulique coulisse sur 45 cm sur des paliers en téflon.",
+   "Choisissez cette version si vos parcelles sont étroites ou votre tracteur de puissance moyenne, mais que le sol est dur, motteux ou couvert de résidus abondants et que vous voulez un plus grand diamètre de disque."
+  ],
+  "features": [
+   "20 disques de 51 cm de diamètre",
+   "190 cm de largeur de travail",
+   "Poids de 790 kg",
+   "Dès 40 ch, 65 ch et plus recommandés",
+   "Moyeux conçus pour les conditions difficiles"
+  ],
+  "specs": [
+   [
+    "Largeur de travail",
+    "190 cm"
+   ],
+   [
+    "Disques",
+    "20 × 51 cm"
+   ],
+   [
+    "Poids",
+    "790 kg"
+   ],
+   [
+    "Tracteur",
+    "40 ch minimum, 65 ch et plus recommandés"
+   ]
+  ]
+ },
+ "BURSA2446": {
+  "name": "BURSA2446 – Pulvériseur à disques professionnel en X, largeur 223 cm, 24 disques de 46 cm, 810 kg",
+  "short": "Pulvériseur à disques professionnel en X BURSA2446 couvrant 223 cm avec 24 disques de 46 cm. 810 kg ; tracteurs dès 45 ch, 75 ch ou plus recommandés.",
+  "body": [
+   "En montant en largeur, le BURSA2446 couvre 223 cm par passage avec 24 disques de 46 cm de diamètre. Plus de largeur signifie moins de passages par parcelle.",
+   "Le pulvériseur pèse 810 kg. La puissance minimale du tracteur est de 45 ch, 75 ch ou plus étant recommandés. Ses moyeux de disques sont conçus pour les terrains lourds, et le vérin hydraulique fonctionne en coulissant sur 45 cm sur des paliers en téflon.",
+   "Ce modèle convient aux exploitations qui veulent un passage de préparation du lit de semences ou de déchaumage plus large que les modèles étroits, sans passer au grand diamètre de disque. Il assure aussi bien le travail principal que la reprise."
+  ],
+  "features": [
+   "223 cm de largeur de travail",
+   "24 disques de 46 cm de diamètre",
+   "Poids de 810 kg",
+   "Dès 45 ch, 75 ch et plus recommandés",
+   "Vérin coulissant sur 45 cm sur paliers en téflon"
+  ],
+  "specs": [
+   [
+    "Largeur de travail",
+    "223 cm"
+   ],
+   [
+    "Disques",
+    "24 × 46 cm"
+   ],
+   [
+    "Poids",
+    "810 kg"
+   ],
+   [
+    "Tracteur",
+    "45 ch minimum, 75 ch et plus recommandés"
+   ]
+  ]
+ },
+ "BURSA2451": {
+  "name": "BURSA2451 – Pulvériseur à disques professionnel en X, largeur 223 cm, 24 disques de 51 cm, 820 kg",
+  "short": "Pulvériseur à disques professionnel en X BURSA2451 : 223 cm de largeur, 24 disques de 51 cm de diamètre, 820 kg. Dès 50 ch, 80 ch ou plus recommandés.",
+  "body": [
+   "Le BURSA2451 associe le châssis de 223 cm aux grands disques de 51 cm, au nombre de 24, pour les producteurs qui ont besoin d’un pulvériseur à disques à la fois large et mordant. Il vise les sols plus durs et les résidus plus abondants, où un plus grand diamètre de disque aide.",
+   "Le poids total est de 820 kg. Les tracteurs à partir de 50 ch peuvent le tirer, mais 80 ch ou plus sont recommandés. Les moyeux de disques sont spécialement conçus pour les conditions de travail les plus dures, et le vérin hydraulique coulisse sur 45 cm sur des paliers en téflon.",
+   "Si vous hésitez entre ce modèle et la version à petits disques de même largeur, le choix dépend en général du type de sol et de la puissance du tracteur qui le tirera. Les deux partagent la même construction renforcée et le même châssis de 223 cm."
+  ],
+  "features": [
+   "223 cm de largeur de travail",
+   "24 disques de 51 cm de diamètre",
+   "Poids de 820 kg",
+   "Dès 50 ch, 80 ch et plus recommandés",
+   "Moyeux conçus pour les conditions difficiles"
+  ],
+  "specs": [
+   [
+    "Largeur de travail",
+    "223 cm"
+   ],
+   [
+    "Disques",
+    "24 × 51 cm"
+   ],
+   [
+    "Poids",
+    "820 kg"
+   ],
+   [
+    "Tracteur",
+    "50 ch minimum, 80 ch et plus recommandés"
+   ]
+  ]
+ },
+ "BURSA2851": {
+  "name": "BURSA2851 – Pulvériseur à disques professionnel en X, largeur 246 cm, 28 disques de 50 cm, 840 kg",
+  "short": "Pulvériseur à disques professionnel en X BURSA2851, le plus large de la série avec 246 cm, 28 disques et un poids de 840 kg. Dès 60 ch, 80 ch conseillés.",
+  "body": [
+   "Le BURSA2851 est le modèle le plus large de la série de pulvériseurs à disques professionnels en X. Une largeur de travail de 246 cm avec 28 disques couvre plus de surface par passage : c’est le choix des grandes parcelles et des tracteurs puissants.",
+   "Le pulvériseur pèse 840 kg au total. La puissance minimale du tracteur est de 60 ch, et 80 ch ou plus sont recommandés. Comme sur les autres modèles, les moyeux de disques sont spécialement conçus pour les terrains les plus durs, et le vérin hydraulique coulisse sur 45 cm sur des paliers en téflon.",
+   "Pour les exploitations disposant d’un tracteur puissant et de grandes surfaces à préparer, la largeur supplémentaire réduit les passages et le temps passé au champ par rapport aux modèles plus étroits de la série. Il est conçu pour le travail principal et la reprise sur de grandes parcelles ouvertes."
+  ],
+  "features": [
+   "246 cm de largeur de travail",
+   "28 disques sur la largeur de travail",
+   "Poids de 840 kg",
+   "Dès 60 ch, 80 ch et plus recommandés",
+   "Vérin coulissant sur 45 cm sur paliers en téflon"
+  ],
+  "specs": [
+   [
+    "Largeur de travail",
+    "246 cm"
+   ],
+   [
+    "Disques",
+    "28 × 50 cm"
+   ],
+   [
+    "Poids",
+    "840 kg"
+   ],
+   [
+    "Tracteur",
+    "60 ch minimum, 80 ch et plus recommandés"
+   ]
+  ]
+ },
+ "KS9000": {
+  "name": "KS9000 – Arracheuse d’arbres fruitiers et de vignes",
+  "short": "Arracheuse d’arbres fruitiers et de vignes KS9000, portée par le tracteur. Elle extrait vieux arbres et ceps avec leurs racines avant la replantation.",
+  "body": [
+   "Chaque verger et chaque vignoble arrive au moment où les plants vieux, improductifs ou malades doivent être arrachés avant une nouvelle plantation. Les déterrer à la main est un travail lent et pénible. L’arracheuse d’arbres fruitiers et de vignes KS9000 est une machine entraînée par le tracteur, conçue pour ce travail de dégagement.",
+   "Elle saisit le plant et l’extrait avec ses racines : la souche et la motte racinaire sont retirées du sol au lieu d’y rester. Éliminer le système racinaire facilite aussi le travail du sol et la replantation de la parcelle.",
+   "Comme elle fonctionne avec le tracteur, l’opérateur qui prépare le terrain peut aussi le dégager, sans faire venir d’engins de terrassement. Elle convient aux arboriculteurs, aux vignobles et aux entrepreneurs qui renouvellent des plantations."
+  ],
+  "features": [
+   "Arrache les arbres fruitiers et les vignes",
+   "Extrait les plants avec leurs racines",
+   "Entraînée par le tracteur",
+   "Pour le renouvellement des vergers et des vignes"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Tracteur"
+   ]
+  ]
+ },
+ "SM1700": {
+  "name": "SM1700 Gubrematik – Épandeur de fumier et de compost (double vis)",
+  "short": "Épandeur de compost et de fumier Gubrematik SM1700 à double vis, qui charge et épand 1,4–1,5 m³ d’engrais organique. Hydraulique, pour tracteurs de 40–80 ch.",
+  "body": [
+   "Épandre du compost ou du fumier demande en général une machine pour charger et une autre pour épandre. Le SM1700 Gubrematik fait les deux : son godet charge la matière, puis deux vis l’épandent, le tout grâce à l’hydraulique du tracteur.",
+   "Il accepte les engrais organiques réellement utilisés par les producteurs, dont le compost, le fumier, le lombricompost et la léonardite. Le godet contient environ 1,4–1,5 m³, une taille adaptée aux vergers, aux vignes et aux petites parcelles.",
+   "L’encombrement est de 2 100 × 1 310 mm et la machine pèse environ 470 kg. Le tracteur idéal se situe entre 40 et 80 ch. Le SM1700 est fabriqué en Turquie."
+  ],
+  "features": [
+   "Charge et épand avec une seule machine",
+   "Double vis d’épandage",
+   "Volume de godet d’environ 1,4–1,5 m³",
+   "Pour tracteurs de 40–80 ch",
+   "Environ 470 kg, 2 100 × 1 310 mm"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Hydraulique du tracteur"
+   ],
+   [
+    "Volume du godet",
+    "Environ 1,4–1,5 m³"
+   ],
+   [
+    "Encombrement",
+    "2 100 × 1 310 mm"
+   ],
+   [
+    "Poids",
+    "Environ 470 kg"
+   ],
+   [
+    "Tracteur",
+    "40–80 ch"
+   ],
+   [
+    "Origine",
+    "Turquie"
+   ]
+  ]
+ },
+ "TR100X": {
+  "name": "Arrache-plants, arbustes et piquets (crampon inclus)",
+  "short": "Arrache-plants manuel pour jeunes arbres, arbustes et piquets, crampon inclus. Il arrache les tiges de 1 à 5 cm sans creuser ; 130 cm de haut, 3 réglages d’angle.",
+  "body": [
+   "Les jeunes arbres indésirables, les arbustes et les vieux piquets sont fastidieux à déterrer. Cet arrache-plants saisit la tige et, par effet de levier, l’extrait du sol à la seule force humaine.",
+   "Il accepte des tiges de 1 à 5 cm d’épaisseur. L’outil mesure 130 cm de haut et offre 3 réglages d’angle selon la plante et le sol, et le crampon fourni assure un bon appui pendant l’arrachage. Pratique en bordure de verger, le long des clôtures et pour éliminer les semis spontanés."
+  ],
+  "features": [
+   "Arrache les tiges de 1 à 5 cm",
+   "3 réglages d’angle",
+   "130 cm de haut",
+   "Crampon inclus pour l’appui",
+   "Manuel, sans carburant ni électricité"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Manuelle"
+   ],
+   [
+    "Hauteur",
+    "130 cm"
+   ],
+   [
+    "Diamètre de tige",
+    "1–5 cm"
+   ]
+  ]
+ },
+ "4JETDANSEKO": {
+  "name": "Elektrojet 4JET Eco – Tête de pulvérisation en croix (4 jets, 2 bras)",
+  "short": "Tête de pulvérisation en croix Elektrojet 4JET Eco, 4 jets sur 2 bras. Une tête mobile alimentée par la batterie 12 V du tracteur, pour pulvérisateurs de 10–20 bar.",
+  "body": [
+   "Une buse fixe pulvérise toujours la même ligne. La tête de pulvérisation Elektrojet, elle, reste en mouvement et travaille un peu comme un pinceau à badigeon : elle repasse deux fois ou plus sur la même zone, si bien que la bouillie atteint la cible sous plusieurs angles.",
+   "La 4JET Eco adopte une disposition en croix avec 2 bras portant 4 jets. Son entraînement est alimenté par la batterie 12 V du tracteur, et le liquide vient de la pompe de votre pulvérisateur existant. Elle fonctionne avec toute cuve de pulvérisation capable de fournir une pression stable de 10–20 bar.",
+   "La construction associe laiton et acier inoxydable avec une finition en peinture électrostatique, et la tête de pulvérisation mobile est garantie 2 ans."
+  ],
+  "features": [
+   "En croix, 4 jets sur 2 bras",
+   "La tête mobile pulvérise chaque zone plusieurs fois",
+   "Entraînement par la batterie 12 V du tracteur",
+   "Pour pulvérisateurs à pression stable de 10–20 bar",
+   "Garantie 2 ans sur la tête"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 4 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "6JETDANSEKO": {
+  "name": "Elektrojet 6JET Eco – Tête de pulvérisation en croix (6 jets, 2 bras)",
+  "short": "Tête de pulvérisation en croix Elektrojet 6JET Eco, 6 jets sur 2 bras. Tête mobile entraînée par batterie, pour toute cuve à pression stable de 10–20 bar.",
+  "body": [
+   "La 6JET Eco est le modèle à 6 jets de la gamme Eco en croix Elektrojet. Avec 6 jets répartis sur 2 bras, elle fait travailler plus de sorties à chaque passage que les têtes Eco à moins de jets.",
+   "Comme toutes les têtes de pulvérisation Elektrojet, elle ne reste pas immobile. Elle bouge en continu pendant la pulvérisation et dépose le liquide deux fois ou plus au même endroit, comme un pinceau applique la peinture en plusieurs coups. Cette application répétée est le principe de fonctionnement qui assure une couverture homogène.",
+   "L’énergie du mouvement vient de la batterie 12 V du tracteur, tandis que la pression vient de la pompe de votre pulvérisateur, qui doit fournir une pression stable de 10–20 bar. La tête est construite en laiton et en acier inoxydable avec peinture électrostatique et bénéficie d’une garantie de 2 ans."
+  ],
+  "features": [
+   "En croix, 6 jets sur 2 bras",
+   "Application répétée par une tête mobile",
+   "Fonctionne sur la batterie 12 V du tracteur",
+   "Demande une pression de pompe stable de 10–20 bar",
+   "Construction en laiton et acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 6 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "6JETDNS": {
+  "name": "Elektrojet 6JET – Tête de pulvérisation en croix (6 jets, 2 bras) (anti-goutte)",
+  "short": "Tête de pulvérisation en croix Elektrojet 6JET avec anti-goutte : 6 jets sur 2 bras, sur batterie 12 V, alimentée par tout pulvérisateur à 10–20 bar stable.",
+  "body": [
+   "Cette Elektrojet en croix à 6 jets est équipée d’une protection anti-goutte. À l’arrêt de la pulvérisation, les sorties ne gouttent pas : le produit reste là où il doit aller et il n’y a pas de gaspillage dans les virages et aux arrêts.",
+   "Les 2 bras portent 6 jets, et la tête de pulvérisation bouge pendant le travail. Chaque zone reçoit la bouillie deux fois ou plus, selon le même principe qu’une peinture au pinceau plutôt qu’une simple éclaboussure : c’est ainsi que l’Elektrojet vise une couverture complète.",
+   "Le raccordement est simple : l’entraînement est alimenté par la batterie 12 V du tracteur, et le liquide est fourni par votre pulvérisateur existant à une pression stable de 10–20 bar. Les matériaux sont le laiton, l’acier inoxydable et la peinture électrostatique, et la tête mobile est garantie 2 ans."
+  ],
+  "features": [
+   "En croix, 6 jets sur 2 bras",
+   "Protection anti-goutte aux arrêts",
+   "Entraînement par la batterie 12 V du tracteur",
+   "Fonctionne avec les pulvérisateurs à 10–20 bar",
+   "Garantie 2 ans sur la tête"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 6 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "APT1": {
+  "name": "APT1 – Support avant de tracteur pour Nano et Herba (réglable en hauteur)",
+  "short": "Support avant APT1 réglable en hauteur pour applicateurs de désherbage NANO et HERBA. Il place l’applicateur devant le conducteur ; applicateur non inclus.",
+  "body": [
+   "L’APT1 est un support de fixation qui facilite le montage d’un applicateur de désherbage NANO ou HERBA à l’avant du tracteur, là où le conducteur voit la pulvérisation en roulant.",
+   "La hauteur de travail est réglable, pour adapter l’applicateur à la culture et au sol. Seul le support est fourni ; l’applicateur est vendu séparément. Rappel : les applicateurs NANO et HERBA s’utilisent à 5 bar maximum."
+  ],
+  "features": [
+   "Montage avant des applicateurs sur le tracteur",
+   "Hauteur de travail réglable",
+   "Compatible avec les applicateurs NANO et HERBA",
+   "Support seul, applicateur non inclus"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "Support seul"
+   ]
+  ]
+ },
+ "KH100": {
+  "name": "Nano HERBA – Applicateur de désherbage",
+  "short": "Applicateur de désherbage Nano HERBA pour pulvérisateurs de tracteur. Il applique l’herbicide à 2–5 bar sans brouillard fin, sur 2,5–10 m, avec peu de dérive.",
+  "body": [
+   "Un herbicide qui dérive en brouillard fin gaspille du produit et peut abîmer les cultures voisines de la bande visée. L’applicateur de désherbage Nano HERBA est conçu pour l’éviter. Alimenté par la pompe d’un pulvérisateur de tracteur ordinaire, il travaille à basse pression, 2–5 bar, et dépose l’herbicide sans le pulvériser en nuage.",
+   "La largeur de travail se règle de 2,5 à 10 m, ce qui couvre aussi bien les rangs d’arbres étroits que les larges bordures de champ et les espaces ouverts.",
+   "Pour les producteurs qui passent des buses de rampe classiques à un pulvérisateur désherbant basse pression, la conversion est simple : la cuve et la pompe existantes restent, seul le point d’application change."
+  ],
+  "features": [
+   "Application d’herbicide à basse pression, 2–5 bar",
+   "Pulvérise sans brouillard fin",
+   "Largeur de travail de 2,5–10 m",
+   "Fonctionne avec la pompe du pulvérisateur du tracteur"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ]
+  ]
+ },
+ "KH100D": {
+  "name": "Nano HERBA 2 – Applicateur de désherbage (anti-goutte) (ensemble avec 2 tuyaux de 2 m)",
+  "short": "Applicateur de désherbage Nano HERBA 2 avec vanne anti-goutte et deux tuyaux de 2 m. Herbicide appliqué avec peu de dérive à 2–5 bar, sur 2,5–10 m de largeur.",
+  "body": [
+   "L’ensemble Nano HERBA 2 est l’ensemble HERBA le plus complet de cette offre : l’applicateur de désherbage basse pression, une vanne anti-goutte et deux tuyaux de 2 m pour le raccorder au pulvérisateur.",
+   "La vanne anti-goutte est utile en bout de rang. Quand vous vous arrêtez ou tournez, les buses ne continuent pas à goutter de l’herbicide au même endroit, ce qui économise du produit et évite les zones brûlées. L’applicateur lui-même fonctionne à 2–5 bar fournis par la pompe du pulvérisateur et dépose l’herbicide sans le transformer en brouillard fin.",
+   "La largeur de travail se règle entre 2,5 et 10 m, des bandes étroites sous les arbres jusqu’aux larges tournières. Avec les tuyaux fournis, l’ensemble est prêt à être raccordé à un pulvérisateur de tracteur existant et utilisé immédiatement, sans raccords supplémentaires à chercher."
+  ],
+  "features": [
+   "Vanne anti-goutte incluse",
+   "Deux tuyaux de 2 m inclus",
+   "Largeur de travail de 2,5–10 m",
+   "Fonctionnement à basse pression, 2–5 bar",
+   "Pulvérise sans brouillard fin"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ],
+   [
+    "Anti-goutte",
+    "Vanne réglable"
+   ],
+   [
+    "Tuyaux",
+    "2 × 2 m inclus"
+   ]
+  ]
+ },
+ "KH101": {
+  "name": "Nano HERBA – Applicateur de désherbage (ensemble avec 2 tuyaux de 2 m)",
+  "short": "Applicateur de désherbage Nano HERBA livré avec deux tuyaux de 2 m. Herbicide à basse pression, 2–5 bar, sur 2,5–10 m, depuis tout pulvérisateur de tracteur.",
+  "body": [
+   "Cet ensemble associe l’applicateur de désherbage Nano HERBA à deux tuyaux de 2 m : il se raccorde à votre pulvérisateur dès la sortie du carton, sans avoir à chercher des tuyaux séparément.",
+   "L’applicateur est conçu pour le désherbage à basse pression. Il fonctionne à 2–5 bar fournis par la pompe du pulvérisateur et applique la bouillie sans brouillard fin, ce qui aide à garder l’herbicide sur les adventices au lieu qu’il dérive sur les cultures ou les rangs voisins.",
+   "La largeur de pulvérisation se règle de 2,5 à 10 m : assez large pour les bordures de champ, assez étroite pour la bande sous les arbres du verger. Si vous voulez aussi éviter les gouttes aux arrêts et dans les virages, la version avec vanne anti-goutte est disponible. Dans tous les cas, la cuve et la pompe existantes restent utilisées."
+  ],
+  "features": [
+   "Deux tuyaux de 2 m inclus",
+   "Fonctionnement à basse pression, 2–5 bar",
+   "Largeur de travail de 2,5–10 m",
+   "Désherbage avec peu de dérive"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ],
+   [
+    "Tuyaux",
+    "2 × 2 m inclus"
+   ]
+  ]
+ },
+ "NANO1": {
+  "name": "NANO – Jeu de buses (2 jeux avec pièces de rechange)",
+  "short": "Jeu de buses NANO pour pulvérisateurs désherbants : 2 jeux complets avec 2 embouts et 2 inserts de rechange. Fonctionne à 2–5 bar et jusqu’à 16 km/h.",
+  "body": [
+   "Deux jeux complets de buses NANO pour le désherbage, livrés avec 2 embouts de rechange et 2 inserts de rechange à entrée étroite. Utilisez-les pour remplacer des buses usées ou pour monter une rampe de désherbage basse pression.",
+   "Les buses travaillent à 2–5 bar et conviennent à des vitesses d’avancement jusqu’à 16 km/h ; au-delà, la forme du jet peut se déformer. Une buse seule couvre une largeur maximale de 4,5–5 m, et une paire peut atteindre 10 m."
+  ],
+  "features": [
+   "2 jeux de buses avec pièces de rechange",
+   "Pression de travail de 2–5 bar",
+   "Convient jusqu’à 16 km/h",
+   "4,5–5 m de largeur par buse"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "2 jeux de buses, 2 embouts de rechange, 2 inserts de rechange"
+   ],
+   [
+    "Pression",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO2": {
+  "name": "NANO – Jeu de buses à vanne à boisseau sphérique (2 jeux avec pièces de rechange)",
+  "short": "Jeu de buses NANO, version à vanne à boisseau sphérique : 2 jeux avec vannes anti-goutte réglables, 2 raccords, embouts et inserts. 2–5 bar, jusqu’à 16 km/h.",
+  "body": [
+   "Ce jeu de buses NANO ajoute des vannes et des raccords au pack de base. Il contient 2 jeux de buses NANO, 2 vannes anti-goutte réglables, 2 raccords, 2 embouts de rechange et 2 inserts de rechange à entrée étroite.",
+   "Les buses sont conçues pour 2–5 bar et des vitesses d’avancement jusqu’à 16 km/h. Une buse couvre jusqu’à 4,5–5 m, et deux buses ensemble atteignent au maximum 10 m. Les vannes anti-goutte arrêtent l’égouttement lorsque le pulvérisateur est coupé en bout de rang."
+  ],
+  "features": [
+   "2 jeux de buses avec vannes anti-goutte",
+   "Raccords, embouts et inserts de rechange inclus",
+   "2–5 bar, jusqu’à 16 km/h",
+   "Jusqu’à 10 m avec deux buses"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "2 jeux de buses avec vannes anti-goutte réglables et raccords, 2 embouts de rechange, 2 inserts de rechange"
+   ],
+   [
+    "Pression",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO3": {
+  "name": "NANO – Jeu de buses anti-goutte (2 jeux avec pièces de rechange)",
+  "short": "Jeu de buses anti-goutte NANO : 2 jeux de buses avec 2 vannes anti-goutte réglables, 2 raccords et embouts de rechange. Rampes désherbantes : 2–5 bar, max. 16 km/h.",
+  "body": [
+   "Les gouttes en bout de rang gaspillent de l’herbicide et peuvent brûler le sol. Ce jeu NANO est construit autour de la protection anti-goutte : 2 jeux de buses NANO, chacun avec une vanne anti-goutte réglable, plus 2 raccords, 2 embouts de rechange et 2 inserts de rechange à entrée étroite.",
+   "Travaillez à 2–5 bar et gardez une vitesse inférieure ou égale à 16 km/h pour un jet régulier. La largeur atteint 4,5–5 m avec une buse et jusqu’à 10 m avec une paire."
+  ],
+  "features": [
+   "2 vannes anti-goutte réglables",
+   "2 jeux de buses avec raccords",
+   "Embouts et inserts de rechange inclus",
+   "2–5 bar, jusqu’à 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "2 jeux de buses avec vannes anti-goutte réglables et raccords, 2 embouts de rechange, 2 inserts de rechange"
+   ],
+   [
+    "Pression",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANO600": {
+  "name": "NANO600 – Pulvérisateur désherbant pour vergers (600 L)",
+  "short": "Pulvérisateur désherbant NANO600 pour vergers : cuve de 600 L, pompe à pistons-membranes 80 L/min, 50 bar et applicateur anti-goutte NANO B, livré prêt à désherber.",
+  "body": [
+   "Le NANO600 est un pulvérisateur désherbant complet pour vergers et vignes, et non un kit. Il associe un pulvérisateur porté de 600 litres à l’applicateur anti-goutte NANO B pour vergers : il est prêt pour le désherbage sans assembler des pièces de fournisseurs différents.",
+   "La pompe est une pompe à pistons-membranes (3 pistons), avec un débit maximal de 80 L/min et une pression maximale de 50 bar, et une cloche à air de 3–4 bar régularise la pression. La cuve dispose d’un agitateur qui garde la bouillie homogène pendant la pulvérisation. La puissance indiquée pour l’ensemble est de 9,9 ch.",
+   "Le pulvérisateur et l’applicateur NANO B sont livrés avec deux tuyaux de pulvérisation de 2 m et l’arbre de transmission pour la prise de force du tracteur. Pour les producteurs qui ont besoin d’un pulvérisateur dédié au désherbage des rangs d’arbres et de vigne, c’est un ensemble unique qui réunit cuve, pompe et application avec peu de dérive."
+  ],
+  "features": [
+   "Cuve portée de 600 L avec agitateur",
+   "Pompe à pistons-membranes, 3 pistons, 80 L/min, 50 bar",
+   "Applicateur anti-goutte NANO B inclus",
+   "Deux tuyaux de 2 m et arbre de transmission inclus",
+   "Cloche à air de 3–4 bar"
+  ],
+  "specs": [
+   [
+    "Cuve",
+    "600 L"
+   ],
+   [
+    "Pompe",
+    "Pistons-membranes, 3 pistons, 80 L/min, 50 bar"
+   ],
+   [
+    "Puissance requise",
+    "9,9 ch"
+   ],
+   [
+    "Inclus",
+    "Applicateur NANO B, tuyaux 2 × 2 m, arbre de transmission"
+   ]
+  ]
+ },
+ "NANOKB2": {
+  "name": "NANO – Jeu de buses (raccord rapide, vanne à boisseau sphérique)",
+  "short": "Jeu de buses NANO, version raccord rapide / vanne à boisseau sphérique. Supports imprimés en 3D pour fixer vite les buses sur tout métal ; 2–5 bar.",
+  "body": [
+   "Monter des buses sur une rampe artisanale ou existante est souvent la partie délicate du travail. Ce jeu NANO comprend des supports à raccord rapide imprimés en 3D, gauche et droit, fabriqués dans un matériau résistant de haute qualité : les buses se fixent rapidement et proprement sur toute surface métallique.",
+   "Le pack contient 2 jeux de buses NANO, 2 supports, 1 embout de rechange, 2 inserts de rechange à entrée étroite ainsi que la visserie de montage. La pression de travail est de 2–5 bar."
+  ],
+  "features": [
+   "Supports gauche et droit à raccord rapide",
+   "Se fixe sur toute surface métallique",
+   "2 jeux de buses avec pièces de rechange",
+   "Pression de travail de 2–5 bar"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "2 jeux de buses, 2 supports, embout de rechange, 2 inserts de rechange, visserie"
+   ],
+   [
+    "Pression",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "NANOM2": {
+  "name": "NANO MASTER – Pulvérisateur désherbant bilatéral à 3 vérins",
+  "short": "Pulvérisateur désherbant bilatéral NANO MASTER à 3 vérins hydrauliques et levier de commande. Buses anti-goutte NANO sous les arbres des deux côtés du tracteur.",
+  "body": [
+   "Le NANO MASTER est la rampe de désherbage NANO bilatérale. Il traite la bande sous les arbres ou les ceps des deux côtés du tracteur en un même passage : une parcelle demande moins de passages qu’avec une rampe unilatérale.",
+   "Trois vérins hydrauliques déplacent la rampe sur 4 axes, et tous les mouvements se commandent depuis un seul levier. L’opérateur suit les variations de largeur de rang et de terrain sans s’arrêter. La rampe est équipée de buses NANO à vannes anti-goutte réglables selon la pression : la pulvérisation s’arrête net en bout de rang.",
+   "Il fonctionne avec votre tracteur et votre pulvérisateur existant. À titre indicatif pour la consommation d’eau : à 4 bar et 6 km/h avec 8 m de largeur de pulvérisation, elle est en moyenne d’environ 137 litres pour 10 décares (1 ha)."
+  ],
+  "features": [
+   "Pulvérise des deux côtés en un passage",
+   "3 vérins, mouvement sur 4 axes",
+   "Un seul levier de commande hydraulique",
+   "Buses NANO à vannes anti-goutte",
+   "Environ 137 L pour 10 décares à 8 m"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Tracteur et pulvérisateur"
+   ],
+   [
+    "Côtés",
+    "2"
+   ],
+   [
+    "Vérins",
+    "3"
+   ],
+   [
+    "Buses",
+    "Buses NANO à vannes anti-goutte réglables selon la pression"
+   ]
+  ]
+ },
+ "SPD1": {
+  "name": "SPD1 – Pulvérisateur désherbant unilatéral à 2 vérins",
+  "short": "Rampe de désherbage SPD1 pour tracteur, à 2 vérins hydrauliques pour un mouvement sur 4 axes et buses orientables, pour désherber sous les arbres et les ceps.",
+  "body": [
+   "Le SPD1 est une rampe de désherbage hydraulique pour traiter la bande sous les arbres et les ceps. Il se monte sur le tracteur et reçoit la bouillie de votre pulvérisateur existant : vous ajoutez une pulvérisation précise du rang sans acheter de nouvelle cuve.",
+   "Deux vérins hydrauliques déplacent la rampe sur 4 axes. L’opérateur peut ainsi ajuster la portée et la position au fil du rang, pour garder la pulvérisation sur la bande enherbée plutôt que sur les troncs ou l’inter-rang.",
+   "Les buses sont orientables : la direction du jet se règle selon la hauteur des adventices et la forme du rang, à l’écart des troncs. Dans la gamme, le SPD1 se situe entre le SPDEKO à réglage manuel et le SPD2 avec levier de commande."
+  ],
+  "features": [
+   "Désherbage sous les arbres et les ceps",
+   "2 vérins hydrauliques",
+   "Mouvement de la rampe sur 4 axes",
+   "Buses à angle de pulvérisation réglable",
+   "Utilise votre tracteur et votre pulvérisateur existant"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Tracteur et pulvérisateur"
+   ],
+   [
+    "Côtés",
+    "1"
+   ],
+   [
+    "Vérins",
+    "2"
+   ],
+   [
+    "Buses",
+    "Buses orientables"
+   ]
+  ]
+ },
+ "SPD2": {
+  "name": "SPD2 – Pulvérisateur désherbant bilatéral à 3 vérins",
+  "short": "Rampe de désherbage bilatérale SPD2 à 3 vérins hydrauliques et levier de commande. Elle désherbe sous les arbres des deux côtés du tracteur en un passage.",
+  "body": [
+   "Dans les grands vergers et vignobles, pulvériser un côté à la fois double le travail. La rampe de désherbage SPD2 traite le rang des deux côtés du tracteur en même temps.",
+   "Elle dispose de 3 vérins hydrauliques qui déplacent la rampe sur 4 axes, et d’un levier de commande qui réunit tous les mouvements dans une seule main. L’opérateur ajuste la portée et l’angle en roulant pour suivre le rang.",
+   "Les buses orientables permettent de diriger le jet sur la bande enherbée, à l’écart des troncs. Le SPD2 fonctionne avec votre tracteur et votre pulvérisateur existant : l’investissement se limite à la rampe. Par rapport au NANO MASTER, il utilise des buses orientables plutôt que des buses NANO à vannes anti-goutte, ce qui convient aux producteurs qui travaillent déjà avec des buses de désherbage classiques."
+  ],
+  "features": [
+   "Pulvérise des deux côtés en un passage",
+   "3 vérins hydrauliques, mouvement sur 4 axes",
+   "Levier de commande hydraulique",
+   "Buses à angle de pulvérisation réglable",
+   "Utilise votre tracteur et votre pulvérisateur existant"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Tracteur et pulvérisateur"
+   ],
+   [
+    "Côtés",
+    "2"
+   ],
+   [
+    "Vérins",
+    "3"
+   ],
+   [
+    "Buses",
+    "Buses orientables"
+   ]
+  ]
+ },
+ "SPDEKO": {
+  "name": "SPDEKO – Pulvérisateur désherbant unilatéral (sans vérin)",
+  "short": "Rampe de désherbage SPDEKO à bras télescopique manuel, sans vérin hydraulique. Buses orientables pour un désherbage simple sous les arbres et les ceps.",
+  "body": [
+   "Toutes les exploitations n’ont pas besoin d’une rampe à commande hydraulique. Le SPDEKO est la rampe de désherbage la plus simple de la gamme : pas de vérin, et une rampe que l’on sort et rentre à la main pour l’adapter au rang avant de commencer.",
+   "Une fois réglée, elle pulvérise l’herbicide sur la bande sous les arbres et les ceps, avec la bouillie de votre pulvérisateur existant. Les buses orientables dirigent le jet sur la bande enherbée, à l’écart des troncs.",
+   "Sans raccordement hydraulique au tracteur, elle se monte facilement et convient aux producteurs dont les rangs sont réguliers et qui veulent une entrée simple dans la pulvérisation mécanisée du rang. Si vous avez besoin plus tard de régler la rampe depuis le siège, les SPD1 et SPD2 ajoutent des vérins hydrauliques pour la déplacer en roulant."
+  ],
+  "features": [
+   "Aucun vérin hydraulique nécessaire",
+   "Rampe télescopique manuelle",
+   "Buses à angle de pulvérisation réglable",
+   "Utilise votre tracteur et votre pulvérisateur existant"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Tracteur et pulvérisateur"
+   ],
+   [
+    "Côtés",
+    "1"
+   ],
+   [
+    "Vérins",
+    "0"
+   ],
+   [
+    "Buses",
+    "Buses orientables"
+   ]
+  ]
+ },
+ "XN1": {
+  "name": "Nano XN1 EXTRA – Buses d’extension de rampe (2 pièces) (buse fourche nouvelle génération)",
+  "short": "Buses d’extension de rampe Nano XN1 EXTRA, par paire. Buses fourche nouvelle génération qui élargissent la pulvérisation d’une rampe existante, à 2–5 bar.",
+  "body": [
+   "La XN1 EXTRA est une buse de type fourche nouvelle génération pour les extrémités d’un pulvérisateur à rampe repliable. Montée à chaque bout de la rampe, elle augmente la largeur traitée à chaque passage.",
+   "Les buses ne produisent pas les micro-gouttelettes responsables de la dérive, et chaque pièce peut être remplacée séparément. Elles travaillent à 2–5 bar et conviennent à des vitesses jusqu’à 16 km/h. Vendues par paire de 2."
+  ],
+  "features": [
+   "Élargit la pulvérisation des pulvérisateurs à rampe",
+   "Buse fourche de nouvelle génération",
+   "Pas de micro-gouttelettes sujettes à la dérive",
+   "Chaque pièce remplaçable séparément",
+   "Convient jusqu’à 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "2 buses"
+   ],
+   [
+    "Pression",
+    "2–5 bar"
+   ]
+  ]
+ },
+ "YC101EKO": {
+  "name": "Elektrojet 2JET Eco – Tête de pulvérisation (2 jets, 1 bras)",
+  "short": "Tête de pulvérisation Elektrojet 2JET Eco, 2 jets sur un seul bras. Tête mobile entraînée par la batterie 12 V du tracteur, pour pulvérisateurs à 10–20 bar stables.",
+  "body": [
+   "La 2JET Eco est la tête de pulvérisation Elektrojet à un seul bras, portant 2 jets. C’est celle à envisager lorsqu’un seul bras à deux sorties suffit au travail.",
+   "Le principe est le même dans toute la gamme. La tête bouge pendant la pulvérisation et atteint chaque zone deux fois ou plus, comme un pinceau à badigeon couvre un mur en plusieurs coups, au lieu d’une buse fixe qui ne la touche qu’une fois. C’est le même principe de fonctionnement que celui des têtes à plusieurs bras, appliqué ici à un seul bras.",
+   "Le mouvement est alimenté par la batterie 12 V du tracteur, et la bouillie vient de votre propre pulvérisateur, qui doit fournir une pression stable de 10–20 bar. La tête est construite en laiton et en acier inoxydable avec une finition en peinture électrostatique, et elle est garantie 2 ans."
+  ],
+  "features": [
+   "2 jets sur un seul bras",
+   "Tête mobile pour une couverture répétée",
+   "Entraînement par la batterie 12 V du tracteur",
+   "Demande une pression de pompe stable de 10–20 bar",
+   "Garantie 2 ans sur la tête"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "1 bras, 2 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "YC102": {
+  "name": "Elektrojet 4JET – Tête de pulvérisation (4 jets, 2 bras) (anti-goutte)",
+  "short": "Tête de pulvérisation Elektrojet 4JET anti-goutte, 4 jets sur 2 bras. Tête mobile entraînée par batterie, pour toute cuve à pression stable de 10–20 bar.",
+  "body": [
+   "L’Elektrojet 4JET est une tête de pulvérisation à 4 jets avec anti-goutte. Ses 2 bras portent 4 jets, et la fonction anti-goutte empêche le liquide de s’écouler des sorties lorsque la pulvérisation s’interrompt, par exemple en tournière et dans les virages.",
+   "Au lieu d’une ligne de pulvérisation fixe, la tête Elektrojet reste en mouvement. Comme un pinceau qui repasse plusieurs fois au même endroit, elle applique la bouillie sur chaque zone deux fois ou plus : c’est la base de l’efficacité de sa couverture.",
+   "Elle se raccorde à la batterie 12 V du tracteur pour le mouvement et à votre pulvérisateur pour le liquide. Toute cuve capable de fournir une pression stable de 10–20 bar convient. La tête est en laiton et en acier inoxydable, finie en peinture électrostatique, et garantie 2 ans."
+  ],
+  "features": [
+   "4 jets sur 2 bras",
+   "Fonction anti-goutte sur les sorties",
+   "Entraînement par la batterie 12 V du tracteur",
+   "Fonctionne avec les pulvérisateurs à 10–20 bar",
+   "Construction en laiton et acier inoxydable"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 4 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "YC102EKO": {
+  "name": "Elektrojet 4JET Eco – Tête de pulvérisation (4 jets, 2 bras)",
+  "short": "Tête de pulvérisation Elektrojet 4JET Eco, 4 jets sur 2 bras, sans anti-goutte. Tête mobile sur batterie 12 V du tracteur, pour pulvérisateurs à 10–20 bar.",
+  "body": [
+   "La 4JET Eco reprend la même disposition de 4 jets sur 2 bras que la 4JET, mais sans la fonction anti-goutte de ce modèle. Elle convient aux producteurs qui veulent le principe de la tête mobile sur une tête à deux bras et n’ont pas besoin de la maîtrise des gouttes.",
+   "Les têtes Elektrojet bougent en continu pendant la pulvérisation. Chaque zone reçoit la bouillie deux fois ou plus, comme des coups successifs de pinceau à badigeon, plutôt qu’un seul passage d’une buse fixe orientée dans une seule direction.",
+   "L’énergie du mouvement vient de la batterie 12 V du tracteur. La bouillie vient de votre pulvérisateur existant, qui doit fournir une pression stable de 10–20 bar. Les matériaux sont le laiton, l’acier inoxydable et la peinture électrostatique, et la tête bénéficie d’une garantie de 2 ans."
+  ],
+  "features": [
+   "4 jets sur 2 bras",
+   "Version Eco sans anti-goutte",
+   "Tête mobile pour une couverture répétée",
+   "Entraînement par la batterie 12 V du tracteur",
+   "Pour pulvérisateurs à 10–20 bar"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 4 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "YC102LITE": {
+  "name": "Elektrojet 2JET LITE – Tête de pulvérisation (2 jets, 2 bras)",
+  "short": "Tête de pulvérisation Elektrojet 2JET LITE : 2 jets répartis sur 2 bras, un par bras. Tête mobile sur batterie 12 V, pour pulvérisateurs à 10–20 bar stables.",
+  "body": [
+   "La 2JET LITE répartit 2 jets sur 2 bras, un jet par bras. C’est la version LITE de la tête Elektrojet à deux bras, avec un seul jet sur chaque bras.",
+   "La tête bouge pendant qu’elle pulvérise : chaque zone reçoit la bouillie deux fois ou plus, comme une peinture au pinceau en coups qui se chevauchent. Ce passage répété est le principe de fonctionnement d’Elektrojet.",
+   "Montez-la sur toute cuve capable de fournir une pression stable de 10–20 bar ; le mouvement est alimenté par la batterie 12 V du tracteur. Les pièces sont en laiton et en acier inoxydable avec une finition en peinture électrostatique, et la tête mobile est garantie 2 ans."
+  ],
+  "features": [
+   "2 jets sur 2 bras",
+   "Version LITE de la tête à deux bras",
+   "Tête mobile pour une couverture répétée",
+   "Entraînement par la batterie 12 V du tracteur",
+   "Garantie 2 ans sur la tête"
+  ],
+  "specs": [
+   [
+    "Entraînement",
+    "Batterie 12 V du tracteur + pompe du pulvérisateur"
+   ],
+   [
+    "Pression de pompe",
+    "10–20 bar"
+   ],
+   [
+    "Sorties",
+    "2 bras, 2 jets"
+   ],
+   [
+    "Matériaux",
+    "Laiton, acier inoxydable, peinture électrostatique"
+   ],
+   [
+    "Garantie",
+    "2 ans"
+   ]
+  ]
+ },
+ "YC300": {
+  "name": "NANO – Applicateur de désherbage (anti-goutte)",
+  "short": "Applicateur de désherbage NANO avec vanne anti-goutte. Herbicide appliqué à basse pression, 2–5 bar, sans brouillard, sur une largeur réglable de 2,5 à 10 m.",
+  "body": [
+   "L’applicateur de désherbage NANO est le cœur d’un équipement de désherbage à faible dérive. Il prend la bouillie de la pompe de votre pulvérisateur de tracteur et l’applique à 2–5 bar, sans la fractionner en brouillard fin qui dérive sur les cultures et les terrains voisins.",
+   "La largeur de pulvérisation se règle de 2,5 à 10 m : un seul applicateur traite une bande étroite sous les arbres ou une large bordure de champ.",
+   "Cette version comprend une vanne anti-goutte réglable. Lorsque vous coupez en bout de rang ou vous arrêtez pour tourner, les buses s’arrêtent net au lieu de goutter de l’herbicide au même endroit."
+  ],
+  "features": [
+   "Vanne anti-goutte réglable",
+   "Fonctionnement à basse pression, 2–5 bar",
+   "Largeur de travail de 2,5–10 m",
+   "Pulvérise sans brouillard fin"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ],
+   [
+    "Anti-goutte",
+    "Vanne réglable"
+   ]
+  ]
+ },
+ "YC300B": {
+  "name": "NANO B – Applicateur de désherbage type verger (anti-goutte)",
+  "short": "Applicateur de désherbage NANO B pour vergers, avec vanne anti-goutte. Il traite le pied des arbres seul ou toute la bande, sur 2,5–11 m de large à 2–5 bar.",
+  "body": [
+   "En verger, l’herbicide n’est souvent nécessaire qu’au plus près des troncs. L’applicateur de désherbage NANO B type verger vous laisse le choix : il peut pulvériser uniquement le pied des arbres, ou passer en couverture complète comme l’applicateur NANO standard.",
+   "En mode couverture complète, la largeur de travail va de 2,5 jusqu’à 11 m. L’applicateur est alimenté par la pompe de votre pulvérisateur à 2–5 bar et dépose l’herbicide sans le transformer en brouillard fin, ce qui limite la dérive.",
+   "Une vanne anti-goutte est montée : les buses s’arrêtent net en bout de rang et dans les virages."
+  ],
+  "features": [
+   "Pulvérisation au pied des arbres ou en plein",
+   "Largeur de travail de 2,5–11 m",
+   "Vanne anti-goutte montée",
+   "Fonctionnement à basse pression, 2–5 bar"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–11 m"
+   ]
+  ]
+ },
+ "YC300BEKO": {
+  "name": "NANO B Eco – Applicateur de désherbage type verger",
+  "short": "Applicateur de désherbage NANO B Eco pour vergers. Choisissez le traitement au pied des arbres ou en plein jusqu’à 11 m de large, à basse pression (2–5 bar).",
+  "body": [
+   "Le NANO B Eco est la version Eco de l’applicateur de désherbage NANO type verger. Il conserve les deux modes de travail qui rendent le NANO B utile en arboriculture : pulvériser uniquement le pied des troncs, ou couvrir toute la bande comme un applicateur NANO standard.",
+   "En couverture complète, la largeur de travail se règle de 2,5 à 11 m. L’applicateur fonctionne à 2–5 bar fournis par la pompe d’un pulvérisateur de tracteur existant et dépose l’herbicide sans brouillard.",
+   "Choisissez la version Eco si vous voulez les modes de pulvérisation pour verger sans avoir besoin de la vanne anti-goutte du NANO B standard."
+  ],
+  "features": [
+   "Pulvérisation au pied des arbres ou en plein",
+   "Largeur de travail jusqu’à 11 m",
+   "Fonctionnement à basse pression, 2–5 bar",
+   "Version Eco sans vanne anti-goutte"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–11 m"
+   ]
+  ]
+ },
+ "YC300EKO": {
+  "name": "NANO Eco – Applicateur de désherbage",
+  "short": "Applicateur de désherbage NANO Eco. Il répartit l’herbicide comme une pluie fine et régulière à 2–5 bar, sur 2,5–10 m de large ; buses garanties 4 ans.",
+  "body": [
+   "L’applicateur de désherbage NANO Eco est une entrée simple dans le désherbage à basse pression. Il se raccorde à la pompe de votre pulvérisateur de tracteur existant et travaille à 2–5 bar.",
+   "Au lieu de pulvériser l’herbicide en fines gouttelettes, l’applicateur le répartit uniformément, un peu comme une pluie fine : le liquide tombe sur les adventices au lieu de s’envoler en brouillard. La largeur de travail se règle entre 2,5 et 10 m selon les rangs d’arbres, les rangs de vigne ou les bordures dégagées.",
+   "Les buses sont garanties 4 ans et conçues pour un usage long et fiable. Cette version Eco est livrée sans vanne anti-goutte ni tuyaux."
+  ],
+  "features": [
+   "Répartition régulière de l’herbicide, comme une pluie",
+   "Largeur de travail de 2,5–10 m",
+   "Fonctionnement à basse pression, 2–5 bar",
+   "Garantie 4 ans sur les buses"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ]
+  ]
+ },
+ "YC300EKOH": {
+  "name": "NANO Eco – Applicateur de désherbage (ensemble avec 2 tuyaux de 2 m)",
+  "short": "Applicateur de désherbage NANO Eco avec deux tuyaux de 2 m. Herbicide appliqué avec moins de dérive à 2–5 bar depuis tout pulvérisateur de tracteur, sur 2,5–10 m.",
+  "body": [
+   "Cet ensemble associe l’applicateur de désherbage NANO Eco à deux tuyaux de 2 m : tout le nécessaire pour le raccorder à un pulvérisateur de tracteur arrive dans un seul carton.",
+   "L’applicateur travaille à basse pression, 2–5 bar, et pulvérise sans brouillard, ce qui aide l’herbicide à rester sur les adventices au lieu de dériver. La largeur de travail se règle de 2,5 à 10 m.",
+   "En tant que modèle Eco, il n’a pas de vanne anti-goutte, ce qui le garde simple. Les producteurs qui s’arrêtent et tournent souvent dans des rangs courts préféreront la version anti-goutte avec tuyaux ; pour des rangs longs et droits, l’ensemble Eco avec tuyaux fait le travail."
+  ],
+  "features": [
+   "Deux tuyaux de 2 m inclus",
+   "Fonctionnement à basse pression, 2–5 bar",
+   "Largeur de travail de 2,5–10 m",
+   "Version Eco sans anti-goutte"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ],
+   [
+    "Tuyaux",
+    "2 × 2 m inclus"
+   ]
+  ]
+ },
+ "YC300H": {
+  "name": "NANO – Applicateur de désherbage (anti-goutte) (ensemble avec 2 tuyaux de 2 m)",
+  "short": "Applicateur de désherbage NANO avec vanne anti-goutte et deux tuyaux de 2 m : un ensemble complet pour désherber avec peu de dérive à 2–5 bar, sur 2,5–10 m.",
+  "body": [
+   "Le YC300H est l’ensemble complet de l’applicateur de désherbage NANO : l’applicateur, une vanne anti-goutte réglable et deux tuyaux de 2 m pour le raccordement au pulvérisateur du tracteur.",
+   "Alimenté par la pompe du pulvérisateur, l’applicateur travaille à 2–5 bar et dépose l’herbicide sans brouillard fin, celui qui dérive habituellement sur les cultures voisines. La largeur de pulvérisation se règle entre 2,5 et 10 m.",
+   "La vanne anti-goutte coupe net lorsque vous vous arrêtez ou tournez : pas d’herbicide qui coule sur la tournière. Pour les producteurs qui veulent une seule commande pour raccorder et pulvériser, cet ensemble répond au besoin."
+  ],
+  "features": [
+   "Vanne anti-goutte incluse",
+   "Deux tuyaux de 2 m inclus",
+   "Largeur de travail de 2,5–10 m",
+   "Fonctionnement à basse pression, 2–5 bar"
+  ],
+  "specs": [
+   [
+    "Alimentation",
+    "Pompe du pulvérisateur"
+   ],
+   [
+    "Pression de travail",
+    "2–5 bar"
+   ],
+   [
+    "Largeur de travail",
+    "Environ 2,5–10 m"
+   ],
+   [
+    "Anti-goutte",
+    "Vanne réglable"
+   ],
+   [
+    "Tuyaux",
+    "2 × 2 m inclus"
+   ]
+  ]
+ },
+ "YC300HER412": {
+  "name": "Ensemble applicateur de désherbage NANO et pulvérisateur désherbant Micron Herbi (lot des deux)",
+  "short": "Ensemble de désherbage : applicateur NANO anti-goutte pour tracteur et pulvérisateur à disque CDA Micron Herbi-412, cuve de 12 L, pour les zones hors de portée.",
+  "body": [
+   "La pulvérisation portée par le tracteur traite les rangs et les bordures, mais il reste toujours des coins, des troncs, des clôtures et des pentes raides que le tracteur ne peut pas atteindre. Cet ensemble couvre les deux.",
+   "Il contient un applicateur de désherbage NANO avec vanne anti-goutte pour le pulvérisateur du tracteur, et un Micron Herbi-412, un pulvérisateur désherbant économique à disque CDA (application à gouttelettes contrôlées) avec une cuve de 12 L, utilisé à la main pour le traitement localisé.",
+   "Avec les deux, un producteur traite les surfaces principales avec le NANO et termine les endroits difficiles d’accès avec le Herbi."
+  ],
+  "features": [
+   "Applicateur NANO avec vanne anti-goutte",
+   "Pulvérisateur à main CDA Micron Herbi-412",
+   "Cuve de 12 L sur le pulvérisateur à main",
+   "Pulvérisation au tracteur et à la main en un seul ensemble"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "Applicateur NANO (anti-goutte), Micron Herbi-412 avec cuve de 12 L"
+   ]
+  ]
+ },
+ "YC301AUC2": {
+  "name": "NANO – Embouts plastiques de rechange (2 pièces)",
+  "short": "Embouts plastiques de rechange pour les buses des applicateurs de désherbage NANO et HERBA, lot de 2. À remplacer par jeu pour un jet régulier sur toutes les buses.",
+  "body": [
+   "Il s’agit d’embouts plastiques de remplacement pour les buses des applicateurs de désherbage NANO et HERBA, fournis par lot de 2.",
+   "Les embouts s’usent avec le temps, et un embout usé modifie le jet. Comme l’embout en service peut être usé, il est recommandé de les remplacer par jeu pour que toutes les buses pulvérisent de la même façon. Attention : il s’agit uniquement d’une pièce de rechange, qui ne fonctionne pas seule."
+  ],
+  "features": [
+   "Lot de 2 embouts plastiques",
+   "Compatible avec les buses NANO et HERBA",
+   "À remplacer par jeu pour un jet régulier",
+   "Pièce de rechange uniquement"
+  ],
+  "specs": [
+   [
+    "Contenu",
+    "2 embouts plastiques"
+   ]
+  ]
+ }
+}

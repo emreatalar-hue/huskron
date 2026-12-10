@@ -1,1130 +1,1315 @@
 {
-"T.DB.108": {
-"short": "UFO 2-line Jet Fix easy-load trimmer head for brush cutters, HQ-JON thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the HQ-JON thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"HQ-JON fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"HQ-JON"
-],
-[
-"Type",
-"UFO 2-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.107": {
-"short": "UFO 2-line Jet Fix easy-load trimmer head for brush cutters, Stihl 30/2 thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the Stihl 30/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 30/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 30/2"
-],
-[
-"Type",
-"UFO 2-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.106": {
-"short": "UFO 2-line Jet Fix easy-load trimmer head for brush cutters, Stihl 40/2 thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the Stihl 40/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 40/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 40/2"
-],
-[
-"Type",
-"UFO 2-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.105": {
-"short": "UFO 2-line Jet Fix easy-load trimmer head for brush cutters, OE-PRC thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the OE-PRC thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"OE-PRC fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"OE-PRC"
-],
-[
-"Type",
-"UFO 2-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.100": {
-"short": "UFO 4-line Jet Fix easy-load trimmer head for brush cutters, OE-PRC thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the OE-PRC thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"OE-PRC fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"OE-PRC"
-],
-[
-"Type",
-"UFO 4-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.104": {
-"short": "UFO 4-line Jet Fix easy-load trimmer head for brush cutters, HQ-JON thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the HQ-JON thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"HQ-JON fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"HQ-JON"
-],
-[
-"Type",
-"UFO 4-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.103": {
-"short": "UFO 4-line Jet Fix easy-load trimmer head for brush cutters, Stihl 30/2 thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the Stihl 30/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 30/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 30/2"
-],
-[
-"Type",
-"UFO 4-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.DB.101": {
-"short": "UFO 4-line Jet Fix easy-load trimmer head for brush cutters, Stihl 40/2 thread fit.",
-"body": [
-"Pre-cut line pieces slot into the head in seconds, with no spool to wind. This version has the Stihl 40/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 40/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 40/2"
-],
-[
-"Type",
-"UFO 4-line Jet Fix easy-load trimmer head"
-]
-]
-},
-"T.OB.914": {
-"short": "Teco trimmer head for brush cutters, HQ-JON thread fit.",
-"body": [
-"A simple, durable bump-free head at an entry price. This version has the HQ-JON thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"HQ-JON fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"HQ-JON"
-],
-[
-"Type",
-"Teco trimmer head"
-]
-]
-},
-"T.OB.913": {
-"short": "Teco trimmer head for brush cutters, Stihl 30/2 thread fit.",
-"body": [
-"A simple, durable bump-free head at an entry price. This version has the Stihl 30/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 30/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 30/2"
-],
-[
-"Type",
-"Teco trimmer head"
-]
-]
-},
-"T.OB.912": {
-"short": "Teco trimmer head for brush cutters, Stihl 40/2 thread fit.",
-"body": [
-"A simple, durable bump-free head at an entry price. This version has the Stihl 40/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 40/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 40/2"
-],
-[
-"Type",
-"Teco trimmer head"
-]
-]
-},
-"T.OB.911": {
-"short": "Teco trimmer head for brush cutters, Alpina-Castor thread fit.",
-"body": [
-"A simple, durable bump-free head at an entry price. This version has the Alpina-Castor thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Alpina-Castor fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Alpina-Castor"
-],
-[
-"Type",
-"Teco trimmer head"
-]
-]
-},
-"T.OB.910": {
-"short": "Teco trimmer head for brush cutters, OE-PRC thread fit.",
-"body": [
-"A simple, durable bump-free head at an entry price. This version has the OE-PRC thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"OE-PRC fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"OE-PRC"
-],
-[
-"Type",
-"Teco trimmer head"
-]
-]
-},
-"T.OB.905": {
-"short": "Easy trimmer head Eco for brush cutters, HQ-JON thread fit.",
-"body": [
-"Quick line reloading without opening the head, in an economical version. This version has the HQ-JON thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"HQ-JON fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"HQ-JON"
-],
-[
-"Type",
-"Easy trimmer head Eco"
-]
-]
-},
-"T.OB.904": {
-"short": "Easy trimmer head Eco for brush cutters, Stihl 30/2 thread fit.",
-"body": [
-"Quick line reloading without opening the head, in an economical version. This version has the Stihl 30/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 30/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 30/2"
-],
-[
-"Type",
-"Easy trimmer head Eco"
-]
-]
-},
-"T.OB.903": {
-"short": "Easy trimmer head Eco for brush cutters, Stihl 40/2 thread fit.",
-"body": [
-"Quick line reloading without opening the head, in an economical version. This version has the Stihl 40/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 40/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 40/2"
-],
-[
-"Type",
-"Easy trimmer head Eco"
-]
-]
-},
-"T.OB.902": {
-"short": "Easy trimmer head Eco for brush cutters, Alpina-Castor thread fit.",
-"body": [
-"Quick line reloading without opening the head, in an economical version. This version has the Alpina-Castor thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Alpina-Castor fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Alpina-Castor"
-],
-[
-"Type",
-"Easy trimmer head Eco"
-]
-]
-},
-"T.OB.901": {
-"short": "Easy trimmer head Eco for brush cutters, OE-PRC thread fit.",
-"body": [
-"Quick line reloading without opening the head, in an economical version. This version has the OE-PRC thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"OE-PRC fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"OE-PRC"
-],
-[
-"Type",
-"Easy trimmer head Eco"
-]
-]
-},
-"T.OB.705": {
-"short": "Easy trimmer head for brush cutters, HQ-JON thread fit.",
-"body": [
-"Reload line through the head without taking it apart, for less downtime. This version has the HQ-JON thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"HQ-JON fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"HQ-JON"
-],
-[
-"Type",
-"Easy trimmer head"
-]
-]
-},
-"T.OB.704": {
-"short": "Easy trimmer head for brush cutters, Stihl 30/2 thread fit.",
-"body": [
-"Reload line through the head without taking it apart, for less downtime. This version has the Stihl 30/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 30/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 30/2"
-],
-[
-"Type",
-"Easy trimmer head"
-]
-]
-},
-"T.OB.703": {
-"short": "Easy trimmer head for brush cutters, Stihl 40/2 thread fit.",
-"body": [
-"Reload line through the head without taking it apart, for less downtime. This version has the Stihl 40/2 thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Stihl 40/2 fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Stihl 40/2"
-],
-[
-"Type",
-"Easy trimmer head"
-]
-]
-},
-"T.OB.702": {
-"short": "Easy trimmer head for brush cutters, Alpina-Castor thread fit.",
-"body": [
-"Reload line through the head without taking it apart, for less downtime. This version has the Alpina-Castor thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"Alpina-Castor fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"Alpina-Castor"
-],
-[
-"Type",
-"Easy trimmer head"
-]
-]
-},
-"T.OB.701": {
-"short": "Easy trimmer head for brush cutters, OE-PRC thread fit.",
-"body": [
-"Reload line through the head without taking it apart, for less downtime. This version has the OE-PRC thread fitting; check your brush cutter's shaft thread before ordering."
-],
-"features": [
-"OE-PRC fit",
-"Quick line change"
-],
-"specs": [
-[
-"Fitting",
-"OE-PRC"
-],
-[
-"Type",
-"Easy trimmer head"
-]
-]
-},
-"UFO4U": {
-"short": "UFO 4 easy-fit four-line trimmer head for universal.",
-"body": [
-"Line pieces clip in and out individually, so changing line in the field takes seconds. Fits universal (Chinese-made, Kawasaki, Mitsubishi, Oleo-Mac and similar)."
-],
-"features": [
-"4 lines",
-"Clip-in line pieces"
-],
-"specs": [
-[
-"Fits",
-"universal (Chinese-made, Kawasaki, Mitsubishi, Oleo-Mac and similar)"
-]
-]
-},
-"UFO4USS": {
-"short": "UFO 4 easy-fit four-line trimmer head for Stihl backpack brush cutters.",
-"body": [
-"Line pieces clip in and out individually, so changing line in the field takes seconds. Fits Stihl backpack brush cutters (FR 410 C, FR 450, FR 460, FR 480)."
-],
-"features": [
-"4 lines",
-"Clip-in line pieces"
-],
-"specs": [
-[
-"Fits",
-"Stihl backpack brush cutters (FR 410 C, FR 450, FR 460, FR 480)"
-]
-]
-},
-"UFO4USY": {
-"short": "UFO 4 easy-fit four-line trimmer head for Stihl side-mount brush cutters.",
-"body": [
-"Line pieces clip in and out individually, so changing line in the field takes seconds. Fits Stihl side-mount brush cutters (FS 450, FS 460)."
-],
-"features": [
-"4 lines",
-"Clip-in line pieces"
-],
-"specs": [
-[
-"Fits",
-"Stihl side-mount brush cutters (FS 450, FS 460)"
-]
-]
-},
-"TOB201": {
-"short": "Professional bearing trimmer head with Tap & Go line feed, for universal-thread brush cutters. Takes 2.7–3.5 mm line.",
-"body": [
-"A ball bearing lets the head spin freely over the ground, and tapping it releases fresh line. The large spool holds 2.7–3.5 mm line for long work on grass and dense weeds. Suits 42–50 cc engines."
-],
-"features": [
-"Bearing hub",
-"Tap & Go feed",
-"2.7–3.5 mm line",
-"42–50 cc engines"
-],
-"specs": [
-[
-"Line feed",
-"Tap & Go"
-],
-[
-"Line",
-"2.7–3.5 mm"
-],
-[
-"Engine",
-"42–50 cc"
-],
-[
-"Fits",
-"universal-thread brush cutters (Chinese-made, Oleo-Mac and similar)"
-]
-]
-},
-"TOB205": {
-"short": "Professional bearing trimmer head with Tap & Go line feed, for Husqvarna brush cutters of 42 cc and above. Takes 2.7–3.5 mm line.",
-"body": [
-"A ball bearing lets the head spin freely over the ground, and tapping it releases fresh line. The large spool holds 2.7–3.5 mm line for long work on grass and dense weeds. Suits 42–50 cc engines."
-],
-"features": [
-"Bearing hub",
-"Tap & Go feed",
-"2.7–3.5 mm line",
-"42–50 cc engines"
-],
-"specs": [
-[
-"Line feed",
-"Tap & Go"
-],
-[
-"Line",
-"2.7–3.5 mm"
-],
-[
-"Engine",
-"42–50 cc"
-],
-[
-"Fits",
-"Husqvarna brush cutters of 42 cc and above"
-]
-]
-},
-"TOB404": {
-"short": "Unbreakable universal trimmer head with break-proof guarantee. Takes flat, round or square line up to 3.5 mm.",
-"body": [
-"A rugged rod-type head that will not crack against stones or posts, backed by a break-proof guarantee. Two spare line rings included."
-],
-"features": [
-"Break-proof guarantee",
-"Line up to 3.5 mm",
-"2 spare rings"
-],
-"specs": [
-[
-"Fits",
-"Universal-thread brush cutters"
-],
-[
-"Line",
-"Up to 3.5 mm, any profile"
-]
-]
-},
-"SAMURAI.Y9": {
-"short": "Spare blades for the Samurai trimmer head, pack of 9.",
-"body": [
-"Replacement cutting blades for the Samurai head."
-],
-"features": [
-"9 blades"
-],
-"specs": [
-[
-"Contents",
-"9 blades"
-]
-]
-},
-"T.OBY.071": {
-"short": "Trimmer head bushing (adapter).",
-"body": [
-"Spare bushing for fitting trimmer heads to brush cutter shafts."
-],
-"features": [
-"Spare bushing"
-],
-"specs": [
-[
-"Type",
-"Bushing"
-]
-]
-},
-"TAKS011": {
-"short": "Grass windrowing attachment for brush cutters, 58 × 34 cm. Lays cut grass into neat rows for collection.",
-"body": [
-"Fitted above the blade, it sweeps cut grass to one side into a windrow. Fits 26 and 28 mm shaft brush cutters (gearbox and blade not included)."
-],
-"features": [
-"Forms windrows",
-"Fits 26/28 mm shafts"
-],
-"specs": [
-[
-"Size",
-"58 × 34 cm (windrow plate 38 × 34 cm)"
-],
-[
-"Fits",
-"26 and 28 mm shaft brush cutters"
-]
-]
-},
-"TAKS0001": {
-"short": "Universal sapling guard for brush cutters. 28 cm ring keeps the blade or line off young plants.",
-"body": [
-"Mow close to saplings and seedlings without touching them: the 28 cm guard ring surrounds the cutting tool. Fits 26 and 28 mm shafts."
-],
-"features": [
-"28 cm guard ring",
-"Protects saplings",
-"Fits 26/28 mm shafts"
-],
-"specs": [
-[
-"Guard diameter",
-"28 cm"
-],
-[
-"Fits",
-"26 and 28 mm shaft brush cutters"
-]
-]
-},
-"T.MSK.006P": {
-"short": "Professional adjustable face shield for brush cutter work. Flexible, durable and comfortable.",
-"body": [
-"Protects the face from stones and debris while trimming. Adjustable headband."
-],
-"features": [
-"Adjustable",
-"Durable flexible material"
-],
-"specs": [
-[
-"Type",
-"Face shield"
-]
-]
-},
-"ON1": {
-"short": "Brush cutter apron. Protects legs and clothing from flying grass and debris.",
-"body": [
-"A hard-wearing apron for trimming work."
-],
-"features": [
-"Leg protection"
-],
-"specs": [
-[
-"Type",
-"Apron"
-]
-]
-},
-"ON1PRO": {
-"short": "Professional brush cutter apron, heavier fabric for daily use.",
-"body": [
-"A heavier-duty apron for professional landscapers and farm crews."
-],
-"features": [
-"Heavy-duty",
-"Leg protection"
-],
-"specs": [
-[
-"Type",
-"Professional apron"
-]
-]
-},
-"YC301A": {
-"short": "Single NANO applicator nozzle with spare tip and insert. For speeds up to 16 km/h at 2–5 bar.",
-"body": [
-"Replacement nozzle for NANO and HERBA weed applicators."
-],
-"features": [
-"1 nozzle + spares",
-"2–5 bar"
-],
-"specs": [
-[
-"Contents",
-"1 nozzle set, 1 spare tip, 1 spare insert"
-]
-]
-},
-"SPDK1": {
-"short": "Protective cover and brush for SPD1, SPD2 and SPDEKO weed sprayer booms.",
-"body": [
-"The cover keeps herbicide spray contained under the boom, and the brush skirt seals it against the ground to stop drift."
-],
-"features": [
-"Cover + brush",
-"Reduces drift"
-],
-"specs": [
-[
-"Fits",
-"SPD1, SPD2, SPDEKO"
-]
-]
-},
-"CKS40RN": {
-"short": "Replacement grater set for CKS40 walnut hullers, 6 pieces.",
-"body": [
-"Graters wear with every season. Fresh graters restore clean, fast hulling. This 6-piece set fits CKS40."
-],
-"features": [
-"6 graters",
-"Fits CKS40"
-],
-"specs": [
-[
-"Contents",
-"6 graters"
-],
-[
-"Fits",
-"CKS40"
-]
-]
-},
-"CKS80RN": {
-"short": "Replacement grater set for CKS80 walnut hullers, 7 pieces.",
-"body": [
-"Graters wear with every season. Fresh graters restore clean, fast hulling. This 7-piece set fits CKS80, CKS80D."
-],
-"features": [
-"7 graters",
-"Fits CKS80, CKS80D"
-],
-"specs": [
-[
-"Contents",
-"7 graters"
-],
-[
-"Fits",
-"CKS80, CKS80D"
-]
-]
-},
-"CKS130RN": {
-"short": "Replacement grater set for CKS130 series walnut hullers, 9 pieces.",
-"body": [
-"Graters wear with every season. Fresh graters restore clean, fast hulling. This 9-piece set fits CKS130 series (EKO, EKOD, standard, D)."
-],
-"features": [
-"9 graters",
-"Fits CKS130 series (EKO, EKOD, standard, D)"
-],
-"specs": [
-[
-"Contents",
-"9 graters"
-],
-[
-"Fits",
-"CKS130 series (EKO, EKOD, standard, D)"
-]
-]
-},
-"CKS130S": {
-"short": "Sieving stand for CKS130 / CKS130180 series hullers. Separates loose husk from hulled walnuts at the outlet.",
-"body": [
-"Add a sieve stand to an existing huller. Drilling of the outlet is needed for mounting."
-],
-"features": [
-"Retrofit sieve stand",
-"Removes loose husk"
-],
-"specs": [
-[
-"Fits",
-"CKS130 / CKS130180 series hullers"
-]
-]
-},
-"CKS90160S": {
-"short": "Sieving stand for CKS90160 series hullers. Separates loose husk from hulled walnuts at the outlet.",
-"body": [
-"Add a sieve stand to an existing huller. Drilling of the outlet is needed for mounting."
-],
-"features": [
-"Retrofit sieve stand",
-"Removes loose husk"
-],
-"specs": [
-[
-"Fits",
-"CKS90160 series hullers"
-]
-]
-},
-"PL1900": {
-"short": "Raising platform for the Boost 1900Z walnut separator (no wheels), to feed straight into the C200 grader.",
-"body": [
-"Lifts the Boost 1900Z to the right height to discharge directly into the C200 2+1 grader."
-],
-"features": [
-"Lines up separator and grader"
-],
-"specs": [
-[
-"Fits",
-"Boost 1900Z with C200"
-]
-]
-},
-"KA1300": {
-"short": "Walnut mixer attachment for 1300 series cabinet dryers, 220 V. Turns the load for more even drying.",
-"body": [
-"Fits the 1300E and 1300EG dryers. It moves freely on several axes to stir the nuts during drying."
-],
-"features": [
-"Even drying",
-"220 V",
-"Fits 1300 series"
-],
-"specs": [
-[
-"Power supply",
-"220 V single-phase"
-],
-[
-"Fits",
-"1300 series dryers"
-]
-]
-},
-"EM10": {
-"short": "Spare 1.0 kW, 19,000 rpm motor for Euromill 25 series grain mills.",
-"body": [
-"Genuine replacement motor to keep your mill running at full performance."
-],
-"features": [
-"1.0 kW",
-"19,000 rpm"
-],
-"specs": [
-[
-"Power",
-"1.0 kW, 19,000 rpm"
-],
-[
-"Fits",
-"Euromill 25 series"
-]
-]
-},
-"EM13": {
-"short": "Spare 1.3 kW, 19,000 rpm motor for Euromill 50 and 60 series grain mills.",
-"body": [
-"Genuine replacement motor to keep your mill running at full performance."
-],
-"features": [
-"1.3 kW",
-"19,000 rpm"
-],
-"specs": [
-[
-"Power",
-"1.3 kW, 19,000 rpm"
-],
-[
-"Fits",
-"Euromill 50 and 60 series"
-]
-]
-},
-"63230Y": {
-"short": "Nylon filter bag for 20 L bladder presses (Speidel and Grifo).",
-"body": [
-"Keeps pulp inside the cage for clearer juice and easier cleaning."
-],
-"features": [
-"For 20 L presses",
-"Nylon"
-],
-"specs": [
-[
-"Material",
-"Nylon"
-],
-[
-"Fits",
-"Speidel / Grifo 20 L bladder press"
-]
-]
-},
-"63273Y": {
-"short": "Nylon filter bag for 40 L bladder presses (Speidel and Grifo).",
-"body": [
-"Keeps pulp inside the cage for clearer juice and easier cleaning."
-],
-"features": [
-"For 40 L presses",
-"Nylon"
-],
-"specs": [
-[
-"Material",
-"Nylon"
-],
-[
-"Fits",
-"Speidel / Grifo 40 L bladder press"
-]
-]
-},
-"63286Y": {
-"short": "Nylon filter bag for 90 L bladder presses (Speidel and Grifo).",
-"body": [
-"Keeps pulp inside the cage for clearer juice and easier cleaning."
-],
-"features": [
-"For 90 L presses",
-"Nylon"
-],
-"specs": [
-[
-"Material",
-"Nylon"
-],
-[
-"Fits",
-"Speidel / Grifo 90 L bladder press"
-]
-]
-},
-"63840Y": {
-"short": "Nylon filter bag for 180 L bladder presses (Speidel and Grifo).",
-"body": [
-"Keeps pulp inside the cage for clearer juice and easier cleaning."
-],
-"features": [
-"For 180 L presses",
-"Nylon"
-],
-"specs": [
-[
-"Material",
-"Nylon"
-],
-[
-"Fits",
-"Speidel / Grifo 180 L bladder press"
-]
-]
-},
-"PF650F": {
-"short": "Heavy-duty coated filter bag for the PT650 press. Easy to clean.",
-"body": [
-"A durable coated nylon bag for the PT650 Prestoo and PT650E presses."
-],
-"features": [
-"Heavy duty",
-"Easy cleaning"
-],
-"specs": [
-[
-"Fits",
-"PT650"
-]
-]
-},
-"KE201": {
-"short": "Filter bag for the Kriko20 jack press.",
-"body": [
-"Durable, easy-clean nylon bag."
-],
-"features": [
-"Nylon"
-],
-"specs": [
-[
-"Fits",
-"Kriko20"
-]
-]
-},
-"KE202": {
-"short": "Stainless steel filter cage for the Kriko20 press and 20 L Speidel and Grifo hydropresses.",
-"body": [
-"Replacement stainless cage."
-],
-"features": [
-"Stainless steel"
-],
-"specs": [
-[
-"Fits",
-"Kriko20, Speidel / Grifo 20 L"
-]
-]
-},
-"KE1001": {
-"short": "Stainless destemming sieve for Grifo P series grape crushers, 51 × 71 cm, 3 cm holes.",
-"body": [
-"Sits on top of the crusher; berries fall through the 3 cm holes while stems stay on top."
-],
-"features": [
-"3 cm holes",
-"Stainless"
-],
-"specs": [
-[
-"Size",
-"51 × 71 × 12 cm"
-],
-[
-"Fits",
-"Grifo P series"
-]
-]
-},
-"KE1002": {
-"short": "Food-grade PE crate for the KE1001 destemming sieve.",
-"body": [
-"Collects berries under the sieve."
-],
-"features": [
-"Food-grade PE"
-],
-"specs": [
-[
-"Fits",
-"KE1001"
-]
-]
-},
-"KE100": {
-"short": "Destemming sieve set for Grifo grape crushers: stainless sieve plus food-grade crate.",
-"body": [
-"Sieve and crate together."
-],
-"features": [
-"Sieve + crate"
-],
-"specs": [
-[
-"Fits",
-"Grifo P series"
-]
-]
-},
-"KSP1": {
-"short": "Stainless grape discharge stand with hopper for Grifo DM, SM, DEN and P series crushers.",
-"body": [
-"Raises the crusher and collects crushed grapes in a stainless hopper for transfer to tanks."
-],
-"features": [
-"Stainless hopper"
-],
-"specs": [
-[
-"Fits",
-"Grifo DM, SM, DEN, P series"
-]
-]
-},
-"MSK110": {
-"short": "Bottle corker for 375 ml, 750 ml and 1.5 L bottles. Seats natural corks straight and secure.",
-"body": [
-"A sturdy floor corker for home and small wineries."
-],
-"features": [
-"3 bottle sizes"
-],
-"specs": [
-[
-"Bottles",
-"375 ml, 750 ml, 1.5 L"
-]
-]
-},
-"KA001": {
-"short": "Tool and manual storage tube, 8.2 × 31 cm.",
-"body": [
-"Keeps tools and the manual dry on the machine."
-],
-"features": [
-"Weatherproof tube"
-],
-"specs": [
-[
-"Size",
-"8.2 × 31 cm"
-]
-]
-}
+ "T.DB.108": {
+  "short": "UFO 2 Jet Fix easy-load trimmer head, HQ-JON thread fit. Takes pre-cut line pieces in two outlets for fast line changes on grass and weed jobs.",
+  "body": [
+   "Made for brush cutters with an HQ-JON thread, this UFO 2 Jet Fix replaces a spool-type head with a quicker system. Pre-cut line pieces go into two outlets; when they wear, you swap them in seconds rather than rewinding.",
+   "The two-line layout suits routine trimming of grass and weeds around orchards, yards and field edges. Check the shaft thread on your brush cutter before ordering. The same head is listed in other thread fittings, and a four-line version is also available."
+  ],
+  "features": [
+   "HQ-JON thread fitting",
+   "Two outlets for pre-cut line pieces",
+   "No spool winding",
+   "Quick line change between jobs"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "HQ-JON"
+   ],
+   [
+    "Type",
+    "UFO 2-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.107": {
+  "short": "Stihl 30/2 thread version of the UFO 2 Jet Fix easy-load trimmer head. Two outlets take pre-cut line, so a fresh piece goes in within seconds.",
+  "body": [
+   "This UFO 2 Jet Fix is built for brush cutters with a Stihl 30/2 output thread. The head takes pre-cut line pieces in two outlets, which removes the slowest job in trimmer maintenance: winding a spool.",
+   "In practice, you carry a bundle of cut line with the machine and replace pieces as they wear, without opening the head. Because Stihl threads can look alike, check your machine's specification before ordering. Need more line ends on the head? Choose the four-line Jet Fix in the same fitting."
+  ],
+  "features": [
+   "Stihl 30/2 thread fitting",
+   "Two-line easy-load trimmer head",
+   "Uses pre-cut line pieces",
+   "Line change without opening the head"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 30/2"
+   ],
+   [
+    "Type",
+    "UFO 2-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.106": {
+  "short": "UFO 2 Jet Fix trimmer head for brush cutters with a Stihl 40/2 thread. Pre-cut line pieces slot into two outlets for quick reloading in the field.",
+  "body": [
+   "Stihl 40/2 thread owners who want to stop winding spools can fit this UFO 2 Jet Fix head. It holds two pre-cut line pieces; when one wears down, you pull it out and push in a fresh piece.",
+   "With only two outlets, each reload is quick and line use is easy to keep track of. It is a practical choice for grass and weed trimming around trees, fences and buildings. Make sure your brush cutter uses the Stihl 40/2 thread before ordering; a four-line Jet Fix head is offered in the same fitting."
+  ],
+  "features": [
+   "Stihl 40/2 thread fitting",
+   "Two outlets for pre-cut line",
+   "Quick reloading without spool winding",
+   "Easy-load Jet Fix design"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 40/2"
+   ],
+   [
+    "Type",
+    "UFO 2-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.105": {
+  "short": "UFO 2 Jet Fix easy-load trimmer head with OE-PRC thread fit. Two line outlets take pre-cut pieces, so worn line is replaced in seconds, no winding.",
+  "body": [
+   "The UFO 2 Jet Fix is the two-line version of the Jet Fix easy-load trimmer head. Like its four-line sibling, it uses pre-cut line pieces instead of a spool: slot a piece into each outlet and the head is ready.",
+   "A two-line layout keeps the head simple, with fewer pieces to replace at each reload. This version has the OE-PRC thread fitting; check the thread on your brush cutter's shaft before ordering, since versions for other threads are also available."
+  ],
+  "features": [
+   "Easy-load head with two line outlets",
+   "OE-PRC thread fitting",
+   "Takes pre-cut line pieces",
+   "No spool to wind"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "OE-PRC"
+   ],
+   [
+    "Type",
+    "UFO 2-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.100": {
+  "short": "UFO 4 Jet Fix easy-load trimmer head with OE-PRC thread fit. Four line outlets take pre-cut line pieces, so there is no spool to wind on the job.",
+  "body": [
+   "Winding line onto a spool is the slowest part of brush cutter maintenance. The UFO 4 Jet Fix trimmer head skips it entirely: pre-cut line pieces slot into its four outlets in seconds, and a worn piece is simply pulled out and replaced.",
+   "This version carries the OE-PRC thread fitting. Before ordering, check the thread on your brush cutter's output shaft, because the same head is also offered in other thread fittings. If you prefer a simpler two-line layout, a two-line Jet Fix head comes in the same fittings."
+  ],
+  "features": [
+   "Easy-load head with four line outlets",
+   "Takes pre-cut line pieces, no spool",
+   "OE-PRC thread fitting",
+   "Quick line change in the field"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "OE-PRC"
+   ],
+   [
+    "Type",
+    "UFO 4-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.104": {
+  "short": "UFO 4 Jet Fix easy-load trimmer head in HQ-JON thread fit. Slot pre-cut line pieces into its four outlets and skip spool winding altogether.",
+  "body": [
+   "If your brush cutter takes an HQ-JON thread, this is the matching version of the UFO 4 Jet Fix easy-load head. It holds line as pre-cut pieces in four outlets, so reloading means pushing in new pieces instead of winding a spool.",
+   "Contractors and growers who trim large areas tend to value this most: less time kneeling over the head, more time cutting. Check the shaft thread on your machine before ordering, as the head is also sold in other fittings, including OE-PRC."
+  ],
+  "features": [
+   "HQ-JON thread fitting",
+   "Easy-load head with four outlets",
+   "Pre-cut line pieces, no spool",
+   "Fast line change on site"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "HQ-JON"
+   ],
+   [
+    "Type",
+    "UFO 4-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.103": {
+  "short": "UFO 4 Jet Fix trimmer head for Stihl 30/2 thread brush cutters. Pre-cut line slots into four outlets for fast reloading without winding a spool.",
+  "body": [
+   "The UFO 4 Jet Fix works on a simple idea: line is used as short pre-cut pieces rather than a long coil. Each of its four outlets holds one piece, and a worn piece is pulled out and replaced in seconds.",
+   "This listing is the Stihl 30/2 thread version. Similar-looking Stihl threads are easy to confuse, so check the thread on your brush cutter's shaft or its manual before you order. Keep a bundle of cut line pieces with the machine and line changes stop being a reason to walk back to the workshop."
+  ],
+  "features": [
+   "Stihl 30/2 thread fitting",
+   "Four line outlets",
+   "Uses pre-cut line pieces",
+   "Reloads in seconds without disassembly"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 30/2"
+   ],
+   [
+    "Type",
+    "UFO 4-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.DB.101": {
+  "short": "Easy-load trimmer head for Stihl 40/2 thread brush cutters: the UFO 4 Jet Fix takes pre-cut line in four outlets, ready again in seconds after wear.",
+  "body": [
+   "For owners of brush cutters with a Stihl 40/2 shaft thread, this UFO 4 Jet Fix is a straightforward swap for a spool-type head. Instead of winding line, you push pre-cut pieces into the four outlets and get back to work.",
+   "That matters most on long days in orchards and along field margins, where line wears quickly against stones and trunks. Reloading takes seconds and needs no disassembly. Confirm that your machine uses the Stihl 40/2 thread before ordering; other fittings of the same head are listed separately."
+  ],
+  "features": [
+   "UFO 4 Jet Fix easy-load trimmer head",
+   "Stihl 40/2 thread fitting",
+   "Four outlets for pre-cut line pieces",
+   "No spool winding needed"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 40/2"
+   ],
+   [
+    "Type",
+    "UFO 4-line Jet Fix easy-load trimmer head"
+   ]
+  ]
+ },
+ "T.OB.914": {
+  "short": "Teco trimmer head with HQ-JON thread fit. A bump-free, simple and durable head for brush cutters, with quick line changes when line wears down.",
+  "body": [
+   "If you run a brush cutter with an HQ-JON thread and want a plain, dependable head, the Teco is worth a look. It is a simple, durable bump-free trimmer head with no feed mechanism to clog or wear.",
+   "Line changes are quick, which helps on long days clearing grass and weeds around orchards and farm buildings. Check the thread on your machine before ordering, as other fittings of the Teco head are listed separately."
+  ],
+  "features": [
+   "HQ-JON thread fitting",
+   "Bump-free trimmer head",
+   "No feed mechanism to clog",
+   "Quick line change"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "HQ-JON"
+   ],
+   [
+    "Type",
+    "Teco trimmer head"
+   ]
+  ]
+ },
+ "T.OB.913": {
+  "short": "Teco bump-free trimmer head for Stihl 30/2 thread brush cutters. Simple and durable, it takes quick line changes for steady everyday trimming.",
+  "body": [
+   "Brush cutters with a Stihl 30/2 output thread can take this Teco trimmer head. It is a simple, durable bump-free head, a good match for operators who prefer to set line length by hand rather than rely on tap feeding.",
+   "Quick line changes keep stops short, so more of the day goes into cutting. Check the shaft thread before ordering, because Stihl threads can look alike."
+  ],
+  "features": [
+   "Stihl 30/2 thread fitting",
+   "Bump-free Teco trimmer head",
+   "Simple, durable construction",
+   "Quick line change"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 30/2"
+   ],
+   [
+    "Type",
+    "Teco trimmer head"
+   ]
+  ]
+ },
+ "T.OB.912": {
+  "short": "Teco trimmer head with Stihl 40/2 thread fit. A durable, bump-free brush cutter head with a simple design and quick line changes in the field.",
+  "body": [
+   "The Teco trimmer head is built around one idea: keep it simple. It is a durable bump-free head with no tap-feed mechanism, so there is little to go wrong when trimming in dusty, stony conditions.",
+   "This version fits brush cutters with a Stihl 40/2 shaft thread. Check your machine before ordering, since similar Stihl threads are common. When the line wears, changing it is quick, and the head is ready for the next row."
+  ],
+  "features": [
+   "Stihl 40/2 thread fitting",
+   "Bump-free head with no tap-feed mechanism",
+   "Simple, durable design",
+   "Quick line change"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 40/2"
+   ],
+   [
+    "Type",
+    "Teco trimmer head"
+   ]
+  ]
+ },
+ "T.OB.911": {
+  "short": "Teco trimmer head for Alpina-Castor thread brush cutters. A simple bump-free head built to be durable, with quick line changes for daily use.",
+  "body": [
+   "For Alpina-Castor brush cutters, the Teco trimmer head is a no-frills option. It is a simple, durable bump-free head: line does not feed by tapping on the ground, so there is no feed mechanism to service.",
+   "That simplicity suits rough work along stony field edges and fence lines. Line changes are quick when the line wears down. Confirm the thread on your brush cutter before ordering."
+  ],
+  "features": [
+   "Alpina-Castor thread fitting",
+   "Bump-free trimmer head",
+   "Simple and durable construction",
+   "Quick line change"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Alpina-Castor"
+   ],
+   [
+    "Type",
+    "Teco trimmer head"
+   ]
+  ]
+ },
+ "T.OB.910": {
+  "short": "Teco trimmer head with OE-PRC thread fit: a simple, durable bump-free head for brush cutters, with quick line changes for everyday trimming.",
+  "body": [
+   "Not every job needs a head with a bump-feed mechanism. The Teco trimmer head is a simple, durable bump-free design, which means fewer moving parts to wear and nothing to jam when grass wraps around the hub.",
+   "Line is changed quickly when it wears. This version has the OE-PRC thread fitting; check your brush cutter's shaft thread before ordering, as the Teco head is also made for Alpina-Castor, Stihl and HQ-JON threads."
+  ],
+  "features": [
+   "Simple, durable bump-free design",
+   "OE-PRC thread fitting",
+   "Quick line change",
+   "Fewer moving parts to maintain"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "OE-PRC"
+   ],
+   [
+    "Type",
+    "Teco trimmer head"
+   ]
+  ]
+ },
+ "T.OB.905": {
+  "short": "Easy trimmer head Eco in HQ-JON thread fit for brush cutters. Reload line through the head without taking it apart and keep on trimming the field.",
+  "body": [
+   "The Easy trimmer head Eco in HQ-JON fitting is a practical replacement head for brush cutters with that shaft thread. As with the standard Easy head, line is fed in through the head, so you never have to dismantle it to reload.",
+   "Keep one as a spare for the farm brush cutter and a worn head will not hold up the work. Check the shaft thread on your machine before ordering; other fittings are listed separately."
+  ],
+  "features": [
+   "HQ-JON thread fitting",
+   "Eco version of the Easy head",
+   "Reload line without dismantling",
+   "Practical spare trimmer head"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "HQ-JON"
+   ],
+   [
+    "Type",
+    "Easy trimmer head Eco"
+   ]
+  ]
+ },
+ "T.OB.904": {
+  "short": "Stihl 30/2 thread Easy trimmer head Eco for brush cutters. Line goes in through the head, so a reload needs no disassembly and keeps the head closed.",
+  "body": [
+   "This is the Eco version of the Easy trimmer head, made for brush cutters with a Stihl 30/2 output thread. Line is reloaded through the head itself, which keeps the head closed and clean during the job.",
+   "It suits owners who want a replacement head for routine grass and weed trimming. Because Stihl threads can look alike, check your brush cutter's specification before ordering; the standard Easy head is offered in the same fitting."
+  ],
+  "features": [
+   "Stihl 30/2 thread fitting",
+   "Eco Easy trimmer head",
+   "Line reloads through the closed head",
+   "Suits routine grass and weed trimming"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 30/2"
+   ],
+   [
+    "Type",
+    "Easy trimmer head Eco"
+   ]
+  ]
+ },
+ "T.OB.903": {
+  "short": "Easy trimmer head Eco with Stihl 40/2 thread fit. Feed new line through the assembled head for a quick reload during grass and weed trimming.",
+  "body": [
+   "Need a replacement trimmer head for a brush cutter with a Stihl 40/2 thread? The Easy trimmer head Eco fits that shaft and lets you reload line through the head without opening it.",
+   "Quick reloading keeps work moving when you are clearing long field margins or weedy orchard rows. Check that your machine uses the Stihl 40/2 thread before ordering, because similar Stihl threads exist. The standard Easy head is also available in this fitting."
+  ],
+  "features": [
+   "Stihl 40/2 thread fitting",
+   "Eco version of the Easy trimmer head",
+   "Reloads without opening the head",
+   "Quick line change on site"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 40/2"
+   ],
+   [
+    "Type",
+    "Easy trimmer head Eco"
+   ]
+  ]
+ },
+ "T.OB.902": {
+  "short": "Easy trimmer head Eco for Alpina-Castor thread brush cutters. Reload line through the head without any disassembly, in the simpler Eco version.",
+  "body": [
+   "Brush cutters with an Alpina-Castor thread can take this Eco version of the Easy trimmer head. The working principle is the same as the standard model: line is reloaded through the head, so the head never needs to be taken apart in the field.",
+   "For smallholders and growers who trim a few times a month, the Eco head is a straightforward replacement for a worn or damaged original. Confirm your shaft thread before ordering."
+  ],
+  "features": [
+   "Alpina-Castor thread fitting",
+   "Eco version of the Easy head",
+   "Line reloads through the head",
+   "No disassembly needed"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Alpina-Castor"
+   ],
+   [
+    "Type",
+    "Easy trimmer head Eco"
+   ]
+  ]
+ },
+ "T.OB.901": {
+  "short": "Easy trimmer head Eco with OE-PRC thread fit. The Eco version of the Easy head: line reloads through the head without opening it on the job.",
+  "body": [
+   "The Eco version keeps the main idea of the Easy trimmer head: new line is reloaded through the head without opening it. That saves the fiddly work of removing covers and spools every time line runs short.",
+   "This listing has the OE-PRC thread fitting. Check the thread on your brush cutter's output shaft before you order, as the Eco head is also sold for Alpina-Castor, Stihl and HQ-JON threads. It is a sensible spare head to keep with a second machine or for occasional trimming."
+  ],
+  "features": [
+   "Eco version of the Easy trimmer head",
+   "OE-PRC thread fitting",
+   "Reload line without opening the head",
+   "Quick line change"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "OE-PRC"
+   ],
+   [
+    "Type",
+    "Easy trimmer head Eco"
+   ]
+  ]
+ },
+ "T.OB.705": {
+  "short": "Easy trimmer head for brush cutters with an HQ-JON thread. Reload line through the assembled head in the field and cut downtime between jobs.",
+  "body": [
+   "The Easy trimmer head in HQ-JON fitting is meant for operators who want line changes to be a short pause, not a workshop job. Line is reloaded through the head without taking it apart.",
+   "Fit it to a brush cutter with an HQ-JON shaft thread, and check the thread before ordering, as the head is also made in other fittings. It suits regular grass and weed trimming around orchards, farmyards and field borders, where line wears steadily against obstacles."
+  ],
+  "features": [
+   "HQ-JON thread fitting",
+   "Easy-reload trimmer head",
+   "Line reloads without taking the head apart",
+   "Suited to regular grass and weed trimming"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "HQ-JON"
+   ],
+   [
+    "Type",
+    "Easy trimmer head"
+   ]
+  ]
+ },
+ "T.OB.704": {
+  "short": "Easy trimmer head with Stihl 30/2 thread fit. Line reloads straight through the head without opening it, so brush cutters get back to work fast.",
+  "body": [
+   "Opening a trimmer head in the field, with grass sap and dirt everywhere, is nobody's favourite job. With the Easy trimmer head you do not have to: new line is threaded through the head while it stays assembled.",
+   "This version fits brush cutters with a Stihl 30/2 output thread. Check your machine's thread before ordering, since similar Stihl threads are easy to mix up. For growers trimming under trees and along irrigation lines, less downtime per reload adds up over a season."
+  ],
+  "features": [
+   "Stihl 30/2 thread fitting",
+   "Line threads through the closed head",
+   "No disassembly during reloads",
+   "Shorter brush cutter downtime"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 30/2"
+   ],
+   [
+    "Type",
+    "Easy trimmer head"
+   ]
+  ]
+ },
+ "T.OB.703": {
+  "short": "Easy trimmer head for Stihl 40/2 thread brush cutters. New line threads through the head without disassembly, keeping reloads quick in the field.",
+  "body": [
+   "For brush cutters with a Stihl 40/2 shaft thread, the Easy trimmer head offers a faster way to reload. New line is fed straight through the head, so there is no cover to remove and no spool to take out.",
+   "It is a practical upgrade for growers and grounds crews who change line several times a day. Make sure your machine uses the Stihl 40/2 thread, not a similar-looking Stihl thread, before you order. The same head is available in an Eco version."
+  ],
+  "features": [
+   "Stihl 40/2 thread fitting",
+   "Line reloads through the head",
+   "No cover removal or spool handling",
+   "Quick line change in the field"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Stihl 40/2"
+   ],
+   [
+    "Type",
+    "Easy trimmer head"
+   ]
+  ]
+ },
+ "T.OB.702": {
+  "short": "Easy trimmer head for brush cutters with an Alpina-Castor thread. Line feeds straight through the head for reloading without taking it apart.",
+  "body": [
+   "Alpina-Castor brush cutter owners often have fewer head options to choose from. This Easy trimmer head is made in the Alpina-Castor thread fitting and lets you reload line through the head itself, with no need to strip it down.",
+   "That saves time on jobs where line wears quickly, such as trimming against stones, posts and trunks. Before ordering, confirm the thread on your machine's shaft. Other fittings of the Easy head are listed separately, along with an Eco version of the same head."
+  ],
+  "features": [
+   "Alpina-Castor thread fitting",
+   "Reload line through the head",
+   "No disassembly for line changes",
+   "Easy trimmer head design"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "Alpina-Castor"
+   ],
+   [
+    "Type",
+    "Easy trimmer head"
+   ]
+  ]
+ },
+ "T.OB.701": {
+  "short": "Easy trimmer head with OE-PRC thread fit. Reload line straight through the head without taking it apart, so brush cutter downtime stays short.",
+  "body": [
+   "Most trimmer heads have to be opened to fit new line. The Easy trimmer head is designed so that line is reloaded through the head without taking it apart, which cuts the time a brush cutter sits idle between jobs.",
+   "This version has the OE-PRC thread fitting. Check the thread on your brush cutter's shaft before ordering; the Easy head is also listed in Alpina-Castor, Stihl and HQ-JON fittings. An Eco version of the same head is offered as well."
+  ],
+  "features": [
+   "Easy trimmer head for brush cutters",
+   "OE-PRC thread fitting",
+   "Reload line without opening the head",
+   "Less downtime between jobs"
+  ],
+  "specs": [
+   [
+    "Fitting",
+    "OE-PRC"
+   ],
+   [
+    "Type",
+    "Easy trimmer head"
+   ]
+  ]
+ },
+ "UFO4U": {
+  "short": "UFO 4 easy-fit trimmer head, 4 lines, universal fit for brush cutters of 1.8 HP and above, incl. Chinese-made, Kawasaki, Mitsubishi and Oleo-Mac.",
+  "body": [
+   "The UFO 4 trimmer head uses a special mechanism that lets trimmer line be fitted and removed in individual pieces. Instead of rewinding a spool, you clip a new piece into one of the four outlets and carry on.",
+   "Its long-lasting, solid construction suits professional use. This universal version fits Chinese-made brush cutters and also Kawasaki, Mitsubishi, Oleo-Mac and similar machines, and it is compatible with brush cutters of 1.8 HP and above. A practical choice for contractors running mixed fleets."
+  ],
+  "features": [
+   "Four line outlets",
+   "Line fitted and removed in pieces",
+   "Universal fit, 1.8 HP and above",
+   "Solid construction for professional use"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "universal (Chinese-made, Kawasaki, Mitsubishi, Oleo-Mac and similar)"
+   ]
+  ]
+ },
+ "UFO4USS": {
+  "short": "UFO 4 easy-fit trimmer head with 4 lines for Stihl backpack brush cutters such as FR 410 C, FR 450, FR 460 and FR 480. Line clips in piece by piece.",
+  "body": [
+   "Backpack brush cutters are often used for long days on slopes and large estates, so a fast line change matters. This UFO 4 head is the Stihl backpack version, compatible with models such as the FR 410 C, FR 450, FR 460 and FR 480.",
+   "Line is fitted in separate pieces that clip in and out of the four outlets, which keeps field reloading quick. The head is built for long service in professional use."
+  ],
+  "features": [
+   "Fits Stihl backpack brush cutters",
+   "FR 410 C, FR 450, FR 460, FR 480",
+   "Four outlets, clip-in line pieces",
+   "Built for professional use"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Stihl backpack brush cutters (FR 410 C, FR 450, FR 460, FR 480)"
+   ]
+  ]
+ },
+ "UFO4USY": {
+  "short": "UFO 4 easy-fit trimmer head, 4 lines, for Stihl side-mount brush cutters FS 450 and FS 460. Clip-in line pieces make reloading in the field quick.",
+  "body": [
+   "Made for Stihl side-mount brush cutters such as the FS 450 and FS 460, this UFO 4 head replaces spool winding with clip-in line pieces. Each of the four outlets takes a separate piece, which you can remove and replace by hand.",
+   "The head has a long-lasting, solid build for professional use, and it is suited to brush cutters of 1.8 HP and above. For operators trimming orchard floors and roadside verges, it keeps line changes down to a short stop."
+  ],
+  "features": [
+   "Stihl FS 450 and FS 460 fit",
+   "Four line outlets",
+   "Clip-in, clip-out line pieces",
+   "For brush cutters of 1.8 HP and above"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Stihl side-mount brush cutters (FS 450, FS 460)"
+   ]
+  ]
+ },
+ "TOB201": {
+  "short": "Professional bearing trimmer head with Tap & Go line feed for universal-thread brush cutters of 42–50 cc. Takes any 2.7–3.5 mm trimmer line.",
+  "body": [
+   "Heavy line and a free-spinning hub are what make a trimmer head last on rough ground. This professional bearing trimmer head runs on a bearing so it turns freely when it touches the ground, and its Tap & Go system releases fresh line each time you tap the head on the ground.",
+   "The high-capacity spool accepts all trimmer line from 2.7 to 3.5 mm, enough for long sessions on grass, dense growth and weeds. It is matched to engines of 42–50 cc and fits Chinese-made brush cutters, Oleo-Mac and other machines with the universal thread."
+  ],
+  "features": [
+   "Bearing hub for free rotation",
+   "Tap & Go automatic line feed",
+   "Accepts 2.7–3.5 mm line",
+   "For 42–50 cc engines",
+   "Universal thread fitting"
+  ],
+  "specs": [
+   [
+    "Line feed",
+    "Tap & Go"
+   ],
+   [
+    "Line",
+    "2.7–3.5 mm"
+   ],
+   [
+    "Engine",
+    "42–50 cc"
+   ],
+   [
+    "Fits",
+    "universal-thread brush cutters (Chinese-made, Oleo-Mac and similar)"
+   ]
+  ]
+ },
+ "TOB205": {
+  "short": "Bearing trimmer head with Tap & Go feed for Husqvarna brush cutters of 42 cc and above. Large spool takes 2.7–3.5 mm line for dense weeds and grass.",
+  "body": [
+   "Husqvarna brush cutter owners clearing heavy growth can fit this professional bearing trimmer head directly. It suits Husqvarna machines of 42 cc and above, with an engine range of 42–50 cc.",
+   "Tap the head on the ground and the Tap & Go system feeds out new line automatically. The bearing lets the head roll over the ground instead of dragging, and the large-volume spool holds any line between 2.7 and 3.5 mm. It is designed for lawns, dense grass and weed clearance."
+  ],
+  "features": [
+   "Husqvarna fit, 42 cc and above",
+   "Tap & Go automatic line release",
+   "Bearing hub turns freely on contact",
+   "High-capacity spool for 2.7–3.5 mm line"
+  ],
+  "specs": [
+   [
+    "Line feed",
+    "Tap & Go"
+   ],
+   [
+    "Line",
+    "2.7–3.5 mm"
+   ],
+   [
+    "Engine",
+    "42–50 cc"
+   ],
+   [
+    "Fits",
+    "Husqvarna brush cutters of 42 cc and above"
+   ]
+  ]
+ },
+ "TOB404": {
+  "short": "Unbreakable universal trimmer head with a break-proof guarantee. Takes flat, round or square line up to 3.5 mm; two spare line rings included.",
+  "body": [
+   "Trimming along stone walls, posts and rocky banks is hard on plastic heads. This rod-type trimmer head is built to withstand those impacts and comes with a break-proof guarantee.",
+   "It accepts flat, round and square trimmer line up to 3.5 mm thick, so you can use the line profile you prefer for the job. Two spare line rings are included in the package. The head fits Chinese-made brush cutters, Oleo-Mac and other machines with the universal thread connection."
+  ],
+  "features": [
+   "Backed by a break-proof guarantee",
+   "Line up to 3.5 mm, any profile",
+   "2 spare line rings included",
+   "Universal thread fitting"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Universal-thread brush cutters"
+   ],
+   [
+    "Line",
+    "Up to 3.5 mm, any profile"
+   ]
+  ]
+ },
+ "SAMURAI.Y9": {
+  "short": "Samurai trimmer head spare blades, pack of 9. Replacement cutting blades for the Samurai brush cutter head, so a worn set can be swapped quickly.",
+  "body": [
+   "Cutting blades on a trimmer head take the hits from stones, roots and fence posts, and they lose their edge long before the head itself is finished. This pack holds 9 replacement blades made for the Samurai trimmer head.",
+   "Keeping a spare set in the vehicle means a damaged or blunt blade does not end the day's work. Swap worn blades as soon as they start tearing grass instead of cutting it cleanly. These spare blades fit the Samurai head only; check your head type before ordering."
+  ],
+  "features": [
+   "Pack of 9 spare blades",
+   "Made for the Samurai trimmer head",
+   "Replaces worn or damaged cutting blades",
+   "Keep a spare set for field work"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "9 blades"
+   ]
+  ]
+ },
+ "T.OBY.071": {
+  "short": "Trimmer head bushing: a spare adapter bushing used to fit trimmer heads to brush cutter shafts. Keep one on hand when you change or refit a head.",
+  "body": [
+   "A trimmer head is only as secure as the connection between it and the brush cutter shaft. This trimmer head bushing is a spare adapter part used when fitting trimmer heads to brush cutter shafts.",
+   "Bushings get lost in the grass or worn when heads are swapped often. Keeping a spare means a missing or damaged bushing does not stop the job. Check that the bushing matches your trimmer head and shaft before ordering."
+  ],
+  "features": [
+   "Spare trimmer head bushing",
+   "Adapter between head and brush cutter shaft",
+   "Replaces lost or worn bushings",
+   "Keep a spare for head changes"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Bushing"
+   ]
+  ]
+ },
+ "TAKS011": {
+  "short": "Grass windrowing attachment for brush cutters, 58 × 34 cm. It sweeps cut grass into neat rows for easy collection; fits 26 and 28 mm shafts.",
+  "body": [
+   "Cutting grass is half the job; gathering it is the other half. This windrowing attachment sits above the brush cutter blade and pushes cut grass to one side, laying it in a row that is easy to rake up.",
+   "Overall size is 58 × 34 cm, with a windrowing plate of 38 × 34 cm. It fits brush cutters with 26 and 28 mm shaft diameters. The gearbox and blade shown in photos are not included. Useful for hay patches, orchard grass and steep plots where a mower cannot go."
+  ],
+  "features": [
+   "Overall size 58 × 34 cm",
+   "Windrowing plate 38 × 34 cm",
+   "Fits 26 and 28 mm shaft brush cutters",
+   "Gearbox and blade not included"
+  ],
+  "specs": [
+   [
+    "Size",
+    "58 × 34 cm (windrow plate 38 × 34 cm)"
+   ],
+   [
+    "Fits",
+    "26 and 28 mm shaft brush cutters"
+   ]
+  ]
+ },
+ "TAKS0001": {
+  "short": "Universal sapling guard for brush cutters with 26 and 28 mm shafts. Its 28 cm ring keeps blade or line off young trees and plants as you mow.",
+  "body": [
+   "Trimming around young trees is where brush cutters do the most damage: one touch of line or blade can strip bark from a sapling. This universal sapling guard fits around the cutting tool with a 28 cm diameter ring that stops the blade or line from reaching the plant.",
+   "It mounts on brush cutters with 26 mm and 28 mm shaft diameters, which covers a wide range of models. Gearbox and blade are not included. Use it in new orchards, nurseries and young vineyards for close, safe weed control."
+  ],
+  "features": [
+   "28 cm diameter guard ring",
+   "Fits 26 and 28 mm shafts",
+   "Keeps blade or line off saplings",
+   "Gearbox and blade not included"
+  ],
+  "specs": [
+   [
+    "Guard diameter",
+    "28 cm"
+   ],
+   [
+    "Fits",
+    "26 and 28 mm shaft brush cutters"
+   ]
+  ]
+ },
+ "T.MSK.006P": {
+  "short": "Professional adjustable trimmer face shield for brush cutter work. Ergonomic, durable and flexible, it guards the face against stones and flying debris.",
+  "body": [
+   "A brush cutter can throw stones and debris at head height, especially on rough ground. This professional trimmer face shield covers the face while you work, and its adjustable headband lets you set a secure, comfortable fit.",
+   "It is made from an ergonomic, durable and flexible material, so it stays comfortable through longer trimming sessions. Use it together with a trimmer apron for front-of-body protection when clearing verges, orchard rows and overgrown plots."
+  ],
+  "features": [
+   "Adjustable headband for a secure fit",
+   "Protects the face from stones and debris",
+   "Ergonomic, durable and flexible material",
+   "Made for professional brush cutter work"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Face shield"
+   ]
+  ]
+ },
+ "ON1": {
+  "short": "ON1 trimmer apron for brush cutter work. A hard-wearing front cover that keeps flying grass and debris off your legs and clothing while you trim.",
+  "body": [
+   "Clearing verges, orchard rows or fence lines with a brush cutter throws a steady spray of cut grass and debris back toward the operator. The ON1 trimmer apron is a simple, hard-wearing cover worn over your work clothes to take that spray instead of your trousers.",
+   "Put it on before you start the engine and leave it on for the whole job. It suits growers and smallholders who trim regularly but not all day; crews that use a brush cutter apron every day may prefer the heavier ON1PRO."
+  ],
+  "features": [
+   "Brush cutter apron for trimming work",
+   "Protects legs from flying grass and debris",
+   "Keeps work clothing cleaner",
+   "Hard-wearing apron construction"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Apron"
+   ]
+  ]
+ },
+ "ON1PRO": {
+  "short": "ON1PRO professional trimmer apron in heavier fabric, made for daily brush cutter use by landscapers and farm crews who trim for hours at a time.",
+  "body": [
+   "When trimming is a daily job rather than a weekend chore, protective gear wears out fast. The ON1PRO is the professional version of the ON1 trimmer apron, made from a heavier fabric intended for day-in, day-out brush cutter work.",
+   "It is aimed at professional landscapers and farm crews who clear grass and weeds for long shifts. The apron protects the legs against flying grass and debris, and the heavier material is the main difference from the standard ON1. Pair it with a face shield for full front protection."
+  ],
+  "features": [
+   "Professional-grade brush cutter apron",
+   "Heavier fabric than the standard ON1",
+   "Made for daily, heavy-duty use",
+   "Leg protection against flying debris"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Professional apron"
+   ]
+  ]
+ },
+ "YC301A": {
+  "short": "NANO weed sprayer nozzle set with spare tip and spare insert. Works at 2–5 bar from your sprayer pump, with a spray width of 4.5–5 m from a single nozzle.",
+  "body": [
+   "This is the nozzle for the NANO weed applicator, supplied as a set: 1 NANO nozzle set, 1 spare NANO tip and 1 spare NANO insert with a narrow inlet. It takes its pressure from the sprayer's pump.",
+   "The NANO XN nozzles operate at 2–5 bar. A single nozzle gives a maximum spray width of 4.5–5 metres. They are suitable for use at speeds up to 16 km/h; above that, the spray pattern may shift, so keep to that limit for an even application with your weed sprayer."
+  ],
+  "features": [
+   "1 nozzle set, spare tip and spare insert",
+   "Operates at 2–5 bar",
+   "Up to 4.5–5 m spray width per nozzle",
+   "Suitable for speeds up to 16 km/h"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "1 nozzle set, 1 spare tip, 1 spare insert"
+   ]
+  ]
+ },
+ "SPDK1": {
+  "short": "Speedy weed sprayer protective cover and cover brush set. Replacement parts for the SPD1, SPD2 and SPDEKO models: 1 cover and 1 brush in the package.",
+  "body": [
+   "This set contains a replacement protective cover and the brush that fits it, for the Speedy weed sprayer. The package includes 1 protective cover and 1 protective cover brush.",
+   "The parts are compatible with the SPD1, SPD2 and SPDEKO models. Both come in one package, so the cover and its brush can be replaced at the same time. If either is damaged or worn, this set restores the sprayer to its original configuration."
+  ],
+  "features": [
+   "1 protective cover included",
+   "1 protective cover brush included",
+   "Fits SPD1, SPD2 and SPDEKO",
+   "Restores original weed sprayer setup"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "SPD1, SPD2, SPDEKO"
+   ]
+  ]
+ },
+ "CKS40RN": {
+  "short": "Spare 6-piece grater set for the CKS40 walnut huller with a 40 L drum. Replace worn graters to restore green husk removal on your walnut peeling machine.",
+  "body": [
+   "The CKS40 is the compact walnut huller with a 40-litre drum, and this spare set contains the 6 graters it uses to strip the green husk from the nuts.",
+   "Graters wear down as they work through each harvest, and worn surfaces remove husk more slowly. Fitting a fresh set brings the walnut peeling machine back to its normal performance. The set is compatible with the CKS40 only."
+  ],
+  "features": [
+   "Set of 6 huller graters",
+   "For the CKS40 with 40 L drum",
+   "Restores green husk removal",
+   "Compatible with CKS40 only"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "6 graters"
+   ],
+   [
+    "Fits",
+    "CKS40"
+   ]
+  ]
+ },
+ "CKS80RN": {
+  "short": "Spare 7-piece grater set for the CKS80 and CKS80D walnut huller with an 80 L drum. Keeps green husk removal efficient on your walnut peeling machine.",
+  "body": [
+   "This replacement set holds 7 graters for the CKS80 walnut huller, which has a drum volume of 80 litres. It fits both the CKS80 and the CKS80D walnut peeling machines.",
+   "The graters do the actual work of removing the green husk, so their condition directly affects how quickly and cleanly the walnuts are hulled. Keeping a spare set in the workshop means worn graters can be changed before the harvest instead of during it."
+  ],
+  "features": [
+   "Set of 7 huller graters",
+   "For the 80 L drum CKS80 series",
+   "Fits CKS80 and CKS80D",
+   "Spare set for green husk removal"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "7 graters"
+   ],
+   [
+    "Fits",
+    "CKS80, CKS80D"
+   ]
+  ]
+ },
+ "CKS130RN": {
+  "short": "Spare 9-piece grater set for the CKS130 series walnut huller with 170 L drum. Fits CKS130EKO, CKS130EKOD, CKS130 and CKS130D walnut peeling machines.",
+  "body": [
+   "The graters are the working surfaces of a walnut huller: they rub the green husk off the nuts as the drum turns. This spare set contains 9 graters for the CKS130 series walnut peeling machines, which have a drum volume of 170 litres.",
+   "The set is compatible with the CKS130EKO, CKS130EKOD, CKS130 and CKS130D models. Replacing worn graters as a complete set keeps green husk removal consistent across the whole drum."
+  ],
+  "features": [
+   "Set of 9 huller graters",
+   "For CKS130 series with 170 L drum",
+   "Fits CKS130EKO, CKS130EKOD, CKS130, CKS130D",
+   "Restores green husk removal performance"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "9 graters"
+   ],
+   [
+    "Fits",
+    "CKS130 series (EKO, EKOD, standard, D)"
+   ]
+  ]
+ },
+ "CKS130S": {
+  "short": "Walnut sieving stand for CKS130 series walnut huller machines. Screens hulled walnuts at the machine outlet; fitting needs a hole drilled in the outlet.",
+  "body": [
+   "This sieving stand is designed to work with the 130 series walnut hullers. It is placed at the outlet of the walnut huller so that the hulled nuts pass over the sieve as they leave the machine.",
+   "Please note that installation is not plug-and-play: to mount the stand, a hole of the appropriate size has to be drilled into the outlet section of the machine."
+  ],
+  "features": [
+   "Sieving stand for CKS130 series hullers",
+   "Mounts at the huller outlet",
+   "Requires drilling a hole to fit",
+   "Screens walnuts after hulling"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "CKS130 / CKS130180 series hullers"
+   ]
+  ]
+ },
+ "CKS90160S": {
+  "short": "Walnut sieving stand for the CKS90160 series walnut huller machines. Fits at the huller outlet to screen walnuts; a drilled hole is needed to mount it.",
+  "body": [
+   "The CKS90160S is a sieving stand built for the CKS90160 series walnut hullers. Fitted at the outlet of the walnut huller, it lets the hulled nuts be screened as they come out of the machine.",
+   "Before installation, note that a hole of suitable size must be drilled in the outlet section of the machine to mount the stand. Plan this before the harvest begins so the huller and stand are ready to work together when the first walnuts come in."
+  ],
+  "features": [
+   "Sieving stand for CKS90160 series hullers",
+   "Mounts at the huller outlet",
+   "Drilled hole needed for mounting",
+   "Screens walnuts after hulling"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "CKS90160 series hullers"
+   ]
+  ]
+ },
+ "PL1900": {
+  "short": "Raising platform without wheels for the Boost1900Z empty and rotten walnut separator, letting it work in line with the C200 2+1 walnut grading machine.",
+  "body": [
+   "In a walnut sorting line, machines need to sit at the right height for the nuts to pass from one to the next. This raising platform lifts the Boost1900Z empty and rotten walnut separator so it can work together with the C200 2+1 walnut grading machine.",
+   "The package contains the raising platform only, in the version without wheels. It is the accessory to choose when the separator and grader are set up in a fixed position in the processing area."
+  ],
+  "features": [
+   "Raising platform without wheels",
+   "Fits the Boost1900Z walnut separator",
+   "Lines up with the C200 2+1 grader",
+   "For fixed walnut sorting lines"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Boost 1900Z with C200"
+   ]
+  ]
+ },
+ "KA1300": {
+  "short": "KA1300 walnut mixer attachment for 1300 series nut dryers, compatible with the 1300E. Runs on 220 V and moves freely on several axes through the nuts.",
+  "body": [
+   "During drying, walnuts in the dryer need to be turned and kept moving. The KA1300 is a mixer attachment for the 1300 series walnut dryers, including the 1300E model, built for that job.",
+   "It runs on 220 V household electricity and is designed to move freely on multiple axes. For growers who already own a 1300 series nut dryer, it is a straightforward add-on that fits the machine they have."
+  ],
+  "features": [
+   "For 1300 series walnut dryers",
+   "Compatible with the 1300E model",
+   "Moves freely on multiple axes",
+   "Runs on 220 V household power"
+  ],
+  "specs": [
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Fits",
+    "1300 series dryers"
+   ]
+  ]
+ },
+ "EM10": {
+  "short": "EM10 replacement electric motor for Euromill-25 series feed grinders and flour mills. 1.0 kW at 19000 rpm, with 110 V / 220 V voltage compatibility.",
+  "body": [
+   "The EM10 is a spare electric motor for the Euromill-25 series feed grinders and flour mills. It is the part to replace when the original motor of your grain mill needs renewing.",
+   "It delivers 1.0 kW at 19000 rpm, the same rating as the Euromill-25 machines, so performance stays balanced and efficient after the swap. The motor is compatible with 110 V and 220 V systems, which helps when the mill is used with different electrical supplies."
+  ],
+  "features": [
+   "Replacement motor for Euromill-25 series",
+   "1.0 kW at 19000 rpm",
+   "110 V / 220 V voltage compatibility",
+   "For feed grinders and flour mills"
+  ],
+  "specs": [
+   [
+    "Power",
+    "1.0 kW, 19,000 rpm"
+   ],
+   [
+    "Fits",
+    "Euromill 25 series"
+   ]
+  ]
+ },
+ "EM13": {
+  "short": "EM13 replacement electric motor for Euromill-50 and Euromill-60 grain mills. A 1.3 kW motor turning at 19000 rpm, matched to the larger Euromill machines.",
+  "body": [
+   "The EM13 is the spare electric motor for the larger Euromill grain mills, the Euromill-50 and Euromill-60 series. When the motor on one of these mills has to be renewed, this is the part to order.",
+   "Its rating is 1.3 kW at 19000 rpm, the same as the motor listed for the Euromill 50 and 60 machines, so the mill keeps its normal grinding speed after the swap. For the smaller Euromill-25 series, the EM10 is the matching motor instead."
+  ],
+  "features": [
+   "Replacement motor for Euromill-50 and 60",
+   "1.3 kW at 19000 rpm",
+   "Same rating as the original mill motor",
+   "Not for Euromill-25 series machines"
+  ],
+  "specs": [
+   [
+    "Power",
+    "1.3 kW, 19,000 rpm"
+   ],
+   [
+    "Fits",
+    "Euromill 50 and 60 series"
+   ]
+  ]
+ },
+ "63230Y": {
+  "short": "63230Y nylon filter bag for 20 L bladder presses. A replacement press bag that holds the fruit mash in place while the juice drains through the mesh.",
+  "body": [
+   "This replacement filter bag is made for 20-litre bladder presses. It is made from nylon and produced in Türkiye.",
+   "In a bladder press, the filter bag holds the mash while the bladder expands and the juice passes through the mesh, which helps keep pulp and skins out of the juice. Check the compatibility list in the specifications before ordering, and keep a spare on hand for the harvest season."
+  ],
+  "features": [
+   "For 20 L bladder presses",
+   "Nylon filter material",
+   "Made in Türkiye",
+   "Compatibility listed in specifications"
+  ],
+  "specs": [
+   [
+    "Material",
+    "Nylon"
+   ],
+   [
+    "Fits",
+    "Speidel / Grifo 20 L bladder press"
+   ]
+  ]
+ },
+ "63273Y": {
+  "short": "63273Y replacement nylon filter bag for 40 L bladder presses. Keeps pulp and skins inside the press while juice runs through, ready for the next harvest.",
+  "body": [
+   "Filter bags wear with every pressing season, and a torn bag lets pulp into the juice. The 63273Y is a nylon replacement filter bag sized for 40-litre bladder presses, produced in Türkiye.",
+   "Load the mash into the bag and press as usual: the nylon mesh lets the juice through while holding back the solids. A spare bag in the cellar means a damaged one never stops the harvest. See the specifications for the presses it is compatible with."
+  ],
+  "features": [
+   "Sized for 40 L bladder presses",
+   "Nylon filter material",
+   "Made in Türkiye",
+   "Holds back pulp and skins"
+  ],
+  "specs": [
+   [
+    "Material",
+    "Nylon"
+   ],
+   [
+    "Fits",
+    "Speidel / Grifo 40 L bladder press"
+   ]
+  ]
+ },
+ "63286Y": {
+  "short": "63286Y nylon filter bag for 90 L bladder presses. A replacement press bag, made in Türkiye, that separates juice from fruit and grape mash during pressing.",
+  "body": [
+   "For larger bladder presses, the 63286Y is a replacement filter bag in the 90-litre size. It is made from nylon and produced in Türkiye.",
+   "The bag surrounds the mash inside the press so that, when the bladder expands, the juice flows out through the mesh and the pomace stays behind. At this size it is the bag for cellar-scale batches of grapes or fruit; compatible press models are listed in the specifications."
+  ],
+  "features": [
+   "For 90 L bladder presses",
+   "Nylon filter material",
+   "Made in Türkiye",
+   "Separates juice from pomace"
+  ],
+  "specs": [
+   [
+    "Material",
+    "Nylon"
+   ],
+   [
+    "Fits",
+    "Speidel / Grifo 90 L bladder press"
+   ]
+  ]
+ },
+ "63840Y": {
+  "short": "63840Y replacement nylon filter bag for 180 L bladder presses. Made in Türkiye for wineries and fruit processors pressing large batches of mash.",
+  "body": [
+   "The 63840Y is a replacement filter bag made for 180-litre bladder presses. Like the smaller sizes, it is made from nylon and produced in Türkiye.",
+   "Presses of this size are used for big batches of grapes and fruit, so the filter bag works hard through the season. Replacing a worn bag keeps the juice clear of pulp and skins. Check the specifications for the compatible press models before ordering."
+  ],
+  "features": [
+   "For 180 L bladder presses",
+   "Nylon filter material",
+   "Made in Türkiye",
+   "Keeps pulp and skins out of juice"
+  ],
+  "specs": [
+   [
+    "Material",
+    "Nylon"
+   ],
+   [
+    "Fits",
+    "Speidel / Grifo 180 L bladder press"
+   ]
+  ]
+ },
+ "PF650F": {
+  "short": "PF650F heavy-duty filter bag for the PT650 hydraulic press. Specially made thick, coated nylon that is durable and easy to clean between pressings.",
+  "body": [
+   "The PF650F is a pressing and filter bag for the PT650 press, specially produced in a thicker, heavy-duty version. It is made from coated, durable nylon that is easy to clean.",
+   "A hydraulic press puts a lot of force on the filter bag, so a thicker bag is better able to take repeated pressings. The bag holds back pulp and skins while the juice flows out, and a quick rinse prepares it for the next batch."
+  ],
+  "features": [
+   "Heavy-duty thick filter bag",
+   "Coated, durable nylon",
+   "Easy to clean",
+   "Made for the PT650 press"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "PT650"
+   ]
+  ]
+ },
+ "KE201": {
+  "short": "KE201 filter bag for the Kriko20 jack-operated grape press. Durable, easy-to-clean nylon that holds back pulp and skins while the juice runs through.",
+  "body": [
+   "The KE201 is a filter bag made for the Kriko20 jack-operated press. It is made from durable nylon that is easy to clean after each pressing.",
+   "Using a filter bag in the basket keeps pulp and skins inside while the juice passes through, so the juice comes out cleaner and the pomace is easier to lift out at the end of each pressing."
+  ],
+  "features": [
+   "Filter bag for the Kriko20 press",
+   "Durable nylon material",
+   "Easy to clean after pressing",
+   "Holds back pulp and skins"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Kriko20"
+   ]
+  ]
+ },
+ "KE202": {
+  "short": "KE202 stainless steel filter for the Kriko20 grape press, also fitting the 20 L hydropresses listed in the specs. A rinse-clean steel alternative to a bag.",
+  "body": [
+   "The KE202 is a stainless steel filter for the Kriko20 jack-operated press. It is also compatible with 20-litre hydropresses listed in the specifications.",
+   "Stainless steel does not need the care a fabric bag does: it rinses clean between batches of grapes or fruit and can be put straight back into the press. It suits growers who use a jack press or hydropress every year."
+  ],
+  "features": [
+   "Stainless steel filter",
+   "Fits the Kriko20 press",
+   "Also fits listed 20 L hydropresses",
+   "Rinses clean between batches"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Kriko20, Speidel / Grifo 20 L"
+   ]
+  ]
+ },
+ "KE1001": {
+  "short": "KE1001 stainless steel destemming sieve for Grifo P series grape crushers, 51 x 71 x 12 cm with 3 cm holes. Separates stems from crushed grapes.",
+  "body": [
+   "The KE1001 is a stainless steel sieve for separating grape stems after crushing. It is made for Grifo P series grape crushers.",
+   "The sieve measures 51 cm wide, 71 cm long and 12 cm deep, with 3 cm holes. Berries and juice drop through the holes while the stems stay on top and can be removed by hand. Place a crate or container underneath to collect the crushed grapes and juice for pressing or fermentation."
+  ],
+  "features": [
+   "Stainless steel sieve",
+   "51 x 71 x 12 cm",
+   "3 cm hole diameter",
+   "Fits Grifo P series grape crushers"
+  ],
+  "specs": [
+   [
+    "Size",
+    "51 × 71 × 12 cm"
+   ],
+   [
+    "Fits",
+    "Grifo P series"
+   ]
+  ]
+ },
+ "KE1002": {
+  "short": "KE1002 food-grade PE plastic crate for grape destemming, made to sit under the KE1001 destemming sieve and collect crushed grapes and juice.",
+  "body": [
+   "The KE1002 is a plastic crate made from food-grade PE, designed to work with the KE1001 grape destemming sieve. Placed under the sieve, it collects the crushed berries and juice that fall through while the stems stay on top.",
+   "Food-grade PE is easy to wash after each batch of grapes, and the crate can also be used to carry the crushed grapes on to the press or the fermentation tank."
+  ],
+  "features": [
+   "Food-grade PE plastic crate",
+   "Fits the KE1001 destemming sieve",
+   "Collects crushed grapes and juice",
+   "Easy to wash after each batch"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "KE1001"
+   ]
+  ]
+ },
+ "KE100": {
+  "short": "KE100 destemming sieve set for Grifo P series grape crushers: a stainless steel sieve with a food-grade plastic crate to separate stems from crushed grapes.",
+  "body": [
+   "The KE100 adds a destemming step to Grifo P series grape crushers. The set consists of a stainless steel sieve and a food-grade plastic crate.",
+   "As crushed grapes come out of the grape crusher, the sieve holds back the stems while the berries and juice pass through into the crate below. This keeps stems out of the must without the need for a separate destemmer, and both parts are easy to rinse after each batch."
+  ],
+  "features": [
+   "Stainless steel destemming sieve",
+   "Food-grade plastic crate included",
+   "Fits Grifo P series grape crushers",
+   "Keeps stems out of the must"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Grifo P series"
+   ]
+  ]
+ },
+ "KSP1": {
+  "short": "KSP1 grape discharge stand with a stainless steel hopper for DM, SM, DEN and P series grape crushers. Tip crates straight in for faster harvest feeding.",
+  "body": [
+   "Feeding a grape crusher by hand, one handful at a time, slows down the whole harvest. The KSP1 is a grape unloading stand with a stainless steel hopper that sits over the machine, so you can tip full crates in and let the grapes run into the crusher.",
+   "The hopper section is made from stainless steel. The stand is compatible with DM, SM, DEN and P series grape crusher and destemmer machines; see the specifications for details."
+  ],
+  "features": [
+   "Stainless steel hopper section",
+   "Fits DM, SM, DEN and P series machines",
+   "Lets you tip crates straight in",
+   "Speeds up feeding at harvest"
+  ],
+  "specs": [
+   [
+    "Fits",
+    "Grifo DM, SM, DEN, P series"
+   ]
+  ]
+ },
+ "MSK110": {
+  "short": "MSK110 bottle corker for inserting corks straight and securely. A sturdy corking tool for 375 ml, 750 ml and 1.5 litre bottles of wine or juice.",
+  "body": [
+   "After pressing and fermentation, the last step is getting the cork in properly. The MSK110 is a sturdy bottle corker designed to place cork stoppers into bottles straight and securely.",
+   "It works with 375 ml, 750 ml and 1.5 litre bottles, so one tool covers half bottles, standard bottles and larger formats. For home winemakers and small producers bottling wine or juice, it helps every cork go in the same way."
+  ],
+  "features": [
+   "Sturdy bottle corking tool",
+   "For 375 ml, 750 ml and 1.5 L bottles",
+   "Inserts corks straight and securely",
+   "Suits home winemakers and small producers"
+  ],
+  "specs": [
+   [
+    "Bottles",
+    "375 ml, 750 ml, 1.5 L"
+   ]
+  ]
+ },
+ "KA001": {
+  "short": "Tool and manual storage tube, 8.2 x 31 cm. Keeps small tools, the instruction manual and papers together with your machine so they are not lost.",
+  "body": [
+   "Small tools and the instruction manual tend to go missing just when you need them. This storage tube gives them a fixed place, so they stay together with the machine they belong to.",
+   "The tube measures 8.2 x 31 cm, a size that suits a rolled-up manual, documents or slim hand tools. It is a simple accessory, but it saves time hunting for paperwork or a tool in the middle of the season."
+  ],
+  "features": [
+   "Storage for tools and manuals",
+   "Size 8.2 x 31 cm",
+   "Keeps documents rolled and together",
+   "Simple storage accessory"
+  ],
+  "specs": [
+   [
+    "Size",
+    "8.2 × 31 cm"
+   ]
+  ]
+ }
 }

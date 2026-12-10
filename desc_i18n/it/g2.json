@@ -1,0 +1,2501 @@
+{
+ "MX25K": {
+  "name": "MX25K – Nastro di carico per essiccatoio multipiano",
+  "short": "Nastro trasportatore di carico per essiccatoi per noci multipiano MX25E e MX25P: nastro in PVC da 6,5 m con velocità regolabile, a 220 V o 380 V a scelta.",
+  "body": [
+   "L’MX25K è l’anello di carico di un essiccatoio per noci multipiano. Progettato appositamente per MX25E e MX25P, questo nastro trasportatore di carico porta le noci su un nastro in PVC da 6,5 m e le scarica nell’essiccatoio: all’inizio di ogni ciclo di essiccazione nessuno deve sollevare cassette o spalare il prodotto a mano.",
+   "La differenza principale rispetto alla versione Eco è la regolazione della velocità. Adeguare la velocità del nastro alla quantità di prodotto che l’essiccatoio riesce a ricevere aiuta a mantenere costante l’alimentazione all’ingresso. Quando un calibro o un’umidità diversi delle noci cambiano il flusso, basta aumentare o ridurre la velocità del nastro invece di fermare la linea.",
+   "L’alimentazione è a scelta: si può richiedere a 220 V o a 380 V, in base all’impianto elettrico del locale di essiccazione."
+  ],
+  "features": [
+   "Progettato per alimentare gli essiccatoi MX25E e MX25P",
+   "Nastro trasportatore in PVC da 6,5 m",
+   "Velocità del nastro regolabile",
+   "Alimentazione a 220 V o 380 V, a scelta"
+  ],
+  "specs": [
+   [
+    "Lunghezza",
+    "6,5 m"
+   ],
+   [
+    "Nastro",
+    "PVC"
+   ],
+   [
+    "Velocità",
+    "Regolabile"
+   ],
+   [
+    "Compatibile con",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentazione",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "MX25KEKO": {
+  "name": "MX25K Eco – Nastro di carico per essiccatoio multipiano",
+  "short": "Nastro di carico MX25K Eco per essiccatoi per noci MX25E e MX25P: lo stesso nastro in PVC da 6,5 m dell’MX25K, senza regolazione di velocità. 220 V o 380 V.",
+  "body": [
+   "Non tutti i locali di essiccazione hanno bisogno di un nastro a velocità variabile. L’MX25K Eco mantiene l’essenziale dell’MX25K standard, un nastro in PVC da 6,5 m dimensionato per caricare gli essiccatoi multipiano MX25E e MX25P, e rinuncia alla regolazione della velocità.",
+   "Per questo è un nastro di carico per essiccatoio per noci pratico dove si essicca lo stesso prodotto stagione dopo stagione e la portata cambia di rado. Le noci salgono sul nastro dal livello del suolo fino all’ingresso dell’essiccatoio a velocità costante, ed è tutto ciò che serve per un normale ciclo di essiccazione.",
+   "Si può scegliere l’alimentazione a 220 V o 380 V in base all’impianto. Se si prevede di passare da un tipo di frutta a guscio all’altro o si vuole regolare con precisione la portata, l’MX25K standard con regolazione della velocità è la scelta più adatta."
+  ],
+  "features": [
+   "Costruito per alimentare gli essiccatoi MX25E e MX25P",
+   "Nastro trasportatore in PVC da 6,5 m",
+   "Struttura semplificata, senza regolazione di velocità",
+   "Alimentazione a 220 V o 380 V, a scelta"
+  ],
+  "specs": [
+   [
+    "Lunghezza",
+    "6,5 m"
+   ],
+   [
+    "Nastro",
+    "PVC"
+   ],
+   [
+    "Compatibile con",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentazione",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "NUTMEC1": {
+  "name": "NUTMEC1 Nastro di scarico per due essiccatoi a silo",
+  "short": "Nastro di scarico per due essiccatoi a silo per frutta a guscio serie 5200 o 6500: un unico nastro modulare da 6,5 m che carica direttamente il Boost 1900Z.",
+  "body": [
+   "Negli impianti con essiccatoi a silo che lavorano in coppia, lo scarico spesso rallenta l’intera giornata di lavoro. Il nastro di scarico per silo NUTMEC1 si posiziona sotto due essiccatoi della serie 5200 o 6500 e raccoglie le noci essiccate di entrambi su un unico nastro modulare da 6,5 m.",
+   "La disposizione è studiata per caricare il prodotto scaricato direttamente in un separatore di noci vuote e marce Boost 1900Z, senza movimentazioni intermedie. Di serie il nastro lavora a velocità fissa; la regolazione della velocità è disponibile come optional per adeguare il flusso alla macchina successiva.",
+   "Poggia su ruote con freno: si porta in posizione per lo scarico e si blocca sul posto. L’alimentazione è a 220 V o 380 V, scelta in base all’impianto."
+  ],
+  "features": [
+   "Scarica due essiccatoi serie 5200 o 6500",
+   "Nastro modulare da 6,5 m",
+   "Carica direttamente il Boost 1900Z",
+   "Ruote frenate per il posizionamento",
+   "Velocità fissa, regolazione della velocità opzionale",
+   "Alimentazione a 220 V o 380 V"
+  ],
+  "specs": [
+   [
+    "Lunghezza",
+    "6,5 m"
+   ],
+   [
+    "Nastro",
+    "Modulare"
+   ],
+   [
+    "Compatibile con",
+    "Essiccatoi serie 5200 e 6500"
+   ],
+   [
+    "Mobilità",
+    "Ruote con freno"
+   ],
+   [
+    "Alimentazione",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "NUTMEC2": {
+  "name": "NUTMEC2 Nastro di scarico per essiccatoio a silo",
+  "short": "Nastro di scarico compatto da 2,5 m per un essiccatoio a silo serie 5200 o 6500. Nastro modulare e ruote frenate; carica direttamente il separatore Boost 1900Z.",
+  "body": [
+   "Il NUTMEC2 è la versione per un solo essiccatoio del nastro di scarico per silo NUTMEC1. Con i suoi 2,5 m è abbastanza corto da stare sotto un essiccatoio a silo della serie 5200 o 6500, raccogliere le noci essiccate durante lo scarico e portarle su un nastro modulare alla fase successiva.",
+   "Di solito la fase successiva è la pulizia: il nastro è studiato per caricare direttamente un separatore di noci vuote e marce Boost 1900Z. Per chi ha un solo essiccatoio a silo, scarico e separazione diventano un unico flusso continuo invece di due movimentazioni.",
+   "Le ruote con freno permettono di spostarlo di lato mentre l’essiccatoio viene riempito e di bloccarlo in posizione per lo scarico. Di serie lavora a velocità fissa, con regolazione della velocità opzionale, a 220 V o 380 V."
+  ],
+  "features": [
+   "Scarica un essiccatoio serie 5200 o 6500",
+   "Nastro modulare da 2,5 m",
+   "Carica direttamente il Boost 1900Z",
+   "Ruote con freno per il posizionamento",
+   "Regolazione della velocità disponibile come optional",
+   "Alimentazione a 220 V o 380 V"
+  ],
+  "specs": [
+   [
+    "Lunghezza",
+    "2,5 m"
+   ],
+   [
+    "Nastro",
+    "Modulare"
+   ],
+   [
+    "Compatibile con",
+    "Essiccatoi serie 5200 e 6500"
+   ],
+   [
+    "Mobilità",
+    "Ruote con freno"
+   ],
+   [
+    "Alimentazione",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "NUTMEC5": {
+  "name": "NUTMEC5 Nastro inclinato da 4 m per il carico dell’essiccatoio",
+  "short": "Nastro trasportatore inclinato per noci, mandorle e nocciole: riempie e svuota gli essiccatoi a silo serie 2600, 5200 e 5500 con corrente domestica a 220 V.",
+  "body": [
+   "Il NUTMEC5 è un nastro trasportatore inclinato pensato per i due lavori di ogni essiccatoio a silo: riempirlo di frutto fresco e svuotarlo a fine essiccazione. È progettato per noci, mandorle, nocciole e frutta a guscio simile, e si abbina agli essiccatoi delle serie 2600, 5200 e 5500.",
+   "Funziona con la normale corrente domestica a 220 V, quindi nella zona di essiccazione non serve un allaccio trifase. La protezione del motore salvaguarda l’azionamento e la tensione del nastro si regola facilmente quando il nastro si allunga dopo una stagione di lavoro.",
+   "È realizzato con materiali di qualità industriale e costruito per durare molte stagioni. Usato come nastro di carico per essiccatoio, sostituisce il lavoro con secchi e cassette in cima all’essiccatoio con un flusso costante di prodotto, e la stessa unità riporta fuori il raccolto essiccato."
+  ],
+  "features": [
+   "Riempie e svuota gli essiccatoi a silo",
+   "Adatto agli essiccatoi serie 2600, 5200 e 5500",
+   "Funziona con corrente domestica a 220 V",
+   "Protezione del motore sull’azionamento",
+   "Facile regolazione della tensione del nastro"
+  ],
+  "specs": [
+   [
+    "Compatibile con",
+    "Essiccatoi serie 2600, 5200, 5500"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ],
+   [
+    "Protezione",
+    "Protezione del motore"
+   ]
+  ]
+ },
+ "NUTMEC7K": {
+  "name": "NUTMEC7K Nastro trasportatore in PVC da 5 m regolabile in altezza",
+  "short": "Nastro trasportatore in PVC da 5 m regolabile in altezza per caricare e scaricare essiccatoi per frutta a guscio serie 2600, 5200, 5500 e 6500. Corrente a 220 V.",
+  "body": [
+   "In un impianto che cresce, gli essiccatoi raramente hanno tutti la stessa altezza. Il NUTMEC7K risolve il problema con una facile regolazione dell’altezza: un solo nastro trasportatore in PVC da 5 m serve gli essiccatoi delle serie 2600, 5200, 5500 e 6500, sia per il riempimento sia per lo svuotamento.",
+   "È destinato a noci, mandorle, nocciole e altra frutta a guscio. Si alza per alimentare la sommità di un essiccatoio a silo alto, poi si abbassa quando lo stesso nastro porta fuori il prodotto essiccato. Anche la tensione del nastro si imposta con semplicità, un vantaggio per un trasportatore che viene spostato e reinclinato spesso.",
+   "L’alimentazione è la normale corrente domestica a 220 V. Costruito con materiali industriali pensati per molte stagioni di lavoro, il NUTMEC7K è un nastro di carico versatile per le aziende che usano più modelli di essiccatoio per frutta a guscio."
+  ],
+  "features": [
+   "Facile regolazione dell’altezza",
+   "Nastro trasportatore in PVC da 5 m",
+   "Adatto agli essiccatoi serie 2600, 5200, 5500 e 6500",
+   "Semplice regolazione della tensione del nastro",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Lunghezza",
+    "5 m"
+   ],
+   [
+    "Nastro",
+    "PVC"
+   ],
+   [
+    "Altezza",
+    "Facilmente regolabile"
+   ],
+   [
+    "Compatibile con",
+    "Essiccatoi serie 2600, 5200, 5500, 6500"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ]
+  ]
+ },
+ "NutmecS24": {
+  "name": "NutmecS24 Contenitore per frutta a guscio da 2600 L",
+  "short": "Contenitore di stoccaggio NutmecS24 da 2.600 litri per noci o mandorle tra una fase di lavorazione e l’altra. Corpo in metallo forato che drena l’acqua, su ruote.",
+  "body": [
+   "Tra smallatura, lavaggio, separazione ed essiccazione, la frutta a guscio ha bisogno di un posto dove aspettare. Il NutmecS24 è un contenitore metallico per frutta a guscio da 2.600 litri pensato proprio per questo: un polmone intermedio durante la lavorazione o un contenitore per spostare il prodotto a lavorazione finita.",
+   "Le pareti forate lasciano scolare l’acqua dalle noci appena lavate invece di farla ristagnare sul fondo. Il contenitore poggia su ruote e si sposta facilmente nell’impianto, per esempio dall’uscita della lavatrice alla zona di carico dell’essiccatoio.",
+   "È adatto a noci, mandorle e frutta a guscio simile. Quando una macchina della linea si ferma, il contenitore assorbe il flusso ed evita che il prodotto si accumuli sul pavimento; alle realtà più piccole offre un modo semplice per tenere separate le partite fino alla fase successiva."
+  ],
+  "features": [
+   "Contiene 2.600 litri di frutta a guscio",
+   "Pareti forate per il drenaggio",
+   "Base su ruote, facile da spostare",
+   "Per polmone e trasporto tra le fasi",
+   "Robusta costruzione in metallo"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "2.600 L"
+   ],
+   [
+    "Pareti",
+    "Forate, drenano l’acqua"
+   ],
+   [
+    "Mobilità",
+    "Ruote"
+   ]
+  ]
+ },
+ "NutmecS54": {
+  "name": "NutmecS54 Contenitore per frutta a guscio da 7200 L",
+  "short": "Grande contenitore da 7.200 L per frutta a guscio, per impianti di noci e mandorle. Pareti e fondo in metallo forato drenano le noci bagnate e arieggiano le secche.",
+  "body": [
+   "Il NutmecS54 è un contenitore metallico per frutta a guscio di grande volume, da 7.200 litri di noci, mandorle o prodotti simili. Gli impianti lo usano come polmone intermedio tra le macchine di lavorazione o per tenere il prodotto pronto al trasporto a lavorazione finita.",
+   "Le forature delle pareti laterali e del fondo hanno due funzioni. Con le noci appena lavate lasciano defluire l’acqua invece di farla raccogliere intorno allo strato inferiore. Con le noci essiccate, le stesse aperture fanno circolare l’aria nel carico.",
+   "Le sue dimensioni sono adatte agli impianti in cui smallatrici, separatori ed essiccatoi lavorano a ritmi diversi. Un grande polmone tra le macchine permette a ciascuna di lavorare al proprio ritmo, e un contenitore pieno può essere messo da parte per il trasporto senza bloccare la linea."
+  ],
+  "features": [
+   "Contiene 7.200 litri di frutta a guscio",
+   "Pareti laterali e fondo forati",
+   "Drena l’acqua dalle noci lavate",
+   "Fa passare l’aria tra le noci essiccate",
+   "Costruzione in metallo per uso in impianto"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "7.200 L"
+   ],
+   [
+    "Pareti",
+    "Forate, drenano l’acqua"
+   ]
+  ]
+ },
+ "SBK2": {
+  "name": "SBK2 Nastro distributore per due essiccatoi a silo",
+  "short": "Nastro distributore SBK2 per caricare a turno più essiccatoi a silo per frutta a guscio o contenitori. Nastro in PVC da 5 m con serrande ad attuatore, 220 V o 380 V.",
+  "body": [
+   "Quando un impianto ha più di un essiccatoio a silo, portare il prodotto in quello giusto diventa un lavoro a sé. Il nastro distributore per due silo SBK2 è progettato per caricare più essiccatoi e/o più contenitori di stoccaggio da un unico punto di alimentazione.",
+   "Le noci scorrono su un nastro in PVC da 5 m e le serrande di uscita vengono aperte e chiuse da attuatori elettrici: l’operatore indirizza il prodotto verso l’essiccatoio o il contenitore scelto senza spostare a mano gli scivoli.",
+   "È compatibile con gli essiccatoi per noci, mandorle e nocciole delle serie 2600, 5200 e 6500, comprese le versioni E, M e P dei modelli 5200 e 6500. L’alimentazione è a 220 V o 380 V, scelta in base all’impianto."
+  ],
+  "features": [
+   "Carica più essiccatoi o contenitori di stoccaggio",
+   "Serrande azionate da attuatori elettrici",
+   "Nastro in PVC da 5 m",
+   "Per essiccatoi serie 2600, 5200 e 6500",
+   "Alimentazione a 220 V o 380 V"
+  ],
+  "specs": [
+   [
+    "Lunghezza",
+    "5 m"
+   ],
+   [
+    "Nastro",
+    "PVC"
+   ],
+   [
+    "Serrande",
+    "Attuatore elettrico"
+   ],
+   [
+    "Compatibile con",
+    "Essiccatoi serie 2600, 5200, 6500"
+   ],
+   [
+    "Alimentazione",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "TBK300": {
+  "name": "TBK300 Tramoggia di ricevimento per noci con nastro orizzontale",
+  "short": "Tramoggia di ricevimento per noci TBK300 con nastro orizzontale. Piena contiene circa due rimorchi di prodotto e alimenta la linea di lavorazione a 380 V trifase.",
+  "body": [
+   "Nei giorni di raccolta le noci arrivano più in fretta di quanto qualsiasi linea possa lavorarle. La tramoggia di ricevimento per noci TBK300 è il punto di arrivo: i rimorchi scaricano al suo interno e un nastro orizzontale estrae le noci verso la macchina successiva a ritmo costante.",
+   "Quando è piena contiene in media circa due rimorchi di prodotto. La linea ha così una riserva da cui lavorare mentre il rimorchio successivo è nel noceto, e il raccolto passa dal rimorchio alla tramoggia e alla linea di lavorazione invece di essere rovesciato a terra e poi ripreso con la pala.",
+   "Posta in testa alla linea, imposta un ritmo regolare per le macchine a valle. L’unità funziona con corrente industriale trifase a 380 V: va quindi previsto un allaccio trifase nel punto di ricevimento."
+  ],
+  "features": [
+   "Contiene circa 2 rimorchi di prodotto",
+   "Nastro di scarico orizzontale",
+   "Punto di ricevimento delle noci in arrivo",
+   "Alimentazione costante della linea di lavorazione",
+   "Alimentazione trifase a 380 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "Circa 2 rimorchi"
+   ],
+   [
+    "Alimentazione prodotto",
+    "Nastro orizzontale"
+   ],
+   [
+    "Alimentazione",
+    "380 V trifase"
+   ]
+  ]
+ },
+ "B130": {
+  "name": "B130 Calibratrice per noci 2+1",
+  "short": "Calibratrice per noci B130 2+1: divide le noci in guscio in piccole, medie e jumbo a 200–300 kg l’ora. Tre cassette di raccolta comprese nella fornitura.",
+  "body": [
+   "Calibrare le noci per dimensione dà partite uniformi per il confezionamento e la vendita, e la B130 rende questa fase gestibile su scala aziendale. Questa calibratrice per noci divide le noci in guscio in tre calibri in un tamburo da 130 cm con due sezioni di vagliatura, una con fori da 30 mm e una con fori da 35 mm.",
+   "Le noci fino a 30 mm cadono dalla prima sezione nella prima cassetta come piccole. Quelle da 30–35 mm vengono raccolte come medie, mentre le più grandi arrivano in fondo al tamburo come jumbo. La macchina è fornita con tre cassette di raccolta in plastica, una per ogni calibro.",
+   "La capacità è di 200–300 kg l’ora con corrente domestica a 220 V, adatta a coltivatori, punti vendita aziendali e a chiunque calibri il proprio raccolto."
+  ],
+  "features": [
+   "Tre calibri: piccole, medie, jumbo",
+   "Fori del tamburo da 30 mm e 35 mm",
+   "Tamburo di calibratura da 130 cm",
+   "200–300 kg l’ora",
+   "Corrente domestica a 220 V",
+   "3 cassette di raccolta in plastica comprese"
+  ],
+  "specs": [
+   [
+    "Calibri",
+    "3"
+   ],
+   [
+    "Diametro dei fori",
+    "30 mm e 35 mm"
+   ],
+   [
+    "Lunghezza del tamburo",
+    "130 cm"
+   ],
+   [
+    "Capacità",
+    "200–300 kg/h"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ],
+   [
+    "Nella confezione",
+    "Calibratrice e 3 cassette in plastica"
+   ]
+  ]
+ },
+ "B130E": {
+  "name": "B130E Calibratrice per noci 2+1 (cassette non incluse)",
+  "short": "Calibratrice per noci B130E: la macchina 2+1 della B130 fornita senza cassette. Tamburo da 130 cm, fori da 30 e 35 mm, tre calibri a 200–300 kg l’ora a 220 V.",
+  "body": [
+   "Se si dispone già di cassette, sacchi o contenitori propri, la B130E offre la stessa calibratrice per noci della B130, senza le cassette di raccolta in plastica visibili nelle foto.",
+   "All’interno c’è lo stesso tamburo da 130 cm con due zone di vagliatura. La sezione da 30 mm separa per prime le noci piccole, quella da 35 mm separa le medie e le noci più grandi escono in fondo al tamburo come jumbo. Si ottengono tre gruppi uniformi di noci in guscio, pronti per l’insacco o la vendita.",
+   "La capacità di lavoro è di 200–300 kg l’ora con la normale corrente domestica a 220 V. Basta sistemare i propri contenitori sotto le tre uscite e questa calibratrice per noci è pronta a lavorare."
+  ],
+  "features": [
+   "Stessa calibratrice della B130",
+   "Cassette di raccolta non incluse",
+   "Tre uscite per calibro",
+   "Sezioni con fori da 30 mm e 35 mm",
+   "200–300 kg l’ora",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Calibri",
+    "3"
+   ],
+   [
+    "Diametro dei fori",
+    "30 mm e 35 mm"
+   ],
+   [
+    "Lunghezza del tamburo",
+    "130 cm"
+   ],
+   [
+    "Capacità",
+    "200–300 kg/h"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ]
+  ]
+ },
+ "B130F": {
+  "name": "B130F Calibratrice per nocciole 2+1",
+  "short": "Calibratrice per nocciole B130F 2+1: divide le nocciole in guscio in piccole, medie e grandi con fori da 16 mm e 18 mm, a 300–400 kg l’ora.",
+  "body": [
+   "La B130F applica alle nocciole il principio a tamburo della B130. Questa calibratrice per nocciole divide le nocciole in guscio in tre gruppi di calibro con un tamburo da 130 cm dotato di fori di vagliatura da 16 mm e 18 mm.",
+   "Le nocciole fino a 16 mm cadono nella prima cassetta di raccolta, la frazione da 16–18 mm viene raccolta subito dopo e le nocciole più grandi escono in fondo al tamburo. Le partite calibrate sono più facili da vendere per calibro, e nocciole uniformi si rompono anche in modo più regolare se si lavora ulteriormente il proprio raccolto.",
+   "La resa è di 300–400 kg di nocciole l’ora e sono comprese tre cassette di raccolta in plastica, una per calibro: la calibratura delle nocciole può iniziare appena la macchina è installata e collegata."
+  ],
+  "features": [
+   "Per nocciole in guscio",
+   "Fori del tamburo da 16 mm e 18 mm",
+   "Tre calibri: piccole, medie, grandi",
+   "300–400 kg l’ora",
+   "Tamburo di calibratura da 130 cm",
+   "3 cassette di raccolta in plastica comprese"
+  ],
+  "specs": [
+   [
+    "Calibri",
+    "3"
+   ],
+   [
+    "Diametro dei fori",
+    "16 mm e 18 mm"
+   ],
+   [
+    "Lunghezza del tamburo",
+    "130 cm"
+   ],
+   [
+    "Capacità",
+    "300–400 kg/h"
+   ],
+   [
+    "Nella confezione",
+    "Calibratrice e 3 cassette in plastica"
+   ]
+  ]
+ },
+ "BOOST1900E": {
+  "name": "Boost 1900E Separatore di noci vuote e marce (alimentazione con spazzola bilanciata)",
+  "short": "Separatore di noci vuote e marce Boost 1900E con alimentazione a spazzola bilanciata e flusso d’aria a controllo elettronico. Funziona con corrente a 220 V.",
+  "body": [
+   "Le noci vuote, poco piene e marce pesano meno di quelle sane, e il Boost 1900E sfrutta proprio questa differenza. Le noci attraversano un flusso d’aria controllato che porta via le noci leggere e i frammenti di guscio sciolti, mentre le noci piene proseguono.",
+   "Due caratteristiche definiscono questo modello. Una spazzola di bilanciamento distribuisce le noci in entrata in un flusso uniforme, così l’aria incontra uno strato costante invece di ondate di prodotto. Il flusso d’aria si imposta tramite un azionamento elettronico che consente una regolazione fine: abbastanza aria da sollevare le noci difettose, non tanta da perdere quelle buone.",
+   "Il motore è protetto e la macchina funziona con corrente domestica a 220 V, quindi si può installare in un edificio aziendale senza alimentazione trifase. Spesso chiamato soffiatore per noci, questo separatore di noci vuote e marce è una fase di pulizia pratica per i coltivatori."
+  ],
+  "features": [
+   "Separa le noci vuote e marce",
+   "Elimina i frammenti di guscio sciolti",
+   "Alimentazione con spazzola bilanciata",
+   "Regolazione elettronica del flusso d’aria",
+   "Protezione del motore sull’azionamento",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Principio di separazione",
+    "Flusso d’aria, per differenza di peso"
+   ],
+   [
+    "Alimentazione prodotto",
+    "Alimentatore a spazzola bilanciata"
+   ],
+   [
+    "Regolazione del flusso d’aria",
+    "Azionamento elettronico"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ],
+   [
+    "Protezione",
+    "Protezione del motore"
+   ]
+  ]
+ },
+ "BOOST1900Z": {
+  "name": "Boost 1900Z Separatore di noci vuote e marce (alta precisione)",
+  "short": "Separatore di noci vuote e marce Boost 1900Z con nastro di alimentazione integrato e regolazione precisa dell’aria. Selezione accurata a 500–700 kg l’ora, 220 V.",
+  "body": [
+   "Il Boost 1900Z è costruito all’insegna della precisione. Come gli altri separatori ad aria Boost, sfrutta la differenza di peso: le noci poco piene, marce e vuote, insieme ai pezzi di guscio rotti, sono più leggere delle noci buone e vengono soffiate fuori dal flusso.",
+   "Ciò che cambia è l’alimentazione. Un nastro trasportatore integrato porta le noci nel canale dell’aria a ritmo costante e il flusso d’aria di separazione si regola con precisione: si può tarare la macchina sul proprio raccolto e mantenere le noci buone nel flusso di prodotto. La capacità è di 500–700 kg l’ora con una separazione ad alta precisione.",
+   "Eliminare subito le noci difettose significa che le fasi successive lavorano solo noci che vale la pena tenere. Con protezione del motore e corrente domestica a 220 V, questo separatore di noci vuote e marce è adatto sia ai coltivatori sia agli impianti più piccoli."
+  ],
+  "features": [
+   "500–700 kg l’ora",
+   "Separazione delle noci vuote ad alta precisione",
+   "Nastro di alimentazione integrato",
+   "Regolazione precisa del flusso d’aria",
+   "Protezione del motore sull’azionamento",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "500–700 kg/h"
+   ],
+   [
+    "Principio di separazione",
+    "Flusso d’aria, per differenza di peso"
+   ],
+   [
+    "Alimentazione prodotto",
+    "Nastro trasportatore integrato"
+   ],
+   [
+    "Regolazione del flusso d’aria",
+    "Regolazione precisa"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ],
+   [
+    "Protezione",
+    "Protezione del motore"
+   ]
+  ]
+ },
+ "BOOST3200Z": {
+  "name": "Boost 3200Z Separatore professionale di noci vuote e marce",
+  "short": "Separatore professionale di noci vuote e marce Boost 3200Z per linee di lavorazione: nastro di alimentazione integrato, aria a regolazione precisa, 380 V trifase.",
+  "body": [
+   "Il Boost 3200Z è il modello professionale trifase della famiglia Boost. Separa le noci poco piene, vuote e marce, insieme ai frammenti di guscio rotti, in base alla differenza di peso: un flusso d’aria regolato con precisione solleva il materiale leggero mentre le noci sane proseguono.",
+   "Un nastro trasportatore integrato alimenta in modo uniforme la zona di separazione, un aspetto importante quando la macchina è inserita in una linea di lavorazione e non viene caricata a mano dai sacchi. Il flusso d’aria di separazione si regola con precisione in base alla varietà e allo stato del raccolto, mantenendo basse le perdite di noci buone.",
+   "Alimentato con corrente industriale trifase a 380 V e dotato di protezione del motore, questo separatore di noci vuote e marce è pensato per impianti e grandi coltivatori che vogliono una fase di pulizia dedicata nella propria linea delle noci."
+  ],
+  "features": [
+   "Separa le noci vuote e marce",
+   "Elimina i frammenti di guscio rotti",
+   "Alimentazione con nastro trasportatore integrato",
+   "Regolazione precisa dell’aria di separazione",
+   "Protezione del motore sull’azionamento",
+   "Alimentazione trifase a 380 V"
+  ],
+  "specs": [
+   [
+    "Principio di separazione",
+    "Flusso d’aria, per differenza di peso"
+   ],
+   [
+    "Alimentazione prodotto",
+    "Nastro trasportatore integrato"
+   ],
+   [
+    "Regolazione del flusso d’aria",
+    "Regolazione precisa"
+   ],
+   [
+    "Alimentazione",
+    "380 V trifase"
+   ],
+   [
+    "Protezione",
+    "Protezione del motore"
+   ]
+  ]
+ },
+ "BOOST500Z": {
+  "name": "Boost 500Z Separatore di gusci per noci, mandorle e nocciole",
+  "short": "Separatore di gusci Boost 500Z per noci, mandorle e nocciole dopo la rottura: un flusso d’aria elimina i gusci vuoti. 0,14 kW, 220 V, 125 × 50 × 60 cm.",
+  "body": [
+   "Dopo la rottura, gherigli e gusci escono mescolati dallo schiaccianoci. Il separatore di gusci Boost 500Z usa un flusso d’aria controllato per sollevare i pezzi di guscio leggeri e vuoti, lasciando i gherigli più pesanti e i gusci che contengono ancora gheriglio per la fase successiva.",
+   "La percentuale di separazione dichiarata dipende dal frutto: 70–95% per le nocciole e 60–90% per le mandorle. Per le noci è del 20–40%, perché dopo la rottura una parte maggiore del prodotto tende a restare all’interno del guscio.",
+   "La macchina ha un motore da 0,14 kW, funziona con corrente domestica a 220 V e misura 125 × 50 × 60 cm: è abbastanza piccola da stare accanto a uno schiaccianoci in un laboratorio aziendale o in un piccolo locale di lavorazione."
+  ],
+  "features": [
+   "Separazione ad aria dei gusci dopo la rottura",
+   "Per noci, mandorle e nocciole",
+   "Separazione: nocciole 70–95%, mandorle 60–90%",
+   "Motore da 0,14 kW a 220 V",
+   "Corpo compatto da 125 × 50 × 60 cm"
+  ],
+  "specs": [
+   [
+    "Percentuale di separazione",
+    "Nocciole 70–95%, mandorle 60–90%, noci 20–40%"
+   ],
+   [
+    "Potenza motore",
+    "0,14 kW"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ],
+   [
+    "Dimensioni",
+    "125 × 50 × 60 cm"
+   ]
+  ]
+ },
+ "BOOST5100Z": {
+  "name": "Boost 5100Z Separatore di noci vuote e marce ad alta capacità",
+  "short": "Separatore di noci vuote e marce Boost 5100Z ad alta capacità per impianti: 2.000–3.000 kg l’ora, 5,5 kW, ventilatore a controllo elettronico, 380 V.",
+  "body": [
+   "I grandi impianti delle noci hanno bisogno di un separatore che tenga il passo di una linea continua. Il Boost 5100Z è un separatore professionale di noci vuote e marce sviluppato per impianti di lavorazione ad alta capacità, con una capacità di lavoro di 2.000–3.000 kg l’ora.",
+   "Un motore da 5,5 kW aziona il ventilatore, controllato da un azionamento elettronico per una regolazione precisa. L’operatore può tarare il flusso d’aria sul raccolto del giorno, così le noci vuote e marce vengono eliminate mentre quelle sane restano nel flusso, anche quando umidità e calibro cambiano nel corso della stagione.",
+   "Funziona con corrente industriale trifase a 380 V ed è progettato per inserirsi in linee di lavorazione delle noci a ciclo continuo, dove la fase di pulizia deve seguire il ritmo di smallatrici, nastri ed essiccatoi."
+  ],
+  "features": [
+   "2.000–3.000 kg l’ora",
+   "Motore del ventilatore da 5,5 kW",
+   "Azionamento elettronico per una regolazione precisa del ventilatore",
+   "Progettato per linee di lavorazione continue",
+   "Alimentazione trifase a 380 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "2.000–3.000 kg/h"
+   ],
+   [
+    "Potenza motore",
+    "5,5 kW"
+   ],
+   [
+    "Controllo del ventilatore",
+    "Azionamento elettronico"
+   ],
+   [
+    "Alimentazione",
+    "380 V trifase"
+   ],
+   [
+    "Impiego",
+    "Impianti di lavorazione delle noci"
+   ]
+  ]
+ },
+ "C200E": {
+  "name": "C200E Calibratrice per noci a tamburo 2 + 1 a velocità variabile",
+  "short": "Calibratrice per noci a tamburo C200E 2+1 con regolazione elettronica della velocità. Divide le noci in guscio in tre calibri a 800–1.000 kg l’ora, a 220 V.",
+  "body": [
+   "La C200E è una calibratrice per noci a tamburo per coltivatori e trasformatori che hanno superato le piccole calibratrici aziendali. Le noci in guscio entrano in un tamburo di 65 cm di diametro e 190 cm di lunghezza ed escono divise in tre calibri, con una media di 800–1.000 kg l’ora.",
+   "La velocità del tamburo si imposta tramite un azionamento elettronico. Rallentando il tamburo ogni noce resta più a lungo sopra i fori, per una calibratura più netta; accelerandolo si aumenta la resa quando la partita è uniforme. Protezione del motore e controllo della coppia salvaguardano l’azionamento quando il tamburo è a pieno carico.",
+   "Con i vagli standard, le noci più piccole, da 0–28 mm, formano un calibro a sé; su richiesta si possono avere altre misure dei fori in base al proprio mercato. La macchina è lunga 230 cm in tutto e funziona con corrente domestica a 220 V."
+  ],
+  "features": [
+   "800–1.000 kg l’ora",
+   "Tre calibri di noci",
+   "Tamburo da 65 × 190 cm",
+   "Regolazione elettronica della velocità del tamburo",
+   "Protezione del motore e controllo della coppia",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "800–1.000 kg/h"
+   ],
+   [
+    "Calibri",
+    "3"
+   ],
+   [
+    "Tamburo",
+    "Diametro 65 cm × 190 cm"
+   ],
+   [
+    "Lunghezza macchina",
+    "230 cm"
+   ],
+   [
+    "Regolazione velocità",
+    "Azionamento elettronico"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ]
+  ]
+ },
+ "C200EXL": {
+  "name": "C200E XL Calibratrice per noci a tamburo 2 + 1 a velocità variabile",
+  "short": "Calibratrice per noci C200E XL: tamburo più grande da 80 × 250 cm, tre calibri e velocità elettronica per 1.500–1.800 kg di noci in guscio l’ora.",
+  "body": [
+   "Quando la C200E non riesce più a stare al passo con il raccolto, subentra la versione XL. Questa calibratrice per noci è l’edizione ad alta capacità della C200E, costruita intorno a un tamburo più grande di 80 cm di diametro e 250 cm di lunghezza.",
+   "La resa media sale a 1.500–1.800 kg l’ora, mentre la precisione di calibratura resta la stessa della C200E. Le noci in guscio vengono divise in tre calibri, pronte per il confezionamento o per le lavorazioni successive.",
+   "La velocità del tamburo si imposta con precisione tramite un azionamento elettronico, e la protezione del motore con controllo della coppia salvaguarda l’azionamento a pieno carico. La macchina è lunga 280 cm e funziona ancora con corrente domestica a 220 V, quindi può essere installata in un edificio aziendale esistente senza alimentazione trifase."
+  ],
+  "features": [
+   "1.500–1.800 kg l’ora",
+   "Tamburo da 80 cm × 250 cm",
+   "Tre calibri, stessa precisione della C200E",
+   "Regolazione elettronica della velocità del tamburo",
+   "Protezione del motore e controllo della coppia",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "1.500–1.800 kg/h"
+   ],
+   [
+    "Calibri",
+    "3"
+   ],
+   [
+    "Tamburo",
+    "Diametro 80 cm × 250 cm"
+   ],
+   [
+    "Lunghezza macchina",
+    "280 cm"
+   ],
+   [
+    "Regolazione velocità",
+    "Azionamento elettronico"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ]
+  ]
+ },
+ "C300E": {
+  "name": "C300E Calibratrice per noci a tamburo 3 + 1",
+  "short": "Calibratrice per noci a tamburo C300E 3+1: divide le noci in guscio in quattro calibri, con passi da 28, 32 e 36 mm. 750–1.000 kg l’ora con corrente a 220 V.",
+  "body": [
+   "Alcuni acquirenti e mercati di esportazione chiedono noci divise in passi più fini di piccole, medie e grandi. La calibratrice per noci C300E risponde dividendo le noci in guscio in quattro calibri invece di tre.",
+   "Con i vagli standard i calibri sono 0–28 mm, 28–32 mm e 32–36 mm, mentre tutte le noci oltre 36 mm escono dall’estremità del tamburo. Se il vostro mercato lavora con calibri diversi, si possono ordinare altre misure dei fori. La capacità media è di 750–1.000 kg l’ora.",
+   "La macchina è lunga 340 cm e funziona con corrente domestica a 220 V. In una linea di lavorazione può essere alimentata dal nastro opzionale KB150, così le noci arrivano al tamburo senza essere versate a mano."
+  ],
+  "features": [
+   "Quattro calibri di noci",
+   "Calibri standard con passi da 28, 32 e 36 mm",
+   "750–1.000 kg l’ora",
+   "Lunghezza macchina 340 cm",
+   "Nastro di alimentazione KB150 opzionale",
+   "Corrente domestica a 220 V"
+  ],
+  "specs": [
+   [
+    "Calibri",
+    "4"
+   ],
+   [
+    "Capacità",
+    "750–1.000 kg/h"
+   ],
+   [
+    "Lunghezza macchina",
+    "340 cm"
+   ],
+   [
+    "Alimentazione",
+    "220 V monofase"
+   ],
+   [
+    "Alimentatore",
+    "KB150 (opzionale)"
+   ]
+  ]
+ },
+ "CBFSET1": {
+  "name": "CBFSET1 Set per rottura e separazione dei gusci di noci, mandorle e nocciole",
+  "short": "Set CBFSET1 per schiacciare frutta a guscio e separare i gusci: schiaccianoci a dischi C25 PRO, vaglio vibrante TE1 e separatore Boost 500Z. 220 V, 380 V opzionale.",
+  "body": [
+   "Il CBFSET1 riunisce tre macchine che rompono la frutta a guscio duro e ne separano i gusci. Lavora noci, mandorle, nocciole e frutta a guscio simile ed è adatto alle piccole e medie imprese come all’uso domestico.",
+   "La rottura è affidata allo schiaccianoci elettrico C25 PRO con sistema a dischi. La miscela schiacciata passa poi sulla pista vibrante di separazione dei gusci TE1 prima di arrivare al Boost 500Z, che separa i gusci dal prodotto con l’aria.",
+   "Rispetto a un impianto a due macchine, la fase di vagliatura in più fornisce al separatore di gusci un prodotto più pulito e lascia meno lavoro di cernita a mano. Il set completo di schiaccianoci funziona con corrente domestica a 220 V, con 380 V come optional, e occupa 66 × 214 × 172 cm."
+  ],
+  "features": [
+   "Schiaccianoci elettrico con sistema a dischi C25 PRO",
+   "Pista vibrante di separazione dei gusci TE1",
+   "Separatore di gusci Boost 500Z",
+   "Per noci, mandorle e nocciole",
+   "220 V, 380 V opzionale",
+   "Ingombro del set 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Schiaccianoci",
+    "C25 PRO"
+   ],
+   [
+    "Vaglio",
+    "Pista vibrante TE1"
+   ],
+   [
+    "Separatore",
+    "Boost 500Z"
+   ],
+   [
+    "Alimentazione",
+    "220 V (380 V opzionale)"
+   ],
+   [
+    "Spazio necessario",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CFSET": {
+  "name": "CFSET Set schiaccianoci con ventilatore separa-gusci per noci, mandorle e nocciole",
+  "short": "Set schiaccianoci CFSET con schiaccianoci a dischi C25 PRO e ventilatore separa-gusci Boost 500Z per noci, mandorle e nocciole. 220 V, 380 V come optional.",
+  "body": [
+   "Per i piccoli trasformatori e per chi in casa schiaccia le proprie noci, mandorle o nocciole, il CFSET copre rottura e separazione dei gusci in un unico set abbinato.",
+   "Lo schiaccianoci elettrico C25 PRO rompe la frutta a guscio con un sistema a dischi; la sua capacità dichiarata è di 40–70 kg l’ora. La miscela schiacciata passa poi al Boost 500Z, un ventilatore separa-gusci che soffia via i pezzi di guscio leggeri e vuoti, separandoli dai gherigli più pesanti e dai gusci che contengono ancora gheriglio.",
+   "Il set funziona con corrente domestica a 220 V, con 380 V disponibile come optional, e richiede uno spazio di 66 × 214 × 172 cm. Se si desidera anche un vaglio vibrante tra le due fasi, conviene valutare il CBFSET1."
+  ],
+  "features": [
+   "Schiaccianoci con sistema a dischi C25 PRO",
+   "Ventilatore separa-gusci Boost 500Z",
+   "Schiaccia noci, mandorle e nocciole",
+   "220 V, 380 V opzionale",
+   "Ingombro del set 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Schiaccianoci",
+    "C25 PRO, sistema a dischi, 40–70 kg/h"
+   ],
+   [
+    "Separatore",
+    "Boost 500Z"
+   ],
+   [
+    "Alimentazione",
+    "220 V (380 V opzionale)"
+   ],
+   [
+    "Spazio necessario",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CKA300": {
+  "name": "CKA300 Separatore gherigli e gusci di noce (vibrante, con ventilatore)",
+  "short": "Separatore gherigli e gusci di noce CKA300 con vagli vibranti e ventilatore. Divide le noci schiacciate in tre frazioni ed elimina la polvere; 380 V trifase.",
+  "body": [
+   "La rottura è solo metà del lavoro: i gherigli vanno ancora liberati da gusci e polvere. Il CKA300 è un separatore professionale di gherigli di noce costruito per questa fase e lavora noci il cui guscio duro è già stato rotto.",
+   "La miscela schiacciata scorre su un sistema di vagli vibranti che la divide in tre frazioni di calibro, mentre un ventilatore elimina pezzi di guscio e polvere. Il risultato sono gherigli divisi per dimensione, pronti per la cernita finale e il confezionamento.",
+   "È consigliato a valle degli schiaccianoci CKK300 o C25 PRO e funziona con corrente industriale trifase a 380 V. Abbinato a uno di questi, trasforma le noci schiacciate in gherigli calibrati in un’unica postazione."
+  ],
+  "features": [
+   "Separa i gherigli di noce dai gusci",
+   "Vagli vibranti che dividono in 3 calibri",
+   "Il ventilatore elimina pezzi di guscio e polvere",
+   "Consigliato dopo CKK300 o C25 PRO",
+   "Alimentazione trifase a 380 V"
+  ],
+  "specs": [
+   [
+    "Separazione",
+    "Vagli vibranti e ventilatore"
+   ],
+   [
+    "Alimentazione",
+    "380 V trifase"
+   ],
+   [
+    "Consigliato con",
+    "CKK300, C25 PRO"
+   ]
+  ]
+ },
+ "CKAPRO1": {
+  "name": "CKAPRO1 Linea di rottura e separazione gusci per noci",
+  "short": "Linea di sgusciatura noci CKAPRO1: schiaccianoci a impatto CKK300, separatore di gusci Boost 500Z e separatore di gherigli CKA300 insieme, circa 100 kg l’ora.",
+  "body": [
+   "Il CKAPRO1 collega tre macchine abbinate in un’unica linea di rottura e separazione dei gusci delle noci. Si parte dal CKK300, uno schiaccianoci per noci a tre vie con sistema a impatto che rompe le noci in modo controllato senza calibratura preventiva, contribuendo a preservare la resa in gherigli.",
+   "Poi il Boost 500Z elimina i gusci che non contengono più gheriglio, prima della fase di separazione. Infine l’unità con vagli vibranti e ventilatore CKA300 separa i gherigli dai gusci residui e dalla polvere e li divide per dimensione.",
+   "La capacità oraria è di circa 100 kg e la linea funziona con corrente trifase a 380 V. Per i trasformatori che passano dalla rottura a mano alla produzione meccanizzata di gherigli, offre un impianto completo in cui ogni macchina è scelta per lavorare con la successiva."
+  ],
+  "features": [
+   "Tre macchine in un’unica linea",
+   "Schiaccianoci a impatto CKK300, senza precalibratura",
+   "Il Boost 500Z elimina i gusci vuoti",
+   "Il CKA300 separa e calibra i gherigli",
+   "Circa 100 kg l’ora",
+   "Alimentazione trifase a 380 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "Circa 100 kg/h"
+   ],
+   [
+    "Macchine",
+    "CKK300, Boost 500Z, CKA300"
+   ],
+   [
+    "Alimentazione",
+    "380 V trifase"
+   ]
+  ]
+ },
+ "CKAPRO2": {
+  "name": "CKAPRO2 Linea di rottura e separazione gusci per noci",
+  "short": "Linea di sgusciatura noci CKAPRO2 con due schiaccianoci, CKK300 e C25 PRO, più separatore di gusci Boost 500Z e separatore di gherigli CKA300. Circa 100 kg l’ora.",
+  "body": [
+   "Il CKAPRO2 è progettato per rompere le noci, separare i gusci vuoti e classificare i gherigli in un’unica linea di sgusciatura. Riprende lo schema a tre macchine del CKAPRO1 e aggiunge un secondo schiaccianoci, il C25 PRO con sistema a dischi.",
+   "Lo schiaccianoci a tre vie con sistema a impatto CKK300 lavora le noci senza calibratura preventiva. Il C25 PRO dà alla linea una seconda unità di rottura, utile per le noci che richiedono un altro passaggio. Il Boost 500Z elimina poi i gusci vuoti e il CKA300 separa i gherigli da gusci e polvere con vagli vibranti e ventilatore, dividendoli per dimensione.",
+   "La capacità nominale è di circa 100 kg l’ora con corrente trifase a 380 V. Con quattro macchine che lavorano in sequenza, tra le noci intere e i gherigli calibrati restano meno passaggi manuali."
+  ],
+  "features": [
+   "Linea di sgusciatura noci a quattro macchine",
+   "Schiaccianoci CKK300 e C25 PRO",
+   "Separazione dei gusci vuoti con Boost 500Z",
+   "Separazione e calibratura dei gherigli con CKA300",
+   "Circa 100 kg l’ora",
+   "Alimentazione trifase a 380 V"
+  ],
+  "specs": [
+   [
+    "Capacità",
+    "Circa 100 kg/h"
+   ],
+   [
+    "Macchine",
+    "CKK300, C25 PRO, Boost 500Z, CKA300"
+   ],
+   [
+    "Alimentazione",
+    "380 V trifase"
+   ]
+  ]
+ },
+ "SET002": {
+  "name": "SET002 Set separatore professionale di noci vuote e marce (a soffiaggio) e calibratrice",
+  "short": "Set di pulizia noci SET002: separatore professionale di noci vuote e marce Boost 3200Z abbinato alla calibratrice per noci a tamburo C200E 2+1.",
+  "body": [
+   "Il SET002 abbina due macchine che coprono la pulizia delle noci dopo la raccolta. Prima il separatore professionale di noci vuote e marce Boost 3200Z, alimentato a nastro e dotato di inverter, soffia via le noci poco piene e marce insieme ai gusci rotti. Poi la calibratrice a tamburo C200E 2+1 divide per calibro le noci sane.",
+   "Sul separatore, un nastro trasportatore integrato alimenta il canale dell’aria e il flusso d’aria di separazione si regola con precisione. Sulla calibratrice, un azionamento elettronico imposta la velocità del tamburo. Tutte le macchine del set hanno la protezione del motore.",
+   "È adatto a coltivatori e trasformatori che vogliono una separazione ad aria professionale seguita dalla calibratura: le noci difettose vengono eliminate prima che quelle sane arrivino al tamburo e la partita finita risulta divisa per calibro."
+  ],
+  "features": [
+   "Separatore professionale di noci Boost 3200Z",
+   "Calibratrice per noci a tamburo C200E 2+1",
+   "Nastro di alimentazione integrato sul separatore",
+   "Velocità elettronica del tamburo sulla calibratrice",
+   "Protezione del motore su tutte le macchine",
+   "Noci sane divise in tre calibri"
+  ],
+  "specs": [
+   [
+    "Separatore",
+    "Boost 3200Z, alimentato a nastro, aria a regolazione precisa"
+   ],
+   [
+    "Calibratrice",
+    "C200E, 3 calibri, velocità elettronica"
+   ],
+   [
+    "Alimentazione",
+    "220 V (380 V opzionale)"
+   ]
+  ]
+ },
+ "SET003": {
+  "name": "SET003 Set separatore di noci vuote e marce (a soffiaggio), nastro intermedio e calibratrice",
+  "short": "Linea SET003 per separare e calibrare le noci: separatore di noci vuote e marce Boost 1900Z, nastro KB150 e calibratrice a tamburo C200E. 220 V, 380 V opzionale.",
+  "body": [
+   "Il SET003 trasforma la pulizia delle noci in un unico flusso continuo. Si parte dal Boost 1900Z, un separatore di noci vuote e marce alimentato a nastro e dotato di inverter, che elimina con l’aria le noci poco piene e marce.",
+   "Le noci sane in uscita dal separatore vengono riprese dal nastro di alimentazione KB150, un trasportatore intermedio regolabile in altezza, e portate alla calibratrice per noci a tamburo C200E 2+1. Nessuno deve trasportare cassette tra le due macchine e la calibratrice riceve un’alimentazione più regolare rispetto al carico manuale.",
+   "Il Boost 1900Z offre un flusso d’aria di separazione regolabile con precisione e un nastro trasportatore integrato, la C200E ha la velocità del tamburo a controllo elettronico e tutte le macchine dispongono di protezione del motore. L’alimentazione è a 220 V con corrente domestica, oppure a 380 V come optional."
+  ],
+  "features": [
+   "Separatore di noci vuote e marce Boost 1900Z",
+   "Nastro di alimentazione KB150 regolabile in altezza",
+   "Calibratrice per noci a tamburo C200E 2+1",
+   "Nessun trasferimento manuale tra le macchine",
+   "Protezione del motore su tutte le macchine",
+   "220 V, 380 V opzionale"
+  ],
+  "specs": [
+   [
+    "Separatore",
+    "Boost 1900Z"
+   ],
+   [
+    "Nastro",
+    "KB150, regolabile in altezza"
+   ],
+   [
+    "Calibratrice",
+    "C200E, 3 calibri"
+   ],
+   [
+    "Alimentazione",
+    "220 V (380 V opzionale)"
+   ]
+  ]
+ },
+ "SET1900Z": {
+  "name": "SET1900Z Set di selezione e calibratura delle noci",
+  "short": "Set di selezione e calibratura noci SET1900Z: separatore di noci vuote e marce Boost 1900Z e calibratrice a tamburo C200E a tre calibri. 220 V, 380 V opzionale.",
+  "body": [
+   "Due fasi decidono come una partita di noci appare all’acquirente: eliminare le noci difettose e dividere per calibro quelle buone. Il SET1900Z unisce una macchina per ciascuna fase.",
+   "Il Boost 1900Z, un separatore di noci vuote e marce alimentato a nastro con controllo a inverter, elimina le noci poco piene e marce con un flusso d’aria regolabile. Il nastro trasportatore integrato mantiene uniforme l’alimentazione e il flusso d’aria di separazione si imposta con precisione. La calibratrice per noci a tamburo C200E 2+1 divide poi le noci sane in tre calibri, con un azionamento elettronico per una velocità del tamburo precisa.",
+   "Entrambe le macchine hanno la protezione del motore e funzionano con corrente domestica a 220 V, con 380 V disponibile come optional. Il set non comprende un nastro intermedio: si decide liberamente come portare le noci dal separatore alla calibratrice."
+  ],
+  "features": [
+   "Separatore di noci vuote e marce Boost 1900Z",
+   "Calibratrice per noci a tamburo C200E 2+1",
+   "Nastro di alimentazione integrato e aria regolabile con precisione",
+   "Regolazione elettronica della velocità del tamburo",
+   "Protezione del motore su entrambe le macchine",
+   "220 V, 380 V opzionale"
+  ],
+  "specs": [
+   [
+    "Separatore",
+    "Boost 1900Z, alimentato a nastro, aria regolabile"
+   ],
+   [
+    "Calibratrice",
+    "C200E, 3 calibri, velocità elettronica"
+   ],
+   [
+    "Alimentazione",
+    "220 V (380 V opzionale)"
+   ]
+  ]
+ },
+ "TE1": {
+  "name": "TE1 Pista vibrante per la separazione dei gusci (vaglio a corsia singola)",
+  "short": "Pista vibrante TE1 per separare i gusci: vaglio a corsia singola con motore vibrante a 12 V che aiuta a dividere gherigli e gusci dopo la rottura. 220 V.",
+  "body": [
+   "Dopo la rottura di noci, mandorle o nocciole, gherigli e gusci escono insieme. Il TE1 è una macchina di separazione che aiuta a dividerli: un vaglio vibrante a corsia singola che scuote la miscela schiacciata lungo la sua pista.",
+   "È azionato da un motore vibrante a 12 V e si collega a una presa a 220 V. L’efficacia della separazione dipende dal tipo di frutta a guscio lavorata: con nocciole e mandorle i risultati saranno diversi da quelli con le noci.",
+   "Il TE1 è compatibile con gli schiaccianoci CKK45, CKK50 e CKK300, con il C10 e con il separatore di gusci Boost 500Z. Si inserisce quindi facilmente in un impianto esistente come fase di pulizia aggiuntiva tra rottura e cernita finale, riducendo i gusci da togliere a mano."
+  ],
+  "features": [
+   "Vaglio vibrante a corsia singola",
+   "Motore vibrante a 12 V",
+   "Alimentazione a 220 V",
+   "Per noci, mandorle e nocciole schiacciate",
+   "Funziona con CKK45, CKK50, CKK300, C10 e Boost 500Z"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Vaglio vibrante a corsia singola"
+   ],
+   [
+    "Motore",
+    "Motore vibrante a 12 V"
+   ],
+   [
+    "Alimentazione",
+    "220 V"
+   ],
+   [
+    "Compatibile con",
+    "CKK45, CKK50, CKK300, C10, Boost 500Z"
+   ]
+  ]
+ },
+ "cikcik": {
+  "name": "Cikcik Estrattore di gherigli di noce",
+  "short": "Estrattore di gherigli di noce Cikcik: piccolo attrezzo manuale per estrarre i gherigli dai gusci rotti, pratico in casa, al tavolo di cernita o dopo la rottura.",
+  "body": [
+   "Anche dopo una rottura accurata, alcuni pezzi di gheriglio restano incastrati nel guscio. Il Cikcik è un estrattore di gherigli di noce, un semplice attrezzo manuale per tirarli fuori senza schiacciarli.",
+   "Tenetene uno al tavolo di cernita per completare il lavoro iniziato dallo schiaccianoci, oppure usatelo in casa quando rompete le noci a mano. Non richiede corrente né installazione."
+  ],
+  "features": [
+   "Attrezzo manuale per estrarre i gherigli di noce",
+   "Estrae i gherigli dai gusci rotti",
+   "Nessuna corrente né installazione",
+   "Per uso domestico o al tavolo di cernita"
+  ],
+  "specs": [
+   [
+    "Impiego",
+    "Estrazione dei gherigli di noce"
+   ]
+  ]
+ },
+ "PRO8000": {
+  "name": "PRO8000 Rimorchio di raccolta con separazione delle foglie, monolaterale",
+  "short": "Rimorchio di raccolta PRO8000 con separazione foglie: telaio monolaterale da 8 × 16 m che raccoglie il prodotto di due alberi alla volta. Azionato dal trattore.",
+  "body": [
+   "Scuotere un albero è rapido; raccogliere ciò che cade è dove si perde il tempo della raccolta. Il rimorchio di raccolta PRO8000 apre un telaio intercettatore da 8 × 16 m ed è progettato per raccogliere due alberi con un solo posizionamento.",
+   "Ha un unico sistema di apertura e lavora in una sola direzione, il che rende semplice il posizionamento mentre si avanza lungo il filare. Le foglie vengono separate dal prodotto, così nel raccolto finiscono meno impurità. Il rimorchio prende la potenza dal trattore.",
+   "Il PRO8000 è progettato per lavorare insieme a uno scuotitore meccanico; i modelli di scuotitore compatibili sono indicati nelle caratteristiche tecniche. È adatto ai frutteti in cui gli alberi vengono scossi meccanicamente e l’obiettivo è portare a casa un raccolto pulito, con meno persone a terra."
+  ],
+  "features": [
+   "Telaio intercettatore da 8 × 16 m",
+   "Raccoglie due alberi per posizionamento",
+   "Separa le foglie dal prodotto",
+   "Monolaterale, lavoro in una sola direzione",
+   "Azionato dal trattore"
+  ],
+  "specs": [
+   [
+    "Telaio intercettatore",
+    "8 × 16 m, monolaterale"
+   ],
+   [
+    "Alberi per posizionamento",
+    "2"
+   ],
+   [
+    "Potenza",
+    "Trattore"
+   ],
+   [
+    "Compatibile con",
+    "Scuotitori Spedo Fruipick"
+   ]
+  ]
+ },
+ "HMXS1": {
+  "name": "HMX (EMR400) Set gancio e gomme (1 gancio, 2 gomme)",
+  "short": "Ricambio gancio e gomme per abbacchiatori per olive HMX ed EMR400: un gancio di raccolta, due guaine in gomma e due bulloni di fissaggio in una confezione.",
+  "body": [
+   "Il gancio è la parte dell’abbacchiatore per olive che lavora dentro la chioma e si consuma a ogni stagione. Questo set di ricambio per abbacchiatori HMX ed EMR400 contiene un gancio di raccolta, due guaine in gomma per il gancio e due bulloni di collegamento.",
+   "Con il set completo a portata di mano, un gancio usurato o danneggiato si sostituisce direttamente nell’oliveto, invece di lasciare la macchina ferma nel pieno della raccolta."
+  ],
+  "features": [
+   "Un gancio di raccolta HMX",
+   "Due guaine in gomma per il gancio",
+   "Due bulloni di collegamento",
+   "Adatto agli abbacchiatori HMX ed EMR400"
+  ],
+  "specs": [
+   [
+    "Contenuto",
+    "1 gancio, 2 guaine in gomma, 2 bulloni"
+   ],
+   [
+    "Compatibile con",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "HMXS2": {
+  "name": "HMX Abbacchiatore per olive (EMR400) Gomme di ricambio per gancio (confezione da 4)",
+  "short": "Confezione da quattro gomme di ricambio per il gancio degli abbacchiatori per olive HMX ed EMR400, in gomma flessibile e resistente. Ricambi per tutta la stagione.",
+  "body": [
+   "Le guaine in gomma del gancio di un abbacchiatore per olive sono a contatto continuo con i rami, per questo sono tra le prime parti a consumarsi. Questa confezione contiene quattro gomme di ricambio per il gancio degli abbacchiatori HMX ed EMR400.",
+   "Sono realizzate in gomma flessibile e resistente all’usura. Con quattro pezzi per confezione si possono sostituire le gomme consumate e avere ancora ricambi per il resto della stagione."
+  ],
+  "features": [
+   "Quattro gomme per gancio per confezione",
+   "Gomma resistente e flessibile",
+   "Adatte agli abbacchiatori HMX ed EMR400",
+   "Sostituiscono le gomme del gancio usurate"
+  ],
+  "specs": [
+   [
+    "Contenuto",
+    "4 gomme per gancio"
+   ],
+   [
+    "Compatibile con",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "KHMY6H": {
+  "name": "Kit fune d’acciaio per scuotitori a fune serie Vibrope",
+  "short": "Kit fune d’acciaio per scuotitori a fune Vibrope: 10 m di fune d’acciaio da 8 mm con quattro morsetti e due protezioni. Per i modelli Vibrope, X, Master ed Eco.",
+  "body": [
+   "Uno scuotitore a fune trasmette la vibrazione all’albero attraverso la fune d’acciaio: una fune usurata significa uno scuotimento meno efficace. Questo kit contiene 10 m di fune d’acciaio da 8 mm, quattro morsetti per fune in acciaio e due protezioni per fune.",
+   "Lo spessore di 8 mm è la misura scelta per trasmettere la vibrazione sugli scuotitori meccanici. Il kit è adatto a Vibrope, Vibrope X, Vibrope Master e Vibrope Eco, quindi un solo kit di ricambio copre un parco macchine misto."
+  ],
+  "features": [
+   "10 m di fune d’acciaio da 8 mm",
+   "Quattro morsetti per fune in acciaio",
+   "Due protezioni per fune",
+   "Adatto a tutti e quattro i modelli Vibrope"
+  ],
+  "specs": [
+   [
+    "Fune",
+    "Acciaio 8 mm, 10 m"
+   ],
+   [
+    "Contenuto",
+    "Fune, 4 morsetti, 2 protezioni"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope, Vibrope X, Vibrope Master, Vibrope Eco"
+   ]
+  ]
+ },
+ "KHMY6HM": {
+  "name": "Vibrope Master Kit fune d’acciaio per scuotitore a fune",
+  "short": "Kit fune d’acciaio per lo scuotitore Vibrope Master: 10 m di fune d’acciaio da 8 mm, quattro morsetti, due protezioni per fune e una staffa a U in una confezione.",
+  "body": [
+   "Questo set fune è composto per il Vibrope Master. Oltre a 10 m di fune d’acciaio da 8 mm, quattro morsetti e due protezioni per fune, comprende una staffa a U per fune, così l’intero collegamento della fune si rinnova in una volta sola.",
+   "8 mm è lo spessore di fune scelto per trasmettere la vibrazione da uno scuotitore meccanico all’albero. Se servono anche un gancio da gru e una fascia in poliestere, il kit completo per il Master è la scelta migliore."
+  ],
+  "features": [
+   "10 m di fune d’acciaio da 8 mm",
+   "Quattro morsetti e due protezioni per fune",
+   "Staffa a U per fune compresa",
+   "Per il Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Fune",
+    "Acciaio 8 mm, 10 m"
+   ],
+   [
+    "Contenuto",
+    "Fune, 4 morsetti, 2 protezioni, staffa a U"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMS": {
+  "name": "Vibrope Master Kit fune d’acciaio per scuotitore a fune – Kit completo",
+  "short": "Kit fune completo per il Vibrope Master: 10 m di fune d’acciaio da 8 mm, quattro morsetti, due protezioni, staffa a U, gancio da gru e fascia in poliestere.",
+  "body": [
+   "Tutto il necessario per armare uno scuotitore Vibrope Master è in questo kit completo: 10 m di fune d’acciaio da 8 mm, quattro morsetti per fune, due protezioni per fune, una staffa a U per fune, un gancio da gru e una fascia di sollevamento in poliestere.",
+   "La fune da 8 mm è lo spessore scelto per trasmettere la vibrazione all’albero. Con gancio e fascia compresi, si può sostituire l’intera attrezzatura di collegamento in una volta prima dell’inizio della stagione, invece di ordinare i pezzi uno alla volta."
+  ],
+  "features": [
+   "10 m di fune d’acciaio da 8 mm",
+   "Quattro morsetti e due protezioni",
+   "Staffa a U e gancio da gru",
+   "Fascia in poliestere compresa",
+   "Per il Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Fune",
+    "Acciaio 8 mm, 10 m"
+   ],
+   [
+    "Contenuto",
+    "Fune, 4 morsetti, 2 protezioni, staffa a U, gancio da gru, fascia in poliestere"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMSA": {
+  "name": "Vibrope Master Set completo fasce per la raccolta – 3 t 5 m – Kit completo a doppia fascia",
+  "short": "Kit a doppia fascia per la raccolta per il Vibrope Master: fasce da 3 t × 5 m e 3 t × 2 m con due morsetti e un gancio, l’alternativa in fascia alla fune d’acciaio.",
+  "body": [
+   "Alcuni coltivatori preferiscono collegare lo scuotitore con fasce anziché con la fune d’acciaio. Questo set completo per il Vibrope Master contiene due fasce per la raccolta, una da 3 t × 5 m e una da 3 t × 2 m, insieme a due morsetti e un gancio.",
+   "La fascia da 3 tonnellate e 5 m è la misura scelta per trasmettere la vibrazione all’albero. Morsetti e gancio sono quelli adatti al Master, quindi il set è pronto da montare."
+  ],
+  "features": [
+   "Fascia per la raccolta da 3 t × 5 m",
+   "Fascia per la raccolta da 3 t × 2 m",
+   "Due morsetti e un gancio",
+   "Per il Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Fasce",
+    "3 t × 5 m e 3 t × 2 m"
+   ],
+   [
+    "Contenuto",
+    "2 fasce, 2 morsetti, 1 gancio"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HS": {
+  "name": "Vibrope Kit fune d’acciaio per scuotitore a fune – Kit completo",
+  "short": "Kit fune d’acciaio completo per il Vibrope: 10 m di fune da 8 mm, quattro morsetti, due protezioni, raccordo Vibrope, gancio da gru e fascia in poliestere.",
+  "body": [
+   "Questo è il kit di collegamento completo per lo scuotitore a fune Vibrope standard. Unisce 10 m di fune d’acciaio da 8 mm, quattro morsetti per fune e due protezioni per fune a un raccordo Vibrope, un gancio da gru e una fascia di sollevamento in poliestere.",
+   "La fune da 8 mm è lo spessore scelto per trasmettere la vibrazione dallo scuotitore all’albero. Sostituire l’intero set in una volta è un buon modo per iniziare la stagione se l’attrezzatura attuale mostra segni di usura."
+  ],
+  "features": [
+   "10 m di fune d’acciaio da 8 mm",
+   "Quattro morsetti e due protezioni per fune",
+   "Raccordo Vibrope",
+   "Gancio da gru e fascia in poliestere",
+   "Per il Vibrope standard"
+  ],
+  "specs": [
+   [
+    "Fune",
+    "Acciaio 8 mm, 10 m"
+   ],
+   [
+    "Contenuto",
+    "Fune, 4 morsetti, 2 protezioni, raccordo Vibrope, gancio da gru, fascia in poliestere"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HSV": {
+  "name": "Vibrope Set completo fasce per la raccolta – 3 t 5 m – Kit completo a doppia fascia",
+  "short": "Set a doppia fascia per la raccolta per lo scuotitore Vibrope: una fascia da 3 t × 5 m e una da 3 t × 2 m con morsetto e gancio, al posto della fune d’acciaio.",
+  "body": [
+   "Se si preferisce collegare il Vibrope con fasce invece che con la fune d’acciaio, questo set contiene tutto il necessario: due fasce per la raccolta, da 3 t × 5 m e da 3 t × 2 m, più un morsetto e un gancio adatti al Vibrope.",
+   "La fascia da 3 tonnellate e 5 m è la misura scelta per trasmettere la vibrazione all’albero. Tutto arriva in un’unica confezione, pronto da montare sulla macchina prima dell’inizio della raccolta."
+  ],
+  "features": [
+   "Fascia per la raccolta da 3 t × 5 m",
+   "Fascia per la raccolta da 3 t × 2 m",
+   "Un morsetto e un gancio",
+   "Per il Vibrope standard"
+  ],
+  "specs": [
+   [
+    "Fasce",
+    "3 t × 5 m e 3 t × 2 m"
+   ],
+   [
+    "Contenuto",
+    "2 fasce, 1 morsetto, 1 gancio"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HX": {
+  "name": "Vibrope X ed Eco Kit fune d’acciaio per scuotitore a fune – Kit completo",
+  "short": "Kit fune d’acciaio completo per scuotitori Vibrope X e Vibrope Eco: 10 m di fune da 8 mm, quattro morsetti, due protezioni, gancio da gru e fascia in poliestere.",
+  "body": [
+   "Vibrope X e Vibrope Eco condividono questo kit di collegamento completo. Contiene 10 m di fune d’acciaio da 8 mm, quattro morsetti per fune, due protezioni per fune, un gancio da gru e una fascia di sollevamento in poliestere: tutto il necessario per riattrezzare entrambe le macchine.",
+   "8 mm è lo spessore di fune scelto per trasmettere la vibrazione sugli scuotitori meccanici. Montare fune, morsetti e fascia nuovi prima della raccolta aiuta a evitare fermi a metà stagione."
+  ],
+  "features": [
+   "10 m di fune d’acciaio da 8 mm",
+   "Quattro morsetti e due protezioni per fune",
+   "Gancio da gru e fascia in poliestere",
+   "Per Vibrope X e Vibrope Eco"
+  ],
+  "specs": [
+   [
+    "Fune",
+    "Acciaio 8 mm, 10 m"
+   ],
+   [
+    "Contenuto",
+    "Fune, 4 morsetti, 2 protezioni, gancio da gru, fascia in poliestere"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope X, Vibrope Eco"
+   ]
+  ]
+ },
+ "KVS23": {
+  "name": "Fascia di sollevamento per scuotitori a fune – 2 m – 3 t",
+  "short": "Fascia di sollevamento per scuotitori a fune, lunga 2 m e con portata di 3 t. Adatta a Vibrope, Vibrope X, Vibrope Master e VEGA come ricambio per il collegamento.",
+  "body": [
+   "Questa fascia di sollevamento da 2 m, con portata di 3 tonnellate, è un ricambio per scuotitori a fune. È compatibile con Vibrope, Vibrope X, Vibrope Master e VEGA, quindi un solo ricambio serve più macchine.",
+   "Le fasce fanno parte dell’attrezzatura che collega lo scuotitore a fune all’albero e si consumano con l’uso. Tenerne una di scorta sul trattore significa che una fascia danneggiata non deve fermare la raccolta."
+  ],
+  "features": [
+   "Fascia di sollevamento da 2 m",
+   "Portata di 3 tonnellate",
+   "Adatta a Vibrope, Vibrope X e Vibrope Master",
+   "Adatta anche allo scuotitore VEGA"
+  ],
+  "specs": [
+   [
+    "Misura",
+    "2 m, 3 t"
+   ],
+   [
+    "Compatibile con",
+    "Vibrope, Vibrope X, VEGA, Vibrope Master"
+   ]
+  ]
+ },
+ "HM110A": {
+  "name": "HMX4 Abbacchiatore per olive ad alta velocità, attrezzo per decespugliatori di produzione cinese",
+  "short": "Abbacchiatore per olive HMX4 per decespugliatori a zaino tipo BG520. Testa ad alta velocità e asta da 220 cm trasformano il decespugliatore a 2 tempi in scuotitore.",
+  "body": [
+   "Chi possiede già un decespugliatore a zaino può usarlo per la raccolta delle olive con l’HMX4. Questo attrezzo scuotitore per rami si adatta alla maggior parte dei decespugliatori con motore portato sulla schiena, e questa versione è abbinata ai modelli tipo BG520 prodotti in Cina.",
+   "L’abbacchiatore per olive utilizza una testa a ingranaggi ad alta velocità e un’asta da 220 cm che arriva dentro la chioma per far staccare le olive dai rami. È azionato dal motore a benzina a 2 tempi del vostro decespugliatore, non compreso.",
+   "L’HMX4 ha le certificazioni CE e TSE ed è supportato da un rapporto di prova dell’Università di Uludağ. Indicate marca e modello del vostro decespugliatore nelle note dell’ordine, così da ricevere la versione corrispondente."
+  ],
+  "features": [
+   "Adatto ai decespugliatori a zaino tipo BG520",
+   "Testa ad alta velocità per uno scuotimento rapido",
+   "Asta di raccolta da 220 cm",
+   "Usa un motore a benzina a 2 tempi, non compreso",
+   "Certificato CE e TSE"
+  ],
+  "specs": [
+   [
+    "Compatibile con",
+    "Decespugliatori tipo BG520 (Secho, Hyundai, Datsu, Palmera ecc.)"
+   ],
+   [
+    "Lunghezza asta",
+    "220 cm"
+   ],
+   [
+    "Fonte di potenza",
+    "Decespugliatore a benzina a 2 tempi (non compreso)"
+   ],
+   [
+    "Certificazioni",
+    "CE, TSE, rapporto di prova dell’Università di Uludağ"
+   ]
+  ]
+ },
+ "HM110AO": {
+  "name": "HMX4 Abbacchiatore per olive ad alta velocità, attrezzo compatibile con Oleo-Mac 453BP Ergo",
+  "short": "Abbacchiatore per olive HMX4 ad alta velocità per il decespugliatore a zaino Oleo-Mac 453BP Ergo. Asta da 220 cm, certificato CE e TSE, per la raccolta delle olive.",
+  "body": [
+   "Chi possiede un Oleo-Mac 453BP Ergo può trasformare il proprio decespugliatore a zaino in un abbacchiatore per olive con questo attrezzo scuotitore per rami HMX4. È la versione dell’HMX4 abbinata a quel motore.",
+   "Una testa a ingranaggi ad alta velocità aziona l’asta da 220 cm e scuote il ramo, facendo cadere le olive sulle reti sottostanti. La potenza arriva dal motore a benzina a 2 tempi del decespugliatore stesso: nessun secondo motore da acquistare o da mantenere.",
+   "L’HMX4 ha le certificazioni CE e TSE ed è supportato da un rapporto di prova dell’Università di Uludağ. Come attrezzo scuotitore per olive, dà al decespugliatore che già usate un secondo lavoro nell’oliveto al momento della raccolta. L’HMX4 è progettato per decespugliatori con motore portato sulla schiena, e questa versione è predisposta specificamente per il 453BP Ergo."
+  ],
+  "features": [
+   "Adatto all’Oleo-Mac 453BP Ergo",
+   "Testa ad alta velocità che aziona l’asta",
+   "Asta di raccolta da 220 cm",
+   "Azionato dal motore a 2 tempi del vostro decespugliatore",
+   "Certificato CE e TSE, testato dall’Università di Uludağ"
+  ],
+  "specs": [
+   [
+    "Compatibile con",
+    "Oleo-Mac 453BP Ergo"
+   ],
+   [
+    "Lunghezza asta",
+    "220 cm"
+   ],
+   [
+    "Fonte di potenza",
+    "Motore del decespugliatore (non compreso)"
+   ],
+   [
+    "Certificazioni",
+    "CE, TSE, rapporto di prova dell’Università di Uludağ"
+   ]
+  ]
+ },
+ "HM110AS": {
+  "name": "HMX4 Abbacchiatore per olive ad alta velocità, attrezzo compatibile con Stihl FR450",
+  "short": "Abbacchiatore per olive HMX4 per il decespugliatore a zaino Stihl FR450. Testa ad alta velocità e asta da 220 cm trasformano il motore in scuotitore.",
+  "body": [
+   "Questo HMX4 è realizzato per lo Stihl FR450. Montato sul decespugliatore a zaino che già possedete, diventa un abbacchiatore per olive per tutta la stagione, senza acquistare un motore separato.",
+   "L’asta è lunga 220 cm e permette di lavorare dentro la chioma, mentre la testa ad alta velocità scuote il ramo per far cadere le olive. La potenza arriva dal motore a benzina a 2 tempi del vostro FR450, che resta sulla schiena mentre l’asta fa il lavoro.",
+   "L’HMX4 ha le certificazioni CE e TSE e un rapporto di prova dell’Università di Uludağ. Prima di ordinare questo attrezzo scuotitore per olive, verificate che il vostro decespugliatore sia il modello FR450; le versioni dell’HMX4 per altri decespugliatori a zaino sono proposte separatamente."
+  ],
+  "features": [
+   "Adatto allo Stihl FR450",
+   "Testa di scuotimento ad alta velocità",
+   "Asta di raccolta da 220 cm",
+   "Azionato dal motore a 2 tempi del vostro decespugliatore",
+   "Certificato CE e TSE"
+  ],
+  "specs": [
+   [
+    "Compatibile con",
+    "Stihl FR450"
+   ],
+   [
+    "Lunghezza asta",
+    "220 cm"
+   ],
+   [
+    "Fonte di potenza",
+    "Motore del decespugliatore (non compreso)"
+   ],
+   [
+    "Certificazioni",
+    "CE, TSE, rapporto di prova dell’Università di Uludağ"
+   ]
+  ]
+ },
+ "HM115BG": {
+  "name": "HMX4 Abbacchiatore per olive con motore potente da 63 cc (3,1 CV)",
+  "short": "Abbacchiatore per olive a zaino con motore da 63 cc (3,1 CV) e asta HMX4 da 220 cm. 3.500 colpi al minuto, 13,5 kg in tutto, certificato CE e TSE.",
+  "body": [
+   "L’abbacchiatore per olive HMX4 da 63 cc è una macchina completa e pronta all’uso: un motore a benzina a due tempi da 63 cc e 3,1 CV portato sulla schiena, collegato all’asta scuotitrice HMX4 da 220 cm. Il sistema ad alta velocità scuote il ramo 3.500 volte al minuto e fa cadere rapidamente le olive senza danneggiare il ramo o il frutto.",
+   "Poiché il motore è sistemato sulla schiena in un’imbracatura ergonomica, il suo peso non grava sulle braccia: nelle mani si avverte soprattutto la vibrazione del ramo. La testa a ingranaggi in punta all’asta pesa 1,56 kg e l’intera macchina pesa 13,5 kg.",
+   "Questa macchina per la raccolta delle olive ha le certificazioni CE e TSE ed è supportata da un rapporto di prova dell’Università di Uludağ. È adatta ai coltivatori che vogliono un abbacchiatore con motore proprio anziché un attrezzo per decespugliatore."
+  ],
+  "features": [
+   "Motore a 2 tempi da 63 cc e 3,1 CV",
+   "3.500 colpi al minuto",
+   "Asta scuotitrice HMX4 da 220 cm",
+   "Testa a ingranaggi da 1,56 kg in punta all’asta",
+   "Peso totale 13,5 kg",
+   "Certificato CE e TSE"
+  ],
+  "specs": [
+   [
+    "Motore",
+    "BG630, 63 cc, 3,1 CV, benzina 2 tempi"
+   ],
+   [
+    "Asta",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Peso testa a ingranaggi",
+    "1,56 kg"
+   ],
+   [
+    "Peso totale",
+    "13,5 kg"
+   ],
+   [
+    "Certificazioni",
+    "CE, TSE, rapporto di prova dell’Università di Uludağ"
+   ]
+  ]
+ },
+ "HM130P": {
+  "name": "HMX4 Abbacchiatore per olive con motore Kawasaki",
+  "short": "Abbacchiatore per olive HMX4 con motore a zaino Kawasaki TJ53E. Asta scuotitrice da 220 cm ad alta velocità, 3.500 colpi al minuto e 13 kg di peso totale.",
+  "body": [
+   "Questa versione dell’abbacchiatore per olive HMX4 unisce l’asta scuotitrice ad alta velocità a un motore a benzina a due tempi Kawasaki TJ53E di nuova generazione. Il motore si porta sulla schiena e lascia in mano un’asta pratica che si muove facilmente tra i rami.",
+   "L’HMX4 scuote il ramo 3.500 volte al minuto ed è progettato per raccogliere le olive, comprese quelle da tavola, senza danneggiare l’albero o il frutto. Il colpo rapido mantiene il ritmo da un albero all’altro, che il raccolto sia destinato al frantoio o alla tavola.",
+   "L’asta è lunga 220 cm con una testa a ingranaggi da 1,56 kg in punta, e la macchina completa pesa 13 kg. Ha le certificazioni CE e TSE ed è supportata da un rapporto di prova dell’Università di Uludağ."
+  ],
+  "features": [
+   "Motore a 2 tempi Kawasaki TJ53E",
+   "3.500 colpi al minuto",
+   "Asta scuotitrice HMX4 da 220 cm",
+   "Testa a ingranaggi da 1,56 kg",
+   "Peso totale 13 kg",
+   "Certificato CE e TSE"
+  ],
+  "specs": [
+   [
+    "Motore",
+    "Kawasaki TJ53E, benzina 2 tempi"
+   ],
+   [
+    "Asta",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Peso testa a ingranaggi",
+    "1,56 kg"
+   ],
+   [
+    "Peso totale",
+    "13 kg"
+   ],
+   [
+    "Certificazioni",
+    "CE, TSE, rapporto di prova dell’Università di Uludağ"
+   ]
+  ]
+ },
+ "HMA100": {
+  "name": "HMA100 Imbracatura di trasporto (per modelli a telaio dritto) – Imbracatura per abbacchiatori per olive HMX",
+  "short": "Imbracatura di trasporto HMA100 per abbacchiatori per olive HMX con telaio a zaino in metallo a lati dritti. Supporto regolabile per lunghe giornate nell’oliveto.",
+  "body": [
+   "L’HMA100 è un’imbracatura di trasporto oscillante per abbacchiatori per olive HMX con telaio a zaino in metallo. Il supporto di trasporto è regolabile, così l’imbracatura si adatta all’operatore e al carico.",
+   "Questo modello è per telai con profilo laterale dritto. Controllate il telaio prima di ordinare: se i lati del telaio a zaino sono curvi, scegliete invece l’HMA100K."
+  ],
+  "features": [
+   "Per telai a zaino HMX a lati dritti",
+   "Supporto di trasporto regolabile",
+   "Adatta agli abbacchiatori HMX con telaio in metallo",
+   "Per i telai curvi serve l’HMA100K"
+  ],
+  "specs": [
+   [
+    "Compatibile con",
+    "Abbacchiatori per olive HMX con telaio a zaino in metallo (lati dritti)"
+   ],
+   [
+    "Regolazione",
+    "Supporto di trasporto regolabile"
+   ]
+  ]
+ },
+ "HMA100K": {
+  "name": "HMA100K Imbracatura di trasporto (per modelli a telaio curvo) – Imbracatura per abbacchiatori per olive HMX",
+  "short": "Imbracatura di trasporto HMA100K per abbacchiatori per olive HMX con telaio a zaino in metallo a lati curvi. Supporto di trasporto regolabile per ogni operatore.",
+  "body": [
+   "Prima di ordinare, guardate il lato del telaio a zaino in metallo del vostro abbacchiatore per olive HMX. Se il profilo è curvo, l’HMA100K è l’imbracatura di trasporto oscillante corrispondente.",
+   "È adatta agli abbacchiatori per olive HMX con telaio a zaino in metallo e il supporto di trasporto si regola in base all’operatore. Se il vostro telaio ha i lati dritti, ordinate invece l’HMA100."
+  ],
+  "features": [
+   "Per telai a zaino HMX a lati curvi",
+   "Supporto di trasporto regolabile",
+   "Adatta agli abbacchiatori HMX con telaio in metallo",
+   "Per i telai dritti serve l’HMA100"
+  ],
+  "specs": [
+   [
+    "Compatibile con",
+    "Abbacchiatori per olive HMX con telaio a zaino in metallo (lati curvi)"
+   ],
+   [
+    "Regolazione",
+    "Supporto di trasporto regolabile"
+   ]
+  ]
+ },
+ "HM600": {
+  "name": "Vibrope Scuotitore a fune e raccoglitore",
+  "short": "Scuotitore a fune Vibrope azionato dalla presa di forza del trattore, con corsa di tiro e rilascio di 10 cm per noci, mandorli, olivi e pistacchi. 10.000+ utenti.",
+  "body": [
+   "Lo scuotitore a fune Vibrope è scelto da oltre 10.000 utenti per il telaio robusto e la semplicità d’uso. Funziona con la presa di forza del trattore: una fune che parte dalla macchina viene legata all’albero, e la macchina tira e rilascia rapidamente quel punto, facendo staccare il prodotto.",
+   "Sul Vibrope standard la corsa di tiro e rilascio è di 10 cm, e la macchina si usa su noci, mandorli, olivi e pistacchi. La lunghezza di fune in uso dipende dall’albero: circa 4–6 m sulle piante giovani e fino a 8–10 m su quelle vecchie.",
+   "La semplicità di montaggio permette a un solo trattore di procedere nel frutteto un albero dopo l’altro: per questo il Vibrope è un passo pratico verso la raccolta meccanica, sia per i frutteti familiari sia per le aziende più grandi."
+  ],
+  "features": [
+   "Azionamento dalla presa di forza del trattore",
+   "Corsa di tiro e rilascio di 10 cm",
+   "Per noci, mandorli, olivi e pistacchi",
+   "Fune 4–6 m per piante giovani, 8–10 m per piante vecchie",
+   "Telaio robusto, uso semplice"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Corsa",
+    "10 cm"
+   ],
+   [
+    "Lunghezza fune in uso",
+    "4–6 m piante giovani, 8–10 m piante adulte"
+   ],
+   [
+    "Colture",
+    "Noce, mandorlo, olivo, pistacchio"
+   ]
+  ]
+ },
+ "HM600EKO": {
+  "name": "Vibrope Eco Scuotitore a fune (Olive S)",
+  "short": "Scuotitore a fune Vibrope Eco (Olive S) con corsa di 6 cm, azionato dalla presa di forza del trattore. Modello Vibrope semplificato, pensato per le olive.",
+  "body": [
+   "Il Vibrope Eco, noto anche come Olive S, è il modello semplificato della famiglia di scuotitori a fune Vibrope. Come gli altri funziona con la presa di forza del trattore: una fune viene fissata all’albero e la macchina la tira e la rilascia per far cadere il prodotto.",
+   "La sua corsa di tiro e rilascio è di 6 cm. A seconda del modello, questi scuotitori a fune spostano il punto di aggancio dell’albero di 5–12 cm, il che colloca l’Eco vicino all’estremità più corta della scala, in linea con il suo nome orientato all’olivo.",
+   "Sulle piante giovani la lunghezza di fune in uso è in genere di 4–6 m; gli alberi più vecchi e alti possono richiedere 8–10 m. Per chi vuole uno scuotitore a fune a presa di forza senza regolazioni aggiuntive, l’Eco mantiene tutto semplice."
+  ],
+  "features": [
+   "Azionamento dalla presa di forza del trattore",
+   "Corsa di tiro e rilascio di 6 cm",
+   "Versione Olive S per oliveti",
+   "Fune 4–6 m per piante giovani, 8–10 m per piante vecchie"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Corsa",
+    "6 cm"
+   ],
+   [
+    "Lunghezza fune in uso",
+    "4–6 m piante giovani, 8–10 m piante adulte"
+   ]
+  ]
+ },
+ "HM600M": {
+  "name": "Vibrope Master Scuotitore a fune (regolabile, modello pesante)",
+  "short": "Scuotitore a fune pesante Vibrope Master con corsa regolabile di 6, 8 o 12 cm. Macchina da 76 kg a presa di forza, regolabile per alberi di dimensioni diverse.",
+  "body": [
+   "Il Vibrope Master è il modello pesante della gamma di scuotitori a fune Vibrope: pesa 76 kg ed è azionato dalla presa di forza del trattore. La sua caratteristica principale è la corsa di scuotimento regolabile: la corsa di tiro e rilascio si imposta su 6, 8 o 12 cm.",
+   "Questa regolazione permette a una sola macchina di lavorare appezzamenti diversi. Si sceglie un’impostazione più corta per i lavori leggeri e la corsa di 12 cm dove serve più movimento per far cadere il prodotto.",
+   "La fune si usa a circa 4–6 m sulle piante giovani e a 8–10 m su quelle vecchie. Con la costruzione più pesante e la corsa regolabile, il Master è pensato per i coltivatori che raccolgono molti alberi a stagione e vogliono adattare la macchina a ciascuno."
+  ],
+  "features": [
+   "Corsa regolabile: 6, 8 o 12 cm",
+   "Modello pesante da 76 kg",
+   "Azionamento dalla presa di forza del trattore",
+   "Fune 4–6 m per piante giovani, 8–10 m per piante vecchie"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Corsa",
+    "6 / 8 / 12 cm regolabile"
+   ],
+   [
+    "Peso",
+    "76 kg"
+   ],
+   [
+    "Lunghezza fune in uso",
+    "4–6 m piante giovani, 8–10 m piante adulte"
+   ]
+  ]
+ },
+ "HM600MS": {
+  "name": "Vibrope Master Scuotitore con fascia di sollevamento (regolabile)",
+  "short": "Scuotitore Vibrope Master con fascia di sollevamento in poliestere da 3 t e 5 m al posto della fune d’acciaio. Corsa regolabile di 10, 12 o 14 cm, a presa di forza.",
+  "body": [
+   "Questa versione del Vibrope Master sostituisce la fune d’acciaio con una fascia di sollevamento in poliestere, lunga 5 m e con portata di 3 tonnellate. Viene fornita con questa fascia standard, pronta da collegare tra la macchina e l’albero.",
+   "La corsa di scuotimento è regolabile, con la corsa di tiro e rilascio impostabile su 10, 12 o 14 cm, così si adatta alle dimensioni dell’albero da raccogliere. L’azionamento arriva dalla presa di forza del trattore.",
+   "Per i coltivatori che preferiscono un collegamento con fascia all’albero, questo scuotitore a fune unisce fin dall’inizio il meccanismo regolabile del Master al collegamento con fascia. Fasce di ricambio e kit fascia completi per il Master sono disponibili separatamente se si vuole un secondo set per la stagione."
+  ],
+  "features": [
+   "Fascia di sollevamento in poliestere da 3 t e 5 m",
+   "Corsa regolabile: 10, 12 o 14 cm",
+   "Azionamento dalla presa di forza del trattore",
+   "Meccanismo Master con collegamento a fascia"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Corsa",
+    "10 / 12 / 14 cm regolabile"
+   ],
+   [
+    "Fascia",
+    "Poliestere, 3 t, 5 m"
+   ]
+  ]
+ },
+ "HM600V": {
+  "name": "VEGA Scuotitore per noci a quattro gambe",
+  "short": "Scuotitore per noci VEGA a quattro gambe con supporto zavorrabile e corsa regolabile di 10, 12 o 14 cm. A presa di forza, fornito con set fune d’acciaio e fascia.",
+  "body": [
+   "Il VEGA è uno scuotitore per noci a fune che poggia su quattro gambe. Il supporto di fissaggio è progettato per poter aggiungere peso, contribuendo a mantenere la macchina stabile durante il lavoro.",
+   "La corsa di scuotimento è regolabile: la corsa di tiro e rilascio si imposta su 10, 12 o 14 cm. La potenza arriva dalla presa di forza del trattore.",
+   "La dotazione standard comprende entrambe le opzioni di collegamento. Il VEGA viene fornito con un set fune d’acciaio da 10 m e una fascia di sollevamento in poliestere da 5 m con portata di 3 tonnellate, così si sceglie come collegarsi a ogni albero senza acquistare parti aggiuntive. Per chi coltiva noci, una base stabile a quattro gambe e una corsa regolabile fanno del VEGA uno scuotitore versatile per frutteti con alberi di dimensioni miste."
+  ],
+  "features": [
+   "Supporto di fissaggio a quattro gambe",
+   "Il supporto accetta zavorra aggiuntiva",
+   "Corsa regolabile: 10, 12 o 14 cm",
+   "Set fune d’acciaio da 10 m compreso",
+   "Fascia in poliestere da 5 m e 3 t compresa",
+   "Azionamento dalla presa di forza del trattore"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Corsa",
+    "10 / 12 / 14 cm regolabile"
+   ],
+   [
+    "Supporto",
+    "Quattro gambe, zavorrabile"
+   ],
+   [
+    "Compreso",
+    "Fune d’acciaio da 10 m, fascia in poliestere da 5 m 3 t"
+   ]
+  ]
+ },
+ "HM600X": {
+  "name": "Vibrope X Scuotitore a fune con riduttore (a pistone)",
+  "short": "Scuotitore a fune Vibrope X con riduttore a pistone e corsa di tiro e rilascio di 6 cm. Azionato dalla presa di forza del trattore per la raccolta meccanica.",
+  "body": [
+   "Il Vibrope X riprende il principio dello scuotitore a fune Vibrope e lo aziona tramite un riduttore con meccanismo a pistone. Una fune va dalla macchina all’albero, e la macchina la tira e la rilascia per far cadere il prodotto.",
+   "Ogni colpo tira e rilascia il punto di aggancio dell’albero di 6 cm, una corsa breve all’interno dell’intervallo di 5–12 cm della gamma, e il riduttore prende il moto dalla presa di forza del trattore.",
+   "La quantità di fune da svolgere dipende dall’albero: si calcolano 4–6 m per le piante giovani e 8–10 m per quelle più vecchie. Per chi vuole uno scuotitore a fune con riduttore e una corsa breve e rapida, l’X è il modello da considerare."
+  ],
+  "features": [
+   "Azionamento con riduttore a pistone",
+   "Corsa di tiro e rilascio di 6 cm",
+   "Azionamento dalla presa di forza del trattore",
+   "Fune 4–6 m per piante giovani, 8–10 m per piante vecchie"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Riduttore",
+    "A pistone"
+   ],
+   [
+    "Corsa",
+    "6 cm"
+   ],
+   [
+    "Lunghezza fune in uso",
+    "4–6 m piante giovani, 8–10 m piante adulte"
+   ]
+  ]
+ },
+ "HM600Z": {
+  "name": "Master Scuotitore a fune per olive (fune corta, regolabile, modello pesante)",
+  "short": "Scuotitore a fune per olive Master con fune corta da 6 m e corsa regolabile di 6, 8 o 12 cm. Modello pesante da 76 kg a presa di forza, predisposto per gli oliveti.",
+  "body": [
+   "Sugli olivi, più la fune è corta, migliore è il risultato della raccolta. Per questo lo scuotitore a fune per olive Master viene fornito con una fune da 6 m, la lunghezza adatta alla raccolta delle olive, e sulle piante giovani la fune si può accorciare a 3–4 m.",
+   "Condivide la costruzione pesante del Master, con un peso di 76 kg, e la corsa di scuotimento regolabile di 6, 8 o 12 cm. Gli scuotitori a fune di questa famiglia tirano il punto di aggancio di 5–12 cm a seconda del modello; su questo l’impostazione si sceglie da sé. L’azionamento arriva dalla presa di forza del trattore.",
+   "Per gli olivicoltori che vogliono uno scuotitore predisposto per la propria coltura fin dall’inizio, questo modello arriva con un collegamento già dimensionato per gli olivi."
+  ],
+  "features": [
+   "Fune da 6 m per la raccolta delle olive",
+   "Fune accorciabile a 3–4 m per piante giovani",
+   "Corsa regolabile: 6, 8 o 12 cm",
+   "Modello pesante da 76 kg",
+   "Azionamento dalla presa di forza del trattore"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Presa di forza del trattore"
+   ],
+   [
+    "Corsa",
+    "6 / 8 / 12 cm regolabile"
+   ],
+   [
+    "Fune",
+    "6 m (accorciabile a 3–4 m per piante giovani)"
+   ],
+   [
+    "Peso",
+    "76 kg"
+   ],
+   [
+    "Coltura",
+    "Olivo"
+   ]
+  ]
+ },
+ "E5500": {
+  "name": "Motozappa a benzina Smart",
+  "short": "Motozappa a benzina Smart con motore da 6,5 CV e larghezza di lavoro di 90 cm. Trasmissione a quattro ingranaggi più cinghia per pendii e terreni duri; 62 kg.",
+  "body": [
+   "La Smart E5500 è una motozappa a benzina per piccoli appezzamenti, frutteti e luoghi dove il trattore non può lavorare. Un motore da 6,5 CV aziona le frese tramite un sistema a quattro ingranaggi abbinato a una trasmissione a cinghia, per una lavorazione energica sui pendii e nei terreni difficili da lavorare.",
+   "Lavora una fascia di 90 cm e ha una marcia avanti e una retromarcia, che facilitano l’uscita dagli angoli stretti tra gli alberi. Con 62 kg resta una macchina compatta, gestibile da un solo operatore.",
+   "Le piccole motozappe si usano spesso vicino ad alberi e piantine, per questo la E5500 ha protezioni laterali studiate per non danneggiare un albero o una giovane pianta se la macchina li urta durante il lavoro nel filare."
+  ],
+  "features": [
+   "Motore a benzina da 6,5 CV",
+   "Larghezza di lavoro 90 cm",
+   "Trasmissione a quattro ingranaggi più cinghia",
+   "1 marcia avanti e 1 retromarcia",
+   "Peso totale 62 kg",
+   "Protezioni laterali che salvaguardano alberi e piantine"
+  ],
+  "specs": [
+   [
+    "Motore",
+    "Benzina, 6,5 CV"
+   ],
+   [
+    "Larghezza di lavoro",
+    "90 cm"
+   ],
+   [
+    "Marce",
+    "1 avanti, 1 retromarcia"
+   ],
+   [
+    "Peso",
+    "62 kg"
+   ]
+  ]
+ },
+ "KCP80F": {
+  "name": "KCP80F – Spazzola stradale (motore idraulico compreso)",
+  "short": "Spazzola stradale KCP80F con motore idraulico compreso. Funziona con l’impianto idraulico del trattore o con un telaio portattrezzi dotato di distributore idraulico.",
+  "body": [
+   "La KCP80F è una spazzola per pulire strade e superfici pavimentate intorno all’azienda. Il motore idraulico che aziona la spazzola è compreso, quindi non serve procurarsene uno a parte.",
+   "È azionata dall’impianto idraulico del trattore oppure da un telaio portattrezzi dotato di distributore idraulico. È quindi un complemento pratico per chi usa già attrezzi idraulici e vuole tenere puliti cortili e strade di accesso."
+  ],
+  "features": [
+   "Spazzola per la pulizia stradale",
+   "Motore idraulico compreso",
+   "Funziona con l’impianto idraulico del trattore",
+   "Adatta a telai portattrezzi con distributore idraulico"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore o telaio portattrezzi con distributore idraulico"
+   ],
+   [
+    "Motore",
+    "Idraulico, compreso"
+   ]
+  ]
+ },
+ "KDM1": {
+  "name": "Eco KDM1 – Telaio con tastatore per interceppo (senza attrezzi)",
+  "short": "Telaio con tastatore per interceppo Eco KDM1, fornito senza attrezzi. Richiede 20 L/min dall’impianto idraulico del trattore; sbraccio di 160–260 cm dall’asse.",
+  "body": [
+   "Il KDM1 è l’unità base dell’interceppo Eco: un telaio portato dal trattore con sistema a tastatore idraulico, venduto da solo per poterlo completare con gli attrezzi necessari al proprio frutteto o vigneto.",
+   "Il braccio arriva a 160–260 cm a destra dell’asse del trattore. Il tastatore rileva tronchi e pali e sposta l’attrezzo di lavoro intorno a essi, così il terreno tra le piante sulla fila si lavora senza danneggiarle. La richiesta idraulica è contenuta: una portata d’olio di 20 L/min e almeno due uscite idrauliche, quattro consigliate per usare la funzione del cilindro.",
+   "Il sistema a tastatore ha una garanzia di 4 anni. Erpici a dischi, corpi rincalzatori, lame sarchiatrici e un aratro sono disponibili come attrezzi; nessuno è compreso con il telaio."
+  ],
+  "features": [
+   "Il tastatore idraulico lavora intorno a tronchi e pali",
+   "Portata d’olio idraulico 20 L/min",
+   "Sbraccio 160–260 cm",
+   "Minimo 2 uscite idrauliche, 4 consigliate",
+   "Garanzia di 4 anni sul sistema a tastatore",
+   "Fornito senza attrezzi"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore"
+   ],
+   [
+    "Portata idraulica",
+    "20 L/min"
+   ],
+   [
+    "Uscite idrauliche",
+    "Min. 2 (4 consigliate per il cilindro di estensione)"
+   ],
+   [
+    "Sbraccio",
+    "160–260 cm a destra dell’asse del trattore"
+   ],
+   [
+    "Garanzia",
+    "4 anni valvola del tastatore idraulico, 1 anno parti meccaniche"
+   ],
+   [
+    "Attrezzi",
+    "Non compresi"
+   ]
+  ]
+ },
+ "KDM100": {
+  "name": "Interceppo Eco con erpice a 4 dischi",
+  "short": "Interceppo Eco con erpice a 4 dischi KDM203, pronto all’uso. Il tastatore idraulico lavora intorno ai tronchi; portata d’olio 20 L/min, sbraccio di 160–260 cm.",
+  "body": [
+   "Questo è l’interceppo Eco in versione pronta all’uso: il telaio standard con tastatore KDM1 dotato dell’erpice a 4 dischi KDM203. Lavora la striscia di terreno tra alberi o viti che un normale coltivatore lascia intatta.",
+   "Il braccio arriva a 160–260 cm a destra dell’asse del trattore e il tastatore guida la batteria di dischi intorno a ogni tronco o palo. La macchina richiede una portata d’olio idraulico di 20 L/min e almeno due uscite idrauliche; quattro sono consigliate per la funzione del cilindro.",
+   "Il sistema a tastatore idraulico ha una garanzia di 4 anni e le parti meccaniche sono coperte per 1 anno. Altri attrezzi, tra cui erpici a 3, 4 e 5 dischi, corpi rincalzatori, lame sarchiatrici e un set aratro, si possono aggiungere in seguito."
+  ],
+  "features": [
+   "Telaio KDM1 con erpice a 4 dischi KDM203",
+   "Il tastatore idraulico guida i dischi intorno ai tronchi",
+   "Portata d’olio idraulico 20 L/min",
+   "Sbraccio 160–260 cm",
+   "Garanzia 4 anni sul tastatore, 1 anno meccanica",
+   "Accetta altri attrezzi Eco"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore"
+   ],
+   [
+    "Portata idraulica",
+    "20 L/min"
+   ],
+   [
+    "Uscite idrauliche",
+    "Min. 2 (4 consigliate per il cilindro di estensione)"
+   ],
+   [
+    "Sbraccio",
+    "160–260 cm a destra dell’asse del trattore"
+   ],
+   [
+    "Garanzia",
+    "4 anni valvola del tastatore idraulico, 1 anno parti meccaniche"
+   ],
+   [
+    "Compreso",
+    "Telaio KDM1, erpice a 4 dischi KDM203"
+   ]
+  ]
+ },
+ "KDM103": {
+  "name": "Interceppo Eco con erpice a 4 dischi + set rincalzatore a 2 corpi",
+  "short": "Set interceppo Eco con erpice a 4 dischi e rincalzatore a 2 corpi: si smuove la fila, poi si rincalza la terra intorno ad alberi e piantine. 20 L/min.",
+  "body": [
+   "Due lavori, un solo telaio con tastatore. Questo set interceppo Eco unisce la macchina standard con tastatore KDM1 all’erpice a 4 dischi KDM203 per lavorare il terreno sulla fila e al rincalzatore KDM201, che forma un cumulo di terra alla base di alberi e piantine.",
+   "Entrambi gli attrezzi sono guidati dal tastatore idraulico, che li sposta intorno a ogni tronco per lavorare vicino alle piante. Il braccio copre 160–260 cm a destra dell’asse del trattore e il sistema richiede una portata d’olio idraulico di 20 L/min con almeno due uscite; quattro sono consigliate per la funzione del cilindro.",
+   "Il sistema a tastatore è coperto da una garanzia di 4 anni e la meccanica da 1 anno. Altri erpici a dischi, lame sarchiatrici e un set aratro si possono aggiungere come optional."
+  ],
+  "features": [
+   "Telaio KDM1, erpice a 4 dischi KDM203, rincalzatore KDM201",
+   "Forma cumuli di terra intorno ad alberi e piantine",
+   "Il tastatore idraulico guida gli attrezzi intorno ai tronchi",
+   "Portata d’olio idraulico 20 L/min",
+   "Sbraccio 160–260 cm",
+   "Garanzia 4 anni sul tastatore, 1 anno meccanica"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore"
+   ],
+   [
+    "Portata idraulica",
+    "20 L/min"
+   ],
+   [
+    "Uscite idrauliche",
+    "Min. 2 (4 consigliate per il cilindro di estensione)"
+   ],
+   [
+    "Sbraccio",
+    "160–260 cm a destra dell’asse del trattore"
+   ],
+   [
+    "Garanzia",
+    "4 anni valvola del tastatore idraulico, 1 anno parti meccaniche"
+   ],
+   [
+    "Compreso",
+    "Telaio KDM1, erpice a 4 dischi KDM203, rincalzatore KDM201"
+   ]
+  ]
+ },
+ "KDM104U6": {
+  "name": "EXTRA – Set interceppo per frutteti tradizionali, oliveti e pistacchieti con 3 attrezzi",
+  "short": "Set interceppo EXTRA per frutteti tradizionali, oliveti e pistacchieti: erpice a 6 dischi, lama sarchiatrice lunga e rincalzatore a 4 corpi; 210–320 cm.",
+  "body": [
+   "Frutteti, oliveti e pistacchieti a impianto tradizionale hanno alberi dalla chioma ampia che tengono il trattore lontano dal tronco. L’interceppo EXTRA è costruito con dimensioni speciali per lavorare sotto queste chiome, con un braccio che arriva a 210–320 cm a destra dell’asse del trattore.",
+   "Questo set fornisce a una sola macchina tre attrezzi: l’erpice a 6 dischi KDM207 per smuovere il terreno, la lama sarchiatrice lunga KDM205U per tagliare le radici delle infestanti e il rincalzatore a 4 corpi KDM2014 per rincalzare la terra intorno ai tronchi. Il tastatore idraulico guida ogni attrezzo intorno agli alberi.",
+   "L’impianto idraulico deve fornire 20 L/min di portata d’olio e almeno due uscite, quattro consigliate per la funzione del cilindro. Il sistema a tastatore ha una garanzia di 4 anni e le parti meccaniche sono coperte per 1 anno."
+  ],
+  "features": [
+   "Sbraccio 210–320 cm",
+   "Erpice a 6 dischi KDM207 compreso",
+   "Lama sarchiatrice lunga KDM205U compresa",
+   "Rincalzatore a 4 corpi KDM2014 compreso",
+   "Portata d’olio idraulico 20 L/min",
+   "Garanzia 4 anni sul tastatore, 1 anno meccanica"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore"
+   ],
+   [
+    "Portata idraulica",
+    "20 L/min"
+   ],
+   [
+    "Uscite idrauliche",
+    "Min. 2 (4 consigliate per il cilindro di estensione)"
+   ],
+   [
+    "Sbraccio",
+    "210–320 cm a destra dell’asse del trattore"
+   ],
+   [
+    "Garanzia",
+    "4 anni valvola del tastatore idraulico, 1 anno parti meccaniche"
+   ],
+   [
+    "Compreso",
+    "Telaio EXTRA, KDM207 a 6 dischi, lama lunga KDM205U, rincalzatore a 4 corpi KDM2014"
+   ]
+  ]
+ },
+ "KDM105U6": {
+  "name": "EXTRA – Interceppo per frutteti tradizionali, oliveti e pistacchieti con erpice a 6 dischi",
+  "short": "Interceppo EXTRA con erpice a 6 dischi per frutteti tradizionali, oliveti e pistacchieti. Arriva a 210–320 cm sotto chiome ampie; idraulica 20 L/min.",
+  "body": [
+   "Sotto un’ampia chioma di olivo o pistacchio, il trattore non riesce ad avvicinarsi al tronco. La versione EXTRA dell’interceppo con tastatore risponde con un braccio più lungo, che arriva a 210–320 cm a destra dell’asse del trattore, e in questa configurazione viene fornita con l’erpice a 6 dischi KDM207.",
+   "Il tastatore idraulico guida la batteria di dischi intorno a ogni tronco, così il terreno si smuove lungo tutta la fila. Sul trattore vanno previste una portata d’olio di 20 L/min e almeno due uscite idrauliche, oppure quattro se si vuole usare la funzione del cilindro.",
+   "Sulla stessa macchina si possono montare come optional altri attrezzi: erpici a 3, 4 e 5 dischi, rincalzatori a 2, 3 e 4 corpi, lame sarchiatrici corte e lunghe e un set aratro. Il sistema a tastatore ha una garanzia di 4 anni, la meccanica di 1 anno."
+  ],
+  "features": [
+   "Sbraccio 210–320 cm",
+   "Erpice a 6 dischi KDM207 compreso",
+   "Per frutteti tradizionali, oliveti e pistacchieti",
+   "Il tastatore idraulico guida i dischi intorno ai tronchi",
+   "Portata d’olio idraulico 20 L/min",
+   "Garanzia 4 anni sul tastatore, 1 anno meccanica"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore"
+   ],
+   [
+    "Portata idraulica",
+    "20 L/min"
+   ],
+   [
+    "Uscite idrauliche",
+    "Min. 2 (4 consigliate per il cilindro di estensione)"
+   ],
+   [
+    "Sbraccio",
+    "210–320 cm a destra dell’asse del trattore"
+   ],
+   [
+    "Garanzia",
+    "4 anni valvola del tastatore idraulico, 1 anno parti meccaniche"
+   ],
+   [
+    "Compreso",
+    "Telaio EXTRA Eco, erpice a 6 dischi KDM207"
+   ]
+  ]
+ },
+ "KDM201": {
+  "name": "KDM201 – Rincalzatore a 2 corpi compatibile con interceppo Eco",
+  "short": "Rincalzatore a 2 corpi KDM201 per l’interceppo con tastatore Eco. Porta la terra verso la fila e forma un cumulo alla base di alberi e piantine.",
+  "body": [
+   "I corpi rincalzatori portano la terra verso la fila e formano un cumulo rialzato intorno a ogni albero o vite. Il KDM201 ne monta due e si applica all’interceppo con tastatore Eco, che lo aziona e lo guida intorno a tronchi e pali.",
+   "Con due corpi è la scelta compatta tra i rincalzatori. Si monta al posto dell’erpice a dischi quando il terreno è già stato smosso e si vuole rincalzare la fila."
+  ],
+  "features": [
+   "Due corpi rincalzatori",
+   "Forma cumuli di terra sulla fila",
+   "Si monta sull’interceppo con tastatore Eco",
+   "Guidato intorno ai tronchi dal tastatore"
+  ],
+  "specs": [
+   [
+    "Corpi",
+    "2"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM2013": {
+  "name": "KDM2013 – Rincalzatore a 3 corpi compatibile con interceppo Eco",
+  "short": "Rincalzatore a 3 corpi KDM2013 per l’interceppo con tastatore Eco. Tre corpi portano la terra verso la fila e la accumulano intorno a tronchi e viti.",
+  "body": [
+   "Il KDM2013 è il rincalzatore a tre corpi per l’interceppo con tastatore Eco. Si collega all’interceppo e lavora tramite esso, così il tastatore guida i corpi rincalzatori intorno a ogni tronco o palo.",
+   "Tre corpi spostano la terra verso la fila e formano un cumulo rialzato intorno ad alberi o viti in un solo passaggio. Si colloca tra le versioni a due e a quattro corpi, per chi vuole spostare un po’ più terra rispetto all’opzione a due corpi."
+  ],
+  "features": [
+   "Tre corpi rincalzatori",
+   "Forma un cumulo rialzato intorno ai tronchi",
+   "Si collega all’interceppo con tastatore Eco",
+   "Guidato intorno ai tronchi dal tastatore"
+  ],
+  "specs": [
+   [
+    "Corpi",
+    "3"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM2014": {
+  "name": "KDM2014 – Rincalzatore a 4 corpi compatibile con interceppo Eco",
+  "short": "Rincalzatore a 4 corpi KDM2014 per l’interceppo con tastatore Eco, con quattro corpi per formare un ampio cumulo di terra lungo la fila degli alberi.",
+  "body": [
+   "Il KDM2014 monta quattro corpi rincalzatori e si collega all’interceppo con tastatore Eco, che lo aziona e lo guida intorno a ogni tronco. Porta la terra verso la fila e forma un cumulo rialzato intorno ad alberi e viti.",
+   "Quattro corpi sono la scelta giusta quando si vuole un cumulo più ampio in un solo passaggio. Se basta un cumulo più piccolo, le versioni a due e tre corpi fanno lo stesso lavoro con meno corpi."
+  ],
+  "features": [
+   "Quattro corpi rincalzatori",
+   "Forma un ampio cumulo di terra in un passaggio",
+   "Si collega all’interceppo con tastatore Eco",
+   "Guidato intorno ai tronchi dal tastatore"
+  ],
+  "specs": [
+   [
+    "Corpi",
+    "4"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM202": {
+  "name": "KDM202 – Erpice a 3 dischi compatibile con interceppo Eco",
+  "short": "Erpice a 3 dischi KDM202 per l’interceppo con tastatore Eco. Smuove il terreno sulla fila ed è molto diffuso nei vigneti a sesto stretto.",
+  "body": [
+   "Il KDM202 è un erpice a tre dischi che lavora con l’interceppo con tastatore Eco. Smuove il terreno nella striscia tra viti o alberi, mentre il tastatore dell’interceppo lo guida intorno a ogni tronco o palo.",
+   "Tre dischi lavorano una striscia più stretta rispetto alle batterie più grandi: per questo questo attrezzo per la lavorazione del terreno è preferito e molto diffuso nei vigneti a sesto stretto."
+  ],
+  "features": [
+   "Erpice a tre dischi",
+   "Smuove il terreno sulla fila",
+   "Molto diffuso nei vigneti a sesto stretto",
+   "Adatto all’interceppo con tastatore Eco"
+  ],
+  "specs": [
+   [
+    "Dischi",
+    "3"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ],
+   [
+    "Impiego",
+    "Vigneti a sesto stretto"
+   ]
+  ]
+ },
+ "KDM203": {
+  "name": "KDM203 – Erpice a 4 dischi compatibile con interceppo Eco",
+  "short": "Erpice a 4 dischi KDM203 per l’interceppo con tastatore Eco. Consigliato per frutteti tradizionali e semi-nanizzati e per vigneti a sesto largo.",
+  "body": [
+   "Con quattro dischi, il KDM203 è l’erpice a dischi consigliato per frutteti tradizionali e semi-nanizzati e per vigneti con interfila ampio. Si monta sull’interceppo con tastatore Eco e smuove il terreno sulla fila degli alberi.",
+   "Il tastatore idraulico dell’interceppo sposta la batteria di dischi intorno a tronchi e pali, così l’erpice può lavorare vicino alle piante. Rispetto alla versione a tre dischi, copre una striscia più larga a ogni passaggio."
+  ],
+  "features": [
+   "Erpice a quattro dischi",
+   "Per frutteti tradizionali e semi-nanizzati",
+   "Adatto ai vigneti a sesto largo",
+   "Adatto all’interceppo con tastatore Eco"
+  ],
+  "specs": [
+   [
+    "Dischi",
+    "4"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ],
+   [
+    "Impiego",
+    "Frutteti tradizionali e semi-nanizzati e vigneti a sesto largo"
+   ]
+  ]
+ },
+ "KDM204": {
+  "name": "KDM204 – Aratro compatibile con interceppo Eco",
+  "short": "Attrezzo aratro KDM204 per l’interceppo con tastatore Eco. Svolge un lavoro simile all’erpice a 3 dischi ma lavora il terreno sulla fila molto più in profondità.",
+  "body": [
+   "Quando il terreno sulla fila degli alberi richiede una lavorazione più profonda di quella dei dischi, l’aratro KDM204 è l’attrezzo da montare. Svolge un lavoro simile all’erpice a tre dischi, ma può scendere molto più in profondità nel terreno.",
+   "Si collega all’interceppo con tastatore Eco, il cui tastatore lo guida intorno a tronchi e pali, e si può alternare agli attrezzi a dischi al variare delle condizioni del terreno durante l’anno."
+  ],
+  "features": [
+   "Corpo aratro per la lavorazione sulla fila",
+   "Lavora molto più in profondità dell’erpice a 3 dischi",
+   "Adatto all’interceppo con tastatore Eco",
+   "Guidato intorno ai tronchi dal tastatore"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Corpo aratro"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM205": {
+  "name": "KDM205 – Set lama sarchiatrice compatibile con interceppo Eco",
+  "short": "Set lama sarchiatrice KDM205 per l’interceppo con tastatore Eco. Una lama di lunghezza standard che taglia le infestanti appena sotto la superficie del terreno.",
+  "body": [
+   "Non tutti i passaggi devono rivoltare il terreno. Il set lama KDM205 si monta sull’interceppo con tastatore Eco e taglia le radici delle infestanti appena sotto la superficie, lasciando il terreno quasi indisturbato.",
+   "È un attrezzo pratico per tenere pulita la fila tra una lavorazione profonda e l’altra, con il tastatore che guida la lama intorno a ogni tronco o palo. Per strisce più larghe è disponibile una versione lunga, la KDM205U."
+  ],
+  "features": [
+   "Lama sarchiatrice di lunghezza standard",
+   "Taglia le infestanti sotto la superficie",
+   "Minimo disturbo del terreno",
+   "Adatta all’interceppo con tastatore Eco"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Lama sarchiatrice, lunghezza standard"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ]
+  ]
+ },
+ "KDM205U": {
+  "name": "KDM205U – Set lama sarchiatrice lunga compatibile con interceppo Eco",
+  "short": "Set lama sarchiatrice lunga KDM205U per interceppi con tastatore Eco ed EXTRA. Taglia le infestanti su una striscia più larga sotto gli alberi di grandi dimensioni.",
+  "body": [
+   "La KDM205U è la versione lunga della lama sarchiatrice per l’interceppo con tastatore Eco ed è adatta anche al telaio EXTRA. Una lama più lunga copre una striscia più larga a ogni passaggio, un vantaggio sotto le ampie chiome degli alberi a impianto tradizionale.",
+   "Come la lama standard, taglia le radici delle infestanti appena sotto la superficie invece di rivoltare il terreno, quindi è adatta a mantenere pulite le file tra una lavorazione profonda e l’altra."
+  ],
+  "features": [
+   "Lama sarchiatrice lunga",
+   "Copre una striscia più larga a ogni passaggio",
+   "Adatta ai telai Eco ed EXTRA",
+   "Taglia le infestanti con minimo disturbo del terreno"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Lama sarchiatrice, lunga"
+   ],
+   [
+    "Compatibile con",
+    "Interceppi con tastatore Eco (KDM) ed EXTRA"
+   ]
+  ]
+ },
+ "KDM206": {
+  "name": "KDM206 – Erpice a 5 dischi compatibile con interceppo Eco",
+  "short": "Erpice a 5 dischi KDM206 per l’interceppo con tastatore Eco. Cinque dischi smuovono una striscia di terreno più ampia sulla fila a ogni passaggio.",
+  "body": [
+   "Il KDM206 aggiunge un quinto disco alla batteria, per chi vuole lavorare una striscia di terreno più ampia a ogni passaggio. Si monta sull’interceppo con tastatore Eco, che lo guida intorno a tronchi e pali con il suo tastatore idraulico.",
+   "Come le altre batterie di dischi della gamma Eco, si adatta allo stesso interceppo: una sola macchina può montare il numero di dischi più adatto a ogni appezzamento."
+  ],
+  "features": [
+   "Erpice a cinque dischi",
+   "Lavora una striscia ampia a ogni passaggio",
+   "Guidato intorno ai tronchi dal tastatore idraulico",
+   "Adatto all’interceppo con tastatore Eco"
+  ],
+  "specs": [
+   [
+    "Dischi",
+    "5"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ],
+   [
+    "Impiego",
+    "Frutteti tradizionali e vigneti a sesto largo"
+   ]
+  ]
+ },
+ "KDM207": {
+  "name": "KDM207 – Erpice a 6 dischi compatibile con interceppo Eco",
+  "short": "Erpice a 6 dischi KDM207 per l’interceppo con tastatore Eco. Consigliato per frutteti tradizionali, oliveti e vigneti a sesto largo.",
+  "body": [
+   "Il KDM207 monta sei dischi e lavora con l’interceppo con tastatore Eco, smuovendo un’ampia striscia di terreno sulla fila mentre il tastatore idraulico lo guida intorno a ogni tronco o palo.",
+   "È consigliato per frutteti tradizionali e semi-nanizzati, vigneti a sesto largo e frutteti e oliveti a impianto tradizionale, ed è adatto anche ai pistacchieti con chiome ampie."
+  ],
+  "features": [
+   "Erpice a sei dischi",
+   "Per frutteti tradizionali e oliveti",
+   "Adatto ai pistacchieti con chiome ampie",
+   "Adatto all’interceppo con tastatore Eco"
+  ],
+  "specs": [
+   [
+    "Dischi",
+    "6"
+   ],
+   [
+    "Compatibile con",
+    "Interceppo con tastatore Eco (KDM)"
+   ],
+   [
+    "Impiego",
+    "Frutteti tradizionali, oliveti e pistacchieti con chiome ampie"
+   ]
+  ]
+ },
+ "KDM300": {
+  "name": "KDM300 – Spazzola per sarmenti compatibile con Roto e KM1",
+  "short": "Spazzola per sarmenti KDM300 per i portattrezzi ROTO e KM1. Libera la fila dai residui di potatura; azionata dall’idraulica del trattore o da un telaio.",
+  "body": [
+   "Dopo la potatura, i rami tagliati restano sotto gli alberi, dove è difficile raggiungerli. La spazzola per sarmenti KDM300 li spazza fuori dalla fila così da poterli raccogliere o trinciare nell’interfila.",
+   "È compatibile con ROTO e KM1 ed è azionata dall’impianto idraulico del trattore oppure da un telaio portattrezzi con distributore idraulico."
+  ],
+  "features": [
+   "Spazzola per i residui di potatura",
+   "Compatibile con ROTO e KM1",
+   "Funziona con l’impianto idraulico del trattore",
+   "Adatto a telai portattrezzi con distributore idraulico"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore o telaio portattrezzi"
+   ],
+   [
+    "Compatibile con",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM300EKO": {
+  "name": "KDM300EKO – Spazzola per sarmenti compatibile con Roto e KM1",
+  "short": "Spazzola per sarmenti KDM300EKO, versione Eco per ROTO e KM1. Spazza i residui di potatura da sotto gli alberi con l’idraulica del trattore o del telaio.",
+  "body": [
+   "Il KDM300EKO è la versione Eco della spazzola per sarmenti KDM300. Svolge lo stesso lavoro, spazzando i rami potati da sotto gli alberi per poterli raccogliere o trinciare nell’interfila.",
+   "È compatibile con ROTO e KM1 e prende la potenza dall’impianto idraulico del trattore oppure da un telaio portattrezzi dotato di distributore idraulico."
+  ],
+  "features": [
+   "Versione Eco del KDM300",
+   "Spazza i residui di potatura dalla fila",
+   "Compatibile con ROTO e KM1",
+   "Idraulica del trattore o del telaio portattrezzi"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore o telaio portattrezzi"
+   ],
+   [
+    "Compatibile con",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM500": {
+  "name": "Set interceppo Eco con lama sarchiatrice",
+  "short": "Set interceppo Eco con lama sarchiatrice. Il tastatore guida la lama intorno ai tronchi per tagliare le infestanti sulla fila; 20 L/min, sbraccio di 160–260 cm.",
+  "body": [
+   "Alcune file hanno bisogno solo di diserbo, non di una lavorazione completa. Questo set interceppo Eco abbina il telaio con tastatore KDM1 a una lama sarchiatrice che taglia le infestanti sulla fila di alberi o viti disturbando poco il terreno.",
+   "Il tastatore idraulico sposta la lama intorno a ogni tronco o palo, così l’intera fila si diserba vicino alle piante. Il braccio arriva a 160–260 cm a destra dell’asse del trattore. Il trattore deve fornire 20 L/min di olio tramite almeno due uscite idrauliche; quattro sono consigliate per poter usare la funzione del cilindro.",
+   "Altri attrezzi si possono aggiungere in seguito: erpici a 3, 4 e 5 dischi, rincalzatori a 2 e 3 corpi, lame sarchiatrici corte e lunghe e un set aratro. Il sistema a tastatore ha una garanzia di 4 anni e la meccanica di 1 anno."
+  ],
+  "features": [
+   "Telaio KDM1 con lama sarchiatrice",
+   "Taglia le infestanti con minimo disturbo del terreno",
+   "Il tastatore idraulico guida la lama intorno ai tronchi",
+   "Portata d’olio idraulico 20 L/min",
+   "Sbraccio 160–260 cm",
+   "Garanzia 4 anni sul tastatore, 1 anno meccanica"
+  ],
+  "specs": [
+   [
+    "Azionamento",
+    "Impianto idraulico del trattore"
+   ],
+   [
+    "Portata idraulica",
+    "20 L/min"
+   ],
+   [
+    "Uscite idrauliche",
+    "Min. 2 (4 consigliate per il cilindro di estensione)"
+   ],
+   [
+    "Sbraccio",
+    "160–260 cm a destra dell’asse del trattore"
+   ],
+   [
+    "Garanzia",
+    "4 anni valvola del tastatore idraulico, 1 anno parti meccaniche"
+   ],
+   [
+    "Compreso",
+    "Telaio KDM1, attrezzo a lama"
+   ]
+  ]
+ },
+ "KDM505": {
+  "name": "KDM505 – Telaio portattrezzi leggero per testate falcianti e spazzole",
+  "short": "Telaio portattrezzi leggero KDM505 per testate falcianti e spazzole, dotato di un solo cilindro. Una base semplice per attrezzi laterali da frutteto.",
+  "body": [
+   "Il KDM505 è un telaio di tipo leggero progettato per portare testate falcianti e spazzole. Lavora con un solo cilindro, quindi c’è un unico cilindro da comandare e da mantenere.",
+   "È la scelta giusta quando nel frutteto il lavoro consiste nel falciare e spazzare i sarmenti più che nel lavorare il terreno, e si vuole un portattrezzi semplice e leggero per questi attrezzi sul lato del trattore."
+  ],
+  "features": [
+   "Telaio portattrezzi di tipo leggero",
+   "Per testate falcianti e spazzole",
+   "Dotato di un solo cilindro",
+   "Costruzione semplice e leggera"
+  ],
+  "specs": [
+   [
+    "Cilindri",
+    "1"
+   ]
+  ]
+ }
+}

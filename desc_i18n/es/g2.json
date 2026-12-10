@@ -1,0 +1,2501 @@
+{
+ "MX25K": {
+  "name": "MX25K – Cinta de alimentación para secadora multicapa",
+  "short": "Cinta de alimentación para secadoras de nueces multicapa MX25E y MX25P: banda de PVC de 6,5 m con velocidad regulable, a 220 V o 380 V según prefiera.",
+  "body": [
+   "La MX25K es el eslabón de carga de una secadora de nueces multicapa. Diseñada específicamente para la MX25E y la MX25P, esta cinta de alimentación para secadora sube las nueces por una banda de PVC de 6,5 m y las descarga dentro de la secadora, de modo que nadie tiene que levantar cajas ni palear producto a mano al comienzo de cada ciclo de secado.",
+   "Su principal diferencia con la versión Eco es la regulación de velocidad. Ajustar la velocidad de la banda al ritmo al que la secadora puede recibir producto ayuda a mantener una alimentación constante en la entrada. Cuando otro tamaño de nuez u otro grado de humedad cambian el flujo, basta con subir o bajar la velocidad de la banda en lugar de parar la línea.",
+   "La alimentación eléctrica la elige usted: indique 220 V o 380 V según la instalación de su nave de secado."
+  ],
+  "features": [
+   "Diseñada para alimentar las secadoras MX25E y MX25P",
+   "Banda transportadora de PVC de 6,5 m",
+   "Velocidad de la banda regulable",
+   "Alimentación a 220 V o 380 V, a elegir"
+  ],
+  "specs": [
+   [
+    "Longitud",
+    "6,5 m"
+   ],
+   [
+    "Banda",
+    "PVC"
+   ],
+   [
+    "Velocidad",
+    "Regulable"
+   ],
+   [
+    "Compatible con",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentación",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "MX25KEKO": {
+  "name": "MX25K Eco – Cinta de alimentación para secadora multicapa",
+  "short": "Cinta de alimentación MX25K Eco para secadoras de nueces multicapa MX25E y MX25P: la misma banda de PVC de 6,5 m que la MX25K, sin regulación de velocidad.",
+  "body": [
+   "No todas las naves de secado necesitan una banda de velocidad variable. La MX25K Eco conserva lo esencial de la MX25K estándar, una banda de PVC de 6,5 m dimensionada para cargar las secadoras multicapa MX25E y MX25P, y prescinde de la regulación de velocidad.",
+   "Por eso esta cinta de alimentación para secadora de nueces es una opción práctica cuando se seca el mismo cultivo temporada tras temporada y el ritmo de carga apenas cambia. Las nueces suben por la banda desde el suelo hasta la entrada de la secadora a un ritmo constante, que es todo lo que necesita un ciclo de secado habitual.",
+   "Elija una alimentación de 220 V o 380 V según su instalación. Si prevé alternar entre distintos tipos de fruto seco o quiere afinar el ritmo de carga, la MX25K estándar con regulación de velocidad es la opción más adecuada."
+  ],
+  "features": [
+   "Fabricada para alimentar las secadoras MX25E y MX25P",
+   "Banda transportadora de PVC de 6,5 m",
+   "Diseño simplificado sin regulación de velocidad",
+   "Alimentación a 220 V o 380 V, a elegir"
+  ],
+  "specs": [
+   [
+    "Longitud",
+    "6,5 m"
+   ],
+   [
+    "Banda",
+    "PVC"
+   ],
+   [
+    "Compatible con",
+    "MX25E, MX25P"
+   ],
+   [
+    "Alimentación",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "NUTMEC1": {
+  "name": "NUTMEC1 Cinta de descarga para dos secadoras de silo",
+  "short": "Cinta de descarga que vacía dos secadoras de silo de las series 5200 o 6500 sobre una banda modular de 6,5 m y carga directamente la separadora Boost 1900Z.",
+  "body": [
+   "En las plantas que trabajan con secadoras de silo por parejas, la descarga suele retrasar toda la jornada. La cinta de descarga de silo NUTMEC1 se coloca bajo dos secadoras de las series 5200 o 6500 y recoge los frutos secos ya secados de ambas sobre una única banda modular de 6,5 m.",
+   "La disposición se diseñó para que el producto descargado pueda pasar directamente a una separadora de nueces vacías y podridas Boost 1900Z, sin manipulación intermedia. De serie, la cinta funciona a velocidad fija; la regulación de velocidad está disponible como opción si quiere ajustar el flujo a la máquina siguiente.",
+   "Se apoya sobre ruedas con freno, de modo que puede llevarse rodando hasta su posición para la descarga y bloquearse allí. La alimentación es de 220 V o 380 V, a elegir según su instalación."
+  ],
+  "features": [
+   "Descarga dos secadoras de las series 5200 o 6500",
+   "Banda modular de 6,5 m",
+   "Carga directamente la Boost 1900Z",
+   "Ruedas con freno para posicionarla",
+   "Velocidad fija, velocidad regulable opcional",
+   "Alimentación a 220 V o 380 V"
+  ],
+  "specs": [
+   [
+    "Longitud",
+    "6,5 m"
+   ],
+   [
+    "Banda",
+    "Modular"
+   ],
+   [
+    "Compatible con",
+    "Secadoras de las series 5200 y 6500"
+   ],
+   [
+    "Movilidad",
+    "Ruedas con freno"
+   ],
+   [
+    "Alimentación",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "NUTMEC2": {
+  "name": "NUTMEC2 Cinta de descarga para secadora de silo",
+  "short": "Cinta compacta de descarga de 2,5 m para una secadora de silo de las series 5200 o 6500. Banda modular y ruedas con freno; carga directamente la Boost 1900Z.",
+  "body": [
+   "La NUTMEC2 es la versión para una sola secadora de la cinta de descarga de silo NUTMEC1. Con 2,5 m de longitud es lo bastante corta para colocarse bajo una secadora de silo de las series 5200 o 6500, recoger los frutos secos a medida que se descargan y llevarlos sobre una banda modular al siguiente paso.",
+   "Ese siguiente paso suele ser la limpieza: la cinta se diseñó para cargar directamente una separadora de nueces vacías y podridas Boost 1900Z. Para un productor con una sola secadora de silo, descargar y separar se convierten en un flujo continuo en lugar de dos tareas de manipulación.",
+   "Sus ruedas con freno permiten apartarla mientras se llena la secadora y bloquearla en su sitio para la descarga. De serie funciona a velocidad fija, con regulación de velocidad como opción, a 220 V o 380 V."
+  ],
+  "features": [
+   "Descarga una secadora de las series 5200 o 6500",
+   "Banda modular de 2,5 m",
+   "Carga directamente la Boost 1900Z",
+   "Ruedas con freno para posicionarla",
+   "Velocidad regulable disponible como opción",
+   "Alimentación a 220 V o 380 V"
+  ],
+  "specs": [
+   [
+    "Longitud",
+    "2,5 m"
+   ],
+   [
+    "Banda",
+    "Modular"
+   ],
+   [
+    "Compatible con",
+    "Secadoras de las series 5200 y 6500"
+   ],
+   [
+    "Movilidad",
+    "Ruedas con freno"
+   ],
+   [
+    "Alimentación",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "NUTMEC5": {
+  "name": "NUTMEC5 Cinta inclinada de 4 m para cargar secadoras",
+  "short": "Cinta inclinada de carga de secadoras para nueces, almendras y avellanas. Llena y vacía secadoras de silo de las series 2600, 5200 y 5500 con corriente de 220 V.",
+  "body": [
+   "La NUTMEC5 es una cinta transportadora inclinada pensada para los dos trabajos que requiere toda secadora de silo: llenarla de fruto fresco y vaciarla cuando termina el secado. Está diseñada para nueces, almendras, avellanas y frutos secos similares, y es compatible con las secadoras de las series 2600, 5200 y 5500.",
+   "Funciona con la corriente doméstica habitual de 220 V, así que no hace falta una conexión trifásica en la zona de secado. Una protección de motor cuida el accionamiento, y la tensión de la banda se ajusta fácilmente cuando esta se estira tras una temporada de uso.",
+   "Está fabricada con materiales de calidad industrial y pensada para muchas temporadas de trabajo. Usada como cinta de carga de secadoras, sustituye el trabajo con cubos y cajas en lo alto de la secadora por un flujo constante de producto, y la misma unidad vuelve a sacar la cosecha seca."
+  ],
+  "features": [
+   "Llena y vacía secadoras de silo",
+   "Compatible con secadoras de las series 2600, 5200 y 5500",
+   "Funciona con corriente doméstica de 220 V",
+   "Protección de motor en el accionamiento",
+   "Ajuste sencillo de la tensión de la banda"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Secadoras de las series 2600, 5200 y 5500"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Protección",
+    "Protección del motor"
+   ]
+  ]
+ },
+ "NUTMEC7K": {
+  "name": "NUTMEC7K Cinta transportadora de PVC de 5 m con altura regulable",
+  "short": "Cinta transportadora de PVC de 5 m con altura regulable para cargar y descargar secadoras de frutos secos de las series 2600, 5200, 5500 y 6500. A 220 V.",
+  "body": [
+   "En una planta que crece, rara vez todas las secadoras tienen la misma altura. La NUTMEC7K lo resuelve con una regulación de altura sencilla, de modo que una sola cinta transportadora de PVC de 5 m puede servir a las secadoras de las series 2600, 5200, 5500 y 6500, tanto para llenarlas como para vaciarlas.",
+   "Está pensada para nueces, almendras, avellanas y otros frutos secos. Súbala para alimentar la parte alta de una secadora de silo alta y bájela cuando la misma cinta tenga que sacar el producto seco. La tensión de la banda también es fácil de ajustar, algo importante en una cinta que se cambia de sitio y de ángulo a menudo.",
+   "La alimentación procede de una toma doméstica estándar de 220 V. Fabricada con materiales industriales pensados para muchas temporadas de trabajo, la NUTMEC7K es una cinta de carga para secadoras de frutos secos versátil para explotaciones con más de un modelo de secadora."
+  ],
+  "features": [
+   "Regulación de altura sencilla",
+   "Banda transportadora de PVC de 5 m",
+   "Compatible con secadoras de las series 2600, 5200, 5500 y 6500",
+   "Ajuste sencillo de la tensión de la banda",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Longitud",
+    "5 m"
+   ],
+   [
+    "Banda",
+    "PVC"
+   ],
+   [
+    "Altura",
+    "Fácilmente regulable"
+   ],
+   [
+    "Compatible con",
+    "Secadoras de las series 2600, 5200, 5500 y 6500"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ]
+  ]
+ },
+ "NutmecS24": {
+  "name": "NutmecS24 Contenedor de almacenamiento para frutos secos de 2.600 L",
+  "short": "Contenedor NutmecS24 para frutos secos con 2.600 litros de nueces o almendras entre fases del proceso. Cuerpo metálico perforado que escurre el agua; con ruedas.",
+  "body": [
+   "Entre el pelado, el lavado, la separación y el secado, los frutos secos necesitan un lugar donde esperar. El NutmecS24 es un contenedor metálico de almacenamiento para frutos secos de 2.600 litros pensado exactamente para eso: un depósito intermedio durante el proceso o un recipiente para mover el producto una vez terminado.",
+   "Las paredes perforadas dejan escurrir el agua de las nueces recién lavadas en lugar de que se acumule en el fondo. El contenedor va sobre ruedas, así que se mueve con facilidad por la planta, por ejemplo desde la salida de la lavadora hasta la zona de carga de la secadora.",
+   "Es adecuado para nueces, almendras y frutos secos similares. Cuando una máquina de la línea se detiene, el contenedor absorbe el flujo en lugar de que el producto se amontone en el suelo, y permite a las explotaciones más pequeñas mantener separados distintos lotes hasta el paso siguiente."
+  ],
+  "features": [
+   "Capacidad para 2.600 litros de frutos secos",
+   "Paredes perforadas para el escurrido",
+   "Base con ruedas para moverlo fácilmente",
+   "Para almacenamiento intermedio y transporte entre fases",
+   "Construcción metálica robusta"
+  ],
+  "specs": [
+   [
+    "Volumen",
+    "2.600 L"
+   ],
+   [
+    "Paredes",
+    "Perforadas, escurren el agua"
+   ],
+   [
+    "Movilidad",
+    "Ruedas"
+   ]
+  ]
+ },
+ "NutmecS54": {
+  "name": "NutmecS54 Contenedor de almacenamiento para frutos secos de 7.200 L",
+  "short": "Gran contenedor de 7.200 L para frutos secos en plantas de nueces y almendras. Paredes y fondo metálicos perforados escurren la nuez mojada y airean la seca.",
+  "body": [
+   "El NutmecS54 es un contenedor metálico de almacenamiento para frutos secos de gran volumen, con capacidad para 7.200 litros de nueces, almendras o frutos secos similares. Las plantas lo utilizan como depósito intermedio entre máquinas de procesado o para guardar el producto listo para el transporte una vez terminado el proceso.",
+   "Las perforaciones de las paredes laterales y del fondo cumplen dos funciones. Con nueces recién lavadas, dejan escurrir el agua en lugar de que se acumule alrededor de la capa inferior. Con nueces secas, las mismas aberturas permiten que el aire circule a través de la carga.",
+   "Su tamaño se adapta a plantas de procesado en las que peladoras, separadoras y secadoras trabajan a ritmos distintos. Un gran depósito intermedio entre ellas permite que cada máquina trabaje a su propio ritmo, y un contenedor lleno puede apartarse para el transporte sin bloquear la línea."
+  ],
+  "features": [
+   "Capacidad para 7.200 litros de frutos secos",
+   "Paredes laterales y fondo perforados",
+   "Escurre el agua de las nueces lavadas",
+   "Deja pasar el aire a través de las nueces secas",
+   "Construcción metálica para uso en planta"
+  ],
+  "specs": [
+   [
+    "Volumen",
+    "7.200 L"
+   ],
+   [
+    "Paredes",
+    "Perforadas, escurren el agua"
+   ]
+  ]
+ },
+ "SBK2": {
+  "name": "SBK2 Cinta de distribución para dos secadoras de silo",
+  "short": "Cinta de distribución SBK2 para cargar por turnos varias secadoras de silo o contenedores. Banda de PVC de 5 m con compuertas con actuador eléctrico, 220 V o 380 V.",
+  "body": [
+   "Cuando una planta tiene más de una secadora de silo, llevar el producto a la secadora correcta se convierte en un trabajo en sí mismo. La cinta de distribución SBK2 para dos silos está diseñada para cargar varias secadoras y/o varios contenedores de almacenamiento desde un único punto de alimentación.",
+   "Los frutos secos avanzan por una banda de PVC de 5 m, y las compuertas de salida se abren y cierran mediante actuadores eléctricos, de modo que el operario puede dirigir el producto a la secadora o al contenedor elegido sin mover canaletas a mano.",
+   "Es compatible con las secadoras de nueces, almendras y avellanas de las series 2600, 5200 y 6500, incluidas las versiones E, M y P de los modelos 5200 y 6500. La alimentación es de 220 V o 380 V, a elegir según su planta."
+  ],
+  "features": [
+   "Carga varias secadoras o contenedores de almacenamiento",
+   "Compuertas abiertas por actuadores eléctricos",
+   "Banda de PVC de 5 m",
+   "Para secadoras de las series 2600, 5200 y 6500",
+   "Alimentación a 220 V o 380 V"
+  ],
+  "specs": [
+   [
+    "Longitud",
+    "5 m"
+   ],
+   [
+    "Banda",
+    "PVC"
+   ],
+   [
+    "Compuertas",
+    "Actuador eléctrico"
+   ],
+   [
+    "Compatible con",
+    "Secadoras de las series 2600, 5200 y 6500"
+   ],
+   [
+    "Alimentación",
+    "220 V o 380 V"
+   ]
+  ]
+ },
+ "TBK300": {
+  "name": "TBK300 Tolva de recepción de nueces con cinta horizontal",
+  "short": "Tolva de recepción de nueces TBK300 con cinta transportadora horizontal. Llena admite unos dos remolques y alimenta la línea de proceso a 380 V trifásica.",
+  "body": [
+   "En los días de cosecha las nueces llegan más deprisa de lo que cualquier línea puede procesarlas. La tolva de recepción de nueces TBK300 es el punto de entrada: los remolques descargan en ella y una cinta transportadora horizontal va sacando las nueces hacia la máquina siguiente a un ritmo constante.",
+   "Llena, admite de media unos dos remolques de carga. Eso da a la línea una reserva con la que trabajar mientras el siguiente remolque está en la plantación, y la cosecha pasa del remolque a la tolva y a la línea de proceso en lugar de volcarse en el suelo y volver a recogerse con pala.",
+   "Situada en la cabecera de la línea, marca un ritmo regular para las máquinas que vienen detrás. El equipo funciona con corriente industrial trifásica de 380 V, así que prevea una conexión trifásica en el punto de recepción."
+  ],
+  "features": [
+   "Admite unos 2 remolques de carga",
+   "Cinta de descarga horizontal",
+   "Punto de recepción de las nueces que llegan",
+   "Alimentación constante de la línea de proceso",
+   "Corriente trifásica de 380 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "Unos 2 remolques de carga"
+   ],
+   [
+    "Salida de producto",
+    "Cinta horizontal"
+   ],
+   [
+    "Alimentación",
+    "380 V trifásica"
+   ]
+  ]
+ },
+ "B130": {
+  "name": "B130 Calibradora de nueces 2+1",
+  "short": "Calibradora de nueces B130 2+1: clasifica nueces con cáscara en tamaño pequeño, mediano y jumbo a 200–300 kg por hora. Incluye tres cajas de recogida.",
+  "body": [
+   "Clasificar las nueces por tamaño da lotes uniformes para envasar y vender, y la B130 hace que este paso sea manejable a escala de explotación. Esta calibradora de nueces clasifica las nueces con cáscara en tres tamaños en un tambor de 130 cm con dos tramos de cribado, uno con agujeros de 30 mm y otro con agujeros de 35 mm.",
+   "Las nueces de hasta 30 mm caen por el primer tramo a la primera caja como tamaño pequeño. Las de 30–35 mm se recogen como medianas, y las más grandes avanzan hasta el final del tambor como jumbo. La máquina incluye tres cajas de plástico de recogida, una para cada tamaño.",
+   "La capacidad es de 200–300 kg por hora con corriente doméstica de 220 V, lo que la hace adecuada para productores, tiendas de explotación y cualquiera que calibre su propia cosecha."
+  ],
+  "features": [
+   "Tres tamaños: pequeño, mediano, jumbo",
+   "Agujeros de 30 mm y 35 mm en el tambor",
+   "Tambor calibrador de 130 cm",
+   "200–300 kg por hora",
+   "Corriente doméstica de 220 V",
+   "Incluye 3 cajas de plástico de recogida"
+  ],
+  "specs": [
+   [
+    "Tamaños",
+    "3"
+   ],
+   [
+    "Diámetros de los agujeros",
+    "30 mm y 35 mm"
+   ],
+   [
+    "Longitud del tambor",
+    "130 cm"
+   ],
+   [
+    "Capacidad",
+    "200–300 kg/h"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Contenido",
+    "Calibradora y 3 cajas de plástico"
+   ]
+  ]
+ },
+ "B130E": {
+  "name": "B130E Calibradora de nueces 2+1 (cajas no incluidas)",
+  "short": "Calibradora de nueces B130E: la máquina B130 2+1 sin cajas. Tambor de 130 cm, agujeros de 30 y 35 mm, tres tamaños a 200–300 kg por hora con 220 V.",
+  "body": [
+   "Si ya tiene sus propias cajas, sacos o contenedores, la B130E le ofrece la misma calibradora de nueces que la B130, sin las cajas de plástico de recogida que aparecen en las fotos.",
+   "En su interior está el mismo tambor de 130 cm con dos zonas de cribado. El tramo de 30 mm separa primero las nueces pequeñas, el de 35 mm separa el tamaño mediano y las nueces más grandes salen por el final del tambor como jumbo. Obtiene tres grupos de tamaño uniformes de nueces con cáscara, listos para ensacar o vender.",
+   "La capacidad de trabajo es de 200–300 kg por hora con corriente doméstica estándar de 220 V. Coloque sus propios recipientes bajo las tres salidas y esta calibradora de nueces por tamaño estará lista para empezar a calibrar."
+  ],
+  "features": [
+   "La misma calibradora que la B130",
+   "Cajas de recogida no incluidas",
+   "Tres salidas por tamaño",
+   "Tramos con agujeros de 30 mm y 35 mm",
+   "200–300 kg por hora",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Tamaños",
+    "3"
+   ],
+   [
+    "Diámetros de los agujeros",
+    "30 mm y 35 mm"
+   ],
+   [
+    "Longitud del tambor",
+    "130 cm"
+   ],
+   [
+    "Capacidad",
+    "200–300 kg/h"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ]
+  ]
+ },
+ "B130F": {
+  "name": "B130F Calibradora y clasificadora de avellanas 2+1",
+  "short": "Calibradora de avellanas B130F 2+1: clasifica avellanas con cáscara en pequeñas, medianas y grandes con agujeros de 16 mm y 18 mm a 300–400 kg por hora.",
+  "body": [
+   "La B130F aplica el principio del tambor de la B130 a las avellanas. Esta calibradora de avellanas clasifica las avellanas con cáscara en tres grupos de tamaño mediante un tambor de 130 cm con agujeros de cribado de 16 mm y 18 mm.",
+   "Las avellanas de hasta 16 mm caen en la primera caja de recogida, la fracción de 16–18 mm se recoge a continuación y las más grandes salen por el final del tambor. Los lotes calibrados se comercializan más fácilmente por tamaño, y las avellanas uniformes también se parten de forma más regular si procesa su propia cosecha.",
+   "El rendimiento es de 300–400 kg de avellanas por hora, e incluye tres cajas de plástico de recogida, una para cada tamaño, de modo que el calibrado puede empezar en cuanto la máquina esté instalada y conectada."
+  ],
+  "features": [
+   "Para avellanas con cáscara",
+   "Agujeros de 16 mm y 18 mm en el tambor",
+   "Tres tamaños: pequeño, mediano, grande",
+   "300–400 kg por hora",
+   "Tambor calibrador de 130 cm",
+   "Incluye 3 cajas de plástico de recogida"
+  ],
+  "specs": [
+   [
+    "Tamaños",
+    "3"
+   ],
+   [
+    "Diámetros de los agujeros",
+    "16 mm y 18 mm"
+   ],
+   [
+    "Longitud del tambor",
+    "130 cm"
+   ],
+   [
+    "Capacidad",
+    "300–400 kg/h"
+   ],
+   [
+    "Contenido",
+    "Calibradora y 3 cajas de plástico"
+   ]
+  ]
+ },
+ "BOOST1900E": {
+  "name": "Boost 1900E Separadora de nueces vacías y podridas (alimentación accionada y equilibrada)",
+  "short": "Separadora de nueces vacías y podridas Boost 1900E con alimentación por cepillo equilibrador y caudal de aire de control electrónico. Funciona con 220 V.",
+  "body": [
+   "Las nueces vacías, poco llenas y podridas pesan menos que las sanas, y la Boost 1900E aprovecha esa diferencia. Las nueces atraviesan una corriente de aire controlada que arrastra las nueces ligeras y los trozos sueltos de cáscara, mientras las nueces llenas siguen su camino.",
+   "Dos características definen este modelo. Un cepillo equilibrador reparte las nueces que entran en un flujo uniforme, de modo que el aire encuentra una capa constante y no oleadas. Y el caudal de aire se ajusta mediante un variador electrónico, que permite un control fino: aire suficiente para levantar las nueces malas, pero no tanto como para perder las buenas.",
+   "El motor está protegido y la máquina funciona con corriente doméstica de 220 V, así que puede instalarse en una nave agrícola sin suministro trifásico. Conocida a menudo como sopladora de nueces, esta separadora de nueces vacías y podridas es un paso de limpieza práctico para los productores."
+  ],
+  "features": [
+   "Separa nueces vacías y podridas",
+   "Elimina trozos sueltos de cáscara",
+   "Alimentación por cepillo equilibrador",
+   "Regulación electrónica del caudal de aire",
+   "Protección de motor en el accionamiento",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Principio de separación",
+    "Corriente de aire, por diferencia de peso"
+   ],
+   [
+    "Alimentación de producto",
+    "Alimentador de cepillo equilibrador"
+   ],
+   [
+    "Regulación del aire",
+    "Variador electrónico"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Protección",
+    "Protección del motor"
+   ]
+  ]
+ },
+ "BOOST1900Z": {
+  "name": "Boost 1900Z Separadora de nueces vacías y podridas (alta precisión)",
+  "short": "Separadora de nueces vacías y podridas Boost 1900Z con cinta de alimentación integrada y ajuste preciso del aire. Alta precisión a 500–700 kg por hora con 220 V.",
+  "body": [
+   "La Boost 1900Z está pensada para la precisión. Como las demás separadoras por aire Boost, se basa en la diferencia de peso: las nueces poco llenas, podridas y vacías, junto con los trozos de cáscara rota, pesan menos que las nueces buenas y salen expulsadas del flujo.",
+   "Lo que cambia aquí es la alimentación. Una cinta transportadora integrada introduce las nueces en el canal de aire a un ritmo constante, y el caudal de aire de separación puede ajustarse con precisión, de modo que puede adaptar la máquina a su cosecha y mantener las nueces buenas en el flujo de producto. La capacidad es de 500–700 kg por hora con separación de alta precisión.",
+   "Retirar pronto las nueces malas significa que los pasos posteriores solo manejan nueces que vale la pena conservar. Con protección de motor y alimentación doméstica de 220 V, esta separadora de nueces vacías y podridas sirve tanto a productores como a plantas pequeñas."
+  ],
+  "features": [
+   "500–700 kg por hora",
+   "Separación de nueces vacías de alta precisión",
+   "Cinta de alimentación integrada",
+   "Ajuste preciso del caudal de aire",
+   "Protección de motor en el accionamiento",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "500–700 kg/h"
+   ],
+   [
+    "Principio de separación",
+    "Corriente de aire, por diferencia de peso"
+   ],
+   [
+    "Alimentación de producto",
+    "Cinta transportadora integrada"
+   ],
+   [
+    "Regulación del aire",
+    "Ajuste preciso"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Protección",
+    "Protección del motor"
+   ]
+  ]
+ },
+ "BOOST3200Z": {
+  "name": "Boost 3200Z Separadora profesional de nueces vacías y podridas",
+  "short": "Separadora profesional de nueces vacías y podridas Boost 3200Z para líneas de proceso: cinta de alimentación integrada, ajuste preciso del aire y 380 V trifásica.",
+  "body": [
+   "La Boost 3200Z es el miembro profesional y trifásico de la familia Boost. Separa las nueces poco llenas, vacías y podridas, junto con los trozos de cáscara rota, por su diferencia de peso: una corriente de aire ajustada con precisión levanta el material ligero mientras las nueces sanas siguen adelante.",
+   "Una cinta transportadora integrada alimenta la zona de separación de forma uniforme, algo importante cuando la máquina forma parte de una línea de proceso y no se carga a mano desde sacos. El caudal de aire de separación puede afinarse con precisión según la variedad y el estado de la cosecha, lo que mantiene bajas las pérdidas de nueces buenas.",
+   "Con corriente industrial trifásica de 380 V y protección de motor, esta separadora de nueces vacías y podridas está dirigida a plantas y grandes productores que quieren un paso de limpieza específico en su línea de nueces."
+  ],
+  "features": [
+   "Separa nueces vacías y podridas",
+   "Elimina trozos de cáscara rota",
+   "Alimentación por cinta transportadora integrada",
+   "Ajuste preciso del aire de separación",
+   "Protección de motor en el accionamiento",
+   "Corriente trifásica de 380 V"
+  ],
+  "specs": [
+   [
+    "Principio de separación",
+    "Corriente de aire, por diferencia de peso"
+   ],
+   [
+    "Alimentación de producto",
+    "Cinta transportadora integrada"
+   ],
+   [
+    "Regulación del aire",
+    "Ajuste preciso"
+   ],
+   [
+    "Alimentación",
+    "380 V trifásica"
+   ],
+   [
+    "Protección",
+    "Protección del motor"
+   ]
+  ]
+ },
+ "BOOST500Z": {
+  "name": "Boost 500Z Separadora de cáscaras de nueces, almendras y avellanas",
+  "short": "Separadora de cáscaras Boost 500Z para nueces, almendras y avellanas partidas. Una corriente de aire retira las cáscaras vacías; 0,14 kW, 220 V, 125 × 50 × 60 cm.",
+  "body": [
+   "Tras el partido, el grano y las cáscaras salen mezclados de la cascadora. La separadora de cáscaras Boost 500Z utiliza una corriente de aire controlada para levantar los trozos de cáscara ligeros y vacíos, y deja atrás el grano, más pesado, y las cáscaras que aún contienen grano para el paso siguiente.",
+   "El índice de separación indicado depende del fruto: 70–95% en avellanas y 60–90% en almendras. En nueces es del 20–40%, porque tras el partido una mayor parte del grano tiende a quedarse dentro de la cáscara de la nuez.",
+   "La máquina tiene un motor de 0,14 kW, funciona con corriente doméstica de 220 V y mide 125 × 50 × 60 cm, lo bastante compacta para colocarse junto a una cascadora en un taller agrícola o una pequeña sala de procesado."
+  ],
+  "features": [
+   "Separación por aire de las cáscaras tras el partido",
+   "Para nueces, almendras y avellanas",
+   "Separación: avellana 70–95%, almendra 60–90%",
+   "Motor de 0,14 kW a 220 V",
+   "Cuerpo compacto de 125 × 50 × 60 cm"
+  ],
+  "specs": [
+   [
+    "Índice de separación",
+    "Avellana 70–95%, almendra 60–90%, nuez 20–40%"
+   ],
+   [
+    "Potencia del motor",
+    "0,14 kW"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Dimensiones",
+    "125 × 50 × 60 cm"
+   ]
+  ]
+ },
+ "BOOST5100Z": {
+  "name": "Boost 5100Z Separadora de nueces vacías y podridas de alta capacidad",
+  "short": "Separadora de nueces vacías y podridas Boost 5100Z de alta capacidad para plantas: 2.000–3.000 kg por hora, 5,5 kW, control electrónico del ventilador, 380 V.",
+  "body": [
+   "Las grandes plantas de nueces necesitan una separadora que siga el ritmo de una línea continua. La Boost 5100Z es una separadora profesional de nueces vacías y podridas desarrollada para plantas de procesado de alta capacidad, con una capacidad de trabajo de 2.000–3.000 kg por hora.",
+   "Un motor de 5,5 kW mueve el ventilador, y un variador electrónico lo controla para un ajuste preciso. Los operarios pueden afinar la corriente de aire según la cosecha del día para retirar las nueces vacías y podridas mientras las sanas siguen en el flujo, incluso cuando la humedad y el tamaño de la nuez cambian a lo largo de la temporada.",
+   "Funciona con corriente industrial trifásica de 380 V y está diseñada para integrarse en líneas de procesado de nueces en funcionamiento continuo, donde el paso de limpieza debe seguir el ritmo de las peladoras, cintas y secadoras que la rodean."
+  ],
+  "features": [
+   "2.000–3.000 kg por hora",
+   "Motor del ventilador de 5,5 kW",
+   "Variador electrónico para un ajuste preciso del ventilador",
+   "Diseñada para líneas de proceso continuas",
+   "Corriente trifásica de 380 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "2.000–3.000 kg/h"
+   ],
+   [
+    "Potencia del motor",
+    "5,5 kW"
+   ],
+   [
+    "Control del ventilador",
+    "Variador electrónico"
+   ],
+   [
+    "Alimentación",
+    "380 V trifásica"
+   ],
+   [
+    "Uso",
+    "Plantas de procesado de nueces"
+   ]
+  ]
+ },
+ "C200E": {
+  "name": "C200E Calibradora de nueces de tambor 2 + 1 con velocidad variable",
+  "short": "Calibradora de nueces de tambor C200E 2+1 con control electrónico de velocidad. Calibra nueces con cáscara en tres tamaños a 800–1.000 kg por hora con 220 V.",
+  "body": [
+   "La C200E es una calibradora de nueces de tambor para productores y procesadores que se han quedado cortos con las calibradoras pequeñas de explotación. Las nueces con cáscara entran en un tambor de 65 cm de diámetro y 190 cm de longitud y salen clasificadas en tres tamaños, a una media de 800–1.000 kg por hora.",
+   "La velocidad del tambor se ajusta mediante un variador electrónico. Reducirla da a cada nuez más tiempo sobre los agujeros para un calibrado más limpio; aumentarla eleva el rendimiento cuando el lote es uniforme. La protección del motor y el control de par cuidan el accionamiento cuando el tambor va completamente cargado.",
+   "Con las cribas estándar, las nueces más pequeñas, de 0–28 mm, forman su propio calibre; pueden pedirse otros tamaños de agujero según su mercado. La máquina completa mide 230 cm de longitud y funciona con corriente doméstica de 220 V."
+  ],
+  "features": [
+   "800–1.000 kg por hora",
+   "Tres tamaños de nuez",
+   "Tambor de 65 × 190 cm",
+   "Control electrónico de la velocidad del tambor",
+   "Protección del motor y control de par",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "800–1.000 kg/h"
+   ],
+   [
+    "Tamaños",
+    "3"
+   ],
+   [
+    "Tambor",
+    "65 cm de diámetro × 190 cm"
+   ],
+   [
+    "Longitud de la máquina",
+    "230 cm"
+   ],
+   [
+    "Control de velocidad",
+    "Variador electrónico"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ]
+  ]
+ },
+ "C200EXL": {
+  "name": "C200E XL Calibradora de nueces de tambor 2 + 1 con velocidad variable",
+  "short": "Calibradora de nueces C200E XL: tambor mayor de 80 × 250 cm, tres tamaños y control electrónico de velocidad para 1.500–1.800 kg de nueces con cáscara por hora.",
+  "body": [
+   "Cuando la C200E ya no puede seguir el ritmo de su cosecha, entra en juego la versión XL. Esta calibradora de nueces es la edición de alta capacidad de la C200E, construida en torno a un tambor mayor de 80 cm de diámetro y 250 cm de longitud.",
+   "El rendimiento medio sube a 1.500–1.800 kg por hora, con la misma precisión de clasificación que la C200E. Las nueces con cáscara se calibran en tres tamaños, listas para envasar o seguir procesándose.",
+   "La velocidad del tambor se ajusta con precisión mediante un variador electrónico, y la protección del motor con control de par mantiene seguro el accionamiento a plena carga. La máquina mide 280 cm de longitud y sigue funcionando con corriente doméstica de 220 V, así que puede instalarse en una nave agrícola existente sin suministro trifásico."
+  ],
+  "features": [
+   "1.500–1.800 kg por hora",
+   "Tambor de 80 cm × 250 cm",
+   "Tres tamaños, con la misma precisión que la C200E",
+   "Control electrónico de la velocidad del tambor",
+   "Protección del motor y control de par",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "1.500–1.800 kg/h"
+   ],
+   [
+    "Tamaños",
+    "3"
+   ],
+   [
+    "Tambor",
+    "80 cm de diámetro × 250 cm"
+   ],
+   [
+    "Longitud de la máquina",
+    "280 cm"
+   ],
+   [
+    "Control de velocidad",
+    "Variador electrónico"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ]
+  ]
+ },
+ "C300E": {
+  "name": "C300E Calibradora de nueces de tambor 3 + 1",
+  "short": "Calibradora de nueces de tambor C300E 3+1 que clasifica nueces con cáscara en cuatro tamaños, con escalones de 28, 32 y 36 mm. 750–1.000 kg por hora a 220 V.",
+  "body": [
+   "Algunos compradores y mercados de exportación quieren las nueces en escalones más finos que pequeño, mediano y grande. La calibradora de nueces C300E responde a ello dividiendo las nueces con cáscara en cuatro tamaños en lugar de tres.",
+   "Con las cribas estándar, los calibres son 0–28 mm, 28–32 mm y 32–36 mm, y todo lo que supera los 36 mm sale por el final del tambor. Pueden pedirse otros tamaños de agujero si su mercado trabaja con calibres distintos. La capacidad media es de 750–1.000 kg por hora.",
+   "La máquina mide 340 cm de longitud y funciona con corriente doméstica de 220 V. En una línea de proceso puede alimentarse con la cinta opcional KB150, de modo que las nueces llegan al tambor sin volcarlas a mano."
+  ],
+  "features": [
+   "Cuatro tamaños de nuez",
+   "Calibres estándar en escalones de 28, 32 y 36 mm",
+   "750–1.000 kg por hora",
+   "Longitud de la máquina de 340 cm",
+   "Cinta de alimentación KB150 opcional",
+   "Corriente doméstica de 220 V"
+  ],
+  "specs": [
+   [
+    "Tamaños",
+    "4"
+   ],
+   [
+    "Capacidad",
+    "750–1.000 kg/h"
+   ],
+   [
+    "Longitud de la máquina",
+    "340 cm"
+   ],
+   [
+    "Alimentación",
+    "220 V monofásica"
+   ],
+   [
+    "Alimentador",
+    "KB150 (opcional)"
+   ]
+  ]
+ },
+ "CBFSET1": {
+  "name": "CBFSET1 Conjunto de partido y separación de cáscaras para nueces, almendras y avellanas",
+  "short": "Conjunto CBFSET1 para partir frutos secos y separar cáscaras: cascadora de discos C25 PRO, criba vibrante TE1 y separadora Boost 500Z. 220 V, 380 V opcional.",
+  "body": [
+   "El CBFSET1 reúne tres máquinas que parten frutos secos de cáscara dura y separan las cáscaras. Trabaja con nueces, almendras, avellanas y frutos secos similares, y es adecuado para pequeñas y medianas empresas y también para uso doméstico.",
+   "El partido lo realiza la cascadora eléctrica C25 PRO con su sistema de discos. A continuación, la mezcla partida pasa por la pista vibrante de separación de cáscaras TE1 antes de llegar a la Boost 500Z, que separa con aire las cáscaras del producto.",
+   "Frente a una instalación de dos máquinas, el paso adicional de cribado hace que la separadora de cáscaras reciba un producto más limpio y quede menos trabajo de repaso a mano. Este conjunto completo de máquinas para partir frutos secos funciona con corriente doméstica de 220 V, con 380 V como opción, y ocupa 66 × 214 × 172 cm."
+  ],
+  "features": [
+   "Cascadora eléctrica C25 PRO con sistema de discos",
+   "Pista vibrante de separación de cáscaras TE1",
+   "Separadora de cáscaras Boost 500Z",
+   "Para nueces, almendras y avellanas",
+   "220 V, 380 V opcional",
+   "Dimensiones del conjunto: 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Cascadora",
+    "C25 PRO"
+   ],
+   [
+    "Criba",
+    "Pista vibrante TE1"
+   ],
+   [
+    "Separadora",
+    "Boost 500Z"
+   ],
+   [
+    "Alimentación",
+    "220 V (380 V opcional)"
+   ],
+   [
+    "Espacio necesario",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CFSET": {
+  "name": "CFSET Conjunto de partido y ventilador separador de cáscaras para nueces, almendras y avellanas",
+  "short": "Conjunto CFSET para partir frutos secos: cascadora de discos C25 PRO y ventilador separador de cáscaras Boost 500Z para nueces, almendras y avellanas. 220 V.",
+  "body": [
+   "Para pequeños procesadores y usuarios domésticos que parten sus propias nueces, almendras o avellanas, el CFSET cubre el partido y la separación de cáscaras en un único conjunto coordinado.",
+   "La máquina eléctrica para partir frutos secos C25 PRO utiliza un sistema de discos para partirlos; su capacidad indicada es de 40–70 kg por hora. A continuación, la mezcla partida pasa a la Boost 500Z, un ventilador separador de cáscaras que sopla los trozos de cáscara ligeros y vacíos y los separa del grano, más pesado, y de las cáscaras que aún contienen grano.",
+   "El conjunto funciona con corriente doméstica de 220 V, con 380 V disponible como opción, y necesita un espacio de 66 × 214 × 172 cm. Si además quiere una criba vibrante entre los dos pasos, consulte el CBFSET1."
+  ],
+  "features": [
+   "Cascadora C25 PRO con sistema de discos",
+   "Ventilador separador de cáscaras Boost 500Z",
+   "Parte nueces, almendras y avellanas",
+   "220 V, 380 V opcional",
+   "Dimensiones del conjunto: 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Cascadora",
+    "C25 PRO, sistema de discos, 40–70 kg/h"
+   ],
+   [
+    "Separadora",
+    "Boost 500Z"
+   ],
+   [
+    "Alimentación",
+    "220 V (380 V opcional)"
+   ],
+   [
+    "Espacio necesario",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CKA300": {
+  "name": "CKA300 Separadora de grano y cáscara de nuez (vibrante, con ventilador)",
+  "short": "Separadora de grano y cáscara de nuez CKA300 con cribas vibrantes y ventilador. Clasifica la nuez partida en tres fracciones y elimina el polvo; 380 V trifásica.",
+  "body": [
+   "Partir es solo la mitad del trabajo; después hay que liberar el grano de la cáscara y del polvo. La CKA300 es una separadora profesional de grano de nuez diseñada para ese paso, y trabaja con nueces cuya cáscara dura ya se ha roto.",
+   "La mezcla partida pasa por un sistema de cribas vibrantes que la divide en tres fracciones de tamaño, mientras un ventilador elimina los trozos de cáscara y el polvo. El resultado es grano clasificado por tamaño, listo para el repaso final y el envasado.",
+   "Se recomienda usarla después de las cascadoras de nueces CKK300 o C25 PRO, y funciona con corriente industrial trifásica de 380 V. Combinada con una de ellas, convierte la nuez partida en grano clasificado por tamaño en un solo puesto de trabajo."
+  ],
+  "features": [
+   "Separa el grano de nuez de la cáscara",
+   "Cribas vibrantes que clasifican en 3 tamaños",
+   "Ventilador que elimina trozos de cáscara y polvo",
+   "Recomendada tras la CKK300 o la C25 PRO",
+   "Corriente trifásica de 380 V"
+  ],
+  "specs": [
+   [
+    "Separación",
+    "Cribas vibrantes y ventilador"
+   ],
+   [
+    "Alimentación",
+    "380 V trifásica"
+   ],
+   [
+    "Recomendada con",
+    "CKK300, C25 PRO"
+   ]
+  ]
+ },
+ "CKAPRO1": {
+  "name": "CKAPRO1 Línea de partido de nueces y separación de cáscaras",
+  "short": "Línea de partido de nueces CKAPRO1: cascadora de impacto CKK300, separadora de cáscaras Boost 500Z y separadora de grano CKA300, juntas a unos 100 kg por hora.",
+  "body": [
+   "La CKAPRO1 une tres máquinas coordinadas en una línea de partido de nueces y separación de cáscaras. Empieza con la CKK300, una máquina para partir nueces de sistema de impacto y tres vías que parte las nueces de forma controlada sin calibrado previo, lo que ayuda a proteger el rendimiento en grano.",
+   "Después, la Boost 500Z retira las cáscaras que ya no contienen grano, antes del paso de separación del grano. Por último, la unidad de criba vibrante y ventilador CKA300 separa el grano de la cáscara restante y del polvo y lo clasifica por tamaño.",
+   "La capacidad horaria es de unos 100 kg, y la línea funciona con corriente trifásica de 380 V. Para los procesadores que pasan del partido manual a la producción mecanizada de grano, ofrece una instalación completa en la que cada máquina está elegida para trabajar con la siguiente."
+  ],
+  "features": [
+   "Tres máquinas en una sola línea",
+   "Cascadora de impacto CKK300, sin calibrado previo",
+   "La Boost 500Z retira las cáscaras vacías",
+   "La CKA300 separa y clasifica el grano",
+   "Unos 100 kg por hora",
+   "Corriente trifásica de 380 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "Unos 100 kg/h"
+   ],
+   [
+    "Máquinas",
+    "CKK300, Boost 500Z, CKA300"
+   ],
+   [
+    "Alimentación",
+    "380 V trifásica"
+   ]
+  ]
+ },
+ "CKAPRO2": {
+  "name": "CKAPRO2 Línea de partido de nueces y separación de cáscaras",
+  "short": "Línea de partido de nueces CKAPRO2 con dos cascadoras, CKK300 y C25 PRO, más separadora de cáscaras Boost 500Z y de grano CKA300. Unos 100 kg por hora.",
+  "body": [
+   "La CKAPRO2 está diseñada para partir nueces, separar las cáscaras vacías y clasificar el grano en una única línea de partido de nueces. Parte de la disposición de tres máquinas de la CKAPRO1 y añade una segunda cascadora, la C25 PRO con su sistema de discos.",
+   "La cascadora CKK300 de sistema de impacto y tres vías trabaja las nueces sin calibrado previo. La C25 PRO aporta a la línea una segunda unidad de partido, útil para las nueces que necesitan otra pasada. Después, la Boost 500Z retira las cáscaras vacías y la CKA300 separa el grano de la cáscara y del polvo con cribas vibrantes y un ventilador, y lo clasifica por tamaño.",
+   "La capacidad nominal es de unos 100 kg por hora con corriente trifásica de 380 V. Con cuatro máquinas trabajando en secuencia, quedan menos pasos manuales entre la nuez entera y el grano clasificado."
+  ],
+  "features": [
+   "Línea de partido de nueces de cuatro máquinas",
+   "Cascadoras CKK300 y C25 PRO",
+   "Separación de cáscaras vacías con la Boost 500Z",
+   "Separación y clasificación del grano con la CKA300",
+   "Unos 100 kg por hora",
+   "Corriente trifásica de 380 V"
+  ],
+  "specs": [
+   [
+    "Capacidad",
+    "Unos 100 kg/h"
+   ],
+   [
+    "Máquinas",
+    "CKK300, C25 PRO, Boost 500Z, CKA300"
+   ],
+   [
+    "Alimentación",
+    "380 V trifásica"
+   ]
+  ]
+ },
+ "SET002": {
+  "name": "SET002 Conjunto de separadora profesional de nueces vacías y podridas (por soplado) y calibradora",
+  "short": "Conjunto de limpieza de nueces SET002: separadora profesional de nueces vacías y podridas Boost 3200Z junto con la calibradora de nueces de tambor C200E 2+1.",
+  "body": [
+   "El SET002 combina dos máquinas que cubren la limpieza de la nuez tras la cosecha. Primero, la Boost 3200Z, una separadora profesional de nueces vacías y podridas alimentada por cinta y con variador, expulsa por soplado las nueces poco llenas y podridas junto con la cáscara rota. Después, la calibradora de tambor C200E 2+1 clasifica por tamaño las nueces sanas.",
+   "En la separadora, una cinta transportadora integrada alimenta el canal de aire y el caudal de aire de separación es ajustable con precisión. En la calibradora, un variador electrónico fija la velocidad del tambor. Todas las máquinas del conjunto tienen protección de motor.",
+   "Es adecuado para productores y procesadores que quieren una separación profesional por aire seguida de calibrado, de modo que las nueces malas se retiran antes de que las sanas lleguen al tambor calibrador y el lote final queda clasificado por tamaño."
+  ],
+  "features": [
+   "Separadora profesional de nueces Boost 3200Z",
+   "Calibradora de nueces de tambor C200E 2+1",
+   "Alimentación por cinta integrada en la separadora",
+   "Velocidad electrónica del tambor en la calibradora",
+   "Protección de motor en todas las máquinas",
+   "Nueces sanas calibradas en tres tamaños"
+  ],
+  "specs": [
+   [
+    "Separadora",
+    "Boost 3200Z, alimentada por cinta, aire de ajuste preciso"
+   ],
+   [
+    "Calibradora",
+    "C200E, 3 calibres, velocidad electrónica"
+   ],
+   [
+    "Alimentación",
+    "220 V (380 V opcional)"
+   ]
+  ]
+ },
+ "SET003": {
+  "name": "SET003 Conjunto de separadora de nueces vacías y podridas (por soplado), cinta intermedia y calibradora",
+  "short": "Línea SET003 para separar y calibrar nueces: separadora de nueces vacías y podridas Boost 1900Z, cinta KB150 y calibradora de tambor C200E. 220 V, 380 V opcional.",
+  "body": [
+   "El SET003 convierte la limpieza de la nuez en un flujo continuo. Empieza con la Boost 1900Z, una separadora de nueces vacías y podridas alimentada por cinta y con variador, que retira con aire las nueces poco llenas y podridas.",
+   "Las nueces sanas que salen de la separadora las recoge la cinta de alimentación de calibradora KB150, un transportador intermedio de altura regulable, que las lleva a la calibradora de nueces de tambor C200E 2+1. Nadie tiene que llevar cajas de una máquina a otra, y la calibradora recibe una alimentación más regular que con carga manual.",
+   "La Boost 1900Z ofrece un caudal de aire de separación preciso y una cinta transportadora integrada, la C200E tiene velocidad del tambor de control electrónico y todas las máquinas cuentan con protección de motor. La alimentación es de 220 V doméstica, o 380 V como opción."
+  ],
+  "features": [
+   "Separadora de nueces vacías y podridas Boost 1900Z",
+   "Cinta de alimentación KB150 de altura regulable",
+   "Calibradora de nueces de tambor C200E 2+1",
+   "Sin traslado manual entre máquinas",
+   "Protección de motor en todas las máquinas",
+   "220 V, 380 V opcional"
+  ],
+  "specs": [
+   [
+    "Separadora",
+    "Boost 1900Z"
+   ],
+   [
+    "Cinta",
+    "KB150, altura regulable"
+   ],
+   [
+    "Calibradora",
+    "C200E, 3 calibres"
+   ],
+   [
+    "Alimentación",
+    "220 V (380 V opcional)"
+   ]
+  ]
+ },
+ "SET1900Z": {
+  "name": "SET1900Z Conjunto de separación y calibrado de nueces",
+  "short": "Conjunto SET1900Z para separar y calibrar nueces: separadora de nueces vacías y podridas Boost 1900Z y calibradora de tambor C200E de tres tamaños. 220 V o 380 V.",
+  "body": [
+   "Dos pasos deciden cómo ve un comprador un lote de nueces: retirar las malas y clasificar las buenas por tamaño. El SET1900Z reúne una máquina para cada uno.",
+   "La Boost 1900Z, una separadora de nueces vacías y podridas alimentada por cinta y controlada por variador, utiliza una corriente de aire regulable para retirar las nueces poco llenas y podridas. Su cinta transportadora integrada mantiene una alimentación uniforme, y el caudal de aire de separación puede ajustarse con precisión. A continuación, la calibradora de nueces de tambor C200E 2+1 clasifica las nueces sanas en tres tamaños, con un variador electrónico para ajustar con precisión la velocidad del tambor.",
+   "Ambas máquinas tienen protección de motor y funcionan con corriente doméstica de 220 V, con 380 V disponible como opción. El conjunto no incluye cinta intermedia, así que usted decide cómo pasan las nueces de la separadora a la calibradora."
+  ],
+  "features": [
+   "Separadora de nueces vacías y podridas Boost 1900Z",
+   "Calibradora de nueces de tambor C200E 2+1",
+   "Alimentación por cinta integrada y aire de ajuste preciso",
+   "Control electrónico de la velocidad del tambor",
+   "Protección de motor en ambas máquinas",
+   "220 V, 380 V opcional"
+  ],
+  "specs": [
+   [
+    "Separadora",
+    "Boost 1900Z, alimentada por cinta, aire regulable"
+   ],
+   [
+    "Calibradora",
+    "C200E, 3 calibres, velocidad electrónica"
+   ],
+   [
+    "Alimentación",
+    "220 V (380 V opcional)"
+   ]
+  ]
+ },
+ "TE1": {
+  "name": "TE1 Pista vibrante de separación de cáscaras (criba de una vía)",
+  "short": "Pista vibrante TE1 para separar cáscaras: criba de una vía con motor vibrador de 12 V que ayuda a separar el grano de la cáscara tras el partido. Toma de 220 V.",
+  "body": [
+   "Cuando se parten nueces, almendras o avellanas, el grano y la cáscara salen juntos. La TE1 es una máquina de separación que ayuda a apartarlos: una criba vibrante de una sola vía que hace avanzar la mezcla partida a lo largo de su pista.",
+   "La acciona un motor vibrador de 12 V y se conecta a una toma de 220 V. La eficacia de la separación depende del tipo de fruto que se parta, así que cabe esperar resultados distintos con avellanas y almendras que con nueces.",
+   "La TE1 es compatible con las cascadoras CKK45, CKK50 y CKK300, la C10 y la separadora de cáscaras Boost 500Z. Por eso es fácil añadirla a una instalación existente como paso de limpieza adicional entre el partido y la clasificación final, lo que reduce la cantidad de cáscara que queda para el repaso a mano."
+  ],
+  "features": [
+   "Criba vibrante de una vía",
+   "Motor vibrador de 12 V",
+   "Alimentación de 220 V",
+   "Para nueces, almendras y avellanas partidas",
+   "Compatible con CKK45, CKK50, CKK300, C10 y Boost 500Z"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Criba vibrante de una vía"
+   ],
+   [
+    "Motor",
+    "Motor vibrador de 12 V"
+   ],
+   [
+    "Alimentación",
+    "220 V"
+   ],
+   [
+    "Compatible con",
+    "CKK45, CKK50, CKK300, C10, Boost 500Z"
+   ]
+  ]
+ },
+ "cikcik": {
+  "name": "Cikcik Punzón para sacar el grano de nuez",
+  "short": "Punzón Cikcik para sacar el grano de nuez: pequeña herramienta manual para extraer el grano de la cáscara partida, en casa, en la mesa de repaso o tras la cascadora.",
+  "body": [
+   "Incluso tras un partido cuidadoso, algunos trozos de grano quedan atrapados en la cáscara. El Cikcik es un punzón para sacar el grano de nuez, una sencilla herramienta manual para extraer esos trozos sin aplastarlos.",
+   "Tenga uno en la mesa de repaso para terminar el trabajo que empieza la máquina de partir, o úselo en casa cuando parta nueces a mano. No necesita corriente ni preparación."
+  ],
+  "features": [
+   "Herramienta manual para extraer el grano de nuez",
+   "Saca el grano de las cáscaras partidas",
+   "Sin corriente ni preparación",
+   "Para uso doméstico o mesas de repaso"
+  ],
+  "specs": [
+   [
+    "Uso",
+    "Extracción del grano de nuez"
+   ]
+  ]
+ },
+ "PRO8000": {
+  "name": "PRO8000 Remolque de cosecha con separación de hojas, de un lado",
+  "short": "Remolque de cosecha PRO8000 con separación de hojas: bastidor de recogida unilateral de 8 × 16 m que cosecha dos árboles a la vez. Lo acciona el tractor.",
+  "body": [
+   "Vibrar un árbol es rápido; recoger lo que cae es donde se va el tiempo de la cosecha. El remolque de cosecha PRO8000 despliega un bastidor de recogida de 8 × 16 m y está diseñado para cosechar dos árboles en un solo posicionamiento.",
+   "Tiene un único sistema de despliegue y trabaja en una sola dirección, lo que simplifica el posicionamiento a medida que avanza por la fila. Las hojas se separan de la cosecha, de modo que llegan menos restos al producto recogido. El remolque toma la potencia del tractor.",
+   "El PRO8000 está diseñado para trabajar junto con un vibrador de árboles mecánico; los modelos de vibrador compatibles figuran en las especificaciones. Es adecuado para plantaciones en las que los árboles se vibran mecánicamente y el objetivo es recoger una cosecha limpia con menos personas en el suelo."
+  ],
+  "features": [
+   "Bastidor de recogida de 8 × 16 m",
+   "Cosecha dos árboles por posicionamiento",
+   "Separa las hojas de la cosecha",
+   "De un lado, trabajo en una sola dirección",
+   "Accionado por el tractor"
+  ],
+  "specs": [
+   [
+    "Bastidor de recogida",
+    "8 × 16 m, de un lado"
+   ],
+   [
+    "Árboles por posicionamiento",
+    "2"
+   ],
+   [
+    "Accionamiento",
+    "Tractor"
+   ],
+   [
+    "Compatible con",
+    "Vibradores Spedo Fruipick"
+   ]
+  ]
+ },
+ "HMXS1": {
+  "name": "HMX (EMR400) Juego de gancho y gomas (1 gancho, 2 gomas)",
+  "short": "Juego de recambio de gancho y gomas para vareadoras de aceitunas HMX y EMR400: un gancho de cosecha, dos fundas de goma y dos tornillos de montaje en un paquete.",
+  "body": [
+   "El gancho es la pieza de la vareadora de aceitunas que trabaja dentro de la copa, y se desgasta cada temporada. Este juego de recambio para vareadoras de aceitunas HMX y EMR400 contiene un gancho de cosecha, dos fundas de goma para el gancho y dos tornillos de unión.",
+   "Con el juego completo a mano, un gancho desgastado o dañado puede cambiarse en el olivar, en lugar de dejar la máquina parada en plena cosecha."
+  ],
+  "features": [
+   "Un gancho de cosecha HMX",
+   "Dos fundas de goma para el gancho",
+   "Dos tornillos de unión",
+   "Compatible con vareadoras HMX y EMR400"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "1 gancho, 2 fundas de goma, 2 tornillos"
+   ],
+   [
+    "Compatible con",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "HMXS2": {
+  "name": "HMX Vareadora de aceitunas (EMR400) Gomas de recambio para gancho (pack de 4)",
+  "short": "Pack de cuatro gomas de recambio para el gancho de las vareadoras de aceitunas HMX y EMR400, de goma flexible y resistente. Tenga repuestos para toda la campaña.",
+  "body": [
+   "Las fundas de goma del gancho de una vareadora de aceitunas están en contacto constante con las ramas, por lo que son de las primeras piezas en desgastarse. Este pack contiene cuatro gomas de recambio para el gancho de las vareadoras de aceitunas HMX y EMR400.",
+   "Están fabricadas en goma flexible y resistente al desgaste. Cuatro por pack significa que puede cambiar las gomas gastadas y seguir teniendo repuestos para el resto de la campaña."
+  ],
+  "features": [
+   "Cuatro gomas de gancho por pack",
+   "Goma flexible y duradera",
+   "Compatible con vareadoras HMX y EMR400",
+   "Sustituye las gomas de gancho desgastadas"
+  ],
+  "specs": [
+   [
+    "Contenido",
+    "4 gomas de gancho"
+   ],
+   [
+    "Compatible con",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "KHMY6H": {
+  "name": "Kit de cable de acero para vibradores de cuerda de la serie Vibrope",
+  "short": "Kit de cable de acero para vibradores de árboles de cuerda Vibrope: 10 m de cable de 8 mm con cuatro sujetacables y dos protectores. Para Vibrope, X, Master y Eco.",
+  "body": [
+   "Un vibrador de árboles de cuerda transmite la vibración al árbol a través de su cable de acero, así que un cable desgastado significa un vibrado menos eficaz. Este kit contiene 10 m de cable de acero de 8 mm, cuatro sujetacables de acero y dos protectores de cable.",
+   "El grosor de 8 mm es la medida elegida para transmitir la vibración en los vibradores mecánicos. El kit sirve para el Vibrope, el Vibrope X, el Vibrope Master y el Vibrope Eco, de modo que un solo kit de repuesto cubre un parque de máquinas mixto."
+  ],
+  "features": [
+   "10 m de cable de acero de 8 mm",
+   "Cuatro sujetacables de acero",
+   "Dos protectores de cable",
+   "Compatible con los cuatro modelos Vibrope"
+  ],
+  "specs": [
+   [
+    "Cable",
+    "Acero de 8 mm, 10 m"
+   ],
+   [
+    "Contenido",
+    "Cable, 4 sujetacables, 2 protectores"
+   ],
+   [
+    "Compatible con",
+    "Vibrope, Vibrope X, Vibrope Master, Vibrope Eco"
+   ]
+  ]
+ },
+ "KHMY6HM": {
+  "name": "Vibrope Master Kit de cable de acero para vibrador de cuerda",
+  "short": "Kit de cable de acero para el vibrador de árboles Vibrope Master: 10 m de cable de 8 mm, cuatro sujetacables, dos protectores y un soporte en U en un solo paquete.",
+  "body": [
+   "Este juego de cable está preparado para el Vibrope Master. Además de 10 m de cable de acero de 8 mm, cuatro sujetacables y dos protectores de cable, incluye un soporte en U para el cable, de modo que toda la unión del cable puede renovarse de una vez.",
+   "8 mm es el grosor de cable elegido para transmitir la vibración de un vibrador mecánico al árbol. Si además necesita un gancho de grúa y una eslinga de poliéster, el kit completo para el Master es la mejor opción."
+  ],
+  "features": [
+   "10 m de cable de acero de 8 mm",
+   "Cuatro sujetacables y dos protectores de cable",
+   "Soporte en U para el cable incluido",
+   "Para el Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Cable",
+    "Acero de 8 mm, 10 m"
+   ],
+   [
+    "Contenido",
+    "Cable, 4 sujetacables, 2 protectores, soporte en U"
+   ],
+   [
+    "Compatible con",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMS": {
+  "name": "Vibrope Master Kit de cable de acero para vibrador de cuerda – Kit completo",
+  "short": "Kit completo para el Vibrope Master: 10 m de cable de acero de 8 mm, cuatro sujetacables, dos protectores, soporte en U, gancho de grúa y eslinga de poliéster.",
+  "body": [
+   "Todo lo necesario para montar el aparejo de un vibrador de árboles Vibrope Master viene en este kit completo: 10 m de cable de acero de 8 mm, cuatro sujetacables, dos protectores de cable, un soporte en U para el cable, un gancho de grúa y una eslinga de poliéster.",
+   "El cable de 8 mm es el grosor elegido para transmitir la vibración al árbol. Con el gancho y la eslinga incluidos, puede sustituir todo el aparejo de una vez antes de que empiece la campaña, en lugar de pedir las piezas una a una."
+  ],
+  "features": [
+   "10 m de cable de acero de 8 mm",
+   "Cuatro sujetacables y dos protectores",
+   "Soporte en U y gancho de grúa",
+   "Eslinga de poliéster incluida",
+   "Para el Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Cable",
+    "Acero de 8 mm, 10 m"
+   ],
+   [
+    "Contenido",
+    "Cable, 4 sujetacables, 2 protectores, soporte en U, gancho de grúa, eslinga de poliéster"
+   ],
+   [
+    "Compatible con",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMSA": {
+  "name": "Vibrope Master Juego completo de eslingas de cosecha – 3 t 5 m – Kit completo de doble eslinga",
+  "short": "Kit de doble eslinga de cosecha para el Vibrope Master: eslingas de 3 t × 5 m y 3 t × 2 m con dos abrazaderas y un gancho, alternativa al cable de acero.",
+  "body": [
+   "Algunos productores prefieren montar su vibrador de árboles con eslingas en lugar de cable de acero. Este juego completo para el Vibrope Master contiene dos eslingas de cosecha, una de 3 t × 5 m y otra de 3 t × 2 m, junto con dos abrazaderas y un gancho.",
+   "La eslinga de 3 toneladas y 5 m es la medida elegida para transmitir la vibración al árbol. Las abrazaderas y el gancho son los adecuados para el Master, así que el juego está listo para montar."
+  ],
+  "features": [
+   "Eslinga de cosecha de 3 t × 5 m",
+   "Eslinga de cosecha de 3 t × 2 m",
+   "Dos abrazaderas y un gancho",
+   "Para el Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Eslingas",
+    "3 t × 5 m y 3 t × 2 m"
+   ],
+   [
+    "Contenido",
+    "2 eslingas, 2 abrazaderas, 1 gancho"
+   ],
+   [
+    "Compatible con",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HS": {
+  "name": "Vibrope Kit de cable de acero para vibrador de cuerda – Kit completo",
+  "short": "Kit completo de cable de acero para el vibrador de árboles Vibrope: 10 m de cable de 8 mm, cuatro sujetacables, dos protectores, conector, gancho de grúa y eslinga.",
+  "body": [
+   "Este es el kit de aparejo completo para el vibrador de árboles de cuerda Vibrope estándar. Combina 10 m de cable de acero de 8 mm, cuatro sujetacables y dos protectores de cable con una pieza de conexión Vibrope, un gancho de grúa y una eslinga de poliéster.",
+   "El cable de 8 mm es el grosor elegido para llevar la vibración del vibrador al árbol. Sustituir el juego completo de una vez es una buena forma de empezar la campaña si su aparejo actual muestra desgaste."
+  ],
+  "features": [
+   "10 m de cable de acero de 8 mm",
+   "Cuatro sujetacables y dos protectores de cable",
+   "Pieza de conexión Vibrope",
+   "Gancho de grúa y eslinga de poliéster",
+   "Para el Vibrope estándar"
+  ],
+  "specs": [
+   [
+    "Cable",
+    "Acero de 8 mm, 10 m"
+   ],
+   [
+    "Contenido",
+    "Cable, 4 sujetacables, 2 protectores, conector Vibrope, gancho de grúa, eslinga de poliéster"
+   ],
+   [
+    "Compatible con",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HSV": {
+  "name": "Vibrope Juego completo de eslingas de cosecha – 3 t 5 m – Kit completo de doble eslinga",
+  "short": "Juego de doble eslinga de cosecha para el vibrador de árboles Vibrope: eslingas de 3 t × 5 m y 3 t × 2 m con abrazadera y gancho, en lugar del cable de acero.",
+  "body": [
+   "Si prefiere montar su Vibrope con eslingas en lugar de cable de acero, este juego tiene lo que necesita: dos eslingas de cosecha, de 3 t × 5 m y 3 t × 2 m, más una abrazadera y un gancho adecuados para el Vibrope.",
+   "La eslinga de 3 toneladas y 5 m es la medida elegida para transmitir la vibración al árbol. Todo viene en un solo paquete, listo para montar en la máquina antes de que empiece la cosecha."
+  ],
+  "features": [
+   "Eslinga de cosecha de 3 t × 5 m",
+   "Eslinga de cosecha de 3 t × 2 m",
+   "Una abrazadera y un gancho",
+   "Para el Vibrope estándar"
+  ],
+  "specs": [
+   [
+    "Eslingas",
+    "3 t × 5 m y 3 t × 2 m"
+   ],
+   [
+    "Contenido",
+    "2 eslingas, 1 abrazadera, 1 gancho"
+   ],
+   [
+    "Compatible con",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HX": {
+  "name": "Vibrope X y Eco Kit de cable de acero para vibrador de cuerda – Kit completo",
+  "short": "Kit completo de cable de acero para los vibradores Vibrope X y Vibrope Eco: 10 m de cable de 8 mm, cuatro sujetacables, dos protectores, gancho de grúa y eslinga.",
+  "body": [
+   "El Vibrope X y el Vibrope Eco comparten este kit de aparejo completo. Contiene 10 m de cable de acero de 8 mm, cuatro sujetacables, dos protectores de cable, un gancho de grúa y una eslinga de poliéster: todo lo necesario para volver a montar el aparejo de cualquiera de las dos máquinas.",
+   "8 mm es el grosor de cable elegido para transmitir la vibración en los vibradores mecánicos. Montar un cable, unos sujetacables y una eslinga nuevos antes de la cosecha ayuda a evitar paradas en plena campaña."
+  ],
+  "features": [
+   "10 m de cable de acero de 8 mm",
+   "Cuatro sujetacables y dos protectores de cable",
+   "Gancho de grúa y eslinga de poliéster",
+   "Para Vibrope X y Vibrope Eco"
+  ],
+  "specs": [
+   [
+    "Cable",
+    "Acero de 8 mm, 10 m"
+   ],
+   [
+    "Contenido",
+    "Cable, 4 sujetacables, 2 protectores, gancho de grúa, eslinga de poliéster"
+   ],
+   [
+    "Compatible con",
+    "Vibrope X, Vibrope Eco"
+   ]
+  ]
+ },
+ "KVS23": {
+  "name": "Eslinga de elevación para vibradores de cuerda – 2 m – 3 t",
+  "short": "Eslinga de elevación para vibradores de árboles de cuerda, de 2 m de longitud y 3 t de carga. Sirve para Vibrope, Vibrope X, Vibrope Master y VEGA como repuesto.",
+  "body": [
+   "Esta eslinga de elevación de 2 m, con una carga de 3 toneladas, es un repuesto para vibradores de árboles de cuerda. Es compatible con el Vibrope, el Vibrope X, el Vibrope Master y el VEGA, así que un solo repuesto cubre varias máquinas.",
+   "Las eslingas forman parte del aparejo que une el vibrador de cuerda al árbol y se desgastan con el uso. Llevar una de repuesto con el tractor significa que una eslinga dañada no tiene por qué detener la cosecha."
+  ],
+  "features": [
+   "Eslinga de elevación de 2 m",
+   "Carga de 3 toneladas",
+   "Compatible con Vibrope, Vibrope X y Vibrope Master",
+   "También sirve para la cosechadora VEGA"
+  ],
+  "specs": [
+   [
+    "Tamaño",
+    "2 m, 3 t"
+   ],
+   [
+    "Compatible con",
+    "Vibrope, Vibrope X, VEGA, Vibrope Master"
+   ]
+  ]
+ },
+ "HM110A": {
+  "name": "HMX4 Accesorio vibrador de ramas (aceituna) de alta velocidad (compatible con desbrozadoras de fabricación china)",
+  "short": "Accesorio vareador de aceitunas HMX4 para desbrozadoras de mochila tipo BG520: reductora rápida y brazo de 220 cm para su desbrozadora de 2 tiempos.",
+  "body": [
+   "Si ya tiene una desbrozadora de mochila, el HMX4 le permite usarla en la cosecha de la aceituna. Este accesorio vibrador de ramas sirve para la mayoría de las desbrozadoras con el motor a la espalda, y esta versión está adaptada a los modelos tipo BG520 fabricados en China.",
+   "El accesorio vareador de aceitunas utiliza una reductora de alta velocidad y un brazo de 220 cm que llega dentro de la copa para desprender las aceitunas de las ramas. Lo mueve el motor de gasolina de 2 tiempos de su desbrozadora, que no está incluido.",
+   "El HMX4 cuenta con certificados CE y TSE y está respaldado por un informe de ensayo de la Universidad de Uludağ. Indique la marca y el modelo de su desbrozadora en la nota del pedido para que se suministre la versión correspondiente."
+  ],
+  "features": [
+   "Para desbrozadoras de mochila tipo BG520",
+   "Reductora de alta velocidad para un vibrado rápido",
+   "Brazo de cosecha de 220 cm",
+   "Usa un motor de gasolina de 2 tiempos, no incluido",
+   "Certificados CE y TSE"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Desbrozadoras tipo BG520 (Secho, Hyundai, Datsu, Palmera, etc.)"
+   ],
+   [
+    "Longitud del brazo",
+    "220 cm"
+   ],
+   [
+    "Fuente de potencia",
+    "Desbrozadora de gasolina de 2 tiempos (no incluida)"
+   ],
+   [
+    "Certificados",
+    "CE, TSE, informe de ensayo de la Universidad de Uludağ"
+   ]
+  ]
+ },
+ "HM110AO": {
+  "name": "HMX4 Accesorio vibrador de ramas (aceituna) de alta velocidad (compatible con Oleo-Mac 453BP Ergo)",
+  "short": "Accesorio vareador de aceitunas HMX4 de alta velocidad para la desbrozadora de mochila Oleo-Mac 453BP Ergo. Brazo de 220 cm, certificados CE y TSE, para la cosecha.",
+  "body": [
+   "Los propietarios de una Oleo-Mac 453BP Ergo pueden convertir su desbrozadora de mochila en una vareadora de aceitunas con este accesorio vibrador de ramas HMX4. Es la versión del HMX4 adaptada a ese motor.",
+   "Una reductora de alta velocidad mueve el brazo de 220 cm y hace vibrar la rama para que las aceitunas caigan sobre las redes. La potencia procede del propio motor de gasolina de 2 tiempos de la desbrozadora, así que no hay un segundo motor que comprar ni mantener.",
+   "El HMX4 cuenta con certificados CE y TSE y está respaldado por un informe de ensayo de la Universidad de Uludağ. Como accesorio vareador de aceitunas, da a la desbrozadora que ya usa un segundo trabajo en el olivar durante la cosecha. El HMX4 está diseñado para desbrozadoras con el motor a la espalda, y esta versión está preparada específicamente para la 453BP Ergo."
+  ],
+  "features": [
+   "Para la Oleo-Mac 453BP Ergo",
+   "Reductora de alta velocidad que mueve el brazo",
+   "Brazo de cosecha de 220 cm",
+   "Accionado por el motor de 2 tiempos de su desbrozadora",
+   "Certificados CE y TSE, ensayado por la Universidad de Uludağ"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Oleo-Mac 453BP Ergo"
+   ],
+   [
+    "Longitud del brazo",
+    "220 cm"
+   ],
+   [
+    "Fuente de potencia",
+    "Motor de la desbrozadora (no incluido)"
+   ],
+   [
+    "Certificados",
+    "CE, TSE, informe de ensayo de la Universidad de Uludağ"
+   ]
+  ]
+ },
+ "HM110AS": {
+  "name": "HMX4 Accesorio vibrador de ramas (aceituna) de alta velocidad (compatible con Stihl FR450)",
+  "short": "Accesorio vareador de aceitunas HMX4 para la desbrozadora de mochila Stihl FR450. Reductora de alta velocidad y brazo de 220 cm convierten su motor en una vareadora.",
+  "body": [
+   "Este HMX4 está fabricado para la Stihl FR450. Móntelo en la desbrozadora de mochila que ya tiene y dispondrá de una vareadora de aceitunas para la campaña, sin comprar un motor aparte.",
+   "El brazo mide 220 cm, lo que le permite trabajar dentro de la copa, y la reductora de alta velocidad hace vibrar la rama para soltar las aceitunas. El motor de gasolina de 2 tiempos de su FR450 aporta la potencia, y el motor se queda en su espalda mientras el brazo hace el trabajo.",
+   "El HMX4 cuenta con certificados CE y TSE y un informe de ensayo de la Universidad de Uludağ. Antes de pedir este accesorio vareador de aceitunas, compruebe que su desbrozadora es el modelo FR450; las versiones del HMX4 para otras desbrozadoras de mochila se ofrecen por separado."
+  ],
+  "features": [
+   "Para la Stihl FR450",
+   "Reductora de vibrado de alta velocidad",
+   "Brazo de cosecha de 220 cm",
+   "Accionado por el motor de 2 tiempos de su desbrozadora",
+   "Certificados CE y TSE"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Stihl FR450"
+   ],
+   [
+    "Longitud del brazo",
+    "220 cm"
+   ],
+   [
+    "Fuente de potencia",
+    "Motor de la desbrozadora (no incluido)"
+   ],
+   [
+    "Certificados",
+    "CE, TSE, informe de ensayo de la Universidad de Uludağ"
+   ]
+  ]
+ },
+ "HM115BG": {
+  "name": "HMX4 Vareadora de aceitunas con motor potente de 63 cc (3,1 CV)",
+  "short": "Vareadora de aceitunas de mochila con motor de 63 cc (3,1 CV) y brazo vibrador HMX4 de 220 cm. 3.500 golpes por minuto, 13,5 kg en total, certificados CE y TSE.",
+  "body": [
+   "La vareadora de aceitunas HMX4 de 63 cc es una máquina completa y lista para trabajar: un motor de gasolina de dos tiempos de 63 cc y 3,1 CV que se lleva a la espalda, conectado al brazo vibrador HMX4 de 220 cm. Su sistema de alta velocidad hace vibrar la rama 3.500 veces por minuto y hace caer las aceitunas rápidamente sin dañar la rama ni el fruto.",
+   "Como el motor va en un arnés ergonómico a la espalda, su peso no pasa a los brazos; lo que se nota en las manos es sobre todo la vibración de la rama. La reductora del extremo del brazo pesa 1,56 kg, y la máquina completa pesa 13,5 kg.",
+   "Esta vareadora de aceitunas cuenta con certificados CE y TSE y está respaldada por un informe de ensayo de la Universidad de Uludağ. Es adecuada para productores que quieren una vareadora con motor propio en lugar de un accesorio para desbrozadora."
+  ],
+  "features": [
+   "Motor de 2 tiempos de 63 cc y 3,1 CV",
+   "3.500 golpes por minuto",
+   "Brazo vibrador HMX4 de 220 cm",
+   "Reductora de 1,56 kg en el extremo del brazo",
+   "Peso total de 13,5 kg",
+   "Certificados CE y TSE"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "BG630, 63 cc, 3,1 CV, gasolina 2 tiempos"
+   ],
+   [
+    "Brazo",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Peso de la reductora (cabezal)",
+    "1,56 kg"
+   ],
+   [
+    "Peso total",
+    "13,5 kg"
+   ],
+   [
+    "Certificados",
+    "CE, TSE, informe de ensayo de la Universidad de Uludağ"
+   ]
+  ]
+ },
+ "HM130P": {
+  "name": "HMX4 Vibrador de ramas (aceituna) con motor Kawasaki",
+  "short": "Vareadora de aceitunas HMX4 con motor de mochila Kawasaki TJ53E. Brazo vibrador de alta velocidad de 220 cm, 3.500 golpes por minuto y 13 kg de peso total.",
+  "body": [
+   "Esta versión de la vareadora de aceitunas HMX4 combina el brazo vibrador de alta velocidad con un motor de gasolina de dos tiempos Kawasaki TJ53E de nueva generación. El motor se lleva a la espalda, lo que deja un brazo práctico que se mueve con facilidad entre las ramas.",
+   "El HMX4 hace vibrar la rama 3.500 veces por minuto y está diseñado para cosechar aceitunas, incluida la aceituna de mesa, sin dañar el árbol ni el fruto. Su golpe rápido mantiene el ritmo de un árbol a otro, tanto si la cosecha va a la almazara como a la mesa.",
+   "El brazo mide 220 cm, con una reductora de 1,56 kg en su extremo, y la máquina completa pesa 13 kg. Cuenta con certificados CE y TSE y está respaldada por un informe de ensayo de la Universidad de Uludağ."
+  ],
+  "features": [
+   "Motor de 2 tiempos Kawasaki TJ53E",
+   "3.500 golpes por minuto",
+   "Brazo vibrador HMX4 de 220 cm",
+   "Cabezal reductor de 1,56 kg",
+   "Peso total de 13 kg",
+   "Certificados CE y TSE"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "Kawasaki TJ53E, gasolina 2 tiempos"
+   ],
+   [
+    "Brazo",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Peso de la reductora (cabezal)",
+    "1,56 kg"
+   ],
+   [
+    "Peso total",
+    "13 kg"
+   ],
+   [
+    "Certificados",
+    "CE, TSE, informe de ensayo de la Universidad de Uludağ"
+   ]
+  ]
+ },
+ "HMA100": {
+  "name": "HMA100 Arnés de transporte (para modelos de bastidor recto) – Arnés para vareadoras de aceitunas HMX",
+  "short": "Arnés de transporte HMA100 para vareadoras de aceitunas HMX con bastidor metálico de mochila de laterales rectos. Soporte regulable para largas jornadas de olivar.",
+  "body": [
+   "El HMA100 es un arnés de transporte de tipo basculante para vareadoras de aceitunas HMX con bastidor metálico de mochila. Su soporte de carga es regulable, de modo que el arnés puede ajustarse al operario y a la carga.",
+   "Este modelo es para bastidores de perfil lateral recto. Revise su bastidor antes de hacer el pedido: si los laterales del bastidor de mochila son curvos, elija el HMA100K."
+  ],
+  "features": [
+   "Para bastidores de mochila HMX de laterales rectos",
+   "Soporte de carga regulable",
+   "Compatible con vareadoras HMX de bastidor metálico",
+   "Para bastidores curvos se necesita el HMA100K"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Vareadoras de aceitunas HMX con bastidor metálico de mochila (laterales rectos)"
+   ],
+   [
+    "Regulación",
+    "Soporte de carga regulable"
+   ]
+  ]
+ },
+ "HMA100K": {
+  "name": "HMA100K Arnés de transporte (para modelos de bastidor curvo) – Arnés para vareadoras de aceitunas HMX",
+  "short": "Arnés de transporte HMA100K para vareadoras de aceitunas HMX cuyo bastidor metálico de mochila tiene laterales curvos. Soporte de carga regulable a cada operario.",
+  "body": [
+   "Antes de hacer el pedido, mire el lateral del bastidor metálico de mochila de su vareadora de aceitunas HMX. Si el perfil es curvo, el HMA100K es el arnés de transporte de tipo basculante que le corresponde.",
+   "Sirve para vareadoras de aceitunas HMX con bastidor metálico de mochila, y su soporte de carga puede ajustarse a cada operario. Si su bastidor tiene laterales rectos, pida el HMA100."
+  ],
+  "features": [
+   "Para bastidores de mochila HMX de laterales curvos",
+   "Soporte de carga regulable",
+   "Compatible con vareadoras HMX de bastidor metálico",
+   "Para bastidores rectos se necesita el HMA100"
+  ],
+  "specs": [
+   [
+    "Compatible con",
+    "Vareadoras de aceitunas HMX con bastidor metálico de mochila (laterales curvos)"
+   ],
+   [
+    "Regulación",
+    "Soporte de carga regulable"
+   ]
+  ]
+ },
+ "HM600": {
+  "name": "Vibrope Vibrador de árboles de cuerda y cosechadora",
+  "short": "Vibrador de árboles de cuerda Vibrope accionado por la toma de fuerza, con carrera de 10 cm para nogales, almendros, olivos y pistachos. Más de 10.000 usuarios.",
+  "body": [
+   "El vibrador de árboles de cuerda Vibrope lo han elegido más de 10.000 usuarios por su chasis robusto y su manejo sencillo. Funciona con la toma de fuerza del tractor: un cable que sale de la máquina se ata al árbol, y la máquina tira de ese punto y lo suelta rápidamente, haciendo caer la cosecha.",
+   "En el Vibrope estándar la distancia de tirón y suelta es de 10 cm, y la máquina se utiliza en nogales, almendros, olivos y pistachos. La longitud de cable en uso depende del árbol: unos 4–6 m en árboles jóvenes y hasta 8–10 m en los más viejos.",
+   "Su montaje sencillo permite a un solo tractor recorrer una plantación árbol tras árbol, lo que hace del Vibrope un primer paso práctico hacia la cosecha mecanizada tanto para plantaciones familiares como para explotaciones grandes."
+  ],
+  "features": [
+   "Accionamiento por toma de fuerza del tractor",
+   "Carrera de tirón y suelta de 10 cm",
+   "Para nogal, almendro, olivo y pistacho",
+   "Longitud de cable de 4–6 m en árboles jóvenes, 8–10 m en viejos",
+   "Chasis robusto y manejo sencillo"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Carrera",
+    "10 cm"
+   ],
+   [
+    "Longitud de cable en uso",
+    "4–6 m en árboles jóvenes, 8–10 m en árboles adultos"
+   ],
+   [
+    "Cultivos",
+    "Nogal, almendro, olivo, pistacho"
+   ]
+  ]
+ },
+ "HM600EKO": {
+  "name": "Vibrope Eco Vibrador de árboles de cuerda (Olive S)",
+  "short": "Vibrador de árboles de cuerda Vibrope Eco (Olive S) con carrera de 6 cm, accionado por la toma de fuerza. Un modelo Vibrope simplificado pensado para la aceituna.",
+  "body": [
+   "El Vibrope Eco, también conocido como Olive S, es el miembro simplificado de la familia de vibradores de cuerda Vibrope. Como los demás, funciona con la toma de fuerza del tractor: se sujeta un cable al árbol y la máquina tira de él y lo suelta para hacer caer la cosecha.",
+   "Su distancia de tirón y suelta es de 6 cm. Según el modelo, estos vibradores de cuerda desplazan el punto atado del árbol entre 5 y 12 cm, lo que sitúa al Eco cerca del extremo corto de la escala, en consonancia con su nombre orientado al olivar.",
+   "En árboles jóvenes la longitud de cable de trabajo suele ser de 4–6 m; los árboles más viejos y altos admiten 8–10 m. Para los productores que quieren un vibrador de árboles de cuerda a la toma de fuerza sin funciones de regulación adicionales, el Eco lo mantiene todo sencillo."
+  ],
+  "features": [
+   "Accionamiento por toma de fuerza del tractor",
+   "Carrera de tirón y suelta de 6 cm",
+   "Versión Olive S para olivares",
+   "Longitud de cable de 4–6 m en árboles jóvenes, 8–10 m en viejos"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Carrera",
+    "6 cm"
+   ],
+   [
+    "Longitud de cable en uso",
+    "4–6 m en árboles jóvenes, 8–10 m en árboles adultos"
+   ]
+  ]
+ },
+ "HM600M": {
+  "name": "Vibrope Master Vibrador de árboles de cuerda (regulable, modelo pesado)",
+  "short": "Vibrador de árboles de cuerda Vibrope Master, modelo pesado con carrera regulable de 6, 8 o 12 cm. Máquina de 76 kg a la toma de fuerza, adaptable a cada árbol.",
+  "body": [
+   "El Vibrope Master es el modelo pesado de la gama de vibradores de árboles de cuerda Vibrope: pesa 76 kg y lo acciona la toma de fuerza del tractor. Su característica principal es el recorrido de vibrado regulable: la distancia de tirón y suelta puede fijarse en 6, 8 o 12 cm.",
+   "Esa regulación permite que una sola máquina trabaje distintas parcelas de árboles. Elija un ajuste más corto para trabajos ligeros y la carrera de 12 cm cuando haga falta más movimiento para hacer caer la cosecha.",
+   "El cable se utiliza a unos 4–6 m en árboles jóvenes y a 8–10 m en los viejos. Con su construcción más pesada y su carrera regulable, el Master está pensado para productores que cosechan muchos árboles por campaña y quieren adaptar la máquina a cada uno."
+  ],
+  "features": [
+   "Carrera regulable: 6, 8 o 12 cm",
+   "Modelo pesado de 76 kg",
+   "Accionamiento por toma de fuerza del tractor",
+   "Longitud de cable de 4–6 m en árboles jóvenes, 8–10 m en viejos"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Carrera",
+    "6 / 8 / 12 cm regulable"
+   ],
+   [
+    "Peso",
+    "76 kg"
+   ],
+   [
+    "Longitud de cable en uso",
+    "4–6 m en árboles jóvenes, 8–10 m en árboles adultos"
+   ]
+  ]
+ },
+ "HM600MS": {
+  "name": "Vibrope Master Vibrador de árboles con eslinga de elevación (regulable)",
+  "short": "Vibrador de árboles Vibrope Master con eslinga de elevación de poliéster de 3 t y 5 m en vez de cable de acero. Carrera regulable de 10, 12 o 14 cm y toma de fuerza.",
+  "body": [
+   "Esta versión del Vibrope Master sustituye el cable de acero por una eslinga de elevación de poliéster de 5 m de longitud y 3 toneladas de carga. Se entrega con esa eslinga estándar, lista para conectarse entre la máquina y el árbol.",
+   "El recorrido de vibrado es regulable, con la distancia de tirón y suelta ajustable a 10, 12 o 14 cm, de modo que la carrera puede adaptarse al tamaño del árbol que tenga delante. El accionamiento procede de la toma de fuerza del tractor.",
+   "Para los productores que prefieren una unión al árbol con eslinga, este vibrador de árboles de cuerda combina el mecanismo regulable del Master con un aparejo de eslinga desde el principio. Las eslingas de repuesto y los kits completos de eslinga para el Master se venden por separado si quiere un segundo juego para la campaña."
+  ],
+  "features": [
+   "Eslinga de elevación de poliéster de 3 t y 5 m",
+   "Carrera regulable: 10, 12 o 14 cm",
+   "Accionamiento por toma de fuerza del tractor",
+   "Mecanismo Master con aparejo de eslinga"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Carrera",
+    "10 / 12 / 14 cm regulable"
+   ],
+   [
+    "Eslinga",
+    "Poliéster, 3 t, 5 m"
+   ]
+  ]
+ },
+ "HM600V": {
+  "name": "VEGA Cosechadora de nueces de cuatro patas",
+  "short": "Cosechadora de nueces VEGA de cuatro patas con soporte que admite lastre y carrera regulable de 10, 12 o 14 cm. A la toma de fuerza, con juegos de cable y eslinga.",
+  "body": [
+   "La VEGA es una cosechadora de nueces de cuerda que se apoya sobre cuatro patas. Su soporte de fijación está diseñado para poder añadirle peso adicional, lo que ayuda a mantener la máquina estable mientras trabaja.",
+   "El recorrido de vibrado es regulable: la distancia de tirón y suelta puede fijarse en 10, 12 o 14 cm. La potencia procede de la toma de fuerza del tractor.",
+   "El equipamiento de serie cubre las dos opciones de aparejo. La VEGA se entrega con un juego de cable de acero de 10 m y una eslinga de elevación de poliéster de 5 m y 3 toneladas, de modo que puede elegir cómo unirla a cada árbol sin comprar piezas adicionales. Para los productores de nueces, una base estable de cuatro patas junto con una carrera regulable hacen de la VEGA un vibrador de árboles versátil para plantaciones con árboles de distintos tamaños."
+  ],
+  "features": [
+   "Soporte de fijación de cuatro patas",
+   "El soporte admite lastre adicional",
+   "Carrera regulable: 10, 12 o 14 cm",
+   "Juego de cable de acero de 10 m incluido",
+   "Eslinga de poliéster de 5 m y 3 t incluida",
+   "Accionamiento por toma de fuerza del tractor"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Carrera",
+    "10 / 12 / 14 cm regulable"
+   ],
+   [
+    "Soporte",
+    "Cuatro patas, admite lastre"
+   ],
+   [
+    "Incluye",
+    "Cable de acero de 10 m, eslinga de poliéster de 5 m y 3 t"
+   ]
+  ]
+ },
+ "HM600X": {
+  "name": "Vibrope X Vibrador de árboles de cuerda con caja de engranajes (pistón)",
+  "short": "Vibrador de árboles de cuerda Vibrope X con caja de engranajes de pistón y carrera de tirón y suelta de 6 cm. A la toma de fuerza, para la cosecha mecánica.",
+  "body": [
+   "El Vibrope X toma el principio del vibrador de cuerda Vibrope y lo acciona mediante una caja de engranajes con mecanismo de pistón. Un cable va de la máquina al árbol, y la máquina tira de él y lo suelta para hacer caer la cosecha.",
+   "Cada golpe tira del punto atado del árbol y lo suelta en 6 cm, un recorrido corto dentro del margen de 5–12 cm de la gama, y la caja de engranajes toma el accionamiento de la toma de fuerza del tractor.",
+   "La cantidad de cable que se suelta depende del árbol: cuente con 4–6 m para árboles jóvenes y 8–10 m para los más viejos. Para los productores que quieren un vibrador de árboles de cuerda con caja de engranajes y una carrera corta y rápida, el X es el modelo a considerar."
+  ],
+  "features": [
+   "Accionamiento por caja de engranajes de pistón",
+   "Carrera de tirón y suelta de 6 cm",
+   "Accionamiento por toma de fuerza del tractor",
+   "Longitud de cable de 4–6 m en árboles jóvenes, 8–10 m en viejos"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Caja de engranajes",
+    "De pistón"
+   ],
+   [
+    "Carrera",
+    "6 cm"
+   ],
+   [
+    "Longitud de cable en uso",
+    "4–6 m en árboles jóvenes, 8–10 m en árboles adultos"
+   ]
+  ]
+ },
+ "HM600Z": {
+  "name": "Master Vibrador de cuerda para aceitunas (cable corto, regulable, modelo pesado)",
+  "short": "Vibrador de cuerda Master para aceitunas con cable corto de 6 m y carrera regulable de 6, 8 o 12 cm. Modelo pesado de 76 kg a la toma de fuerza, para olivar.",
+  "body": [
+   "En los olivos, cuanto más corto es el cable, mejor es el resultado de la cosecha. Por eso este vibrador de cuerda Master para aceitunas se entrega con un cable de 6 m, la longitud adecuada para la cosecha de la aceituna, y en árboles jóvenes el cable puede acortarse a 3–4 m.",
+   "Comparte la construcción pesada del Master, con 76 kg de peso, y el recorrido de vibrado regulable de 6, 8 o 12 cm. Los vibradores de cuerda de esta familia tiran del punto atado entre 5 y 12 cm según el modelo; en este, usted elige el ajuste. El accionamiento procede de la toma de fuerza del tractor.",
+   "Para los olivareros que quieren un vibrador de árboles preparado para su cultivo desde el principio, este modelo llega con un aparejo ya dimensionado para olivos."
+  ],
+  "features": [
+   "Cable de 6 m para la cosecha de la aceituna",
+   "Cable acortable a 3–4 m para árboles jóvenes",
+   "Carrera regulable: 6, 8 o 12 cm",
+   "Modelo pesado de 76 kg",
+   "Accionamiento por toma de fuerza del tractor"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Toma de fuerza del tractor"
+   ],
+   [
+    "Carrera",
+    "6 / 8 / 12 cm regulable"
+   ],
+   [
+    "Cable",
+    "6 m (acortable a 3–4 m para árboles jóvenes)"
+   ],
+   [
+    "Peso",
+    "76 kg"
+   ],
+   [
+    "Cultivo",
+    "Olivo"
+   ]
+  ]
+ },
+ "E5500": {
+  "name": "Smart Motoazada de gasolina",
+  "short": "Motoazada de gasolina Smart con motor de 6,5 CV y 90 cm de anchura de trabajo. Cuatro engranajes y correa para pendientes y suelo duro; 62 kg, avance y marcha atrás.",
+  "body": [
+   "La Smart E5500 es una motoazada de gasolina para parcelas pequeñas, frutales y lugares donde no puede trabajar un tractor. Un motor de 6,5 CV mueve las fresas mediante un sistema de cuatro engranajes combinado con una transmisión por correa, lo que da una labor potente en pendientes y en suelos difíciles de trabajar.",
+   "Trabaja una franja de 90 cm y tiene una marcha adelante y una marcha atrás, lo que facilita salir marcha atrás de rincones estrechos entre los árboles. Con 62 kg, sigue siendo una máquina compacta para un solo operario.",
+   "Las motoazadas pequeñas se usan a menudo cerca de árboles y plantones, por eso la E5500 lleva protecciones laterales diseñadas para no dañar un árbol o un plantón si la máquina lo golpea durante el trabajo en la fila."
+  ],
+  "features": [
+   "Motor de gasolina de 6,5 CV",
+   "Anchura de trabajo de 90 cm",
+   "Transmisión de cuatro engranajes y correa",
+   "1 marcha adelante y 1 marcha atrás",
+   "Peso total de 62 kg",
+   "Protecciones laterales que protegen árboles y plantones"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "Gasolina de 6,5 CV"
+   ],
+   [
+    "Anchura de trabajo",
+    "90 cm"
+   ],
+   [
+    "Marchas",
+    "1 adelante, 1 atrás"
+   ],
+   [
+    "Peso",
+    "62 kg"
+   ]
+  ]
+ },
+ "KCP80F": {
+  "name": "KCP80F – Cepillo barredor de caminos (motor hidráulico incluido)",
+  "short": "Accesorio de cepillo barredor de caminos KCP80F con motor hidráulico incluido. Funciona con la hidráulica del tractor o un chasis portaherramientas con distribuidor.",
+  "body": [
+   "El KCP80F es un accesorio de cepillo barredor para limpiar caminos y zonas pavimentadas de la explotación. El motor hidráulico que mueve el cepillo está incluido, así que no hace falta conseguirlo por separado.",
+   "Se acciona con la hidráulica del tractor o con un chasis portaherramientas equipado con un distribuidor hidráulico. Eso lo convierte en un complemento práctico para los productores que ya trabajan con aperos hidráulicos y quieren mantener limpios patios y caminos de acceso."
+  ],
+  "features": [
+   "Accesorio de cepillo barredor de caminos",
+   "Motor hidráulico incluido",
+   "Funciona con la hidráulica del tractor",
+   "Compatible con chasis portaherramientas con distribuidor hidráulico"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor o chasis portaherramientas con distribuidor hidráulico"
+   ],
+   [
+    "Motor",
+    "Hidráulico, incluido"
+   ]
+  ]
+ },
+ "KDM1": {
+  "name": "Eco KDM1 – Chasis con palpador para intercepas (sin accesorios)",
+  "short": "Chasis con palpador para intercepas Eco KDM1, suministrado sin accesorios. Requiere 20 L/min de hidráulica; brazo de 160–260 cm desde el centro del tractor.",
+  "body": [
+   "El KDM1 es la unidad base del intercepas Eco: un chasis montado en el tractor con un sistema palpador hidráulico, que se vende por separado para que pueda equiparlo con los accesorios que necesitan su plantación o su viñedo.",
+   "El brazo alcanza de 160 a 260 cm a la derecha del eje central del tractor. El brazo palpador detecta troncos y postes y desplaza la herramienta de trabajo a su alrededor, de modo que puede trabajarse el suelo entre las plantas de la fila sin dañarlas. La demanda hidráulica es moderada: un caudal de aceite de 20 L/min y al menos dos tomas hidráulicas, con cuatro recomendadas para utilizar la función del cilindro.",
+   "El sistema palpador tiene 4 años de garantía. Como accesorios hay gradas de discos, cuerpos aporcadores, cuchillas cortarraíces y un arado; ninguno se incluye con el chasis."
+  ],
+  "features": [
+   "Palpador hidráulico que esquiva troncos y postes",
+   "Caudal de aceite hidráulico de 20 L/min",
+   "Alcance del brazo de 160–260 cm",
+   "Mínimo 2 tomas hidráulicas, 4 recomendadas",
+   "4 años de garantía en el sistema palpador",
+   "Se suministra sin accesorios"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Accesorios",
+    "No incluidos"
+   ]
+  ]
+ },
+ "KDM100": {
+  "name": "Intercepas Eco con grada de 4 discos",
+  "short": "Intercepas Eco con grada de 4 discos KDM203, listo para trabajar. Palpador hidráulico que labra alrededor de los troncos; 20 L/min de aceite, brazo de 160–260 cm.",
+  "body": [
+   "Este es el intercepas Eco listo para trabajar: el chasis estándar con palpador KDM1 equipado con el accesorio de grada de 4 discos KDM203. Cultiva la franja de suelo entre árboles o cepas que un cultivador normal deja sin tocar.",
+   "El brazo alcanza de 160 a 260 cm a la derecha del eje central del tractor, y el palpador guía el tren de discos alrededor de cada tronco o poste. La máquina necesita 20 L/min de caudal de aceite hidráulico y al menos dos tomas hidráulicas; se recomiendan cuatro para la función del cilindro.",
+   "El sistema palpador hidráulico tiene 4 años de garantía, y las piezas mecánicas, 1 año. Más adelante pueden añadirse otros accesorios, como gradas de 3, 4 y 5 discos, cuerpos aporcadores, cuchillas cortarraíces y un juego de arado."
+  ],
+  "features": [
+   "Chasis KDM1 con grada de 4 discos KDM203",
+   "Palpador hidráulico que guía los discos alrededor de los troncos",
+   "Caudal de aceite hidráulico de 20 L/min",
+   "Alcance del brazo de 160–260 cm",
+   "Garantía de 4 años en el palpador y 1 año en la parte mecánica",
+   "Admite más accesorios Eco"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Incluye",
+    "Chasis KDM1, grada de 4 discos KDM203"
+   ]
+  ]
+ },
+ "KDM103": {
+  "name": "Intercepas Eco con grada de 4 discos + conjunto de aporcador de 2 cuerpos",
+  "short": "Intercepas Eco con grada de 4 discos y aporcador de 2 cuerpos: mullir la fila y después arrimar tierra alrededor de árboles y plantones. 20 L/min de aceite.",
+  "body": [
+   "Dos trabajos, un solo chasis con palpador. Este conjunto de intercepas Eco combina la máquina estándar con palpador KDM1 con la grada de 4 discos KDM203, para trabajar el suelo de la fila, y el aporcador KDM201, que forma un caballón de tierra alrededor de la base de árboles y plantones.",
+   "Ambas herramientas las guía el palpador hidráulico, que las desplaza alrededor de cada tronco para que pueda trabajar cerca de las plantas. El brazo cubre de 160 a 260 cm a la derecha del eje central del tractor, y el sistema necesita 20 L/min de caudal de aceite hidráulico con al menos dos tomas; se recomiendan cuatro para la función del cilindro.",
+   "El sistema palpador está cubierto por 4 años de garantía y la parte mecánica por 1 año. Como opciones pueden añadirse más gradas de discos, cuchillas cortarraíces y un juego de arado."
+  ],
+  "features": [
+   "Chasis KDM1, grada de 4 discos KDM203, aporcador KDM201",
+   "Forma caballones alrededor de árboles y plantones",
+   "Palpador hidráulico que guía las herramientas alrededor de los troncos",
+   "Caudal de aceite hidráulico de 20 L/min",
+   "Alcance del brazo de 160–260 cm",
+   "Garantía de 4 años en el palpador y 1 año en la parte mecánica"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Incluye",
+    "Chasis KDM1, grada de 4 discos KDM203, aporcador KDM201"
+   ]
+  ]
+ },
+ "KDM104U6": {
+  "name": "EXTRA – Intercepas para frutales clásicos, olivares y pistachos: conjunto con 3 accesorios",
+  "short": "Conjunto intercepas EXTRA para frutales clásicos, olivares y pistachos: grada de 6 discos, cuchilla larga y aporcador de 4 cuerpos; alcance de 210–320 cm.",
+  "body": [
+   "Los frutales de plantación tradicional, los olivares y las plantaciones de pistacho tienen árboles de copa ancha que mantienen el tractor lejos del tronco. El intercepas EXTRA se fabrica con dimensiones especiales para trabajar bajo esas copas, con un brazo que alcanza de 210 a 320 cm a la derecha del eje central del tractor.",
+   "Este conjunto da a una sola máquina tres accesorios: la grada de 6 discos KDM207 para mullir el suelo, la cuchilla cortarraíces larga KDM205U para cortar las raíces de las malas hierbas y el aporcador de 4 cuerpos KDM2014 para arrimar tierra a los troncos. El palpador hidráulico guía cada herramienta alrededor de los árboles.",
+   "Las necesidades hidráulicas son 20 L/min de caudal de aceite y al menos dos tomas, con cuatro recomendadas para la función del cilindro. El sistema palpador tiene 4 años de garantía, y las piezas mecánicas, 1 año."
+  ],
+  "features": [
+   "Alcance del brazo de 210–320 cm",
+   "Grada de 6 discos KDM207 incluida",
+   "Cuchilla cortarraíces larga KDM205U incluida",
+   "Aporcador de 4 cuerpos KDM2014 incluido",
+   "Caudal de aceite hidráulico de 20 L/min",
+   "Garantía de 4 años en el palpador y 1 año en la parte mecánica"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "210–320 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Incluye",
+    "Chasis EXTRA, grada de 6 discos KDM207, cuchilla larga KDM205U, aporcador de 4 cuerpos KDM2014"
+   ]
+  ]
+ },
+ "KDM105U6": {
+  "name": "EXTRA – Intercepas de 6 discos para frutales clásicos, olivares y pistachos, con grada de discos",
+  "short": "Intercepas EXTRA con grada de 6 discos para frutales clásicos, olivares y pistachos. Alcanza 210–320 cm bajo copas anchas; hidráulica de 20 L/min.",
+  "body": [
+   "Bajo la copa ancha de un olivo o un pistachero, el tractor no puede acercarse al tronco. La versión EXTRA del intercepas con palpador lo resuelve con un brazo más largo, que alcanza de 210 a 320 cm a la derecha del eje central del tractor, y en esta configuración se entrega con la grada de 6 discos KDM207.",
+   "El palpador hidráulico dirige el tren de discos alrededor de cada tronco, de modo que el suelo puede mullirse en toda la fila. En el tractor, cuente con un caudal de aceite de 20 L/min y un mínimo de dos tomas hidráulicas, o cuatro si quiere usar la función del cilindro.",
+   "Como opción pueden montarse otros accesorios en la misma máquina: gradas de 3, 4 y 5 discos, aporcadores de 2, 3 y 4 cuerpos, cuchillas cortarraíces cortas y largas y un juego de arado. El sistema palpador tiene 4 años de garantía, y la parte mecánica, 1 año."
+  ],
+  "features": [
+   "Alcance del brazo de 210–320 cm",
+   "Grada de 6 discos KDM207 incluida",
+   "Para frutales clásicos, olivares y pistachos",
+   "Palpador hidráulico que guía los discos alrededor de los troncos",
+   "Caudal de aceite hidráulico de 20 L/min",
+   "Garantía de 4 años en el palpador y 1 año en la parte mecánica"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "210–320 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Incluye",
+    "Chasis EXTRA Eco, grada de 6 discos KDM207"
+   ]
+  ]
+ },
+ "KDM201": {
+  "name": "KDM201 – Aporcador de 2 cuerpos compatible con intercepas Eco",
+  "short": "Aporcador de 2 cuerpos KDM201 para el intercepas Eco con palpador. Arrima la tierra hacia la fila para formar un caballón en la base de árboles y plantones.",
+  "body": [
+   "Los cuerpos aporcadores arrastran la tierra hacia la fila y forman un caballón elevado alrededor de cada árbol o cepa. El KDM201 lleva dos de ellos y se monta en el intercepas Eco con palpador, que lo acciona y lo guía alrededor de troncos y postes.",
+   "Con dos cuerpos, es la opción compacta entre los accesorios aporcadores. Móntelo en lugar de la grada de discos cuando el suelo ya esté mullido y quiera aporcar la fila."
+  ],
+  "features": [
+   "Dos cuerpos aporcadores",
+   "Forma caballones en la fila",
+   "Se monta en el intercepas Eco con palpador",
+   "Guiado alrededor de los troncos por el palpador"
+  ],
+  "specs": [
+   [
+    "Cuerpos",
+    "2"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ]
+  ]
+ },
+ "KDM2013": {
+  "name": "KDM2013 – Aporcador de 3 cuerpos compatible con intercepas Eco",
+  "short": "Aporcador de 3 cuerpos KDM2013 para el intercepas Eco con palpador. Tres cuerpos llevan la tierra hacia la fila y la arriman alrededor de troncos y cepas.",
+  "body": [
+   "El KDM2013 es el accesorio aporcador de tres cuerpos para el intercepas Eco con palpador. Se conecta al intercepas y trabaja a través de él, de modo que el palpador guía los cuerpos aporcadores alrededor de cada tronco o poste.",
+   "Tres cuerpos desplazan la tierra hacia la fila y forman un caballón elevado alrededor de árboles o cepas en una sola pasada. Se sitúa entre las versiones de dos y cuatro cuerpos, para productores que quieren mover algo más de tierra que con la opción de dos cuerpos."
+  ],
+  "features": [
+   "Tres cuerpos aporcadores",
+   "Forma un caballón elevado alrededor de los troncos",
+   "Se conecta al intercepas Eco con palpador",
+   "Guiado alrededor de los troncos por el palpador"
+  ],
+  "specs": [
+   [
+    "Cuerpos",
+    "3"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ]
+  ]
+ },
+ "KDM2014": {
+  "name": "KDM2014 – Aporcador de 4 cuerpos compatible con intercepas Eco",
+  "short": "Aporcador de 4 cuerpos KDM2014 para el intercepas Eco con palpador, con cuatro cuerpos para formar un caballón ancho de tierra a lo largo de la fila de árboles.",
+  "body": [
+   "El KDM2014 lleva cuatro cuerpos aporcadores y se conecta al intercepas Eco con palpador, que lo acciona y lo guía alrededor de cada tronco. Arrastra la tierra hacia la fila y forma un caballón elevado alrededor de árboles y cepas.",
+   "Elija cuatro cuerpos cuando quiera un caballón más ancho en una sola pasada. Si basta con uno más pequeño, las versiones de dos y tres cuerpos hacen el mismo trabajo con menos cuerpos."
+  ],
+  "features": [
+   "Cuatro cuerpos aporcadores",
+   "Forma un caballón ancho en una sola pasada",
+   "Se conecta al intercepas Eco con palpador",
+   "Guiado alrededor de los troncos por el palpador"
+  ],
+  "specs": [
+   [
+    "Cuerpos",
+    "4"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ]
+  ]
+ },
+ "KDM202": {
+  "name": "KDM202 – Grada de 3 discos compatible con intercepas Eco",
+  "short": "Grada de 3 discos KDM202 para el intercepas Eco con palpador. Mulle el suelo de la fila y es muy utilizada en viñedos de plantación estrecha.",
+  "body": [
+   "La KDM202 es una grada de tres discos que trabaja con el intercepas Eco con palpador. Mulle el suelo de la franja entre cepas o árboles, mientras el palpador del intercepas la guía alrededor de cada tronco o poste.",
+   "Tres discos trabajan una franja más estrecha que los trenes más grandes, por eso este accesorio de laboreo es el preferido y muy utilizado en viñedos de plantación estrecha."
+  ],
+  "features": [
+   "Tren de grada de tres discos",
+   "Mulle el suelo de la fila",
+   "Muy utilizada en viñedos de plantación estrecha",
+   "Compatible con el intercepas Eco con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "3"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ],
+   [
+    "Uso",
+    "Viñedos de plantación estrecha"
+   ]
+  ]
+ },
+ "KDM203": {
+  "name": "KDM203 – Grada de 4 discos compatible con intercepas Eco",
+  "short": "Grada de 4 discos KDM203 para el intercepas Eco con palpador. Recomendada para frutales clásicos y semienanos y para viñedos con calles anchas.",
+  "body": [
+   "Sus cuatro discos hacen de la KDM203 la grada recomendada para frutales clásicos y semienanos y para viñedos con calles anchas. Se monta en el intercepas Eco con palpador y mulle el suelo de la fila de árboles.",
+   "El palpador hidráulico del intercepas desplaza el tren de discos alrededor de troncos y postes, de modo que la grada puede trabajar cerca de las plantas. Frente a la versión de tres discos, cubre una franja más ancha en cada pasada."
+  ],
+  "features": [
+   "Tren de grada de cuatro discos",
+   "Para frutales clásicos y semienanos",
+   "Adecuada para viñedos de calles anchas",
+   "Compatible con el intercepas Eco con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "4"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ],
+   [
+    "Uso",
+    "Frutales clásicos y semienanos y viñedos anchos"
+   ]
+  ]
+ },
+ "KDM204": {
+  "name": "KDM204 – Arado compatible con intercepas Eco",
+  "short": "Accesorio de arado KDM204 para el intercepas Eco con palpador. Hace un trabajo similar al de la grada de 3 discos, pero labra el suelo de la fila mucho más hondo.",
+  "body": [
+   "Cuando el suelo de la fila de árboles necesita una labor más profunda de la que dan los discos, el accesorio de arado KDM204 es la herramienta adecuada. Hace un trabajo similar al de la grada de tres discos, pero puede penetrar mucho más en el suelo.",
+   "Se conecta al intercepas Eco con palpador, cuyo palpador lo guía alrededor de troncos y postes, y puede alternarse con los accesorios de discos a medida que cambian las condiciones del suelo a lo largo del año."
+  ],
+  "features": [
+   "Cuerpo de arado para labrar la fila",
+   "Trabaja mucho más hondo que la grada de 3 discos",
+   "Compatible con el intercepas Eco con palpador",
+   "Guiado alrededor de los troncos por el palpador"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Cuerpo de arado"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ]
+  ]
+ },
+ "KDM205": {
+  "name": "KDM205 – Juego de cuchilla compatible con intercepas Eco",
+  "short": "Juego de cuchilla cortarraíces KDM205 para el intercepas Eco con palpador. Una cuchilla de longitud estándar que corta las malas hierbas justo bajo la superficie.",
+  "body": [
+   "No todas las pasadas necesitan voltear el suelo. El juego de cuchilla KDM205 se monta en el intercepas Eco con palpador y corta las raíces de las malas hierbas justo por debajo de la superficie, dejando el suelo prácticamente sin alterar.",
+   "Es una herramienta práctica para mantener limpia la fila entre labores más profundas, con el palpador guiando la cuchilla alrededor de cada tronco o poste. Para franjas más anchas existe una versión larga, la KDM205U."
+  ],
+  "features": [
+   "Cuchilla cortarraíces de longitud estándar",
+   "Corta las malas hierbas bajo la superficie",
+   "Mínima alteración del suelo",
+   "Compatible con el intercepas Eco con palpador"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Cuchilla cortarraíces, longitud estándar"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ]
+  ]
+ },
+ "KDM205U": {
+  "name": "KDM205U – Juego de cuchilla larga compatible con intercepas Eco",
+  "short": "Juego de cuchilla cortarraíces larga KDM205U para intercepas Eco y EXTRA con palpador. Corta las malas hierbas en una franja más ancha bajo árboles grandes.",
+  "body": [
+   "La KDM205U es la versión larga de la cuchilla cortarraíces para el intercepas Eco con palpador, y también sirve para el chasis EXTRA. Una cuchilla más larga cubre una franja más ancha en cada pasada, lo que ayuda bajo las copas anchas de los árboles de plantación tradicional.",
+   "Como la cuchilla estándar, corta las raíces de las malas hierbas justo por debajo de la superficie en lugar de voltear el suelo, por lo que es adecuada para mantener limpias las filas entre labores más profundas."
+  ],
+  "features": [
+   "Cuchilla cortarraíces larga",
+   "Cubre una franja más ancha por pasada",
+   "Compatible con los chasis Eco y EXTRA",
+   "Corta las malas hierbas con mínima alteración del suelo"
+  ],
+  "specs": [
+   [
+    "Tipo",
+    "Cuchilla cortarraíces, larga"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) y EXTRA con palpador"
+   ]
+  ]
+ },
+ "KDM206": {
+  "name": "KDM206 – Grada de 5 discos compatible con intercepas Eco",
+  "short": "Grada de 5 discos KDM206 para el intercepas Eco con palpador. Sus cinco discos mullen una franja de suelo más ancha en la fila de árboles en cada pasada.",
+  "body": [
+   "La KDM206 añade un quinto disco al tren, para los productores que quieren trabajar una franja de suelo más ancha en cada pasada. Se monta en el intercepas Eco con palpador, que la guía alrededor de troncos y postes con su palpador hidráulico.",
+   "Como los demás trenes de discos de la gama Eco, se monta en el mismo intercepas, de modo que una sola máquina puede llevar el número de discos que convenga a cada parcela."
+  ],
+  "features": [
+   "Tren de grada de cinco discos",
+   "Trabaja una franja ancha por pasada",
+   "Guiada alrededor de los troncos por el palpador hidráulico",
+   "Compatible con el intercepas Eco con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "5"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ],
+   [
+    "Uso",
+    "Frutales clásicos y viñedos de calles anchas"
+   ]
+  ]
+ },
+ "KDM207": {
+  "name": "KDM207 – Grada de 6 discos compatible con intercepas Eco",
+  "short": "Grada de 6 discos KDM207 para el intercepas Eco con palpador. Recomendada para frutales clásicos, olivares y viñedos de calles anchas.",
+  "body": [
+   "La KDM207 lleva seis discos y trabaja con el intercepas Eco con palpador: mulle una franja ancha de suelo en la fila mientras el palpador hidráulico la guía alrededor de cada tronco o poste.",
+   "Se recomienda para frutales clásicos y semienanos, viñedos de calles anchas y frutales y olivares de plantación tradicional, y también es adecuada para plantaciones de pistacho de copa ancha."
+  ],
+  "features": [
+   "Tren de grada de seis discos",
+   "Para frutales clásicos y olivares",
+   "Adecuada para plantaciones de pistacho de copa ancha",
+   "Compatible con el intercepas Eco con palpador"
+  ],
+  "specs": [
+   [
+    "Discos",
+    "6"
+   ],
+   [
+    "Compatible con",
+    "Intercepas Eco (KDM) con palpador"
+   ],
+   [
+    "Uso",
+    "Frutales clásicos, olivares y pistachos de copa ancha"
+   ]
+  ]
+ },
+ "KDM300": {
+  "name": "KDM300 – Barredora de ramas compatible con Roto y KM1",
+  "short": "Accesorio barredor de ramas KDM300 para portaherramientas ROTO y KM1. Saca la madera de poda de la fila de árboles con la hidráulica del tractor o de un chasis.",
+  "body": [
+   "Tras la poda, las ramas cortadas quedan bajo los árboles, donde es difícil llegar a ellas. El accesorio barredor de ramas KDM300 las barre fuera de la fila para que puedan recogerse o triturarse en la calle.",
+   "Es compatible con el ROTO y el KM1 y se acciona con la hidráulica del tractor o con un chasis portaherramientas equipado con distribuidor hidráulico."
+  ],
+  "features": [
+   "Barredora de ramas para la madera de poda",
+   "Compatible con ROTO y KM1",
+   "Funciona con la hidráulica del tractor",
+   "Compatible con chasis portaherramientas con distribuidor hidráulico"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor o chasis portaherramientas"
+   ],
+   [
+    "Compatible con",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM300EKO": {
+  "name": "KDM300EKO – Barredora de ramas compatible con Roto y KM1",
+  "short": "Accesorio barredor de ramas KDM300EKO, la versión Eco para ROTO y KM1. Saca la madera de poda de debajo de los árboles con la hidráulica del tractor o del chasis.",
+  "body": [
+   "El KDM300EKO es la versión Eco de la barredora de ramas KDM300. Hace el mismo trabajo: barre las ramas podadas de debajo de los árboles para que puedan recogerse o triturarse en la calle.",
+   "Es compatible con el ROTO y el KM1 y toma la potencia de la hidráulica del tractor o de un chasis portaherramientas equipado con distribuidor hidráulico."
+  ],
+  "features": [
+   "Versión Eco de la KDM300",
+   "Saca la madera de poda de la fila",
+   "Compatible con ROTO y KM1",
+   "Hidráulica del tractor o del chasis portaherramientas"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor o chasis portaherramientas"
+   ],
+   [
+    "Compatible con",
+    "ROTO, KM1"
+   ]
+  ]
+ },
+ "KDM500": {
+  "name": "Intercepas Eco con cuchilla escardadora",
+  "short": "Intercepas Eco con cuchilla escardadora. El palpador guía la cuchilla en torno a los troncos para cortar las malas hierbas de la fila; 20 L/min, brazo de 160–260 cm.",
+  "body": [
+   "Algunas filas solo necesitan escarda, no un laboreo completo. Este conjunto de intercepas Eco combina el chasis con palpador KDM1 con una cuchilla escardadora que corta las malas hierbas de la fila de árboles o cepas alterando poco el suelo.",
+   "El palpador hidráulico desplaza la cuchilla alrededor de cada tronco o poste, de modo que toda la fila puede escardarse cerca de las plantas. El brazo alcanza de 160 a 260 cm a la derecha del eje central del tractor. Su tractor debe suministrar 20 L/min de aceite a través de al menos dos tomas hidráulicas; se recomiendan cuatro para poder usar la función del cilindro.",
+   "Más adelante pueden añadirse otros accesorios: gradas de 3, 4 y 5 discos, aporcadores de 2 y 3 cuerpos, cuchillas cortarraíces cortas y largas y un juego de arado. El sistema palpador tiene 4 años de garantía, y la parte mecánica, 1 año."
+  ],
+  "features": [
+   "Chasis KDM1 con cuchilla escardadora",
+   "Corta las malas hierbas con mínima alteración del suelo",
+   "Palpador hidráulico que guía la cuchilla alrededor de los troncos",
+   "Caudal de aceite hidráulico de 20 L/min",
+   "Alcance del brazo de 160–260 cm",
+   "Garantía de 4 años en el palpador y 1 año en la parte mecánica"
+  ],
+  "specs": [
+   [
+    "Accionamiento",
+    "Hidráulica del tractor"
+   ],
+   [
+    "Caudal hidráulico",
+    "20 L/min"
+   ],
+   [
+    "Tomas hidráulicas",
+    "Mín. 2 (4 recomendadas para el cilindro de extensión)"
+   ],
+   [
+    "Alcance del brazo",
+    "160–260 cm a la derecha del centro del tractor"
+   ],
+   [
+    "Garantía",
+    "4 años la válvula hidráulica del palpador, 1 año la parte mecánica"
+   ],
+   [
+    "Incluye",
+    "Chasis KDM1, accesorio de cuchilla"
+   ]
+  ]
+ },
+ "KDM505": {
+  "name": "KDM505 – Chasis ligero para desbrozadora y barredora",
+  "short": "Chasis portaherramientas ligero KDM505 para accesorios de desbrozadora y barredora, con un solo cilindro. Una base sencilla para aperos laterales en frutales.",
+  "body": [
+   "El KDM505 es un chasis de tipo ligero diseñado para llevar accesorios de desbrozadora y barredora. Funciona con un solo cilindro, así que solo hay uno que manejar y mantener.",
+   "Elíjalo cuando el trabajo en su plantación sea desbrozar y barrer en lugar de labrar el suelo, y quiera un portaherramientas sencillo y ligero para esos accesorios en el lateral del tractor."
+  ],
+  "features": [
+   "Chasis portaherramientas de tipo ligero",
+   "Para accesorios de desbrozadora y barredora",
+   "Equipado con un solo cilindro",
+   "Construcción sencilla y ligera"
+  ],
+  "specs": [
+   [
+    "Cilindros",
+    "1"
+   ]
+  ]
+ }
+}

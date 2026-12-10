@@ -1,261 +1,1724 @@
 {
-"BOOST500Z": {"short": "Compact shell separator for cracked walnuts, almonds and hazelnuts. Blows empty shells away from kernels on 220 V; 0.14 kW, 125 × 50 × 60 cm.",
- "body": ["After cracking, kernels and shell pieces come out mixed. The Boost 500Z uses a controlled air stream to lift the light shells away, leaving the heavier kernel-in-shell and kernels behind.",
-  "Separation is most effective on hazelnuts (about 70–95%) and almonds (about 60–90%); with walnuts, where more kernel stays inside the shell, expect 20–40%. Small, quiet and cheap to run, it pairs with any of our crackers."],
- "features": ["Air separation of shells after cracking", "Works with walnuts, almonds, hazelnuts", "0.14 kW, 220 V", "Compact 125 × 50 × 60 cm"],
- "specs": [["Separation rate", "Hazelnut 70–95%, almond 60–90%, walnut 20–40%"], ["Motor power", "0.14 kW"], ["Power supply", "220 V single-phase"], ["Dimensions", "125 × 50 × 60 cm"]]},
-"BOOST1900E": {"short": "Empty and rotten walnut separator with brush feeder and adjustable airflow. Blows out light, empty and rotten nuts and shell fragments on 220 V.",
- "body": ["Empty and rotten walnuts weigh less than good ones. The Boost 1900E feeds walnuts evenly with a brush roller into a rising air stream; light nuts and shell fragments are blown out, full walnuts drop through.",
-  "An electronic drive lets you fine-tune the airflow for your variety and moisture, so you remove the bad nuts without losing good ones."],
- "features": ["Removes empty and rotten walnuts", "Brush feeder for an even flow", "Electronic airflow control", "220 V household power"],
- "specs": [["Separation principle", "Air stream, by weight difference"], ["Feeding", "Balanced brush feeder"], ["Airflow control", "Electronic drive"], ["Power supply", "220 V single-phase"], ["Protection", "Motor protection"]]},
-"BOOST1900Z": {"short": "High-accuracy empty and rotten walnut separator, 500–700 kg per hour. Belt feed and adjustable airflow on 220 V.",
- "body": ["The Boost 1900Z separates empty, half-filled and rotten walnuts and loose shell fragments with high accuracy. A built-in conveyor belt feeds a steady layer of walnuts into the air channel, and the airflow is set precisely to your crop.",
-  "Removing bad nuts before drying saves energy and space in the dryer and raises the value of the finished lot. Capacity is 500–700 kg per hour."],
- "features": ["500–700 kg/h", "High separation accuracy", "Built-in feed conveyor", "Adjustable airflow, 220 V"],
- "specs": [["Capacity", "500–700 kg/h"], ["Separation principle", "Air stream, by weight difference"], ["Feeding", "Built-in conveyor belt"], ["Airflow control", "Precise adjustment"], ["Power supply", "220 V single-phase"], ["Protection", "Motor protection"]]},
-"BOOST3200Z": {"short": "Professional empty and rotten walnut separator for processing lines. Belt-fed, precise airflow, 380 V three-phase.",
- "body": ["The Boost 3200Z is the plant-scale air separator. It takes walnuts straight from the huller or washer on its built-in conveyor and removes empty, rotten and half-filled nuts before they reach the dryer.",
-  "Precise airflow adjustment keeps losses of good nuts to a minimum. Three-phase power and motor protection suit continuous operation in a processing line."],
- "features": ["Plant-scale empty-nut separation", "Built-in feed conveyor", "Precise airflow adjustment", "380 V three-phase"],
- "specs": [["Separation principle", "Air stream, by weight difference"], ["Feeding", "Built-in conveyor belt"], ["Airflow control", "Precise adjustment"], ["Power supply", "380 V three-phase"], ["Protection", "Motor protection"]]},
-"BOOST5100Z": {"short": "High-capacity empty and rotten walnut separator, 2,000–3,000 kg per hour. 5.5 kW, electronic fan control, for continuous processing plants.",
- "body": ["The Boost 5100Z is built for large walnut plants running continuous lines. It removes empty and rotten nuts at 2,000 to 3,000 kg per hour, keeping up with high-capacity hullers and dryers.",
-  "A 5.5 kW motor drives the fan, and an electronic drive sets the airflow precisely."],
- "features": ["2,000–3,000 kg/h", "5.5 kW motor", "Electronic fan control", "For continuous lines, 380 V"],
- "specs": [["Capacity", "2,000–3,000 kg/h"], ["Motor power", "5.5 kW"], ["Fan control", "Electronic drive"], ["Power supply", "380 V three-phase"], ["Use", "Walnut processing plants"]]},
-"B130": {"short": "Walnut grading machine sorting in-shell walnuts into three sizes: small, medium and jumbo. 200–300 kg per hour, crates included.",
- "body": ["Graded walnuts sell for more than mixed lots. The B130 sorts in-shell walnuts through two drum sections with 30 mm and 35 mm holes into three sizes: small, medium and jumbo.",
-  "It handles 200–300 kg per hour on 220 V and comes with three plastic collection crates."],
- "features": ["3 sizes: small, medium, jumbo", "30 mm and 35 mm drum holes", "200–300 kg/h", "3 collection crates included"],
- "specs": [["Sizes", "3"], ["Hole diameters", "30 mm and 35 mm"], ["Drum length", "130 cm"], ["Capacity", "200–300 kg/h"], ["Power supply", "220 V single-phase"], ["In the box", "Grader and 3 plastic crates"]]},
-"B130E": {"short": "Walnut size grader, 2 + 1 sizes, 200–300 kg per hour. Same machine as the B130, supplied without collection crates.",
- "body": ["The B130E grades in-shell walnuts into small, medium and jumbo sizes through 30 mm and 35 mm holes in a 130 cm drum.",
-  "It is the economical version of the B130 for buyers who already have their own crates."],
- "features": ["3 sizes", "30 mm and 35 mm holes", "200–300 kg/h", "Crates not included"],
- "specs": [["Sizes", "3"], ["Hole diameters", "30 mm and 35 mm"], ["Drum length", "130 cm"], ["Capacity", "200–300 kg/h"], ["Power supply", "220 V single-phase"]]},
-"B130F": {"short": "Hazelnut grading machine sorting in-shell hazelnuts into three sizes through 16 mm and 18 mm holes. 300–400 kg per hour.",
- "body": ["The hazelnut version of the B130 uses 16 mm and 18 mm drum holes to split in-shell hazelnuts into small, medium and large. Uniform sizes crack more evenly and sell at better prices.",
-  "Capacity is 300 to 400 kg per hour; three plastic crates are included."],
- "features": ["For in-shell hazelnuts", "16 mm and 18 mm holes", "300–400 kg/h", "3 crates included"],
- "specs": [["Sizes", "3"], ["Hole diameters", "16 mm and 18 mm"], ["Drum length", "130 cm"], ["Capacity", "300–400 kg/h"], ["In the box", "Grader and 3 plastic crates"]]},
-"C200E": {"short": "Drum walnut grader with electronic speed control, 800–1,000 kg per hour. Sorts in-shell walnuts into three calibres.",
- "body": ["The C200E calibrates in-shell walnuts into three sizes in a 65 × 190 cm drum. An electronic drive sets the drum speed, so you can trade throughput for accuracy depending on the lot.",
-  "At 800–1,000 kg per hour it fits farms and small plants; other hole sizes can be made to order."],
- "features": ["800–1,000 kg/h", "3 calibres", "Electronic variable speed", "Torque control, 220 V"],
- "specs": [["Capacity", "800–1,000 kg/h"], ["Sizes", "3"], ["Drum", "65 cm diameter × 190 cm"], ["Machine length", "230 cm"], ["Speed control", "Electronic drive"], ["Power supply", "220 V single-phase"]]},
-"C200EXL": {"short": "Large drum walnut grader, 1,500–1,800 kg per hour. 80 × 250 cm drum, electronic speed control, three calibres.",
- "body": ["The XL version of the C200E has a bigger 80 × 250 cm drum for almost twice the throughput: 1,500 to 1,800 kg of walnuts per hour, with the same sorting accuracy.",
-  "Electronic speed control and torque protection run on 220 V."],
- "features": ["1,500–1,800 kg/h", "80 × 250 cm drum", "3 calibres", "Electronic speed, 220 V"],
- "specs": [["Capacity", "1,500–1,800 kg/h"], ["Sizes", "3"], ["Drum", "80 cm diameter × 250 cm"], ["Machine length", "280 cm"], ["Speed control", "Electronic drive"], ["Power supply", "220 V single-phase"]]},
-"C300E": {"short": "Four-calibre drum walnut grader for processing lines, 750–1,000 kg per hour. 340 cm long, 220 V.",
- "body": ["The C300E sorts in-shell walnuts into four sizes instead of three, for buyers and export markets that ask for finer calibration.",
-  "It handles 750–1,000 kg per hour and is often fed by the KB150 conveyor in a processing line. Custom hole sizes are available on request."],
- "features": ["4 calibres", "750–1,000 kg/h", "Fits processing lines", "220 V household power"],
- "specs": [["Sizes", "4"], ["Capacity", "750–1,000 kg/h"], ["Machine length", "340 cm"], ["Power supply", "220 V single-phase"], ["Feeder", "KB150 (optional)"]]},
-"SET1900Z": {"short": "Walnut sorting and grading set: Boost 1900Z empty-nut separator plus C200E three-calibre drum grader.",
- "body": ["This set covers the two cleaning steps after hulling. The Boost 1900Z removes empty and rotten walnuts by air; the C200E then grades the good nuts into three sizes.",
-  "Both run on 220 V (380 V on request) and come with motor protection."],
- "features": ["Boost 1900Z separator", "C200E grader with variable speed", "Set price below single prices", "220 V, 380 V optional"],
- "specs": [["Separator", "Boost 1900Z, belt-fed, adjustable airflow"], ["Grader", "C200E, 3 calibres, electronic speed"], ["Power supply", "220 V (380 V optional)"]]},
-"SET002": {"short": "Professional walnut cleaning set: Boost 3200Z empty-nut separator plus C200E drum grader.",
- "body": ["The SET002 combines the professional Boost 3200Z air separator with the C200E variable-speed grader for farms and small plants with larger volumes.",
-  "Empty and rotten nuts are removed first; the good walnuts are then sorted into three calibres."],
- "features": ["Boost 3200Z professional separator", "C200E grader", "Set price below single prices", "220 V, 380 V optional"],
- "specs": [["Separator", "Boost 3200Z, belt-fed, precise airflow"], ["Grader", "C200E, 3 calibres, electronic speed"], ["Power supply", "220 V (380 V optional)"]]},
-"SET003": {"short": "Walnut cleaning line: Boost 1900Z separator, KB150 feed conveyor and C200E grader working as one flow.",
- "body": ["The SET003 adds the KB150 conveyor between separator and grader, so good walnuts travel straight from the Boost 1900Z into the C200E without manual handling.",
-  "A steady feed also improves grading accuracy. The conveyor height is adjustable."],
- "features": ["Separator, conveyor and grader", "No manual transfer", "Height-adjustable conveyor", "220 V, 380 V optional"],
- "specs": [["Separator", "Boost 1900Z"], ["Conveyor", "KB150, height adjustable"], ["Grader", "C200E, 3 calibres"], ["Power supply", "220 V (380 V optional)"]]},
-"KDA1500": {"short": "Branch and leaf separator for walnut and almond plants. Removes leaves and twigs from the harvest before hulling. 380 V, 220 V optional.",
- "body": ["Shaken and swept walnuts and almonds reach the plant mixed with leaves and twigs. The KDA1500 cleans this debris out at intake, so the huller and dryer only process nuts.",
-  "It runs on 380 V three-phase power, with a 220 V version on request."],
- "features": ["Removes leaves and twigs", "For walnut and almond intake", "Protects hullers and dryers", "380 V, 220 V optional"],
- "specs": [["Use", "Walnut and almond intake cleaning"], ["Power supply", "380 V three-phase (220 V optional)"]]},
-"KDA1500-1": {"short": "Almond leaf blower separator. Blows leaves and light debris out of harvested almonds at plant intake. 380 V, 220 V optional.",
- "body": ["The BYS500 uses an air stream to separate leaves and light debris from freshly harvested almonds before hulling.",
-  "Cleaner intake means less wear on the huller and a cleaner final product."],
- "features": ["Air separation of leaves", "For almond intake", "Protects downstream machines", "380 V, 220 V optional"],
- "specs": [["Use", "Almond intake cleaning"], ["Power supply", "380 V three-phase (220 V optional)"]]},
-"C3": {"short": "Hand-operated nut cracker for walnuts, almonds, hazelnuts and apricot kernels. A lever multiplies your force so kernels come out whole.",
- "body": ["The Taskiran C3 uses a lever mechanism that multiplies hand pressure many times over, cracking even hard almonds and apricot kernels with little effort.",
-  "Pressure is applied evenly, so kernels come out whole instead of crushed. Ideal for kitchens, farm shops and bakeries."],
- "features": ["Lever action, little effort", "Whole kernels", "Walnut, almond, hazelnut, apricot kernel", "No power needed"],
- "specs": [["Operation", "Manual lever"], ["Crops", "Walnut, almond, hazelnut, apricot kernel"]]},
-"C3A": {"short": "Taskiran lever nut cracker on a wooden base. Cracks walnuts, almonds, hazelnuts and apricot kernels without damaging the kernel.",
- "body": ["The C3A is the Taskiran lever cracker mounted on a solid wooden base, so it stays put on the table while you work through a bowl of nuts.",
-  "The lever multiplies hand force for clean, whole kernels from even the hardest shells."],
- "features": ["Wooden base for stability", "Lever action", "Whole kernels", "No power needed"],
- "specs": [["Operation", "Manual lever"], ["Base", "Wood"], ["Crops", "Walnut, almond, hazelnut, apricot kernel"]]},
-"C1": {"short": "Precision vertical nut cracker with steel teeth and wooden base. For walnuts, almonds, hazelnuts and apricot kernels.",
- "body": ["The C1 cracks nuts vertically with hardened steel teeth, giving fine control over how far the shell opens. That precision keeps walnut halves intact and frees almond kernels cleanly.",
-  "A wooden base is included."],
- "features": ["Precision vertical cracking", "Steel teeth", "Wooden base included", "No power needed"],
- "specs": [["Operation", "Manual, vertical"], ["Base", "Wood, included"], ["Crops", "Walnut, almond, hazelnut, apricot kernel"]]},
-"C1E": {"short": "Precision vertical nut cracker with steel teeth, without bench. Fits your own worktop for walnuts, almonds and hazelnuts.",
- "body": ["The C1E is the C1 precision cracker supplied without its wooden base, for users who want to fix it to their own bench or worktop.",
-  "Steel teeth and a vertical action crack hard shells while keeping kernels whole."],
- "features": ["Precision vertical cracking", "Steel teeth", "Mount on your own bench", "No power needed"],
- "specs": [["Operation", "Manual, vertical"], ["Base", "Not included"], ["Crops", "Walnut, almond, hazelnut, apricot kernel"]]},
-"C10": {"short": "Manual disc nut cracker for home use and small growers. 70–90% whole walnut halves on uniform varieties such as Chandler.",
- "body": ["Turn the handle and nuts pass between two discs set to the gap you choose. On well-sized walnut varieties such as Chandler, 70 to 90% of kernels come out as whole halves.",
-  "Compact (16 × 13 × 38 cm, 4 kg) and power-free."],
- "features": ["Disc cracking system", "70–90% whole halves on uniform walnuts", "Adjustable gap", "No power needed"],
- "specs": [["Operation", "Manual crank, disc system"], ["Dimensions", "16 × 13 × 38 cm (without handle)"], ["Weight", "4 kg"], ["Crops", "Walnut, almond, hazelnut"]]},
-"C10P": {"short": "Electric disc nut cracker for home and small growers. Two-way motor, no pre-grading needed, 220 V.",
- "body": ["The C10 PRO adds a motor to the disc cracker. It can run in both directions, which helps clear the occasional jammed nut without stopping work.",
-  "It handles walnuts, almonds and hazelnuts on 220 V; size 16 × 24 × 38 cm, 4 kg."],
- "features": ["Electric disc system", "Runs in both directions", "No pre-grading needed", "220 V"],
- "specs": [["Operation", "Electric, disc system, two-way"], ["Power supply", "220 V single-phase"], ["Dimensions", "16 × 24 × 38 cm"], ["Weight", "4 kg"]]},
-"C25P": {"short": "Electric disc nut cracker with a quiet 250 W motor. Cracks 40–70 kg of walnuts, almonds or hazelnuts per hour, no grading needed.",
- "body": ["The C25 PRO is the stronger version of the C10 PRO, with a quiet 0.25 kW motor that is suitable for indoor use. Unsorted nuts can go straight in.",
-  "Capacity is 40–70 kg per hour. Size 30 × 45 × 60 cm, 20 kg."],
- "features": ["40–70 kg/h", "Quiet 0.25 kW motor", "No pre-grading needed", "220 V"],
- "specs": [["Capacity", "40–70 kg/h (depends on the crop)"], ["Motor power", "0.25 kW"], ["Power supply", "220 V single-phase"], ["Dimensions", "30 × 45 × 60 cm"], ["Weight", "20 kg"]]},
-"CKK45": {"short": "Compact electric walnut and hazelnut cracker, 60–80 kg per hour. Two speeds, high-torque quiet motor, fits on a kitchen worktop.",
- "body": ["The CKK45 is small enough for a kitchen or shop counter (40 × 22 × 16 cm) yet cracks 60 to 80 kg of walnuts per hour.",
-  "A quiet, high-torque motor with two speed settings handles hard-shelled walnuts and hazelnuts."],
- "features": ["60–80 kg/h", "2 speed settings", "Quiet high-torque motor", "40 × 22 × 16 cm"],
- "specs": [["Capacity", "60–80 kg/h walnuts"], ["Speeds", "2"], ["Power supply", "220 V single-phase"], ["Dimensions", "40 × 22 × 16 cm"]]},
-"CKK50": {"short": "Electric walnut and hazelnut cracker with an industrial motor and single crushing roller. Fine crack adjustment for small and mid-size businesses.",
- "body": ["The CKK50 is built for bakeries, nut traders and farms that crack every week. An industrial motor turns a single cracking roller, and the gap can be set finely for walnuts or hazelnuts.",
-  "Food-safe paint and stainless steel parts where the crop touches the machine."],
- "features": ["Industrial motor", "Fine crack adjustment", "Walnut and hazelnut", "Food-safe paint and stainless steel"],
- "specs": [["Cracking system", "Single roller, adjustable"], ["Power supply", "220 V single-phase"], ["Materials", "Food-safe paint, stainless steel"]]},
-"CKK100": {"short": "High-capacity electric walnut cracker for bakeries and wholesalers. Around 80% whole kernel halves, food-safe stainless parts.",
- "body": ["The CKK100 is a favourite of baklava makers, walnut wholesalers and other businesses that crack large quantities. It is simple to run and gives about 80% whole kernel halves.",
-  "Runs on 220 V; food-contact parts are stainless steel."],
- "features": ["High capacity", "About 80% whole halves", "Stainless food-contact parts", "220 V"],
- "specs": [["Whole-half rate", "About 80%"], ["Power supply", "220 V single-phase"], ["Materials", "Food-safe paint, stainless steel"]]},
-"CKK200": {"short": "Walnut and hazelnut cracker with built-in size grading. Sorts nuts by size before cracking for 80–95% whole walnut halves.",
- "body": ["Cracking works best when every nut in the gap is the same size. The CKK200 has a grading cylinder that sorts nuts by size first and sends each size to its own cracking setting.",
-  "The result is 80 to 95% whole walnut halves, the highest yield in our electric cracker range."],
- "features": ["Built-in size grading", "80–95% whole walnut halves", "Walnut and hazelnut", "220 V"],
- "specs": [["Whole-half rate", "80–95% (walnut)"], ["Grading", "Built-in grading cylinder"], ["Power supply", "220 V single-phase"], ["Materials", "Food-safe paint, stainless steel"]]},
-"CKK300": {"short": "Three-lane impact walnut cracker, about 100 kg per hour. No pre-grading needed; protects kernel halves.",
- "body": ["The CKK300 cracks walnuts with controlled impacts across three lanes instead of squeezing them, so it copes with mixed sizes and keeps kernel halves intact.",
-  "Crack intensity is adjustable; average throughput is about 100 kg per hour on 220 V."],
- "features": ["Impact cracking, 3 lanes", "About 100 kg/h", "No pre-grading needed", "Adjustable crack level"],
- "specs": [["Capacity", "About 100 kg/h"], ["Cracking system", "Impact, 3 lanes"], ["Power supply", "220 V single-phase"], ["Materials", "Food-safe paint, metal and plastic"]]},
-"MLT50": {"short": "Conical nut cracker for walnuts, hazelnuts, almonds and apricot kernels. 250–450 kg per hour, 1.2 kW, 220 V or 380 V.",
- "body": ["The Multicracker50 uses a conical cracking system that adapts to different nut sizes, making it one of the most versatile crackers we build: walnuts, hazelnuts, almonds and apricot kernels.",
-  "Capacity is 250 to 450 kg per hour, enough for professional processors. The 72 cm outlet height lets crates or a conveyor sit underneath."],
- "features": ["250–450 kg/h", "Conical cracking for many crops", "1.2 kW, 220 V or 380 V", "72 cm outlet height"],
- "specs": [["Capacity", "250–450 kg/h (depends on the crop)"], ["Cracking system", "Conical"], ["Motor power", "1.2 kW"], ["Power supply", "220 V or 380 V (optional)"], ["Footprint", "105 × 65 cm"], ["Outlet height", "72 cm"]]},
-"FAN80": {"short": "Hazelnut cracker with shell separation fan. Adjustable crack size; separates 30–60% of kernels automatically.",
- "body": ["The FAN80 cracks hazelnuts and immediately blows the shells away with a built-in fan. Depending on the variety, 30 to 60% of kernels come out already separated, cutting manual sorting.",
-  "Crack size is adjustable; food-contact parts are stainless steel."],
- "features": ["Cracks and separates in one pass", "30–60% kernels separated", "Adjustable crack size", "220 V"],
- "specs": [["Kernel separation", "30–60% (depends on variety)"], ["Power supply", "220 V single-phase"], ["Materials", "Food-safe paint, stainless steel"]]},
-"TE1": {"short": "Vibrating single-lane sieve that separates kernels from shells after cracking. 12 V vibration motor, fits our walnut and hazelnut crackers.",
- "body": ["The TE1 sits under a cracker and shakes the cracked mix along a sieve, separating fine shell from kernels so less needs to be picked by hand.",
-  "It uses a 12 V vibration motor and works with the CKK45, CKK50, CKK300, C10 and Boost 500Z."],
- "features": ["Vibrating sieve", "12 V vibration motor", "Fits our crackers", "220 V adapter"],
- "specs": [["Type", "Single-lane vibrating sieve"], ["Motor", "12 V vibration motor"], ["Power supply", "220 V"], ["Compatible with", "CKK45, CKK50, CKK300, C10, Boost 500Z"]]},
-"CFSET": {"short": "Two-machine nut cracking set: C25 PRO electric cracker plus Boost 500Z shell separator. For small processors and home use.",
- "body": ["Crack walnuts, almonds or hazelnuts with the C25 PRO, then send the mix through the Boost 500Z to blow the shells away.",
-  "The set runs on 220 V (380 V optional) and fits in a 66 × 214 × 172 cm space."],
- "features": ["C25 PRO cracker", "Boost 500Z separator", "Set price below single prices", "220 V, 380 V optional"],
- "specs": [["Cracker", "C25 PRO, disc system, 40–70 kg/h"], ["Separator", "Boost 500Z"], ["Power supply", "220 V (380 V optional)"], ["Space needed", "66 × 214 × 172 cm"]]},
-"CBFSET1": {"short": "Three-machine nut cracking set: C25 PRO cracker, TE1 vibrating sieve and Boost 500Z shell separator.",
- "body": ["The CBFSET1 adds the TE1 vibrating sieve between cracker and separator, so fine shell is removed before the air separation step. Cleaner kernels, less hand picking.",
-  "Ideal for small and mid-size processors cracking walnuts, almonds and hazelnuts."],
- "features": ["Cracker, sieve and separator", "Cleaner kernels", "Set price below single prices", "220 V, 380 V optional"],
- "specs": [["Cracker", "C25 PRO"], ["Sieve", "TE1 vibrating track"], ["Separator", "Boost 500Z"], ["Power supply", "220 V (380 V optional)"], ["Space needed", "66 × 214 × 172 cm"]]},
-"CKA300": {"short": "Walnut kernel and shell separator with vibrating sieves and fan. Separates and sizes kernels after cracking, 380 V.",
- "body": ["The CKA300 takes the cracked mix from the cracker and separates kernels from shell and dust using vibrating sieves combined with a fan. Kernels are also sized as they pass the sieves.",
-  "It is designed to work after the CKK300 or C25 PRO crackers."],
- "features": ["Vibrating sieves plus fan", "Separates and sizes kernels", "Removes dust", "380 V three-phase"],
- "specs": [["Separation", "Vibrating sieves and fan"], ["Power supply", "380 V three-phase"], ["Recommended with", "CKK300, C25 PRO"]]},
-"CKAPRO1": {"short": "Walnut cracking line: CKK300 impact cracker, Boost 500Z shell separator and CKA300 kernel separator. About 100 kg per hour.",
- "body": ["The CKAPRO1 is a complete cracking station. The CKK300 cracks unsorted walnuts, the Boost 500Z removes empty shells, and the CKA300 separates and sizes the kernels.",
-  "Capacity is about 100 kg per hour on 380 V."],
- "features": ["3-machine cracking line", "No pre-grading needed", "Kernel separation and sizing", "380 V three-phase"],
- "specs": [["Capacity", "About 100 kg/h"], ["Machines", "CKK300, Boost 500Z, CKA300"], ["Power supply", "380 V three-phase"]]},
-"CKAPRO2": {"short": "Four-machine walnut cracking line with second-pass cracker. CKK300, C25 PRO, Boost 500Z and CKA300, about 100 kg per hour.",
- "body": ["CKAPRO2 extends the CKAPRO1 with a C25 PRO disc cracker for nuts that need a second pass. Cracking, shell removal and kernel sorting all happen in one line.",
-  "Capacity is about 100 kg per hour on 380 V."],
- "features": ["4-machine line", "Second-pass cracker included", "Kernel separation and sizing", "380 V three-phase"],
- "specs": [["Capacity", "About 100 kg/h"], ["Machines", "CKK300, C25 PRO, Boost 500Z, CKA300"], ["Power supply", "380 V three-phase"]]},
-"BFK200": {"short": "Almond cracking and shell separation line with conical cracker. About 200 kg of kernels per hour, 85–97% whole.",
- "body": ["The BFK200 cracks almonds with a gentle conical cracker and separates kernels from shells automatically, handling up to about 98% of the work without hands.",
-  "Output is about 200 kg of almond kernels per hour, with 85 to 97% whole depending on the variety. 380 V."],
- "features": ["About 200 kg kernels/h", "85–97% whole kernels", "Conical cracker", "Automatic separation"],
- "specs": [["Capacity", "About 200 kg almond kernels/h"], ["Whole kernel rate", "85–97% (depends on variety)"], ["Cracking system", "Conical"], ["Power supply", "380 V"]]},
-"cikcik": {"short": "Cikcik hand tool for picking walnut kernels cleanly out of cracked shells.",
- "body": ["A small, sturdy pick for prising walnut kernels out of cracked shells in one piece. Handy at the end of any cracking job, at home or at a sorting table."],
- "features": ["Removes kernels in one piece", "Small and sturdy"],
- "specs": [["Use", "Walnut kernel extraction"]]},
-"KB150": {"short": "2 m grader feed conveyor for C200E and C300E walnut graders. Steady feed improves grading accuracy; manual height adjustment.",
- "body": ["Graders sort best when walnuts arrive at a constant rate. The KB150 feeds the C200E or C300E evenly, raising accuracy and throughput.",
-  "2 m PVC belt, manual height adjustment, 220 V."],
- "features": ["Even feed for graders", "2 m PVC belt", "Manual height adjustment", "220 V"],
- "specs": [["Length", "2 m"], ["Belt", "PVC"], ["Compatible with", "C200E, C300E"], ["Height", "Manually adjustable"], ["Power supply", "220 V single-phase"]]},
-"KB250": {"short": "2.5 m feed conveyor with wide hopper for Magnum 2 and Magnum 3 horizontal walnut hullers.",
- "body": ["The KB250 takes walnuts from a wide intake hopper and feeds them steadily into a Magnum horizontal huller. It is light and on wheels, so it can be repositioned easily.",
-  "2.5 m PVC belt, 220 V."],
- "features": ["Wide intake hopper", "2.5 m PVC belt", "On wheels", "220 V"],
- "specs": [["Length", "2.5 m"], ["Belt", "PVC"], ["Compatible with", "Magnum 2, Magnum 3"], ["Power supply", "220 V single-phase"]]},
-"KB300": {"short": "3 m three-lane inspection conveyor for sorting hulled walnuts by eye. One main and two side lanes, speed adjustable.",
- "body": ["After hulling, workers stand along the KB300 and pick out rotten or broken walnuts. The main lane carries the flow, and the two side lanes take rejects and nuts that need re-hulling.",
-  "Adjustable speed and motor protection; designed to follow the Magnum 2 and Magnum 3."],
- "features": ["3 lanes: 1 main, 2 side", "Adjustable speed", "3 m length", "220 V"],
- "specs": [["Length", "3 m"], ["Lanes", "1 main, 2 side"], ["Speed", "Adjustable"], ["Compatible with", "Magnum 2, Magnum 3"], ["Power supply", "220 V single-phase"]]},
-"KB800": {"short": "8 m distribution conveyor for feeding several MX25 multi-layer dryers. Pneumatic gates, PVC belt.",
- "body": ["When a plant runs more than one MX25 dryer, the KB800 is mounted above them and distributes walnuts into each one through pneumatically operated gates.",
-  "8 m PVC belt; 220 V or 380 V."],
- "features": ["Feeds several MX25 dryers", "Pneumatic gates", "8 m PVC belt", "220 V or 380 V"],
- "specs": [["Length", "8 m"], ["Belt", "PVC"], ["Gates", "Pneumatic, open/close"], ["Compatible with", "MX25E, MX25P"], ["Power supply", "220 V or 380 V"]]},
-"MX25K": {"short": "6.5 m feed conveyor with speed control for MX25 multi-layer walnut dryers.",
- "body": ["The MX25K lifts walnuts into the top floor of an MX25E or MX25P dryer. Variable speed lets you match the feed rate to the dryer.",
-  "6.5 m PVC belt; 220 V or 380 V."],
- "features": ["Feeds MX25 dryers", "Variable speed", "6.5 m PVC belt", "220 V or 380 V"],
- "specs": [["Length", "6.5 m"], ["Belt", "PVC"], ["Speed", "Adjustable"], ["Compatible with", "MX25E, MX25P"], ["Power supply", "220 V or 380 V"]]},
-"MX25KEKO": {"short": "Economical 6.5 m feed conveyor for MX25 multi-layer walnut dryers, fixed speed.",
- "body": ["The Eco version of the MX25K feeds MX25E and MX25P dryers at a fixed speed, for plants that do not need speed control.",
-  "6.5 m PVC belt; 220 V or 380 V."],
- "features": ["Feeds MX25 dryers", "Fixed speed", "6.5 m PVC belt", "Lower cost"],
- "specs": [["Length", "6.5 m"], ["Belt", "PVC"], ["Compatible with", "MX25E, MX25P"], ["Power supply", "220 V or 380 V"]]},
-"NUTMEC1": {"short": "6.5 m discharge conveyor under two silo dryers. Empties two 5200 or 6500 series dryers and carries nuts on to the separator.",
- "body": ["The NUTMEC1 runs under a pair of silo dryers and empties both onto one modular belt, which can deliver straight into a Boost 1900Z separator.",
-  "On braked wheels; fixed speed, variable speed optional; 220 V or 380 V."],
- "features": ["Empties two dryers", "6.5 m modular belt", "Braked wheels", "Variable speed optional"],
- "specs": [["Length", "6.5 m"], ["Belt", "Modular"], ["Compatible with", "5200 and 6500 series dryers"], ["Mobility", "Braked wheels"], ["Power supply", "220 V or 380 V"]]},
-"NUTMEC2": {"short": "2.5 m discharge conveyor under one silo dryer, for 5200 and 6500 series dryers.",
- "body": ["The single-dryer version of the NUTMEC1. It empties one 5200 or 6500 series dryer onto a modular belt and carries the nuts on to the next machine.",
-  "On braked wheels; 220 V or 380 V."],
- "features": ["Empties one dryer", "2.5 m modular belt", "Braked wheels", "Variable speed optional"],
- "specs": [["Length", "2.5 m"], ["Belt", "Modular"], ["Compatible with", "5200 and 6500 series dryers"], ["Mobility", "Braked wheels"], ["Power supply", "220 V or 380 V"]]},
-"SBK2": {"short": "5 m distribution conveyor for loading several silo dryers or storage bins, with electric gates.",
- "body": ["The SBK2 runs above a row of silo dryers or storage bins and drops nuts into each through electrically operated gates.",
-  "Compatible with 2600, 5200 and 6500 series dryers; 5 m PVC belt; 220 V or 380 V."],
- "features": ["Loads several dryers or bins", "Electric gates", "5 m PVC belt", "220 V or 380 V"],
- "specs": [["Length", "5 m"], ["Belt", "PVC"], ["Gates", "Electric actuator"], ["Compatible with", "2600, 5200, 6500 series dryers"], ["Power supply", "220 V or 380 V"]]},
-"NUTMEC5": {"short": "Inclined conveyor for loading and unloading 2600, 5200 and 5500 series silo dryers. One person can move it.",
- "body": ["The NUTMEC5 fills a silo dryer from ground level and, turned around, carries the dried nuts back out. Its balanced frame lets one person reposition it.",
-  "Easy belt tensioning and motor protection; 220 V."],
- "features": ["Loads and unloads dryers", "Moved by one person", "Easy belt tensioning", "220 V"],
- "specs": [["Compatible with", "2600, 5200, 5500 series dryers"], ["Power supply", "220 V single-phase"], ["Protection", "Motor protection"]]},
-"NUTMEC7K": {"short": "5 m height-adjustable PVC conveyor for loading and unloading 2600 to 6500 series silo dryers.",
- "body": ["The NUTMEC7K adds easy height adjustment, so the same conveyor can fill dryers of different heights or feed sacks and trailers.",
-  "5 m PVC belt, easy tensioning, 220 V."],
- "features": ["Height adjustable", "5 m PVC belt", "Fits 2600–6500 series dryers", "220 V"],
- "specs": [["Length", "5 m"], ["Belt", "PVC"], ["Height", "Easily adjustable"], ["Compatible with", "2600, 5200, 5500, 6500 series dryers"], ["Power supply", "220 V single-phase"]]},
-"NutmecS24": {"short": "2,600 L perforated nut bin on wheels for buffering and moving wet walnuts and almonds between machines.",
- "body": ["The NutmecS24 holds 2,600 litres of nuts between processing steps. Perforated walls and floor let water drain from freshly washed walnuts.",
-  "It rolls on wheels, so one worker can move a full bin around the plant."],
- "features": ["2,600 L", "Perforated for drainage", "On wheels", "Steel construction"],
- "specs": [["Volume", "2,600 L"], ["Walls", "Perforated, drains water"], ["Mobility", "Wheels"]]},
-"NutmecS54": {"short": "7,200 L perforated steel nut bin for buffering and transport in walnut and almond plants.",
- "body": ["The NutmecS54 is a large buffer bin for processing plants: 7,200 litres of nuts waiting between hulling, separating and drying, or loaded for transport.",
-  "Perforations in the walls and floor drain water from wet walnuts."],
- "features": ["7,200 L", "Perforated for drainage", "For buffering and transport", "Steel construction"],
- "specs": [["Volume", "7,200 L"], ["Walls", "Perforated, drains water"]]},
-"TBK300": {"short": "Walnut intake hopper with horizontal conveyor. Holds about two trailer loads and feeds the processing line steadily. 380 V.",
- "body": ["The TBK300 is where trailers unload at a walnut plant. Its hopper holds about two trailers of walnuts and a horizontal conveyor feeds them into the line at an even rate.",
-  "Three-phase 380 V. Price on request, sized to your plant."],
- "features": ["Holds about 2 trailer loads", "Horizontal feed conveyor", "Steady line feed", "380 V three-phase"],
- "specs": [["Capacity", "About 2 trailer loads"], ["Feed", "Horizontal conveyor"], ["Power supply", "380 V three-phase"]]}
+ "BOOST500Z": {
+  "short": "Boost 500Z nut shell separator for cracked walnuts, almonds and hazelnuts. An air stream removes empty shells; 0.14 kW, 220 V, 125 × 50 × 60 cm.",
+  "body": [
+   "After cracking, kernels and shells come out of the cracker mixed together. The Boost 500Z nut shell separator uses a controlled air stream to lift away the light, empty shell pieces, leaving the heavier kernels and kernel-carrying shell behind for the next step.",
+   "The stated separation rate depends on the nut: 70–95% for hazelnuts and 60–90% for almonds. For walnuts it is 20–40%, because more of the crop tends to stay inside the walnut shell after cracking.",
+   "The machine has a 0.14 kW motor, runs on 220 V household power and measures 125 × 50 × 60 cm, small enough to stand beside a cracker in a farm workshop or small processing room."
+  ],
+  "features": [
+   "Air separation of shells after cracking",
+   "For walnuts, almonds and hazelnuts",
+   "Hazelnut 70–95%, almond 60–90% separation",
+   "0.14 kW motor on 220 V",
+   "Compact 125 × 50 × 60 cm body"
+  ],
+  "specs": [
+   [
+    "Separation rate",
+    "Hazelnut 70–95%, almond 60–90%, walnut 20–40%"
+   ],
+   [
+    "Motor power",
+    "0.14 kW"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Dimensions",
+    "125 × 50 × 60 cm"
+   ]
+  ]
+ },
+ "BOOST1900E": {
+  "short": "Boost 1900E empty and rotten walnut separator with balanced brush feeding and electronically controlled airflow. Runs on 220 V household power.",
+  "body": [
+   "Empty, underfilled and rotten walnuts weigh less than sound ones, and the Boost 1900E puts that difference to work. Walnuts pass through a controlled air stream that carries away light nuts and loose shell fragments, while full walnuts continue on.",
+   "Two features define this model. A balancing brush spreads the incoming walnuts into an even flow, so the air meets a consistent layer rather than surges. And the airflow is set through an electronic drive, which gives fine control: enough air to lift the bad nuts, not so much that good ones are lost.",
+   "The motor is protected, and the machine runs on 220 V household power, so it can be set up in a farm building without a three-phase supply. Often called a walnut blowing machine, this empty and rotten walnut separator is a practical cleaning step for growers."
+  ],
+  "features": [
+   "Separates empty and rotten walnuts",
+   "Removes loose shell fragments",
+   "Balanced brush feeding",
+   "Electronic airflow adjustment",
+   "Motor protection on the drive",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Separation principle",
+    "Air stream, by weight difference"
+   ],
+   [
+    "Feeding",
+    "Balanced brush feeder"
+   ],
+   [
+    "Airflow control",
+    "Electronic drive"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor protection"
+   ]
+  ]
+ },
+ "BOOST1900Z": {
+  "short": "Boost 1900Z empty and rotten walnut separator with built-in belt feed and precise airflow control. High-accuracy sorting at 500–700 kg per hour on 220 V.",
+  "body": [
+   "The Boost 1900Z is built around accuracy. Like the other Boost air separators, it relies on weight difference: underfilled, rotten and empty walnuts, plus broken shell pieces, are lighter than good nuts and are blown out of the stream.",
+   "What changes here is the feed. A built-in conveyor belt delivers walnuts into the air channel at a steady rate, and the separation airflow can be adjusted precisely, so you can set the machine to your crop and keep good walnuts in the product stream. Capacity is 500–700 kg per hour with high-accuracy separation.",
+   "Removing bad nuts early means later steps handle only walnuts worth keeping. With motor protection and a 220 V household supply, this empty and rotten walnut separator suits growers and smaller plants alike."
+  ],
+  "features": [
+   "500–700 kg per hour",
+   "High-accuracy empty-nut separation",
+   "Built-in feed conveyor belt",
+   "Precise airflow adjustment",
+   "Motor protection on the drive",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "500–700 kg/h"
+   ],
+   [
+    "Separation principle",
+    "Air stream, by weight difference"
+   ],
+   [
+    "Feeding",
+    "Built-in conveyor belt"
+   ],
+   [
+    "Airflow control",
+    "Precise adjustment"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor protection"
+   ]
+  ]
+ },
+ "BOOST3200Z": {
+  "short": "Boost 3200Z professional empty and rotten walnut separator for processing lines: built-in conveyor feed, precise airflow setting and 380 V three-phase power.",
+  "body": [
+   "The Boost 3200Z is the professional, three-phase member of the Boost family. It separates underfilled, empty and rotten walnuts, together with broken shell fragments, by their weight difference: a precisely set air stream lifts the light material away while sound walnuts carry on.",
+   "A built-in conveyor belt feeds the separation zone evenly, which matters when the machine sits inside a processing line rather than being hand-fed from sacks. The separation airflow can be tuned precisely to the variety and condition of the crop, keeping losses of good nuts low.",
+   "Running on 380 V three-phase industrial power with motor protection, this empty and rotten walnut separator is aimed at plants and larger growers who want a dedicated cleaning step in their walnut line."
+  ],
+  "features": [
+   "Separates empty and rotten walnuts",
+   "Removes broken shell fragments",
+   "Built-in conveyor belt feed",
+   "Precise separation airflow setting",
+   "Motor protection on the drive",
+   "380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Separation principle",
+    "Air stream, by weight difference"
+   ],
+   [
+    "Feeding",
+    "Built-in conveyor belt"
+   ],
+   [
+    "Airflow control",
+    "Precise adjustment"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Protection",
+    "Motor protection"
+   ]
+  ]
+ },
+ "BOOST5100Z": {
+  "short": "Boost 5100Z high-capacity empty and rotten walnut separator for processing plants: 2,000–3,000 kg per hour, 5.5 kW, electronic fan control, 380 V.",
+  "body": [
+   "Large walnut plants need a separator that keeps up with a continuous line. The Boost 5100Z is a professional empty and rotten walnut separator developed for high-capacity processing plants, with a working capacity of 2,000–3,000 kg per hour.",
+   "A 5.5 kW motor powers the fan, and an electronic drive controls the fan for precise adjustment. Operators can fine-tune the air stream to the crop of the day so that empty and rotten nuts are removed while sound walnuts stay in the flow, even as moisture and nut size change through the season.",
+   "It runs on 380 V three-phase industrial power and is designed to fit continuously running walnut processing lines, where the cleaning step has to match the pace of the hullers, conveyors and dryers around it."
+  ],
+  "features": [
+   "2,000–3,000 kg per hour",
+   "5.5 kW fan motor",
+   "Electronic drive for precise fan adjustment",
+   "Designed for continuous processing lines",
+   "380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "2,000–3,000 kg/h"
+   ],
+   [
+    "Motor power",
+    "5.5 kW"
+   ],
+   [
+    "Fan control",
+    "Electronic drive"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Use",
+    "Walnut processing plants"
+   ]
+  ]
+ },
+ "B130": {
+  "short": "B130 2+1 walnut grading machine: sorts in-shell walnuts into small, medium and jumbo sizes at 200–300 kg per hour. Three collection crates included.",
+  "body": [
+   "Sorting walnuts by size gives you uniform lots for packing and sale, and the B130 makes that step manageable on a farm scale. This walnut grading machine calibrates in-shell walnuts into three sizes in a 130 cm drum with two screening sections, one with 30 mm holes and one with 35 mm holes.",
+   "Walnuts up to 30 mm drop through the first section into the first crate as small. The 30–35 mm nuts are collected as medium, and anything larger travels to the end of the drum as jumbo. Three plastic collection crates come with the machine, one for each size.",
+   "Capacity is 200–300 kg per hour on 220 V household power, which suits growers, farm shops and anyone grading their own harvest."
+  ],
+  "features": [
+   "Three sizes: small, medium, jumbo",
+   "30 mm and 35 mm drum holes",
+   "130 cm grading drum",
+   "200–300 kg per hour",
+   "220 V household power",
+   "3 plastic collection crates included"
+  ],
+  "specs": [
+   [
+    "Sizes",
+    "3"
+   ],
+   [
+    "Hole diameters",
+    "30 mm and 35 mm"
+   ],
+   [
+    "Drum length",
+    "130 cm"
+   ],
+   [
+    "Capacity",
+    "200–300 kg/h"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "In the box",
+    "Grader and 3 plastic crates"
+   ]
+  ]
+ },
+ "B130E": {
+  "short": "B130E walnut size grader: the B130 2+1 machine supplied without crates. 130 cm drum, 30 and 35 mm holes, three sizes at 200–300 kg per hour on 220 V.",
+  "body": [
+   "If you already have your own crates, sacks or bins, the B130E gives you the same walnut grading machine as the B130, without the plastic collection crates shown in the photos.",
+   "Inside is the same 130 cm drum with two screening zones. The 30 mm section takes out the small walnuts first, the 35 mm section separates the medium size, and the largest nuts leave at the end of the drum as jumbo. You end up with three uniform size groups of in-shell walnuts, ready for bagging or sale.",
+   "Working capacity is 200–300 kg per hour on standard 220 V household power. Place your own containers under the three outlets and this walnut size grader is ready to start calibrating."
+  ],
+  "features": [
+   "Same grader as the B130",
+   "Collection crates not included",
+   "Three size outlets",
+   "30 mm and 35 mm hole sections",
+   "200–300 kg per hour",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Sizes",
+    "3"
+   ],
+   [
+    "Hole diameters",
+    "30 mm and 35 mm"
+   ],
+   [
+    "Drum length",
+    "130 cm"
+   ],
+   [
+    "Capacity",
+    "200–300 kg/h"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "B130F": {
+  "short": "B130F 2+1 hazelnut grading machine: calibrates in-shell hazelnuts into small, medium and large through 16 mm and 18 mm holes at 300–400 kg per hour.",
+  "body": [
+   "The B130F applies the B130 drum principle to hazelnuts. This hazelnut grading machine sorts in-shell hazelnuts into three size groups using a 130 cm drum fitted with 16 mm and 18 mm screening holes.",
+   "Hazelnuts up to 16 mm fall into the first collection crate, the 16–18 mm fraction is collected next, and the largest nuts come out at the end of the drum. Calibrated lots are easier to market by size, and uniform hazelnuts also crack more evenly if you process your own crop further.",
+   "Throughput is 300–400 kg of hazelnuts per hour, and three plastic collection crates are included, one for each size, so hazelnut calibration can start as soon as the machine is set up and connected."
+  ],
+  "features": [
+   "For in-shell hazelnuts",
+   "16 mm and 18 mm drum holes",
+   "Three sizes: small, medium, large",
+   "300–400 kg per hour",
+   "130 cm grading drum",
+   "3 plastic collection crates included"
+  ],
+  "specs": [
+   [
+    "Sizes",
+    "3"
+   ],
+   [
+    "Hole diameters",
+    "16 mm and 18 mm"
+   ],
+   [
+    "Drum length",
+    "130 cm"
+   ],
+   [
+    "Capacity",
+    "300–400 kg/h"
+   ],
+   [
+    "In the box",
+    "Grader and 3 plastic crates"
+   ]
+  ]
+ },
+ "C200E": {
+  "short": "C200E 2+1 drum walnut grading machine with electronic speed control. Calibrates in-shell walnuts into three sizes at 800–1,000 kg per hour on 220 V.",
+  "body": [
+   "The C200E is a drum walnut grading machine for growers and processors who have outgrown small farm graders. In-shell walnuts enter a drum of 65 cm diameter and 190 cm length and leave sorted into three sizes, at an average of 800–1,000 kg per hour.",
+   "Drum speed is set through an electronic drive. Slowing the drum gives each walnut more time over the holes for cleaner calibration; speeding it up raises throughput when the lot is uniform. Motor protection and torque control look after the drive when the drum is fully loaded.",
+   "With the standard screens, the smallest walnuts, 0–28 mm, form their own grade; other hole sizes can be ordered to match your market. The whole machine is 230 cm long and runs on 220 V household power."
+  ],
+  "features": [
+   "800–1,000 kg per hour",
+   "Three walnut sizes",
+   "65 × 190 cm drum",
+   "Electronic drum speed control",
+   "Motor protection and torque control",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "800–1,000 kg/h"
+   ],
+   [
+    "Sizes",
+    "3"
+   ],
+   [
+    "Drum",
+    "65 cm diameter × 190 cm"
+   ],
+   [
+    "Machine length",
+    "230 cm"
+   ],
+   [
+    "Speed control",
+    "Electronic drive"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "C200EXL": {
+  "short": "C200E XL walnut grading machine: larger 80 × 250 cm drum, three sizes and electronic speed control for 1,500–1,800 kg of in-shell walnuts per hour.",
+  "body": [
+   "When the C200E can no longer keep pace with your harvest, the XL version takes over. This walnut grading machine is the high-capacity edition of the C200E, built around a larger drum of 80 cm diameter and 250 cm length.",
+   "Average throughput rises to 1,500–1,800 kg per hour, while sorting accuracy stays the same as on the C200E. In-shell walnuts are calibrated into three sizes, ready for packing or further processing.",
+   "Drum speed is set precisely with an electronic drive, and motor protection with torque control keeps the drive safe under a full load. The machine is 280 cm long and still runs on 220 V household power, so it can go into an existing farm building without a three-phase supply."
+  ],
+  "features": [
+   "1,500–1,800 kg per hour",
+   "80 cm × 250 cm drum",
+   "Three sizes, same accuracy as C200E",
+   "Electronic drum speed control",
+   "Motor protection and torque control",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "1,500–1,800 kg/h"
+   ],
+   [
+    "Sizes",
+    "3"
+   ],
+   [
+    "Drum",
+    "80 cm diameter × 250 cm"
+   ],
+   [
+    "Machine length",
+    "280 cm"
+   ],
+   [
+    "Speed control",
+    "Electronic drive"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "C300E": {
+  "short": "C300E 3+1 drum walnut grading machine sorting in-shell walnuts into four sizes, with 28, 32 and 36 mm steps. 750–1,000 kg per hour on 220 V power.",
+  "body": [
+   "Some buyers and export markets want walnuts in finer steps than small, medium and large. The C300E walnut grading machine answers that by splitting in-shell walnuts into four sizes instead of three.",
+   "With the standard screens, the grades are 0–28 mm, 28–32 mm and 32–36 mm, with everything above 36 mm leaving over the top of the drum. Other hole sizes can be ordered if your market works with different calibres. Average capacity is 750–1,000 kg per hour.",
+   "The machine is 340 cm long and runs on 220 V household power. In a processing line it can be fed by the optional KB150 conveyor, so walnuts reach the drum without being tipped in by hand."
+  ],
+  "features": [
+   "Four walnut sizes",
+   "Standard grades in 28, 32 and 36 mm steps",
+   "750–1,000 kg per hour",
+   "340 cm machine length",
+   "Optional KB150 feed conveyor",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Sizes",
+    "4"
+   ],
+   [
+    "Capacity",
+    "750–1,000 kg/h"
+   ],
+   [
+    "Machine length",
+    "340 cm"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Feeder",
+    "KB150 (optional)"
+   ]
+  ]
+ },
+ "SET1900Z": {
+  "short": "SET1900Z walnut sorting and grading set: Boost 1900Z empty and rotten walnut separator plus C200E three-size drum grader. 220 V, with 380 V optional.",
+  "body": [
+   "Two steps decide how a walnut lot looks to a buyer: taking out the bad nuts and sorting the good ones by size. SET1900Z combines a machine for each.",
+   "The Boost 1900Z, a belt-fed empty and rotten walnut separator with inverter control, uses an adjustable air stream to remove underfilled and rotten walnuts. Its built-in conveyor belt keeps the feed even, and the separation airflow can be set precisely. The C200E 2+1 drum walnut grading machine then calibrates the sound walnuts into three sizes, with an electronic drive for precise drum speed.",
+   "Both machines are motor-protected and run on 220 V household power, with 380 V available as an option. The set has no intermediate conveyor, so you decide how walnuts move from separator to grader."
+  ],
+  "features": [
+   "Boost 1900Z empty and rotten walnut separator",
+   "C200E 2+1 drum walnut grader",
+   "Built-in conveyor feed and precise airflow",
+   "Electronic drum speed control",
+   "Motor protection on both machines",
+   "220 V, 380 V optional"
+  ],
+  "specs": [
+   [
+    "Separator",
+    "Boost 1900Z, belt-fed, adjustable airflow"
+   ],
+   [
+    "Grader",
+    "C200E, 3 calibres, electronic speed"
+   ],
+   [
+    "Power supply",
+    "220 V (380 V optional)"
+   ]
+  ]
+ },
+ "SET002": {
+  "short": "SET002 walnut cleaning set: the Boost 3200Z professional empty and rotten walnut separator, paired with the C200E 2+1 drum walnut grading machine.",
+  "body": [
+   "SET002 pairs two machines that cover walnut cleaning after harvest. First, the Boost 3200Z professional empty and rotten walnut separator, a belt-fed machine with an inverter, blows out underfilled and rotten nuts along with broken shell. Then the C200E 2+1 drum grader calibrates the sound walnuts by size.",
+   "On the separator, a built-in conveyor belt feeds the air channel and the separation airflow is precisely adjustable. On the grader, an electronic drive sets the drum speed. Every machine in the set has motor protection.",
+   "It suits growers and processors who want professional air separation followed by calibration, so that bad nuts are taken out before the sound walnuts reach the grading drum and the finished lot is sorted by size."
+  ],
+  "features": [
+   "Boost 3200Z professional walnut separator",
+   "C200E 2+1 drum walnut grader",
+   "Built-in conveyor feed on the separator",
+   "Electronic drum speed on the grader",
+   "Motor protection on all machines",
+   "Sound walnuts graded into three sizes"
+  ],
+  "specs": [
+   [
+    "Separator",
+    "Boost 3200Z, belt-fed, precise airflow"
+   ],
+   [
+    "Grader",
+    "C200E, 3 calibres, electronic speed"
+   ],
+   [
+    "Power supply",
+    "220 V (380 V optional)"
+   ]
+  ]
+ },
+ "SET003": {
+  "short": "SET003 walnut separating and grading line: Boost 1900Z empty and rotten walnut separator, KB150 feed conveyor and C200E drum grader. 220 V, 380 V option.",
+  "body": [
+   "SET003 turns walnut cleaning into one continuous flow. It starts with the Boost 1900Z, a belt-fed empty and rotten walnut separator with an inverter, which removes underfilled and rotten nuts using air.",
+   "The sound walnuts leaving the separator are picked up by the KB150 calibre feed conveyor, an intermediate carrier with adjustable height, and delivered to the C200E 2+1 drum walnut grading machine. No one has to carry crates between the two machines, and the grader receives a steadier feed than it would from hand loading.",
+   "The Boost 1900Z offers precise separation airflow and a built-in conveyor belt, the C200E has an electronically controlled drum speed, and all machines have motor protection. Power supply is 220 V household current, or 380 V as an option."
+  ],
+  "features": [
+   "Boost 1900Z empty and rotten walnut separator",
+   "KB150 height-adjustable feed conveyor",
+   "C200E 2+1 drum walnut grader",
+   "No manual transfer between machines",
+   "Motor protection on all machines",
+   "220 V, 380 V optional"
+  ],
+  "specs": [
+   [
+    "Separator",
+    "Boost 1900Z"
+   ],
+   [
+    "Conveyor",
+    "KB150, height adjustable"
+   ],
+   [
+    "Grader",
+    "C200E, 3 calibres"
+   ],
+   [
+    "Power supply",
+    "220 V (380 V optional)"
+   ]
+  ]
+ },
+ "KDA1500": {
+  "short": "KDA1500 branch and leaf separator for walnut and almond intake. Cleans the harvest before hulling and drying; 380 V three-phase, 220 V as an option.",
+  "body": [
+   "Harvested walnuts and almonds often arrive with branches and leaves mixed in. The KDA1500 separates this material at intake, so cleaner crop moves on to the next stage of processing.",
+   "Removing branches and leaves early protects the hullers and dryers further down the line and reduces the amount of debris that has to be picked out by hand later.",
+   "The separator is designed for both walnuts and almonds. It runs on 380 V three-phase industrial power, with a 220 V version available as an option for sites without a three-phase connection. For growers and processors who collect large volumes at once, this intake cleaning machine is a practical first step in a walnut or almond processing line, placed ahead of the huller."
+  ],
+  "features": [
+   "Separates branches and leaves at intake",
+   "For walnuts and almonds",
+   "Protects hullers and dryers downstream",
+   "380 V three-phase, 220 V optional"
+  ],
+  "specs": [
+   [
+    "Use",
+    "Walnut and almond intake cleaning"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase (220 V optional)"
+   ]
+  ]
+ },
+ "KDA1500-1": {
+  "short": "BYS500 almond leaf blower separator for intake cleaning. Removes leaves from harvested almonds before hulling; 380 V three-phase, 220 V optional.",
+  "body": [
+   "The BYS500 is a leaf blower separator for almonds. It uses air to blow leaves out of the harvested crop at intake, before the almonds go on to hulling, so it belongs at the very start of the processing line.",
+   "Clearing leaves at this point protects the machines further down the line and keeps the almond hulling machine working on almonds rather than debris. Less leaf material also means less to pick out by hand later, which matters most on days when large loads arrive from the orchard at once.",
+   "It runs on 380 V three-phase industrial power, with 220 V available as an option for sites without a three-phase connection. For almond farms and hulling sites that mainly receive almonds, it is a simple, dedicated intake cleaner that keeps the rest of the line working on clean crop."
+  ],
+  "features": [
+   "Air separation of leaves",
+   "For almond intake cleaning",
+   "Protects downstream machines",
+   "380 V three-phase, 220 V optional"
+  ],
+  "specs": [
+   [
+    "Use",
+    "Almond intake cleaning"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase (220 V optional)"
+   ]
+  ]
+ },
+ "C3": {
+  "short": "Taskiran C3 nut cracker for walnuts, almonds, hazelnuts and apricot kernels. 50 kg on the handle gives up to 3 tonnes at the teeth, keeping kernels whole.",
+  "body": [
+   "The Taskiran C3 is a lever-operated nut cracker designed to open hard shells without damaging the kernel. Its mechanism multiplies the force by 60: a push of 50 kg on the handle produces up to 3 tonnes at the cracking teeth.",
+   "That leverage means walnuts, almonds, apricot kernels and hazelnuts crack with little effort, and kernels can be extracted whole without loss of quality. It is fully manual and needs no power, which suits home use, farm shops and small-scale kernel production."
+  ],
+  "features": [
+   "Lever mechanism with 60× force multiplication",
+   "50 kg on the handle, up to 3 tonnes",
+   "Helps extract whole, undamaged kernels",
+   "Walnut, almond, hazelnut, apricot kernel",
+   "No electricity needed"
+  ],
+  "specs": [
+   [
+    "Operation",
+    "Manual lever"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, hazelnut, apricot kernel"
+   ]
+  ]
+ },
+ "C3A": {
+  "short": "Taskiran C3A lever nut cracker on a wooden base. Cracks walnuts, almonds, hazelnuts and apricot kernels with 60× force multiplication at the teeth.",
+  "body": [
+   "The Taskiran C3A uses the same lever mechanism as the C3 but comes on a wooden base, so it stands steady on a table and is ready to work. A push of 50 kg on the handle produces up to 3 tonnes at the cracking teeth.",
+   "With that leverage, walnuts, almonds, apricot kernels and hazelnuts open easily and kernels come out whole, without loss of quality. No electricity is needed. This nut cracker is a good fit for kitchens, market stalls and growers who crack nuts by hand in small batches."
+  ],
+  "features": [
+   "Wooden base for a stable setup",
+   "Lever mechanism with 60× force multiplication",
+   "50 kg on the handle, up to 3 tonnes",
+   "Walnut, almond, hazelnut, apricot kernel",
+   "No electricity needed"
+  ],
+  "specs": [
+   [
+    "Operation",
+    "Manual lever"
+   ],
+   [
+    "Base",
+    "Wood"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, hazelnut, apricot kernel"
+   ]
+  ]
+ },
+ "C1": {
+  "short": "Manual nut cracker tool for walnuts, almonds, hazelnuts and apricot kernels. Precision vertical cracking with steel teeth; wooden base included.",
+  "body": [
+   "The C1 is a hand-operated nut cracker built around a vertical cracking mechanism with steel teeth. It opens hard-shelled nuts such as almonds, walnuts, apricot kernels and hazelnuts with little effort and good control over the kernel.",
+   "It needs no electricity, and it is supplied with a wooden base, so it is ready to use on a table or workbench. It suits home use, farm shops and growers who crack small quantities for their own table or for sale."
+  ],
+  "features": [
+   "Precision vertical cracking mechanism",
+   "Steel cracking teeth",
+   "Wooden base included",
+   "No electricity needed",
+   "Walnut, almond, hazelnut, apricot kernel"
+  ],
+  "specs": [
+   [
+    "Operation",
+    "Manual, vertical"
+   ],
+   [
+    "Base",
+    "Wood, included"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, hazelnut, apricot kernel"
+   ]
+  ]
+ },
+ "C1E": {
+  "short": "Manual nut cracker tool for walnuts, almonds, hazelnuts and apricot kernels. Precision vertical cracking with steel teeth; supplied without a bench.",
+  "body": [
+   "The C1E has the same precision vertical cracking mechanism and steel teeth as the C1, and opens hard-shelled nuts such as almonds, walnuts, apricot kernels and hazelnuts with little effort.",
+   "The difference is the base: the C1E comes without a bench or wooden base, so you can fix it to your own table or workbench. It needs no electricity. For users who already have a sturdy work surface, it is a compact nut cracker that keeps hand cracking quick and controlled."
+  ],
+  "features": [
+   "Precision vertical cracking mechanism",
+   "Steel cracking teeth",
+   "Supplied without bench or base",
+   "No electricity needed",
+   "Walnut, almond, hazelnut, apricot kernel"
+  ],
+  "specs": [
+   [
+    "Operation",
+    "Manual, vertical"
+   ],
+   [
+    "Base",
+    "Not included"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, hazelnut, apricot kernel"
+   ]
+  ]
+ },
+ "C10": {
+  "short": "Manual disc-system nut cracker for walnuts, almonds and hazelnuts. About 70–90% whole walnut halves on uniform nuts; compact and weighs only 4 kg.",
+  "body": [
+   "The C10 cracks nuts with a disc system turned by hand, and is designed for small producers and home use. On good-quality walnuts of similar size, such as Chandler, it gives about 70 to 90% whole halves. On good hazelnuts, 80 to 95% come out undamaged.",
+   "It measures 16 × 13 × 38 cm without the handle and weighs 4 kg, so it fits on a kitchen counter or market stall. No electricity is needed, which makes this walnut cracker easy to use anywhere."
+  ],
+  "features": [
+   "Hand-cranked disc cracking system",
+   "70–90% whole halves on uniform walnuts",
+   "80–95% undamaged good-quality hazelnuts",
+   "16 × 13 × 38 cm, 4 kg",
+   "No electricity needed"
+  ],
+  "specs": [
+   [
+    "Operation",
+    "Manual crank, disc system"
+   ],
+   [
+    "Dimensions",
+    "16 × 13 × 38 cm (without handle)"
+   ],
+   [
+    "Weight",
+    "4 kg"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, hazelnut"
+   ]
+  ]
+ },
+ "C10P": {
+  "short": "Electric disc-system nut cracker for walnuts, almonds and hazelnuts. Two-way motor cracks in either direction; 4 kg and runs on 220 V household power.",
+  "body": [
+   "The C10 PRO is the electric version of the disc-system cracker, built for small producers and home use with walnuts, almonds and hazelnuts. Its motor works in both directions, so you can crack with the disc turning clockwise or anticlockwise.",
+   "It runs on 220 V household electricity, measures 16 × 24 × 38 cm and weighs 4 kg. With the motor replacing the hand crank, this electric walnut cracker suits households and farm shops that crack regularly but do not need a production machine."
+  ],
+  "features": [
+   "Electric disc cracking system",
+   "Two-way motor, cracks in either direction",
+   "220 V single-phase household power",
+   "16 × 24 × 38 cm, 4 kg"
+  ],
+  "specs": [
+   [
+    "Operation",
+    "Electric, disc system, two-way"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Dimensions",
+    "16 × 24 × 38 cm"
+   ],
+   [
+    "Weight",
+    "4 kg"
+   ]
+  ]
+ },
+ "C25P": {
+  "short": "Electric disc-system nut cracker with a quiet 0.25 kW motor. Cracks about 40–70 kg of walnuts, almonds or hazelnuts per hour with no pre-grading needed.",
+  "body": [
+   "The C25 PRO is the stronger-motor version of the C10 PRO disc cracker. It is designed for small producers and home use with walnuts, almonds and hazelnuts, and it does not need the nuts to be graded by size beforehand.",
+   "A 0.25 kW motor drives the disc system and runs quietly enough for use indoors. Average capacity is 40 to 70 kg per hour, depending on the crop. The machine runs on 220 V household electricity, measures 30 × 45 × 60 cm and weighs 20 kg.",
+   "That combination of steady output, low noise and a modest footprint makes this walnut cracking machine a practical step up for farm shops, small kernel sellers and households that crack a large part of their own harvest. Because no pre-grading is needed, the nuts can go straight from storage into the cracker, which saves a sorting step."
+  ],
+  "features": [
+   "About 40–70 kg per hour, depending on crop",
+   "Quiet 0.25 kW motor, suitable indoors",
+   "No pre-grading needed",
+   "220 V single-phase household power",
+   "30 × 45 × 60 cm, 20 kg"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "40–70 kg/h (depends on the crop)"
+   ],
+   [
+    "Motor power",
+    "0.25 kW"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Dimensions",
+    "30 × 45 × 60 cm"
+   ],
+   [
+    "Weight",
+    "20 kg"
+   ]
+  ]
+ },
+ "CKK45": {
+  "short": "Compact walnut and hazelnut cracker for about 60–80 kg of walnuts per hour. Two speed settings and a quiet high-torque motor; 40 × 22 × 16 cm.",
+  "body": [
+   "The CKK45 brings a powered walnut cracker into a space no larger than a kitchen appliance. It measures 40 × 22 × 16 cm and cracks about 60 to 80 kg of walnuts per hour.",
+   "Two speed settings let you adapt it to the crop. Its high-torque 12 V motor opens hard walnuts and hazelnuts easily and runs quietly enough for use inside the home. The machine is supplied for 220 V household electricity.",
+   "For households with a few walnut trees, small farm shops and kernel sellers who want to stop cracking by hand, it gives real throughput without taking over a workshop. The two speed options are useful when shells vary in hardness from one lot to the next. It is a simple way to turn a home harvest into clean kernels."
+  ],
+  "features": [
+   "About 60–80 kg of walnuts per hour",
+   "Two speed settings",
+   "Quiet, high-torque 12 V motor",
+   "220 V household power",
+   "Compact 40 × 22 × 16 cm"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "60–80 kg/h walnuts"
+   ],
+   [
+    "Speeds",
+    "2"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Dimensions",
+    "40 × 22 × 16 cm"
+   ]
+  ]
+ },
+ "CKK50": {
+  "short": "Walnut and hazelnut cracking machine with an industrial motor and single roller. Fine crack adjustment for small and mid-size businesses on 220 V.",
+  "body": [
+   "The CKK50 is a hazelnut and walnut cracking machine sized for small to medium businesses. An industrial motor drives a single cracking roller, keeping the mechanism simple and easy to look after.",
+   "Its design allows the crack setting to be adjusted precisely. That matters because walnuts and hazelnuts differ in size and shell thickness, and the right setting is what decides how many kernels come out whole. Setting it carefully for each crop and lot is the main way to improve kernel yield.",
+   "The CKK50 is built with food-safe paint and stainless steel, and it runs on 220 V household electricity. It is a sensible nut cracker for farm shops, small processors and pastry businesses that crack both walnuts and hazelnuts and want one machine they can tune for each crop."
+  ],
+  "features": [
+   "Industrial motor with single cracking roller",
+   "Precise crack adjustment",
+   "Cracks walnuts and hazelnuts",
+   "Food-safe paint and stainless steel",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Cracking system",
+    "Single roller, adjustable"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "CKK100": {
+  "short": "Walnut cracking machine for bakeries, wholesalers and heavy users. About 80% whole halves, up to 95% with calibrated walnuts; runs on 220 V household power.",
+  "body": [
+   "The CKK100 is an easy-to-use, high-capacity walnut cracking machine. It is especially popular with baklava makers, walnut wholesalers and other businesses that go through large quantities of walnuts and need kernels in good condition.",
+   "Cracking quality depends heavily on the input. With mixed walnuts, the CKK100 gives about 80% whole halves (butterflies). When the walnuts are calibrated by size first, that rate rises to as much as 95%. Pairing the machine with a grader is therefore the way to get the most from it.",
+   "Construction uses food-safe paint and stainless steel, and the machine runs on 220 V household electricity, so it can be installed in a workshop, kitchen or small processing room without an industrial connection. For businesses buying in-shell walnuts and cracking their own, it is a dependable walnut cracker that saves a great deal of manual work."
+  ],
+  "features": [
+   "About 80% whole halves (butterflies)",
+   "Up to 95% with size-calibrated walnuts",
+   "Food-safe paint and stainless steel",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Whole-half rate",
+    "About 80%"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "CKK200": {
+  "short": "Walnut and hazelnut cracking machine with a built-in grading cylinder. Sorts nuts by size before cracking for 80–95% whole walnut halves on 220 V power.",
+  "body": [
+   "Size has a strong effect on how cleanly a walnut cracks. The CKK200 deals with it inside the machine: a grading cylinder separates the crop by size before it reaches the cracker, so each size is cracked under suitable conditions.",
+   "The result in walnuts is a whole-half (butterfly) rate of 80 to 95%. The machine also cracks hazelnuts, so one unit covers both crops for growers and processors who handle both.",
+   "It is built with food-safe paint and stainless steel and runs on 220 V household electricity. For a business that wants high kernel quality without buying a separate calibrating machine, this walnut cracking machine with integrated grading keeps grading and cracking in a single unit, which saves space in a small processing room."
+  ],
+  "features": [
+   "Built-in grading cylinder sorts by size",
+   "80–95% whole walnut halves",
+   "Cracks walnuts and hazelnuts",
+   "Food-safe paint and stainless steel",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Whole-half rate",
+    "80–95% (walnut)"
+   ],
+   [
+    "Grading",
+    "Built-in grading cylinder"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "CKK300": {
+  "short": "Three-lane impact walnut cracking machine for professional use. Cracks about 100 kg of walnuts per hour with adjustable crack level; no pre-grading needed.",
+  "body": [
+   "The CKK300 is a professional walnut cracking machine built to open the shell without harming the kernel inside. It uses an impact system across three lanes, and cracks about 100 kg of walnuts per hour on average.",
+   "Because it does not need the walnuts to be graded by size beforehand, nuts can go straight from storage into the machine. The crack level is adjustable, so you can tune it to the variety and shell thickness you are working with and protect the kernel halves.",
+   "The machine is built from food-safe paint and various metal and plastic materials, and it runs on 220 V household electricity. It suits walnut growers who sell kernels, small processing businesses and shops that crack walnuts every day and want consistent results without a grading step."
+  ],
+  "features": [
+   "Impact cracking system, 3 lanes",
+   "About 100 kg of walnuts per hour",
+   "No pre-grading needed",
+   "Adjustable crack level",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 100 kg/h"
+   ],
+   [
+    "Cracking system",
+    "Impact, 3 lanes"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, metal and plastic"
+   ]
+  ]
+ },
+ "MLT50": {
+  "short": "Multicracker50 conical nut cracking machine for walnuts, hazelnuts, almonds and apricot kernels. Cracks 250–450 kg per hour with a 1.2 kW motor.",
+  "body": [
+   "The Multicracker50 is a high-capacity conical nut cracking machine for walnuts, hazelnuts, almonds and apricot kernels. One conical cracking system handles all four crops, so a processor does not need a separate machine for each.",
+   "Cracking capacity is 250 to 450 kg per hour, depending on the crop. That range covers mid-size businesses as well as professional plants cracking high tonnages. A 1.2 kW motor drives the cone, and the machine runs on 220 V household power or, as an option, 380 V industrial power.",
+   "The footprint is 105 × 65 cm, and the outlet under the cracker sits at a height of 72 cm. That leaves room for a crate, a bin or a conveyor below, which makes it easy to integrate into an existing cracking and separation line."
+  ],
+  "features": [
+   "250–450 kg per hour, depending on crop",
+   "Conical cracking system",
+   "1.2 kW motor, 220 V or optional 380 V",
+   "105 × 65 cm footprint",
+   "72 cm outlet height under the cracker"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "250–450 kg/h (depends on the crop)"
+   ],
+   [
+    "Cracking system",
+    "Conical"
+   ],
+   [
+    "Motor power",
+    "1.2 kW"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V (optional)"
+   ],
+   [
+    "Footprint",
+    "105 × 65 cm"
+   ],
+   [
+    "Outlet height",
+    "72 cm"
+   ]
+  ]
+ },
+ "FAN80": {
+  "short": "Hazelnut cracker with shell separation fan. Adjustable crack size, separates 30–60% of kernels depending on variety, and runs on 220 V household power.",
+  "body": [
+   "Cracking hazelnuts is only half the work; picking kernels out of the shell is what takes the time. The FAN80 hazelnut cracker tackles both. It cracks the nuts with an adjustable crack size and then uses a separator fan to blow shell away from the kernels.",
+   "Depending on the hazelnut variety, the fan separates 30 to 60% of the kernels from the shell, which saves a significant amount of hand sorting. The crack size adjustment lets you match the machine to the size and shell of your hazelnuts.",
+   "Built with food-safe paint and stainless steel, it runs on 220 V household electricity. It is a practical choice for hazelnut growers and small processors who want to sell kernels and reduce the labour involved in cracking and cleaning."
+  ],
+  "features": [
+   "Cracks and separates in one machine",
+   "30–60% kernel separation, depending on variety",
+   "Adjustable crack size",
+   "Food-safe paint and stainless steel",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Kernel separation",
+    "30–60% (depends on variety)"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Materials",
+    "Food-safe paint, stainless steel"
+   ]
+  ]
+ },
+ "TE1": {
+  "short": "TE1 vibrating shell separation track: a single-lane sieve with 12 V vibration motor that helps separate kernels from shells after cracking. 220 V supply.",
+  "body": [
+   "After walnuts, almonds or hazelnuts are cracked, kernel and shell come out together. The TE1 is a separation machine that helps pull the two apart: a single-lane vibrating sieve that shakes the cracked mix along its track.",
+   "It is driven by a 12 V vibration motor and connects to a 220 V supply. How well it separates depends on the type of nut being cracked, so expect results with hazelnuts and almonds to differ from those with walnuts.",
+   "The TE1 is compatible with the CKK45, CKK50 and CKK300 crackers, the C10 and the Boost 500Z shell separator. That makes it easy to add to an existing setup as an extra cleaning step between cracking and final sorting, reducing the amount of shell left for hand picking."
+  ],
+  "features": [
+   "Single-lane vibrating sieve",
+   "12 V vibration motor",
+   "220 V power supply",
+   "For cracked walnuts, almonds and hazelnuts",
+   "Works with CKK45, CKK50, CKK300, C10 and Boost 500Z"
+  ],
+  "specs": [
+   [
+    "Type",
+    "Single-lane vibrating sieve"
+   ],
+   [
+    "Motor",
+    "12 V vibration motor"
+   ],
+   [
+    "Power supply",
+    "220 V"
+   ],
+   [
+    "Compatible with",
+    "CKK45, CKK50, CKK300, C10, Boost 500Z"
+   ]
+  ]
+ },
+ "CFSET": {
+  "short": "CFSET nut cracking set with C25 PRO disc cracker and Boost 500Z shell separation fan for walnuts, almonds and hazelnuts. 220 V, 380 V as an option.",
+  "body": [
+   "For small processors and home users who crack their own walnuts, almonds or hazelnuts, the CFSET covers cracking and shell separation in one matched set.",
+   "The C25 PRO electric nut cracking machine uses a disc system to crack the nuts; its capacity is listed at 40–70 kg per hour. The cracked mix then goes to the Boost 500Z, a shell separation fan that blows the light, empty shell pieces away from the heavier kernels and kernel-carrying shell.",
+   "The set runs on 220 V household power, with 380 V available as an option, and the set needs a space of 66 × 214 × 172 cm. If you also want a vibrating sieve between the two steps, look at the CBFSET1."
+  ],
+  "features": [
+   "C25 PRO disc system cracker",
+   "Boost 500Z shell separation fan",
+   "Cracks walnuts, almonds and hazelnuts",
+   "220 V, 380 V optional",
+   "Set dimensions 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Cracker",
+    "C25 PRO, disc system, 40–70 kg/h"
+   ],
+   [
+    "Separator",
+    "Boost 500Z"
+   ],
+   [
+    "Power supply",
+    "220 V (380 V optional)"
+   ],
+   [
+    "Space needed",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CBFSET1": {
+  "short": "CBFSET1 nut cracking and shell separation set: C25 PRO disc cracker, TE1 vibrating sieve and Boost 500Z shell separator. 220 V, 380 V optional.",
+  "body": [
+   "The CBFSET1 brings together three machines that crack hard-shelled nuts and separate the shells. It handles walnuts, almonds, hazelnuts and similar nuts, and suits small and medium-sized businesses as well as home use.",
+   "The C25 PRO electric cracker with its disc system does the cracking. The cracked mix then passes the TE1 vibrating shell separation track before reaching the Boost 500Z, which uses air to separate shells from the product.",
+   "Compared with a two-machine setup, the added sieve step means the shell separator receives a cleaner feed and less is left for hand picking. The complete nut cracking machine set runs on 220 V household power, with 380 V as an option, and occupies 66 × 214 × 172 cm."
+  ],
+  "features": [
+   "C25 PRO disc system electric cracker",
+   "TE1 vibrating shell separation track",
+   "Boost 500Z shell separator",
+   "For walnuts, almonds and hazelnuts",
+   "220 V, 380 V optional",
+   "Set dimensions 66 × 214 × 172 cm"
+  ],
+  "specs": [
+   [
+    "Cracker",
+    "C25 PRO"
+   ],
+   [
+    "Sieve",
+    "TE1 vibrating track"
+   ],
+   [
+    "Separator",
+    "Boost 500Z"
+   ],
+   [
+    "Power supply",
+    "220 V (380 V optional)"
+   ],
+   [
+    "Space needed",
+    "66 × 214 × 172 cm"
+   ]
+  ]
+ },
+ "CKA300": {
+  "short": "CKA300 walnut kernel and shell separator with vibrating sieves and fan. Sorts cracked walnuts into three fractions and removes dust; 380 V three-phase.",
+  "body": [
+   "Cracking is only half the job; the kernels still have to be freed from shell and dust. The CKA300 is a professional walnut kernel separator built for that step, working on walnuts whose hard shell has already been broken.",
+   "The cracked mix runs over a vibrating sieve system that splits it into three size fractions, while a fan removes shell pieces and dust. The result is kernel sorted by size, ready for final picking and packing.",
+   "It is recommended for use after the CKK300 or C25 PRO walnut crackers and runs on 380 V three-phase industrial power. Paired with one of them, it turns cracked walnuts into kernel sorted by size at a single station."
+  ],
+  "features": [
+   "Separates walnut kernels from shell",
+   "Vibrating sieves sort into 3 sizes",
+   "Fan removes shell pieces and dust",
+   "Recommended after CKK300 or C25 PRO",
+   "380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Separation",
+    "Vibrating sieves and fan"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ],
+   [
+    "Recommended with",
+    "CKK300, C25 PRO"
+   ]
+  ]
+ },
+ "CKAPRO1": {
+  "short": "CKAPRO1 walnut cracking line: CKK300 impact cracker, Boost 500Z shell separator and CKA300 kernel separator working together at about 100 kg per hour.",
+  "body": [
+   "The CKAPRO1 links three matched machines into one walnut cracking and shell separation line. It starts with the CKK300, an impact-system, three-way walnut cracking machine that cracks walnuts in a controlled way without prior size grading, helping to protect kernel yield.",
+   "Next, the Boost 500Z removes shells that no longer contain any kernel, before the kernel separation step. Finally, the CKA300 vibrating sieve and fan unit separates kernels from the remaining shell and dust and sorts them by size.",
+   "Hourly capacity is about 100 kg, and the line runs on 380 V three-phase power. For processors moving from hand cracking to mechanised kernel production, it offers a complete setup in which every machine is chosen to work with the next."
+  ],
+  "features": [
+   "Three machines in one line",
+   "CKK300 impact cracker, no pre-grading",
+   "Boost 500Z removes empty shells",
+   "CKA300 separates and sizes kernels",
+   "About 100 kg per hour",
+   "380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 100 kg/h"
+   ],
+   [
+    "Machines",
+    "CKK300, Boost 500Z, CKA300"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ]
+  ]
+ },
+ "CKAPRO2": {
+  "short": "CKAPRO2 walnut cracking line with two crackers, CKK300 and C25 PRO, plus Boost 500Z shell separator and CKA300 kernel separator. About 100 kg per hour.",
+  "body": [
+   "CKAPRO2 is designed to crack walnuts, separate empty shells and classify the kernels in a single walnut cracking line. It builds on the three-machine CKAPRO1 layout and adds a second cracker, the C25 PRO with its disc system.",
+   "The CKK300 impact-system three-way cracker handles walnuts without prior grading. The C25 PRO gives the line a second cracking unit, useful for nuts that need another pass. The Boost 500Z then removes empty shells, and the CKA300 separates kernels from shell and dust with vibrating sieves and a fan, sorting them by size.",
+   "Rated capacity is about 100 kg per hour on 380 V three-phase power. With four machines working in sequence, fewer manual steps stand between whole walnuts and sorted kernels."
+  ],
+  "features": [
+   "Four-machine walnut cracking line",
+   "CKK300 and C25 PRO crackers",
+   "Boost 500Z empty-shell separation",
+   "CKA300 kernel separation and sizing",
+   "About 100 kg per hour",
+   "380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 100 kg/h"
+   ],
+   [
+    "Machines",
+    "CKK300, C25 PRO, Boost 500Z, CKA300"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ]
+  ]
+ },
+ "BFK200": {
+  "short": "Almond cracking and shell separation line with a conical cracker. Produces about 200 kg of almond kernels per hour with an 85–97% whole kernel rate.",
+  "body": [
+   "The BFK200 is a complete almond cracking machine and separation line. A conical cracker opens the shells gently, and the line then separates kernels from shell, so the operator is left with clean almond kernels rather than a mixed pile to sort by hand.",
+   "Capacity is about 200 kg of almond kernels per hour. The whole kernel rate ranges from 85 to 97%, depending on the almond variety; with suitable almonds, up to 97% of kernels come out whole. The line automates up to 98% of the cracking and kernel separation work.",
+   "It runs on 380 V power. For almond growers who want to sell kernels instead of in-shell nuts, or small processors cracking for others, it turns a labour-intensive job into a continuous process and keeps kernel quality high."
+  ],
+  "features": [
+   "About 200 kg of almond kernels per hour",
+   "85–97% whole kernels, depending on variety",
+   "Conical cracking system",
+   "Automated cracking and shell separation",
+   "380 V power supply"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 200 kg almond kernels/h"
+   ],
+   [
+    "Whole kernel rate",
+    "85–97% (depends on variety)"
+   ],
+   [
+    "Cracking system",
+    "Conical"
+   ],
+   [
+    "Power supply",
+    "380 V"
+   ]
+  ]
+ },
+ "cikcik": {
+  "short": "Cikcik walnut kernel pick: a small hand tool for lifting walnut kernels out of cracked shells, handy at home, at the sorting table or after a cracker.",
+  "body": [
+   "Even after careful cracking, some kernel pieces stay lodged in the shell. The Cikcik is a walnut kernel pick, a simple hand tool for getting those pieces out without crushing them.",
+   "Keep one at the sorting table to finish the job a cracking machine starts, or use it at home when you crack walnuts by hand. It needs no power and no setup."
+  ],
+  "features": [
+   "Hand tool for walnut kernel extraction",
+   "Lifts kernels out of cracked shells",
+   "No power or setup needed",
+   "For home use or sorting tables"
+  ],
+  "specs": [
+   [
+    "Use",
+    "Walnut kernel extraction"
+   ]
+  ]
+ },
+ "KB150": {
+  "short": "KB150 feed conveyor for walnut size graders. A 2 m PVC belt gives the C200E and C300E calibrating machines a steady, even feed on 220 V power.",
+  "body": [
+   "A walnut grader works most reliably when it receives an even flow of nuts. The KB150 is a feed conveyor designed for the C300E and C200E walnut calibrating (size grading) machines, supplying walnuts to them at a constant rate.",
+   "That steady feed raises the grading percentage and lets the grader perform at its full efficiency, instead of being overloaded one moment and running empty the next.",
+   "The conveyor is 2 metres long with a PVC belt, and its height is adjusted manually to match the grader inlet. It runs on 220 V household electricity. For growers and processors already using a C200E or C300E, it is a simple addition that makes the grading line more consistent and reduces the need for someone to feed the machine by hand."
+  ],
+  "features": [
+   "Feeds C200E and C300E walnut graders",
+   "2 m PVC conveyor belt",
+   "Manual height adjustment",
+   "Even feed improves grading results",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Length",
+    "2 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Compatible with",
+    "C200E, C300E"
+   ],
+   [
+    "Height",
+    "Manually adjustable"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "KB250": {
+  "short": "KB250 feed conveyor for MAGNUM 2 and MAGNUM 3 horizontal walnut hullers. A 2.5 m PVC belt with a wide intake hopper, running on 220 V power.",
+  "body": [
+   "Horizontal hullers need a steady supply of walnuts to keep working continuously. The KB250 is a feed conveyor built for this job, used to load the MAGNUM 2 and MAGNUM 3 horizontal walnut hullers.",
+   "Walnuts are tipped into a wide product hopper and carried on a 2.5-metre PVC belt into the huller inlet. A wide hopper makes it easier to empty crates quickly without spilling.",
+   "The conveyor runs on 220 V household electricity, so it does not add to the three-phase load of a processing line. For anyone running a MAGNUM huller, it takes the lifting out of the loading step and helps keep the flow into the huller even, which is what a continuous walnut hulling machine needs to work properly."
+  ],
+  "features": [
+   "Feeds MAGNUM 2 and MAGNUM 3 hullers",
+   "2.5 m PVC belt",
+   "Wide product intake hopper",
+   "220 V single-phase household power"
+  ],
+  "specs": [
+   [
+    "Length",
+    "2.5 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Compatible with",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "KB300": {
+  "short": "3 m horizontal walnut sorting conveyor with 1 main and 2 side lanes. Adjustable speed for visual inspection by 2, 4 or 6 people after hulling.",
+  "body": [
+   "After hulling, walnuts still need a human eye. The KB300 is a horizontal conveyor designed for visual inspection and for removing rotten and broken walnuts once green husk removal is done.",
+   "The belt has one main lane and two side lanes, giving operators a comfortable way to work: operators can stand along both sides and sort as the walnuts pass. Working speed is adjustable, so the line can be set for a team of 2, 4 or 6 people, depending on your volume.",
+   "It is 3 metres long, built from high-quality industrial materials, has motor protection and runs on 220 V household electricity. The KB300 is directly compatible with the MAGNUM 2 and MAGNUM 3 horizontal walnut hullers, forming the inspection stage of a hulling line."
+  ],
+  "features": [
+   "3 m length, 1 main and 2 side lanes",
+   "Adjustable working speed",
+   "For inspection teams of 2, 4 or 6",
+   "Compatible with MAGNUM 2 and MAGNUM 3",
+   "Motor protection, 220 V single-phase"
+  ],
+  "specs": [
+   [
+    "Length",
+    "3 m"
+   ],
+   [
+    "Lanes",
+    "1 main, 2 side"
+   ],
+   [
+    "Speed",
+    "Adjustable"
+   ],
+   [
+    "Compatible with",
+    "Magnum 2, Magnum 3"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "KB800": {
+  "short": "KB800 8 m distribution conveyor for multi-layer walnut dryers. Mounts over several MX25E or MX25P dryers and feeds each through pneumatic gates.",
+  "body": [
+   "When a plant runs more than one MX25 multi-layer dryer, filling them one by one becomes a bottleneck. The KB800 is a distribution conveyor that is mounted on top of several MX25 dryers and feeds them from a single belt.",
+   "Gates that open and close with pneumatic pistons direct the walnuts into the dryer that needs filling. The conveyor is 8 metres long and uses a PVC belt together with high-quality industrial materials.",
+   "It is directly compatible with the MX25E and MX25P walnut dryers, and it can be supplied for 220 V or 380 V power. For processors building a drying hall with several large dryers, the KB800 turns separate machines into one coordinated nut drying line, with less manual handling between hulling and drying."
+  ],
+  "features": [
+   "8 m PVC conveyor belt",
+   "Pneumatic gates open and close",
+   "Mounts over several MX25 dryers",
+   "Compatible with MX25E and MX25P",
+   "220 V or 380 V power"
+  ],
+  "specs": [
+   [
+    "Length",
+    "8 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Gates",
+    "Pneumatic, open/close"
+   ],
+   [
+    "Compatible with",
+    "MX25E, MX25P"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V"
+   ]
+  ]
+ },
+ "MX25K": {
+  "short": "Dryer feed conveyor for MX25E and MX25P multi-layer walnut dryers: a 6.5 m PVC belt with adjustable speed, powered by 220 V or 380 V as you prefer.",
+  "body": [
+   "The MX25K is the loading link for a multi-layer walnut dryer. Built specifically for the MX25E and MX25P, this dryer feed conveyor carries nuts up a 6.5 m PVC belt and delivers them into the dryer, so nobody has to lift crates or shovel product by hand at the start of a drying cycle.",
+   "Its main difference from the Eco version is speed adjustment. Matching belt speed to how fast the dryer can take product helps keep the feed steady at the inlet. When a different nut size or moisture level changes the flow, you turn the belt up or down instead of stopping the line.",
+   "The power supply is your choice: specify 220 V or 380 V to suit the electrics in your drying shed."
+  ],
+  "features": [
+   "Designed to feed MX25E and MX25P dryers",
+   "6.5 m PVC conveyor belt",
+   "Adjustable belt speed",
+   "220 V or 380 V power, your choice"
+  ],
+  "specs": [
+   [
+    "Length",
+    "6.5 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Speed",
+    "Adjustable"
+   ],
+   [
+    "Compatible with",
+    "MX25E, MX25P"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V"
+   ]
+  ]
+ },
+ "MX25KEKO": {
+  "short": "MX25K Eco walnut dryer feed conveyor for MX25E and MX25P multi-layer dryers: the same 6.5 m PVC belt as the MX25K, without speed control. 220 V or 380 V.",
+  "body": [
+   "Not every drying shed needs variable belt speed. The MX25K Eco keeps the essentials of the standard MX25K, a 6.5 m PVC belt sized to load MX25E and MX25P multi-layer dryers, and leaves out the speed adjustment.",
+   "That makes this walnut dryer feed conveyor a practical choice where the same crop is dried season after season and the feed rate rarely changes. Walnuts ride the belt from ground level up to the dryer inlet at one steady rate, which is all a routine drying cycle needs.",
+   "Choose a 220 V or 380 V supply to match your site. If you expect to switch between nut types or want to fine-tune the feed rate, the standard MX25K with speed adjustment is the better fit."
+  ],
+  "features": [
+   "Built to feed MX25E and MX25P dryers",
+   "6.5 m PVC conveyor belt",
+   "Simplified design without speed adjustment",
+   "220 V or 380 V power, your choice"
+  ],
+  "specs": [
+   [
+    "Length",
+    "6.5 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Compatible with",
+    "MX25E, MX25P"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V"
+   ]
+  ]
+ },
+ "NUTMEC1": {
+  "short": "Twin silo discharge conveyor that empties two 5200 or 6500 series nut dryers onto one 6.5 m modular belt and loads the Boost 1900Z separator directly.",
+  "body": [
+   "In plants running silo dryers in pairs, unloading often holds up the whole working day. The NUTMEC1 silo discharge conveyor sits under two 5200 or 6500 series dryers and collects the dried nuts from both onto a single 6.5 m modular belt.",
+   "The layout was designed so the discharged product can be loaded straight into a Boost 1900Z empty and rotten walnut separator, with no intermediate handling. The conveyor runs at a fixed speed as standard; speed adjustment is available as an option if you want to match the flow to the next machine.",
+   "It stands on wheels with brakes, so it can be rolled into position for unloading and locked in place. Power supply is 220 V or 380 V, chosen to suit your site."
+  ],
+  "features": [
+   "Unloads two 5200 or 6500 series dryers",
+   "6.5 m modular belt",
+   "Loads directly into the Boost 1900Z",
+   "Braked wheels for positioning",
+   "Fixed speed, adjustable speed optional",
+   "220 V or 380 V supply"
+  ],
+  "specs": [
+   [
+    "Length",
+    "6.5 m"
+   ],
+   [
+    "Belt",
+    "Modular"
+   ],
+   [
+    "Compatible with",
+    "5200 and 6500 series dryers"
+   ],
+   [
+    "Mobility",
+    "Braked wheels"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V"
+   ]
+  ]
+ },
+ "NUTMEC2": {
+  "short": "Compact 2.5 m silo discharge conveyor for one 5200 or 6500 series nut dryer. Modular belt and braked wheels; loads the Boost 1900Z separator directly.",
+  "body": [
+   "The NUTMEC2 is the single-dryer version of the NUTMEC1 silo discharge conveyor. At 2.5 m it is short enough to sit under one 5200 or 6500 series silo dryer, collect the dried nuts as they are discharged and carry them on a modular belt to the next step.",
+   "That next step is usually cleaning: the conveyor was designed so it can load a Boost 1900Z empty and rotten walnut separator directly. For a grower with one silo dryer, unloading and separating become one continuous flow instead of two handling jobs.",
+   "Braked wheels let you roll it aside while the dryer is being filled and lock it in place for discharge. It runs at a fixed speed as standard, with speed adjustment as an option, on 220 V or 380 V."
+  ],
+  "features": [
+   "Unloads one 5200 or 6500 series dryer",
+   "2.5 m modular belt",
+   "Loads directly into the Boost 1900Z",
+   "Wheels with brakes for positioning",
+   "Adjustable speed available as an option",
+   "220 V or 380 V supply"
+  ],
+  "specs": [
+   [
+    "Length",
+    "2.5 m"
+   ],
+   [
+    "Belt",
+    "Modular"
+   ],
+   [
+    "Compatible with",
+    "5200 and 6500 series dryers"
+   ],
+   [
+    "Mobility",
+    "Braked wheels"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V"
+   ]
+  ]
+ },
+ "SBK2": {
+  "short": "SBK2 distribution conveyor for loading several silo nut dryers or storage bins in turn. 5 m PVC belt with electrically actuated gates, 220 V or 380 V.",
+  "body": [
+   "Once a plant has more than one silo dryer, getting product into the right one becomes a job of its own. The SBK2 twin silo distribution conveyor is designed to load several dryers and/or several storage bins from a single feed point.",
+   "Nuts travel along a 5 m PVC belt, and the outlet gates are opened and closed by electric actuators, so the operator can direct product to a chosen dryer or bin without moving chutes by hand.",
+   "It is compatible with walnut, almond and hazelnut dryers of the 2600, 5200 and 6500 series, including the E, M and P versions of the 5200 and 6500 models. Power supply is 220 V or 380 V, selected to suit your plant."
+  ],
+  "features": [
+   "Loads several dryers or storage bins",
+   "Gates opened by electric actuators",
+   "5 m PVC belt",
+   "For 2600, 5200 and 6500 series dryers",
+   "220 V or 380 V supply"
+  ],
+  "specs": [
+   [
+    "Length",
+    "5 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Gates",
+    "Electric actuator"
+   ],
+   [
+    "Compatible with",
+    "2600, 5200, 6500 series dryers"
+   ],
+   [
+    "Power supply",
+    "220 V or 380 V"
+   ]
+  ]
+ },
+ "NUTMEC5": {
+  "short": "Inclined dryer loading conveyor for walnuts, almonds and hazelnuts. Fills and empties 2600, 5200 and 5500 series silo dryers on 220 V household power.",
+  "body": [
+   "The NUTMEC5 is an inclined conveyor belt made for the two jobs every silo dryer needs: filling it with fresh nuts and emptying it once drying is finished. It is designed for walnuts, almonds, hazelnuts and similar nuts, and matches 2600, 5200 and 5500 series dryers.",
+   "It runs on ordinary 220 V household power, so no three-phase connection is needed in the drying area. Motor protection guards the drive, and belt tension is easy to adjust when the belt stretches over a season of use.",
+   "It is made from industrial-grade materials and built for many seasons of use. Used as a dryer loading conveyor, it replaces bucket and crate work at the top of the dryer with a steady stream of product, and the same unit takes the dried crop back out."
+  ],
+  "features": [
+   "Fills and empties silo dryers",
+   "Fits 2600, 5200 and 5500 series dryers",
+   "Runs on 220 V household power",
+   "Motor protection on the drive",
+   "Easy belt tension adjustment"
+  ],
+  "specs": [
+   [
+    "Compatible with",
+    "2600, 5200, 5500 series dryers"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ],
+   [
+    "Protection",
+    "Motor protection"
+   ]
+  ]
+ },
+ "NUTMEC7K": {
+  "short": "5 m height-adjustable PVC conveyor belt for loading and unloading 2600, 5200, 5500 and 6500 series nut dryers. Runs on 220 V household power.",
+  "body": [
+   "Dryers in a growing plant are rarely all the same height. The NUTMEC7K handles that with easy height adjustment, so one 5 m PVC conveyor belt can serve 2600, 5200, 5500 and 6500 series dryers for both filling and emptying.",
+   "It is intended for walnuts, almonds, hazelnuts and other nuts. Set it high to feed the top of a tall silo dryer, then lower it when the same conveyor carries dried product out. Belt tension is also simple to set, which matters on a conveyor that is moved and re-angled often.",
+   "Power comes from a standard 220 V household supply. Built from industrial materials intended for many seasons of work, the NUTMEC7K is a flexible nut dryer loading conveyor for farms that run more than one dryer model."
+  ],
+  "features": [
+   "Easy height adjustment",
+   "5 m PVC conveyor belt",
+   "Fits 2600, 5200, 5500 and 6500 series dryers",
+   "Simple belt tension adjustment",
+   "220 V household power"
+  ],
+  "specs": [
+   [
+    "Length",
+    "5 m"
+   ],
+   [
+    "Belt",
+    "PVC"
+   ],
+   [
+    "Height",
+    "Easily adjustable"
+   ],
+   [
+    "Compatible with",
+    "2600, 5200, 5500, 6500 series dryers"
+   ],
+   [
+    "Power supply",
+    "220 V single-phase"
+   ]
+  ]
+ },
+ "NutmecS24": {
+  "short": "NutmecS24 nut storage bin holding 2,600 litres of walnuts or almonds between processing steps. Perforated metal body drains water; moves on wheels.",
+  "body": [
+   "Between hulling, washing, separating and drying, nuts need somewhere to wait. The NutmecS24 is a 2,600-litre metal nut storage bin for exactly that: an intermediate buffer during processing, or a container for moving product once processing is done.",
+   "Perforated walls let water drain from freshly washed walnuts instead of pooling at the bottom. The bin sits on wheels, so it can be moved around the plant easily, for example from a washer outlet to the dryer loading area.",
+   "It suits walnuts, almonds and similar nuts. When one machine in the line pauses, the bin absorbs the flow instead of product piling up on the floor, and it gives smaller operations a simple way to keep separate batches apart until the next step."
+  ],
+  "features": [
+   "Holds 2,600 litres of nuts",
+   "Perforated walls for drainage",
+   "Wheeled base for easy moving",
+   "For buffering and transport between steps",
+   "Sturdy metal bin construction"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "2,600 L"
+   ],
+   [
+    "Walls",
+    "Perforated, drains water"
+   ],
+   [
+    "Mobility",
+    "Wheels"
+   ]
+  ]
+ },
+ "NutmecS54": {
+  "short": "Large 7,200 L nut storage bin for walnut and almond plants. Perforated metal walls and floor drain wet walnuts and ventilate dry ones between steps.",
+  "body": [
+   "The NutmecS54 is a high-volume metal nut storage bin, holding 7,200 litres of walnuts, almonds or similar nuts. Plants use it as an intermediate buffer between processing machines, or to hold product for transport once processing is done.",
+   "The perforations in its side walls and floor serve two purposes. With freshly washed walnuts, they let the water drain away rather than collect around the bottom layer. With dried walnuts, the same openings let air move through the load.",
+   "Its size suits processing plants where hullers, separators and dryers run at different rates. A large buffer between them lets each machine work at its own pace, and a full bin can be set aside for transport without tying up the line."
+  ],
+  "features": [
+   "Holds 7,200 litres of nuts",
+   "Perforated side walls and floor",
+   "Drains water from washed walnuts",
+   "Lets air through dried walnuts",
+   "Metal construction for plant use"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "7,200 L"
+   ],
+   [
+    "Walls",
+    "Perforated, drains water"
+   ]
+  ]
+ },
+ "TBK300": {
+  "short": "TBK300 walnut intake hopper with horizontal conveyor. Holds about two trailer loads when full and feeds the processing line on 380 V three-phase power.",
+  "body": [
+   "Harvest days bring walnuts in faster than any line can process them. The TBK300 walnut intake hopper is the receiving point: trailers unload into it, and a horizontal conveyor draws the walnuts out towards the next machine at a steady rate.",
+   "When full, it takes on average about two trailer loads. That gives the line a reserve to work from while the next trailer is out in the orchard, and the crop goes from trailer to hopper to processing line instead of being tipped on the ground and shovelled back up.",
+   "Placed at the head of the line, it sets an even pace for the machines downstream. The unit runs on 380 V three-phase industrial power, so plan a three-phase connection at the intake point."
+  ],
+  "features": [
+   "Holds about 2 trailer loads",
+   "Horizontal discharge conveyor",
+   "Receiving point for incoming walnuts",
+   "Steady feed to the processing line",
+   "380 V three-phase power"
+  ],
+  "specs": [
+   [
+    "Capacity",
+    "About 2 trailer loads"
+   ],
+   [
+    "Feed",
+    "Horizontal conveyor"
+   ],
+   [
+    "Power supply",
+    "380 V three-phase"
+   ]
+  ]
+ }
 }

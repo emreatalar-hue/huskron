@@ -1,117 +1,740 @@
 {
-"HM600": {"short": "Vibrope rope tree shaker driven by the tractor PTO. Shakes walnut, almond, olive and pistachio trees with a 10 cm stroke; used by over 10,000 farmers.",
- "body": ["The Vibrope is one of the most widely used rope tree shakers in Turkey, with more than 10,000 units at work. A steel rope runs from the machine on the tractor PTO to the trunk or a main branch, and the machine pulls and releases it rapidly, shaking the crop loose.",
-  "The 10 cm stroke suits walnut, almond, pistachio and olive trees. Rope length is typically 4–6 m on young trees and 8–10 m on mature ones. A sturdy chassis and simple setup let one operator harvest tree after tree."],
- "features": ["Tractor PTO drive", "10 cm pull-and-release stroke", "Walnut, almond, olive, pistachio", "Over 10,000 users"],
- "specs": [["Drive", "Tractor PTO"], ["Stroke", "10 cm"], ["Rope length in use", "4–6 m young trees, 8–10 m mature trees"], ["Crops", "Walnut, almond, olive, pistachio"]]},
-"HM600EKO": {"short": "Economical Vibrope Eco rope tree shaker, 6 cm stroke. Lightweight PTO shaker suited to olive trees and young orchards.",
- "body": ["The Vibrope Eco is the lowest-cost rope shaker in the range. Its shorter 6 cm stroke gives fast, gentle vibration that works well on olive trees and young walnut or almond trees.",
-  "It runs from the tractor PTO; the rope is tied to the trunk or a main branch."],
- "features": ["Lowest-cost rope shaker", "6 cm stroke", "Good for olives and young trees", "Tractor PTO drive"],
- "specs": [["Drive", "Tractor PTO"], ["Stroke", "6 cm"], ["Rope length in use", "4–6 m young trees, 8–10 m mature trees"]]},
-"HM600X": {"short": "Vibrope X rope tree shaker with piston gearbox. 6 cm stroke, high frequency, tractor PTO drive.",
- "body": ["The Vibrope X uses a piston-type gearbox for a fast, short 6 cm stroke. High-frequency shaking releases olives and small fruit well, while still handling walnuts and almonds on smaller trees.",
-  "Driven by the tractor PTO."],
- "features": ["Piston gearbox", "6 cm high-frequency stroke", "Tractor PTO drive", "Olive, walnut, almond"],
- "specs": [["Drive", "Tractor PTO"], ["Gearbox", "Piston type"], ["Stroke", "6 cm"], ["Rope length in use", "4–6 m young trees, 8–10 m mature trees"]]},
-"HM600M": {"short": "Vibrope Master heavy rope tree shaker with adjustable 6, 8 or 12 cm stroke. 76 kg, for large walnut and almond trees.",
- "body": ["The Master is the heavy-duty Vibrope. Choose a 6, 8 or 12 cm stroke to match the tree: short for olives and young trees, long for big walnut and almond trees with heavy crops.",
-  "At 76 kg it stays planted on the tractor and transfers more energy into the tree."],
- "features": ["Adjustable stroke: 6, 8, 12 cm", "Heavy 76 kg build", "For large trees", "Tractor PTO drive"],
- "specs": [["Drive", "Tractor PTO"], ["Stroke", "6 / 8 / 12 cm adjustable"], ["Weight", "76 kg"], ["Rope length in use", "4–6 m young trees, 8–10 m mature trees"]]},
-"HM600Z": {"short": "Master rope olive harvester with a short 6 m rope and adjustable 6, 8 or 12 cm stroke. Heavy 76 kg model tuned for olive groves.",
- "body": ["With olives, a shorter rope gives better results. This version of the Vibrope Master ships with a 6 m rope and can be shortened to 3–4 m for young trees.",
-  "Stroke is adjustable to 6, 8 or 12 cm, and the 76 kg body keeps vibration focused on the tree."],
- "features": ["6 m rope, olive-tuned", "Adjustable stroke: 6, 8, 12 cm", "76 kg heavy model", "Tractor PTO drive"],
- "specs": [["Drive", "Tractor PTO"], ["Stroke", "6 / 8 / 12 cm adjustable"], ["Rope", "6 m (shorten to 3–4 m for young trees)"], ["Weight", "76 kg"], ["Crop", "Olive"]]},
-"HM600MS": {"short": "Vibrope Master tree shaker with a 3 t polyester crane sling instead of steel rope. Adjustable 10, 12 or 14 cm stroke.",
- "body": ["This Master version uses a 5 m, 3-tonne polyester crane sling in place of steel rope. The sling is gentler on bark and lighter to handle while still transferring strong vibration.",
-  "Stroke is adjustable to 10, 12 or 14 cm for big walnut and almond trees."],
- "features": ["3 t, 5 m polyester sling", "Gentler on bark", "Adjustable stroke: 10, 12, 14 cm", "Tractor PTO drive"],
- "specs": [["Drive", "Tractor PTO"], ["Stroke", "10 / 12 / 14 cm adjustable"], ["Sling", "Polyester, 3 t, 5 m"]]},
-"HM600V": {"short": "VEGA four-leg walnut harvester. Stable stand takes extra weight; adjustable 10, 12 or 14 cm stroke; steel rope and sling set included.",
- "body": ["The VEGA stands on four legs, and its stand can take extra ballast, so it stays steady on slopes and soft ground while shaking large walnut trees.",
-  "Stroke adjusts to 10, 12 or 14 cm. It comes with a 10 m steel rope and a 5 m, 3-tonne polyester crane sling."],
- "features": ["Four-leg stand, ballast option", "Adjustable stroke: 10, 12, 14 cm", "Steel rope and sling included", "Tractor PTO drive"],
- "specs": [["Drive", "Tractor PTO"], ["Stroke", "10 / 12 / 14 cm adjustable"], ["Stand", "Four legs, ballast can be added"], ["Included", "10 m steel rope, 5 m 3 t polyester sling"]]},
-"HM115BG": {"short": "Backpack olive harvester with 63 cc (3.1 hp) engine and 220 cm HMX4 shaker arm. 3,500 strokes per minute, 13.5 kg total.",
- "body": ["The engine rides on your back while the 220 cm HMX4 arm reaches into the canopy. Its high-speed gearbox shakes branches 3,500 times a minute, bringing olives down quickly without damaging branches or fruit.",
-  "A powerful 63 cc, 3.1 hp two-stroke engine and an ergonomic harness make long days in the grove easier. CE and TSE certified."],
- "features": ["63 cc, 3.1 hp engine", "3,500 strokes per minute", "220 cm arm", "CE and TSE certified"],
- "specs": [["Engine", "BG630, 63 cc, 3.1 hp, 2-stroke petrol"], ["Arm", "Kadıoğlu HMX4, 220 cm"], ["Gearbox (head) weight", "1.56 kg"], ["Total weight", "13.5 kg"], ["Certificates", "CE, TSE, Uludağ University test report"]]},
-"HM130P": {"short": "Backpack olive harvester powered by a Kawasaki TJ53E engine. HMX4 high-speed shaker arm, 220 cm reach, 13 kg.",
- "body": ["The premium HMX4 combines our high-speed shaker arm with a Japanese Kawasaki TJ53E engine for reliable starting and long service life.",
-  "The arm moves the branch about 3,500 times a minute, harvesting table and oil olives quickly while protecting the tree. CE and TSE certified."],
- "features": ["Kawasaki TJ53E engine", "High-speed HMX4 gearbox", "220 cm arm, 13 kg", "CE and TSE certified"],
- "specs": [["Engine", "Kawasaki TJ53E, 2-stroke petrol"], ["Arm", "Kadıoğlu HMX4, 220 cm"], ["Gearbox (head) weight", "1.56 kg"], ["Total weight", "13 kg"], ["Certificates", "CE, TSE, Uludağ University test report"]]},
-"HM110A": {"short": "HMX4 high-speed olive shaker attachment for backpack brush cutters (BG520-type: Secho, Hyundai, Datsu, Palmera and similar).",
- "body": ["Already own a backpack brush cutter? Fit the HMX4 attachment and turn it into an olive harvester. The high-speed gearbox is the fastest in its class.",
-  "This version suits BG520-type brush cutters. The arm is 220 cm long. Please tell us your brush cutter brand and model with your order."],
- "features": ["Turns a brush cutter into a harvester", "Fits BG520-type engines", "High-speed gearbox", "220 cm arm"],
- "specs": [["Compatible with", "BG520-type brush cutters (Secho, Hyundai, Datsu, Palmera, etc.)"], ["Arm length", "220 cm"], ["Power source", "2-stroke petrol brush cutter (not included)"], ["Certificates", "CE, TSE, Uludağ University test report"]]},
-"HM110AS": {"short": "HMX4 high-speed olive shaker attachment for the Stihl FR450 backpack brush cutter. 220 cm arm.",
- "body": ["The HMX4 attachment fitted for the Stihl FR450. Mount it on your existing engine and harvest olives with the fastest gearbox in its class.",
-  "220 cm arm; CE and TSE certified."],
- "features": ["Fits Stihl FR450", "High-speed gearbox", "220 cm arm", "CE and TSE certified"],
- "specs": [["Compatible with", "Stihl FR450"], ["Arm length", "220 cm"], ["Power source", "Brush cutter engine (not included)"], ["Certificates", "CE, TSE, Uludağ University test report"]]},
-"HM110AO": {"short": "HMX4 high-speed olive shaker attachment for the Oleo-Mac 453BP Ergo backpack brush cutter. 220 cm arm.",
- "body": ["The HMX4 attachment fitted for the Oleo-Mac 453BP Ergo. Mount it on your engine and start harvesting olives.",
-  "220 cm arm; CE and TSE certified."],
- "features": ["Fits Oleo-Mac 453BP Ergo", "High-speed gearbox", "220 cm arm", "CE and TSE certified"],
- "specs": [["Compatible with", "Oleo-Mac 453BP Ergo"], ["Arm length", "220 cm"], ["Power source", "Brush cutter engine (not included)"], ["Certificates", "CE, TSE, Uludağ University test report"]]},
-"HMA100": {"short": "Adjustable carrying harness for HMX olive harvesters with a straight-sided metal backpack frame.",
- "body": ["A replacement or upgrade harness for HMX olive harvesters. Adjustable support spreads the weight across your shoulders and hips.",
-  "This model fits frames with straight sides. If the sides of your frame are curved, choose the HMA100K."],
- "features": ["For straight-sided frames", "Adjustable support", "Fits HMX harvesters"],
- "specs": [["Compatible with", "HMX olive harvesters with metal backpack frame (straight sides)"], ["Adjustment", "Carrying support adjustable"]]},
-"HMA100K": {"short": "Adjustable carrying harness for HMX olive harvesters with a curved-sided metal backpack frame.",
- "body": ["The HMA100K is the harness for HMX harvesters whose backpack frame has curved sides. Adjustable support for a comfortable fit over long days.",
-  "If your frame has straight sides, choose the HMA100."],
- "features": ["For curved-sided frames", "Adjustable support", "Fits HMX harvesters"],
- "specs": [["Compatible with", "HMX olive harvesters with metal backpack frame (curved sides)"], ["Adjustment", "Carrying support adjustable"]]},
-"HMXS1": {"short": "Spare hook and rubber set for HMX and EMR400 olive harvesters: 1 hook, 2 rubbers, 2 bolts.",
- "body": ["Replacement hook for the HMX and EMR400 olive harvesters, supplied with two rubber sleeves and two mounting bolts."],
- "features": ["1 hook, 2 rubbers, 2 bolts", "Fits HMX and EMR400"],
- "specs": [["Contents", "1 hook, 2 rubber sleeves, 2 bolts"], ["Compatible with", "HMX, EMR400"]]},
-"HMXS2": {"short": "Pack of 4 spare hook rubbers for HMX and EMR400 olive harvesters, made from durable flexible rubber.",
- "body": ["The rubbers on the harvester hook protect branches and wear over the season. This pack of four keeps you working through the harvest."],
- "features": ["4 rubbers per pack", "Durable flexible rubber", "Fits HMX and EMR400"],
- "specs": [["Contents", "4 hook rubbers"], ["Compatible with", "HMX, EMR400"]]},
-"KHMY6H": {"short": "10 m, 8 mm steel rope kit for all Vibrope rope tree shakers, with 4 rope clamps and 2 rope guards.",
- "body": ["8 mm steel rope transmits vibration best on mechanical tree shakers. This kit replaces a worn rope on any Vibrope, Vibrope X, Vibrope Master or Vibrope Eco."],
- "features": ["10 m of 8 mm steel rope", "4 clamps, 2 guards", "Fits all Vibrope models"],
- "specs": [["Rope", "8 mm steel, 10 m"], ["Contents", "Rope, 4 clamps, 2 guards"], ["Compatible with", "Vibrope, Vibrope X, Vibrope Master, Vibrope Eco"]]},
-"KHMY6HM": {"short": "Steel rope kit for the Vibrope Master: 10 m of 8 mm rope, 4 clamps, 2 guards and a U-bracket.",
- "body": ["Replacement 8 mm steel rope for the Vibrope Master, with clamps, guards and the U-bracket the Master uses."],
- "features": ["10 m of 8 mm steel rope", "Includes U-bracket", "For Vibrope Master"],
- "specs": [["Rope", "8 mm steel, 10 m"], ["Contents", "Rope, 4 clamps, 2 guards, U-bracket"], ["Compatible with", "Vibrope Master"]]},
-"KHMY6HMS": {"short": "Complete steel rope kit for the Vibrope Master: 10 m 8 mm rope, clamps, guards, U-bracket, crane hook and polyester sling.",
- "body": ["Everything needed to rig a Vibrope Master: 8 mm steel rope, four clamps, two guards, the U-bracket, a crane hook and a polyester sling to protect the trunk."],
- "features": ["Complete rigging kit", "Includes hook and sling", "For Vibrope Master"],
- "specs": [["Rope", "8 mm steel, 10 m"], ["Contents", "Rope, 4 clamps, 2 guards, U-bracket, crane hook, polyester sling"], ["Compatible with", "Vibrope Master"]]},
-"KHMY6HS": {"short": "Complete steel rope kit for the Vibrope: 10 m 8 mm rope, clamps, guards, connector, crane hook and polyester sling.",
- "body": ["The full rigging kit for the standard Vibrope, including the Vibrope connector, a crane hook and a polyester sling that wraps the trunk."],
- "features": ["Complete rigging kit", "Includes Vibrope connector", "Hook and sling included"],
- "specs": [["Rope", "8 mm steel, 10 m"], ["Contents", "Rope, 4 clamps, 2 guards, Vibrope connector, crane hook, polyester sling"], ["Compatible with", "Vibrope"]]},
-"KHMY6HX": {"short": "Complete steel rope kit for Vibrope X and Vibrope Eco shakers: 10 m 8 mm rope, clamps, guards, hook and sling.",
- "body": ["Rigging kit for the Vibrope X and Vibrope Eco: 8 mm steel rope, four clamps, two guards, a crane hook and a polyester sling."],
- "features": ["Complete rigging kit", "For Vibrope X and Eco", "Hook and sling included"],
- "specs": [["Rope", "8 mm steel, 10 m"], ["Contents", "Rope, 4 clamps, 2 guards, crane hook, polyester sling"], ["Compatible with", "Vibrope X, Vibrope Eco"]]},
-"KHMY6HSV": {"short": "Harvest sling set for the Vibrope: 3 t × 5 m and 3 t × 2 m polyester slings with clamp and hook.",
- "body": ["A sling rig instead of steel rope. The 3-tonne, 5 m sling is the best length for passing vibration to the tree; the 2 m sling wraps the trunk."],
- "features": ["2 polyester slings, 3 t", "Clamp and hook included", "For Vibrope"],
- "specs": [["Slings", "3 t × 5 m and 3 t × 2 m"], ["Contents", "2 slings, 1 clamp, 1 hook"], ["Compatible with", "Vibrope"]]},
-"KHMY6HMSA": {"short": "Harvest sling set for the Vibrope Master: 3 t × 5 m and 3 t × 2 m polyester slings with two clamps and hook.",
- "body": ["The sling rig for the Vibrope Master, with the two clamps the Master needs. The 5 m sling carries vibration; the 2 m sling wraps the trunk."],
- "features": ["2 polyester slings, 3 t", "2 clamps and hook", "For Vibrope Master"],
- "specs": [["Slings", "3 t × 5 m and 3 t × 2 m"], ["Contents", "2 slings, 2 clamps, 1 hook"], ["Compatible with", "Vibrope Master"]]},
-"KVS23": {"short": "2 m, 3-tonne crane sling for rope tree shakers. Fits Vibrope, Vibrope X, VEGA and Vibrope Master.",
- "body": ["A spare 2 m polyester sling rated to 3 tonnes for wrapping the trunk when rigging a rope shaker."],
- "features": ["2 m, 3 t rating", "Polyester", "Fits all Vibrope models and VEGA"],
- "specs": [["Size", "2 m, 3 t"], ["Compatible with", "Vibrope, Vibrope X, VEGA, Vibrope Master"]]},
-"PRO8000": {"short": "Tractor-towed harvest trailer with 8 × 16 m catching frame and leaf separation. Harvests two trees at once with a Spedo Fruipick shaker.",
- "body": ["The PRO8000 unfolds an 8 × 16 m catching frame under two trees at the same time. Nuts and fruit shaken down by a Spedo Fruipick shaker roll into the trailer, while leaves are separated out.",
-  "One-sided operation makes it fast to move along the tree row."],
- "features": ["8 × 16 m catching frame", "Two trees per setup", "Leaf separation", "Tractor-powered"],
- "specs": [["Catching frame", "8 × 16 m, single-sided"], ["Trees per setup", "2"], ["Power", "Tractor"], ["Compatible with", "Spedo Fruipick shakers"]]}
+ "HM600": {
+  "short": "Vibrope rope tree shaker driven by the tractor PTO, with a 10 cm pull-and-release stroke for walnut, almond, olive and pistachio trees. 10,000+ users.",
+  "body": [
+   "The Vibrope rope tree shaker is chosen by more than 10,000 users for its strong chassis and simple operation. It runs from the tractor PTO: a rope from the machine is tied to the tree, and the machine pulls and releases that point rapidly, shaking the crop loose.",
+   "On the standard Vibrope the pull-and-release distance is 10 cm, and the machine is used on walnut, almond, olive and pistachio trees. Rope length in use depends on the tree: around 4–6 m on young trees and up to 8–10 m on older ones.",
+   "The simple setup lets one tractor work through an orchard tree after tree, which makes the Vibrope a practical step into mechanical harvesting for family orchards and larger farms alike."
+  ],
+  "features": [
+   "Tractor PTO drive",
+   "10 cm pull-and-release stroke",
+   "For walnut, almond, olive and pistachio",
+   "Rope length 4–6 m young, 8–10 m old trees",
+   "Strong chassis, simple operation"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Stroke",
+    "10 cm"
+   ],
+   [
+    "Rope length in use",
+    "4–6 m young trees, 8–10 m mature trees"
+   ],
+   [
+    "Crops",
+    "Walnut, almond, olive, pistachio"
+   ]
+  ]
+ },
+ "HM600EKO": {
+  "short": "Vibrope Eco (Olive S) rope tree shaker with a 6 cm stroke, driven from the tractor PTO. A simplified Vibrope model designed with olive harvest in mind.",
+  "body": [
+   "The Vibrope Eco, also known as Olive S, is the simplified member of the Vibrope rope shaker family. Like the others it runs from the tractor PTO: a rope is fastened to the tree, and the machine pulls and releases it to shake the crop down.",
+   "Its pull-and-release distance is 6 cm. Depending on the model, these rope shakers move the tied point of the tree by 5–12 cm, which puts the Eco near the short end of the scale, in line with its olive-focused name.",
+   "On young trees the working rope length is typically 4–6 m; older, taller trees can take 8–10 m. For growers who want a PTO rope tree shaker without extra adjustment features, the Eco keeps things simple."
+  ],
+  "features": [
+   "Tractor PTO drive",
+   "6 cm pull-and-release stroke",
+   "Olive S version for olive groves",
+   "Rope length 4–6 m young, 8–10 m old trees"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Stroke",
+    "6 cm"
+   ],
+   [
+    "Rope length in use",
+    "4–6 m young trees, 8–10 m mature trees"
+   ]
+  ]
+ },
+ "HM600X": {
+  "short": "Vibrope X rope tree shaker with a piston-type gearbox and 6 cm pull-and-release stroke. Driven from the tractor PTO for mechanical tree harvesting.",
+  "body": [
+   "The Vibrope X takes the Vibrope rope shaker principle and drives it through a gearbox with a piston mechanism. A rope runs from the machine to the tree, and the machine pulls and releases it to shake the crop down.",
+   "Each stroke pulls and releases the tied point of the tree by 6 cm, a short travel within the 5–12 cm span of the range, and the gearbox takes its drive from the tractor PTO.",
+   "How much rope you pay out depends on the tree: plan on 4–6 m for young trees and 8–10 m for older ones. For growers who want a gearbox-driven rope tree shaker with a short, quick stroke, the X is the model to look at."
+  ],
+  "features": [
+   "Piston-type gearbox drive",
+   "6 cm pull-and-release stroke",
+   "Tractor PTO drive",
+   "Rope length 4–6 m young, 8–10 m old trees"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Gearbox",
+    "Piston type"
+   ],
+   [
+    "Stroke",
+    "6 cm"
+   ],
+   [
+    "Rope length in use",
+    "4–6 m young trees, 8–10 m mature trees"
+   ]
+  ]
+ },
+ "HM600M": {
+  "short": "Vibrope Master heavy rope tree shaker with adjustable 6, 8 or 12 cm stroke. A 76 kg PTO-driven machine that can be tuned to trees of different sizes.",
+  "body": [
+   "The Vibrope Master is the heavy model of the Vibrope rope tree shaker range, weighing 76 kg and driven by the tractor PTO. Its key feature is adjustable shaking travel: the pull-and-release distance can be set to 6, 8 or 12 cm.",
+   "That adjustment lets one machine handle different blocks of trees. Choose a shorter setting for lighter work and the 12 cm stroke where more movement is needed to bring the crop down.",
+   "The rope is used at around 4–6 m on young trees and at 8–10 m on old ones. With its heavier build and adjustable stroke, the Master is aimed at growers who harvest many trees a season and want to tune the machine to each one."
+  ],
+  "features": [
+   "Adjustable stroke: 6, 8 or 12 cm",
+   "Heavy 76 kg model",
+   "Tractor PTO drive",
+   "Rope length 4–6 m young, 8–10 m old trees"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Stroke",
+    "6 / 8 / 12 cm adjustable"
+   ],
+   [
+    "Weight",
+    "76 kg"
+   ],
+   [
+    "Rope length in use",
+    "4–6 m young trees, 8–10 m mature trees"
+   ]
+  ]
+ },
+ "HM600Z": {
+  "short": "Master rope olive harvester with a short 6 m rope and adjustable 6, 8 or 12 cm stroke. Heavy 76 kg PTO-driven tree shaker set up for olive groves.",
+  "body": [
+   "On olive trees, the shorter the rope, the better the harvest result. This Master rope olive harvester is therefore delivered with a 6 m rope, the length suited to olive harvesting, and on young trees the rope can be shortened to 3–4 m.",
+   "It shares the heavy Master build, weighing 76 kg, and the adjustable shaking travel of 6, 8 or 12 cm. Rope shakers in this family pull the tied point 5–12 cm depending on the model; on this one you pick the setting yourself. Drive comes from the tractor PTO.",
+   "For olive growers who want a tree shaker set up for their crop from the start, this model arrives with rigging already sized for olive trees."
+  ],
+  "features": [
+   "6 m rope for olive harvesting",
+   "Shorten rope to 3–4 m for young trees",
+   "Adjustable stroke: 6, 8 or 12 cm",
+   "Heavy 76 kg model",
+   "Tractor PTO drive"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Stroke",
+    "6 / 8 / 12 cm adjustable"
+   ],
+   [
+    "Rope",
+    "6 m (shorten to 3–4 m for young trees)"
+   ],
+   [
+    "Weight",
+    "76 kg"
+   ],
+   [
+    "Crop",
+    "Olive"
+   ]
+  ]
+ },
+ "HM600MS": {
+  "short": "Vibrope Master tree shaker rigged with a 3 t, 5 m polyester crane sling instead of steel rope. Adjustable 10, 12 or 14 cm stroke and tractor PTO drive.",
+  "body": [
+   "This version of the Vibrope Master replaces the steel rope with a polyester crane sling, 5 m long and rated to 3 tonnes. It is delivered with that standard sling, ready to connect between the machine and the tree.",
+   "Shaking travel is adjustable, with the pull-and-release distance set to 10, 12 or 14 cm, so the stroke can be matched to the size of the tree in front of you. Drive comes from the tractor PTO.",
+   "For growers who prefer a sling connection to the tree, this rope tree shaker combines the adjustable Master mechanism with sling rigging from the start. Spare slings and complete sling kits for the Master are available separately if you want a second set for the season."
+  ],
+  "features": [
+   "3 t, 5 m polyester crane sling",
+   "Adjustable stroke: 10, 12 or 14 cm",
+   "Tractor PTO drive",
+   "Master mechanism with sling rigging"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Stroke",
+    "10 / 12 / 14 cm adjustable"
+   ],
+   [
+    "Sling",
+    "Polyester, 3 t, 5 m"
+   ]
+  ]
+ },
+ "HM600V": {
+  "short": "VEGA four-leg walnut harvester with a ballast-ready stand and adjustable 10, 12 or 14 cm stroke. PTO-driven, supplied with steel rope and sling sets.",
+  "body": [
+   "The VEGA is a rope-type walnut harvester that stands on four legs. Its fixing stand is designed so that extra weight can be added, helping keep the machine steady while it works.",
+   "Shaking travel is adjustable: the pull-and-release distance can be set to 10, 12 or 14 cm. Power comes from the tractor PTO.",
+   "Standard equipment covers both rigging options. The VEGA comes with a 10 m steel rope set and a 5 m polyester crane sling rated to 3 tonnes, so you can choose how to connect to each tree without buying extra parts. For walnut growers, a stable four-leg base combined with an adjustable stroke makes the VEGA a flexible tree shaker for orchards with trees of mixed size."
+  ],
+  "features": [
+   "Four-leg fixing stand",
+   "Stand accepts added ballast weight",
+   "Adjustable stroke: 10, 12 or 14 cm",
+   "10 m steel rope set included",
+   "5 m, 3 t polyester sling included",
+   "Tractor PTO drive"
+  ],
+  "specs": [
+   [
+    "Drive",
+    "Tractor PTO"
+   ],
+   [
+    "Stroke",
+    "10 / 12 / 14 cm adjustable"
+   ],
+   [
+    "Stand",
+    "Four legs, ballast can be added"
+   ],
+   [
+    "Included",
+    "10 m steel rope, 5 m 3 t polyester sling"
+   ]
+  ]
+ },
+ "HM115BG": {
+  "short": "Backpack olive harvester with a 63 cc (3.1 hp) engine and 220 cm HMX4 shaker arm. 3,500 strokes per minute, 13.5 kg in total, CE and TSE certified.",
+  "body": [
+   "The HMX4 63 cc olive harvester is a complete, ready-to-run machine: a 63 cc, 3.1 hp two-stroke petrol engine carried on the back, connected to the 220 cm HMX4 shaker arm. Its high-speed system shakes the branch 3,500 times per minute, bringing olives down quickly without harming the branch or the fruit.",
+   "Because the engine rides in an ergonomic harness on your back, its load does not pass into your arms; what you feel in your hands is mainly the branch vibration. The gearbox at the tip of the arm weighs 1.56 kg, and the whole machine weighs 13.5 kg.",
+   "This olive harvesting machine carries CE and TSE certificates and is supported by a test report from Uludağ University. It suits growers who want a harvester with its own engine rather than an attachment for a brush cutter."
+  ],
+  "features": [
+   "63 cc, 3.1 hp 2-stroke engine",
+   "3,500 strokes per minute",
+   "220 cm HMX4 shaker arm",
+   "1.56 kg gearbox at the arm tip",
+   "13.5 kg total weight",
+   "CE and TSE certified"
+  ],
+  "specs": [
+   [
+    "Engine",
+    "BG630, 63 cc, 3.1 hp, 2-stroke petrol"
+   ],
+   [
+    "Arm",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Gearbox (head) weight",
+    "1.56 kg"
+   ],
+   [
+    "Total weight",
+    "13.5 kg"
+   ],
+   [
+    "Certificates",
+    "CE, TSE, Uludağ University test report"
+   ]
+  ]
+ },
+ "HM130P": {
+  "short": "HMX4 olive harvester powered by a Kawasaki TJ53E backpack engine. High-speed 220 cm shaker arm, 3,500 strokes per minute and 13 kg total weight.",
+  "body": [
+   "This version of the HMX4 olive harvester pairs the high-speed shaker arm with a new-generation Kawasaki TJ53E two-stroke petrol engine. The engine is carried on the back, leaving a practical arm that moves easily between the branches.",
+   "The HMX4 shakes the branch 3,500 times a minute and is designed to harvest olives, table olives included, without harming the tree or the fruit. The rapid stroke keeps the work moving from one tree to the next, whether the crop is going to the mill or to the table.",
+   "The arm is 220 cm long with a 1.56 kg gearbox at its tip, and the complete machine weighs 13 kg. It holds CE and TSE certificates and is backed by a test report from Uludağ University."
+  ],
+  "features": [
+   "Kawasaki TJ53E 2-stroke engine",
+   "3,500 strokes per minute",
+   "220 cm HMX4 shaker arm",
+   "1.56 kg gearbox head",
+   "13 kg total weight",
+   "CE and TSE certified"
+  ],
+  "specs": [
+   [
+    "Engine",
+    "Kawasaki TJ53E, 2-stroke petrol"
+   ],
+   [
+    "Arm",
+    "HMX4, 220 cm"
+   ],
+   [
+    "Gearbox (head) weight",
+    "1.56 kg"
+   ],
+   [
+    "Total weight",
+    "13 kg"
+   ],
+   [
+    "Certificates",
+    "CE, TSE, Uludağ University test report"
+   ]
+  ]
+ },
+ "HM110A": {
+  "short": "HMX4 olive harvester attachment for BG520-type backpack brush cutters. High-speed gearbox and 220 cm arm turn your 2-stroke brush cutter into a shaker.",
+  "body": [
+   "If you already own a backpack brush cutter, the HMX4 lets you use it for the olive harvest. This branch shaker attachment fits most brush cutters whose engine is carried on the back, and this version is matched to BG520-type models made in China.",
+   "The olive harvester attachment uses a high-speed gearbox and a 220 cm arm that reaches into the canopy to shake olives loose from the branches. It is powered by your 2-stroke petrol brush cutter engine, which is not included.",
+   "The HMX4 holds CE and TSE certificates and is backed by a test report from Uludağ University. Please state the brand and model of your brush cutter in your order note so the matching version can be supplied."
+  ],
+  "features": [
+   "Fits BG520-type backpack brush cutters",
+   "High-speed gearbox for fast shaking",
+   "220 cm harvesting arm",
+   "Uses a 2-stroke petrol engine, not included",
+   "CE and TSE certified"
+  ],
+  "specs": [
+   [
+    "Compatible with",
+    "BG520-type brush cutters (Secho, Hyundai, Datsu, Palmera, etc.)"
+   ],
+   [
+    "Arm length",
+    "220 cm"
+   ],
+   [
+    "Power source",
+    "2-stroke petrol brush cutter (not included)"
+   ],
+   [
+    "Certificates",
+    "CE, TSE, Uludağ University test report"
+   ]
+  ]
+ },
+ "HM110AS": {
+  "short": "HMX4 olive shaker attachment for the Stihl FR450 backpack brush cutter. A high-speed gearbox and 220 cm arm turn your engine into an olive harvester.",
+  "body": [
+   "This HMX4 is made to fit the Stihl FR450. Mount it on the backpack brush cutter you already own and you have an olive harvester for the season, without buying a separate engine.",
+   "The arm is 220 cm long, letting you work into the canopy, and the high-speed gearbox shakes the branch to release the olives. The 2-stroke petrol engine of your FR450 supplies the power, and the engine stays on your back while the arm does the work.",
+   "The HMX4 carries CE and TSE certificates and a test report from Uludağ University. Before ordering this olive shaker attachment, check that your brush cutter is the FR450 model; versions of the HMX4 for other backpack brush cutters are offered separately."
+  ],
+  "features": [
+   "Fits the Stihl FR450",
+   "High-speed shaking gearbox",
+   "220 cm harvesting arm",
+   "Powered by your 2-stroke brush cutter engine",
+   "CE and TSE certified"
+  ],
+  "specs": [
+   [
+    "Compatible with",
+    "Stihl FR450"
+   ],
+   [
+    "Arm length",
+    "220 cm"
+   ],
+   [
+    "Power source",
+    "Brush cutter engine (not included)"
+   ],
+   [
+    "Certificates",
+    "CE, TSE, Uludağ University test report"
+   ]
+  ]
+ },
+ "HM110AO": {
+  "short": "HMX4 high-speed olive shaker attachment made to fit the Oleo-Mac 453BP Ergo backpack brush cutter. 220 cm arm, CE and TSE certified, for olive harvest.",
+  "body": [
+   "Oleo-Mac 453BP Ergo owners can turn their backpack brush cutter into an olive harvester with this HMX4 branch shaker attachment. It is the version of the HMX4 matched to that engine.",
+   "A high-speed gearbox drives the 220 cm arm, shaking the branch so the olives drop onto the nets below. Power comes from the brush cutter's own 2-stroke petrol engine, so there is no second engine to buy or maintain.",
+   "The HMX4 holds CE and TSE certificates and is supported by a test report from Uludağ University. As an olive shaker attachment, it gives the brush cutter you already use a second job in the grove at harvest time. The HMX4 is designed for brush cutters whose engine is carried on the back, and this version is set up specifically for the 453BP Ergo."
+  ],
+  "features": [
+   "Fits the Oleo-Mac 453BP Ergo",
+   "High-speed gearbox drives the arm",
+   "220 cm harvesting arm",
+   "Driven by your 2-stroke brush cutter engine",
+   "CE and TSE certified, Uludağ University tested"
+  ],
+  "specs": [
+   [
+    "Compatible with",
+    "Oleo-Mac 453BP Ergo"
+   ],
+   [
+    "Arm length",
+    "220 cm"
+   ],
+   [
+    "Power source",
+    "Brush cutter engine (not included)"
+   ],
+   [
+    "Certificates",
+    "CE, TSE, Uludağ University test report"
+   ]
+  ]
+ },
+ "HMA100": {
+  "short": "HMA100 carrying harness for HMX olive harvesters with a straight-sided metal backpack frame. Adjustable carrying support for long days in the grove.",
+  "body": [
+   "The HMA100 is a swing-type carrying harness for HMX olive harvesters with a metal backpack frame. Its carrying support is adjustable, so the harness can be set to suit the operator and the load.",
+   "This model is for frames whose side profile is straight. Check your frame before ordering: if the sides of the backpack frame are curved, choose the HMA100K instead."
+  ],
+  "features": [
+   "For straight-sided HMX backpack frames",
+   "Adjustable carrying support",
+   "Fits metal-frame HMX olive harvesters",
+   "Curved frames need the HMA100K"
+  ],
+  "specs": [
+   [
+    "Compatible with",
+    "HMX olive harvesters with metal backpack frame (straight sides)"
+   ],
+   [
+    "Adjustment",
+    "Carrying support adjustable"
+   ]
+  ]
+ },
+ "HMA100K": {
+  "short": "HMA100K carrying harness for HMX olive harvesters whose metal backpack frame has curved sides. Adjustable carrying support to suit each operator.",
+  "body": [
+   "Before ordering, take a look at the side of your HMX olive harvester's metal backpack frame. If the profile is curved, the HMA100K is the matching swing-type carrying harness.",
+   "It fits HMX olive harvesters with a metal backpack frame, and its carrying support can be adjusted to suit the operator. If your frame has straight sides, order the HMA100 instead."
+  ],
+  "features": [
+   "For curved-sided HMX backpack frames",
+   "Adjustable carrying support",
+   "Fits metal-frame HMX olive harvesters",
+   "Straight frames need the HMA100"
+  ],
+  "specs": [
+   [
+    "Compatible with",
+    "HMX olive harvesters with metal backpack frame (curved sides)"
+   ],
+   [
+    "Adjustment",
+    "Carrying support adjustable"
+   ]
+  ]
+ },
+ "HMXS1": {
+  "short": "Spare hook and rubber set for HMX and EMR400 olive harvesters: one harvesting hook, two rubber hook sleeves and two mounting bolts in a single pack.",
+  "body": [
+   "The hook is the part of an olive harvester that works in the canopy, and it wears with every season. This spare set for HMX and EMR400 olive harvesters contains one harvesting hook, two rubber hook sleeves and two connecting bolts.",
+   "With the complete set on hand, a worn or damaged hook can be replaced in the grove, rather than leaving the machine out of action in the middle of the harvest."
+  ],
+  "features": [
+   "One HMX olive harvesting hook",
+   "Two rubber hook sleeves",
+   "Two connecting bolts",
+   "Fits HMX and EMR400 harvesters"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "1 hook, 2 rubber sleeves, 2 bolts"
+   ],
+   [
+    "Compatible with",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "HMXS2": {
+  "short": "Pack of four spare hook rubbers for HMX and EMR400 olive harvesters, made from flexible, durable rubber. Keep spares on hand for the whole harvest season.",
+  "body": [
+   "The rubber sleeves on an olive harvester hook are in constant contact with the branches, so they are among the first parts to wear. This pack contains four replacement hook rubbers for HMX and EMR400 olive harvesters.",
+   "They are made from flexible, hard-wearing rubber. Four in a pack means you can change worn rubbers and still have spares for the rest of the season."
+  ],
+  "features": [
+   "Four hook rubbers per pack",
+   "Durable, flexible rubber",
+   "Fits HMX and EMR400 harvesters",
+   "Replaces worn hook rubbers"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "4 hook rubbers"
+   ],
+   [
+    "Compatible with",
+    "HMX, EMR400"
+   ]
+  ]
+ },
+ "KHMY6H": {
+  "short": "Steel rope kit for Vibrope rope tree shakers: 10 m of 8 mm steel rope with four rope clamps and two rope guards. Fits Vibrope, X, Master and Eco models.",
+  "body": [
+   "A rope tree shaker passes vibration to the tree through its steel rope, so a worn rope means less effective shaking. This kit contains 10 m of 8 mm steel rope, four steel rope clamps and two rope guards.",
+   "The 8 mm thickness is the size chosen for transmitting vibration on mechanical shakers. The kit fits the Vibrope, Vibrope X, Vibrope Master and Vibrope Eco, so one spare kit covers a mixed fleet."
+  ],
+  "features": [
+   "10 m of 8 mm steel rope",
+   "Four steel rope clamps",
+   "Two rope guards",
+   "Fits all four Vibrope models"
+  ],
+  "specs": [
+   [
+    "Rope",
+    "8 mm steel, 10 m"
+   ],
+   [
+    "Contents",
+    "Rope, 4 clamps, 2 guards"
+   ],
+   [
+    "Compatible with",
+    "Vibrope, Vibrope X, Vibrope Master, Vibrope Eco"
+   ]
+  ]
+ },
+ "KHMY6HM": {
+  "short": "Steel rope kit for the Vibrope Master tree shaker: 10 m of 8 mm steel rope, four rope clamps, two rope guards and a rope U-bracket in one package.",
+  "body": [
+   "This rope set is put together for the Vibrope Master. Alongside 10 m of 8 mm steel rope, four rope clamps and two rope guards, it includes a rope U-bracket, so the whole rope connection can be renewed in one go.",
+   "8 mm is the rope thickness chosen for passing vibration from a mechanical shaker to the tree. If you also need a crane hook and polyester sling, the complete kit for the Master is the better choice."
+  ],
+  "features": [
+   "10 m of 8 mm steel rope",
+   "Four clamps and two rope guards",
+   "Rope U-bracket included",
+   "For the Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Rope",
+    "8 mm steel, 10 m"
+   ],
+   [
+    "Contents",
+    "Rope, 4 clamps, 2 guards, U-bracket"
+   ],
+   [
+    "Compatible with",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HMS": {
+  "short": "Complete rope kit for the Vibrope Master: 10 m of 8 mm steel rope, four clamps, two guards, U-bracket, crane hook and polyester sling in one set.",
+  "body": [
+   "Everything needed to rig a Vibrope Master tree shaker comes in this complete kit: 10 m of 8 mm steel rope, four rope clamps, two rope guards, a rope U-bracket, a crane hook and a polyester sling.",
+   "The 8 mm rope is the thickness chosen for transmitting vibration to the tree. With the hook and sling included, you can replace the whole rigging at once before the season starts, instead of ordering parts one by one."
+  ],
+  "features": [
+   "10 m of 8 mm steel rope",
+   "Four clamps and two guards",
+   "U-bracket and crane hook",
+   "Polyester sling included",
+   "For the Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Rope",
+    "8 mm steel, 10 m"
+   ],
+   [
+    "Contents",
+    "Rope, 4 clamps, 2 guards, U-bracket, crane hook, polyester sling"
+   ],
+   [
+    "Compatible with",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KHMY6HS": {
+  "short": "Complete steel rope kit for the Vibrope tree shaker: 10 m of 8 mm rope, four clamps, two guards, Vibrope connector, crane hook and polyester sling.",
+  "body": [
+   "This is the full rigging kit for the standard Vibrope rope tree shaker. It combines 10 m of 8 mm steel rope, four rope clamps and two rope guards with a Vibrope connection piece, a crane hook and a polyester sling.",
+   "The 8 mm rope is the thickness chosen for carrying vibration from the shaker to the tree. Replacing the full set at once is a sensible start to the season if your current rigging shows wear."
+  ],
+  "features": [
+   "10 m of 8 mm steel rope",
+   "Four clamps and two rope guards",
+   "Vibrope connection piece",
+   "Crane hook and polyester sling",
+   "For the standard Vibrope"
+  ],
+  "specs": [
+   [
+    "Rope",
+    "8 mm steel, 10 m"
+   ],
+   [
+    "Contents",
+    "Rope, 4 clamps, 2 guards, Vibrope connector, crane hook, polyester sling"
+   ],
+   [
+    "Compatible with",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HX": {
+  "short": "Complete steel rope kit for Vibrope X and Vibrope Eco tree shakers: 10 m of 8 mm rope, four clamps, two guards, a crane hook and a polyester sling.",
+  "body": [
+   "The Vibrope X and Vibrope Eco share this complete rigging kit. It contains 10 m of 8 mm steel rope, four rope clamps, two rope guards, a crane hook and a polyester sling, everything needed to re-rig either machine.",
+   "8 mm is the rope thickness chosen for transmitting vibration on mechanical shakers. Fitting a fresh rope, clamps and sling before harvest helps avoid stoppages in the middle of the season."
+  ],
+  "features": [
+   "10 m of 8 mm steel rope",
+   "Four clamps and two rope guards",
+   "Crane hook and polyester sling",
+   "For Vibrope X and Vibrope Eco"
+  ],
+  "specs": [
+   [
+    "Rope",
+    "8 mm steel, 10 m"
+   ],
+   [
+    "Contents",
+    "Rope, 4 clamps, 2 guards, crane hook, polyester sling"
+   ],
+   [
+    "Compatible with",
+    "Vibrope X, Vibrope Eco"
+   ]
+  ]
+ },
+ "KHMY6HSV": {
+  "short": "Double harvest sling set for the Vibrope tree shaker: a 3 t × 5 m and a 3 t × 2 m sling with clamp and hook, used in place of steel rope rigging.",
+  "body": [
+   "If you would rather rig your Vibrope with slings than with steel rope, this set has what you need: two harvest slings, rated 3 t × 5 m and 3 t × 2 m, plus one clamp and one hook suited to the Vibrope.",
+   "The 3-tonne, 5 m sling is the size chosen for passing vibration to the tree. Everything comes in one pack, ready to fit to the machine before the harvest begins."
+  ],
+  "features": [
+   "3 t × 5 m harvest sling",
+   "3 t × 2 m harvest sling",
+   "One clamp and one hook",
+   "For the standard Vibrope"
+  ],
+  "specs": [
+   [
+    "Slings",
+    "3 t × 5 m and 3 t × 2 m"
+   ],
+   [
+    "Contents",
+    "2 slings, 1 clamp, 1 hook"
+   ],
+   [
+    "Compatible with",
+    "Vibrope"
+   ]
+  ]
+ },
+ "KHMY6HMSA": {
+  "short": "Double harvest sling kit for the Vibrope Master: 3 t × 5 m and 3 t × 2 m slings with two clamps and a hook, a sling-based alternative to steel rope.",
+  "body": [
+   "Some growers prefer to rig their tree shaker with slings rather than steel rope. This complete set for the Vibrope Master contains two harvest slings, one 3 t × 5 m and one 3 t × 2 m, together with two clamps and a hook.",
+   "The 3-tonne, 5 m sling is the size chosen for transferring vibration to the tree. The clamps and hook are the ones suited to the Master, so the set is ready to fit."
+  ],
+  "features": [
+   "3 t × 5 m harvest sling",
+   "3 t × 2 m harvest sling",
+   "Two clamps and one hook",
+   "For the Vibrope Master"
+  ],
+  "specs": [
+   [
+    "Slings",
+    "3 t × 5 m and 3 t × 2 m"
+   ],
+   [
+    "Contents",
+    "2 slings, 2 clamps, 1 hook"
+   ],
+   [
+    "Compatible with",
+    "Vibrope Master"
+   ]
+  ]
+ },
+ "KVS23": {
+  "short": "Crane sling for rope tree shakers, 2 m long and rated to 3 t. Fits the Vibrope, Vibrope X, Vibrope Master and VEGA as a spare part for the rigging.",
+  "body": [
+   "This 2 m crane sling, rated at 3 tonnes, is a spare part for rope tree shakers. It is compatible with the Vibrope, Vibrope X, Vibrope Master and VEGA, so one spare covers several machines.",
+   "Slings are part of the rigging that connects a rope shaker to the tree, and they wear with use. Keeping a spare with the tractor means a damaged sling does not have to stop the harvest."
+  ],
+  "features": [
+   "2 m crane sling",
+   "Rated to 3 tonnes",
+   "Fits Vibrope, Vibrope X and Vibrope Master",
+   "Also fits the VEGA harvester"
+  ],
+  "specs": [
+   [
+    "Size",
+    "2 m, 3 t"
+   ],
+   [
+    "Compatible with",
+    "Vibrope, Vibrope X, VEGA, Vibrope Master"
+   ]
+  ]
+ },
+ "PRO8000": {
+  "short": "PRO8000 harvest trailer with leaf separation: an 8 × 16 m single-sided catching frame that collects the crop from two trees at once. Tractor-powered.",
+  "body": [
+   "Shaking a tree is quick; collecting what falls is where harvest time goes. The PRO8000 harvest trailer spreads an 8 × 16 m catching frame and is designed to harvest two trees in a single setup.",
+   "It has a single spreading system and works in one direction, which keeps positioning simple as you move along the row. Leaves are separated from the crop, so less debris ends up in the harvested product. The trailer takes its power from the tractor.",
+   "The PRO8000 is designed to work together with a mechanical tree shaker; the compatible shaker models are listed in the specifications. It suits orchards where trees are shaken mechanically and the aim is to bring the crop in clean, with fewer people on the ground."
+  ],
+  "features": [
+   "8 × 16 m catching frame",
+   "Harvests two trees per setup",
+   "Separates leaves from the crop",
+   "Single-sided, one-direction operation",
+   "Powered from the tractor"
+  ],
+  "specs": [
+   [
+    "Catching frame",
+    "8 × 16 m, single-sided"
+   ],
+   [
+    "Trees per setup",
+    "2"
+   ],
+   [
+    "Power",
+    "Tractor"
+   ],
+   [
+    "Compatible with",
+    "Spedo Fruipick shakers"
+   ]
+  ]
+ }
 }

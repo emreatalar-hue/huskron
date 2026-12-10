@@ -1,0 +1,2165 @@
+{
+ "YC301AUC4": {
+  "name": "NANO İlaçlama Aparatı Yedek Plastik Uçları (4 Adet)",
+  "short": "NANO ve HERBA ot ilaçlama aparatları için 4 adetlik yedek plastik meme ucu paketi. Tüm çıkışların eşit püskürtmesi için aşınan uçları takım hâlinde değiştirin.",
+  "body": [
+   "Bu pakette NANO ve HERBA ot ilaçlama aparatları için 4 adet yedek plastik meme ucu bulunur. Ürün bir yedek parçadır: uçlar tek başına çalışmaz, aparatınızın üzerindeki mevcut uçların yerine takılmak için üretilmiştir.",
+   "Meme uçları zamanla aşınır ve aşınmış bir uç, yenisi gibi püskürtme yapmaz. Ot ilaçlama makinesindeki diğer uçlar da büyük olasılıkla aşınmış olacağından, uçları tek tek değil takım hâlinde birlikte değiştirmeniz önerilir; böylece tüm çıkışlarda püskürtme deseni aynı kalır."
+  ],
+  "features": [
+   "4 adet plastik meme ucu",
+   "NANO ve HERBA ot ilaçlama aparatlarıyla uyumlu",
+   "Yedek parçadır, tek başına çalışmaz",
+   "Takım hâlinde değiştirilmesi önerilir"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "4 adet plastik uç"
+   ]
+  ]
+ },
+ "YC401": {
+  "name": "Elektrojet Tarla Modeli (2 Yön, 2 Çıkış) (Damla Önleyicili)",
+  "short": "Elektrojet tarla tipi salınımlı ilaçlama kafası: 2 kol, 2 yatay bom, damla önleyicili çıkışlar. 20–50 bar pompayla toplam 12–13 m’ye varan çalışma genişliği.",
+  "body": [
+   "Elektrojet tarla modeli, sıradan bir pülverizatörü salınımlı bir tarla ilaçlama makinesine dönüştürür. Kafa salınım hareketini traktörün 12 V aküsünden, püskürtme basıncını ise pülverizatörünüzde zaten bulunan pompadan alır; bu sayede her marka ve modeldeki ilaçlama deposuna kolayca takılır.",
+   "Bu versiyonda tarlayı bir yandan öbür yana tarayan 2 kol ve 2 yatay bom bulunur. Toplam çalışma genişliği 12–13 metreye kadar çıkar. İki taraf arasındaki bindirme payı düşüldüğünde etkili çalışma genişliği 9,5 metredir; geçişlerinizi planlarken bu değeri esas alın.",
+   "Ürün adında da belirtilen damla önleyicili çıkışlar, bu modeli YC401EKO EKO tarla modelinden ayırır. Kafanın doğru çalışması için pülverizatör pompanızın 20–50 bar arasında düzenli basınç vermesi gerekir. Pirinç ve paslanmaz çelikten üretilmiş, elektrostatik boyayla kaplanmıştır."
+  ],
+  "features": [
+   "2 kol ve 2 yatay bom",
+   "Salınım traktörün 12 V aküsünden",
+   "Toplam 12–13 m’ye varan çalışma genişliği",
+   "Bindirme sonrası 9,5 m etkili genişlik",
+   "Tarla modelinin damla önleyicili versiyonu",
+   "20–50 bar düzenli pompa basıncı gerekir"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V akü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "20–50 bar"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik"
+   ]
+  ]
+ },
+ "YC401EKO": {
+  "name": "Elektrojet EKO Tarla Modeli (2 Yön, 2 Çıkış)",
+  "short": "Elektrojet EKO tarla tipi ilaçlama kafası: salınımlı 2 kol ve 2 yatay bom, 9,5 m etkili çalışma genişliği. 12 V aküyle ve 20–50 bar pompanızla çalışır.",
+  "body": [
+   "Ne kadar alanı kaplar? Bir yandan öbür yana salınan 2 kol ve 2 yatay bom sayesinde Elektrojet EKO tarla modeli toplamda 12–13 metreye ulaşır. Ortadaki bindirme payı çıkarıldığında her geçişte 9,5 metre etkili çalışma genişliği elde edilir.",
+   "Mevcut ekipmanınızda hiçbir şeyi değiştirmeniz gerekmez. Salınım hareketi traktörün 12 V aküsünden, püskürtme basıncı ise hâlihazırda kullandığınız pülverizatörün pompasından gelir. Pompa 20–50 bar arasında düzenli basınç verebildiği sürece kafa her marka ve modeldeki ilaçlama deposuna uyar.",
+   "Tahrik sistemi, pompa gereksinimi ve 2 kol, 2 bom düzeni YC401 tarla modeliyle aynıdır; YC401’de ayrıca damla önleyicili çıkışlar bulunur. Malzeme pirinç ve paslanmaz çeliktir, yüzeyi elektrostatik boyayla kaplanmıştır."
+  ],
+  "features": [
+   "Tarla modelinin EKO versiyonu",
+   "2 kol ve 2 yatay bom",
+   "9,5 m etkili çalışma genişliği",
+   "Salınım 12 V aküden sağlanır",
+   "Her marka ilaçlama deposuna uyar",
+   "Pirinç ve paslanmaz çelik gövde"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V akü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "20–50 bar"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik"
+   ]
+  ]
+ },
+ "YC6JETEKO": {
+  "name": "Elektrojet 6JET EKO Leylek İlaçlama Cihazı (6 Jet, 2 Kol)",
+  "short": "Elektrojet 6JET EKO leylek tipi salınımlı ilaçlama kafası: 2 kolda 6 jet, 12 V tahrik, 10–20 bar pompa basıncı. Her alanı 2 veya daha fazla kez ilaçlar.",
+  "body": [
+   "Elektrojet kafaları badana yapan bir fırça gibi çalışır: tek ve sabit bir geçiş yerine salınan jetler, ilaç karışımını aynı alana 2 veya daha fazla kez ulaştırır. Bu salınımlı ilaçlama kafası, işte bu tekrarlı kaplama üzerine kurulmuştur.",
+   "6JET EKO leylek modelinde 2 kola dağılmış 6 jet bulunur. Salınım hareketi traktörün 12 V aküsünden, püskürtme basıncı ise pülverizatörünüzün kendi pompasından sağlanır. Pompası 10–20 bar arasında düzenli basınç veren her ilaçlama deposuyla kullanılabilir; bu aralık Elektrojet tarla modellerinin ihtiyacından düşüktür.",
+   "Pirinç ve paslanmaz çelik parçalar elektrostatik boyayla korunur, hareketli ilaçlama kafası 2 yıl garantilidir. Mevcut pülverizatörünüze eklenen tek parça kafadır; depo ve pompa olduğu gibi kalır."
+  ],
+  "features": [
+   "2 kolda 6 jet",
+   "Leylek tipi salınımlı ilaçlama kafası",
+   "Hareket traktörün 12 V aküsünden",
+   "10–20 bar pülverizatör pompalarıyla çalışır",
+   "Hareketli kafada 2 yıl garanti"
+  ],
+  "specs": [
+   [
+    "Tahrik",
+    "12 V traktör aküsü + pülverizatör pompası"
+   ],
+   [
+    "Pompa basıncı",
+    "10–20 bar"
+   ],
+   [
+    "Çıkışlar",
+    "2 kol, 6 jet"
+   ],
+   [
+    "Malzeme",
+    "Pirinç, paslanmaz çelik, elektrostatik boya"
+   ],
+   [
+    "Garanti",
+    "2 yıl"
+   ]
+  ]
+ },
+ "BSP36S": {
+  "name": "BSP36S 36 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "BSP36S manuel meyve sıkma presi: üzüm, meyve ve sebze için 36 litrelik paslanmaz çelik sepet. Elle çevrilen vidalı geleneksel sıkımla taze meyve suyu.",
+  "body": [
+   "BSP36S, meyve ve sebzeden su almak için yüzyıllardır kullanılan sıkma yöntemiyle çalışır. 36 litrelik sepeti, üzümü veya meyveyi bir mutfak presinin kaldıramayacağı kadar büyük partilerle sıkan üreticilere uygundur.",
+   "Bu manuel meyve sıkma presinin kullanımı basittir. Önce paslanmaz çelik sepeti doğranmış meyve veya sebzeyle ya da taneleri önceden patlatılmış üzümle doldurun. Ardından üstteki kolu saat yönünde çevirin: baskı plakası posanın üzerine iner ve suyu sıkar.",
+   "Gövde gıdaya uygun boyayla kaplanmıştır, meyveyi taşıyan sepet ise paslanmaz çeliktir; bu sayede her sıkımdan sonra kolayca durulanır. Elektrik gerektirmez, bu da onu çiftlik deposunda veya açık alanda kullanılacak pratik bir üzüm presi yapar."
+  ],
+  "features": [
+   "36 L paslanmaz çelik sepet",
+   "Elle çevrilen vida, elektrik gerekmez",
+   "Üzüm, meyve ve sebze için",
+   "Gıdaya uygun boyalı gövde"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "36 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "CR18W": {
+  "name": "CR18W 18 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi (Paslanmaz Çelik Tabanlı)",
+  "short": "CR18W paslanmaz çelik tabanlı 18 litrelik manuel meyve ve üzüm sıkma presi. Üzüm, meyve ve sebzeden küçük partiler hâlinde elle vidalı sıkımla meyve suyu.",
+  "body": [
+   "Bahçedeki birkaç asmadan ya da birkaç meyve ağacından gelen küçük hasat için büyük bir makineye gerek yoktur. CR18W, klasik sıkma prensibiyle çalışan ve paslanmaz çelik bir taban üzerinde duran 18 litrelik manuel meyve sıkma presidir.",
+   "Doğranmış meyve, sebze veya taneleri önceden patlatılmış üzümü sepete koyun. Pres kolunu saat yönünde çevirdikçe baskı plakası posanın üzerine iner ve su sepetten sızarak çıkar. Bir parti sıkıldıktan sonra posa alınır ve sepet yeniden doldurulur.",
+   "Gövde gıdaya uygun boyayla korunur; paslanmaz çelik taban ise üzüm ve meyvenin asitli suyuna dayanır ve kolayca silinir. Aynı boydaki FB18W’den farkı, bu üzüm presinin paslanmaz çelik tabanıdır."
+  ],
+  "features": [
+   "Küçük partiler için 18 L sepet",
+   "Paslanmaz çelik taban",
+   "Manuel vida, elektrik gerekmez",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "18 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "FB18W": {
+  "name": "FB18W 18 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "FB18W üzüm, meyve ve sebze için 18 litrelik manuel meyve sıkma presi. Evde, bahçe ölçeğinde partilerle meyve suyu yapmak için elle çevrilen geleneksel vidalı pres.",
+  "body": [
+   "FB18W, meyve ve sebzeden su almak için uzun yıllardır kullanılan geleneksel sıkma yöntemine dayanır. 18 litrelik sepetiyle bu manuel meyve sıkma presi ev mutfağına, bahçeye veya küçük bir çiftliğe uyar.",
+   "Sepeti doğranmış meyve veya sebzeyle ya da önceden patlatılmış üzümle doldurun. Presin üstündeki kolu saat yönünde çevirdikçe baskı plakası yükü aşağı bastırır ve su akmaya başlar. Bir parti üzüm veya elma, aralarda posa boşaltılarak aşama aşama sıkılabilir.",
+   "Sıkım tamamen elle yapılır; bu yüzden pres elektrik bağlantısı olmadan ihtiyaç duyulan her yere kurulabilir. Gövde gıdaya uygun boyayla kaplanmıştır. Aynı kapasiteyi paslanmaz çelik taban üzerinde isterseniz kardeş modeli CR18W’dir."
+  ],
+  "features": [
+   "Ev partileri için 18 L sepet",
+   "Elle çevrilen vida mekanizması",
+   "Üzüm, meyve ve sebze sıkar",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "18 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, ahşap"
+   ]
+  ]
+ },
+ "FP45B": {
+  "name": "FP45B 4,5 Litrelik Mini Mutfak Presi",
+  "short": "FP45B 4,5 litrelik paslanmaz çelik sepetli mini mutfak presi. Her seferde yaklaşık 1–2 kg meyve veya sebze sıkan kompakt manuel meyve sıkma presi.",
+  "body": [
+   "Her sıkma işi kasa kasa üzüm demek değildir. FP45B, mutfak için kompakt bir manuel meyve sıkma presidir; 4,5 litrelik sepeti kabaca 5 litrelik bir su şişesi büyüklüğündedir. Her seferde ortalama 1–2 kg doğranmış veya dilimlenmiş meyve ve sebze alır.",
+   "Hazırlanan meyveyi paslanmaz çelik hazneye koyun ve pres kolunu saat yönünde çevirin. Baskı plakası meyvenin üzerine iner ve suyunu sıkar; evde az miktarda taze meyve suyu yapmak için oldukça kullanışlıdır.",
+   "Paslanmaz çelik ve gıdaya uygun metalden üretilmiştir, tamamen elle çalışır ve prize ihtiyaç duymaz. Daha büyük miktarlar için serideki büyük manuel vidalı preslerden biri daha doğru seçimdir."
+  ],
+  "features": [
+   "4,5 L paslanmaz çelik sepet",
+   "Her seferde yaklaşık 1–2 kg",
+   "Mutfak için kompakt boyut",
+   "Manuel çalışma, elektrik gerekmez"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "4,5 L"
+   ],
+   [
+    "Doldurma miktarı",
+    "Yaklaşık 1–2 kg"
+   ],
+   [
+    "Malzeme",
+    "Paslanmaz çelik, gıdaya uygun metal"
+   ]
+  ]
+ },
+ "FSP12W": {
+  "name": "FSP12W 12 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "FSP12W 12 litrelik ahşap sepetli manuel meyve ve üzüm sıkma presi. Evde üzüm, meyve ve sebzeden su çıkarmak için geleneksel vidalı pres.",
+  "body": [
+   "Ahşap çıtalı sepet, üzüm presinin klasik görünümüdür; FSP12W bu geleneği 12 litrelik boyutta sürdürür. Az miktarda üzüm, elma veya başka meyve sıkan ev kullanıcılarına ve hobi üreticilerine uygundur.",
+   "Kullanımı üç adımdan oluşur. Ahşap sepeti doğranmış meyve ve sebzeyle ya da taneleri patlatılmış üzümle doldurun. Üstteki kolu saat yönünde çevirerek baskı plakasının posaya bastırmasını sağlayın. Su akışı durduğunda sepeti çıkarın, posayı ayrı bir kaba boşaltın ve yeni bir sıkım için hazırlayın.",
+   "Ana malzemeler ahşap ve gıdaya uygun boyadır. Bu manuel meyve sıkma presi elektrik gerektirmez; kapasitesi serideki mini mutfak presi ile büyük manuel vidalı preslerin arasındadır."
+  ],
+  "features": [
+   "12 L geleneksel ahşap sepet",
+   "Elle çevrilen vidalı pres",
+   "Posa yeniden sıkılabilir",
+   "Gıdaya uygun boya ve ahşap yapı"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "12 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, ahşap"
+   ]
+  ]
+ },
+ "HA80INOX": {
+  "name": "HA80INOX 90 Litre Balonlu Pres, Devirmeli Hidropres",
+  "short": "HA80INOX şebeke suyuyla en fazla 3 bar basınçla çalışan 90 litrelik devirmeli balonlu pres. Berrak ve aromatik meyve ve üzüm suyu için SS304 paslanmaz çelik yapı.",
+  "body": [
+   "Balonlu pres, meyveyi yukarıdan bastıran bir plakayla değil, şişen bir balonun eşit basıncıyla sıkar. HA80INOX, suyla çalışan bu yöntemle üzüm ve meyveden berrak, aromatik su elde eder; çalışma hacmi 90 litredir.",
+   "Balon şebeke suyuyla doldurulur, en yüksek su basıncı 3 bar’dır. Balon şiştikçe posayı dışa doğru kafese bastırır ve su akıp gider. Sıkım bittiğinde devirmeli şasi sayesinde posayı elle kazımak yerine presi yatırarak boşaltabilirsiniz.",
+   "Taban plakası, kafes, baskı plakası ve devirmeli şasi SS304 paslanmaz çelikten üretilmiştir. Daha küçük bir balonlu presi yetersiz bulmaya başlayan şarap üreticileri, elma şarabı yapanlar ve meyve üreticileri için bu devirmeli hidropres bir üst adımdır."
+  ],
+  "features": [
+   "90 L çalışma hacmi",
+   "Şebeke suyuyla çalışır, en fazla 3 bar",
+   "Kolay boşaltma için devirmeli şasi",
+   "SS304 paslanmaz çelik kafes ve plakalar"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "90 L"
+   ],
+   [
+    "Güç kaynağı",
+    "Şebeke suyu, en fazla 3 bar"
+   ],
+   [
+    "Malzeme",
+    "Paslanmaz çelik"
+   ]
+  ]
+ },
+ "HW40INOX": {
+  "name": "HW40INOX 40 Litre Balonlu Pres",
+  "short": "HW40INOX şebeke suyu basıncıyla (en fazla 3 bar) çalışan 40 litrelik balonlu pres. Berrak, aromatik meyve suyu için gıdayla temas eden tüm parçalar SS304 paslanmaz.",
+  "body": [
+   "HW40INOX, balonlu sıkımı küçük üreticilere ulaştırır. 40 litrelik kafesin içinde şebeke suyuyla dolan bir balon, meyve posasını eşit basınçla dışa doğru sıkar; bu da üzüm ve meyveden berrak, aromatik su elde etmeye yardımcı olur.",
+   "İşi sıradan bir su hattının basıncı yapar, en fazla 3 bar. Çevrilecek bir vida ya da kaldırılacak ağır bir yük yoktur: balon doldukça basınç posanın her yanında eşit şekilde artar ve su kafesten süzülür.",
+   "Meyve suyuyla temas eden tüm parçalar SS304 paslanmaz çeliktir; bu sayede partiler arasında temizlik kolaydır. Daha fazla kapasite ve boşaltma için devirmeli şasi isterseniz seride daha büyük bir devirmeli balonlu pres de bulunur."
+  ],
+  "features": [
+   "40 L çalışma hacmi",
+   "Şebeke suyuyla tahrik, en fazla 3 bar",
+   "Gıdayla temas eden parçalar SS304 paslanmaz",
+   "Berrak su için eşit basınç"
+  ],
+  "specs": [
+   [
+    "Çalışma hacmi",
+    "40 L"
+   ],
+   [
+    "Güç kaynağı",
+    "Şebeke suyu, en fazla 3 bar"
+   ],
+   [
+    "Malzeme",
+    "Paslanmaz çelik"
+   ]
+  ]
+ },
+ "KE20": {
+  "name": "Kriko20 Kriko ile Sıkım Yapılan Üzüm ve Meyve Presi",
+  "short": "Kriko20 üzüm presi: 20 litrelik sepet, 6 ton yüke dayanıklı şasi ve 3 tonluk kriko ile sıkım. Meyve ve üzüm suyu için gıdayla temas eden parçalar paslanmaz çelik.",
+  "body": [
+   "Kriko20, baskı plakasını uzun bir vida ve kol yerine 3 tonluk bir krikoyla indirir. 20 litrelik bir sepet dolusu üzüme veya meyveye gerçek bir kuvvet uygulamanın ekonomik bir yoludur; şasisi 6 tonluk yüke göre seçilmiş sağlam parçalardan yapılmıştır.",
+   "Sepeti hazırlanmış meyveyle doldurun, plakayı üzerine yerleştirin ve krikoyu pompalayarak sıkın. Hazırlık önemlidir: üzümü taneleri patlatılmadan ve sapı ayrılmadan sıkarsanız, suyun alınması için aynı üzümün 2–3 kez ayrı ayrı sıkılması gerekebilir. Üzümü önceden sap ayırma ve patlatma makinesinden geçirmek bu zahmeti ortadan kaldırır.",
+   "Meyve suyuyla temas eden tüm parçalar paslanmaz çeliktir. Manuel vidalı presten daha fazla sıkma gücü isteyen ama elektrikli makineye geçmek istemeyen küçük şarap üreticileri ve meyve yetiştiricileri için bu krikolu üzüm presi pratik bir ara adımdır."
+  ],
+  "features": [
+   "20 L sepet",
+   "3 tonluk krikoyla sıkım",
+   "6 ton yüke dayanıklı şasi",
+   "Gıdayla temas eden parçalar paslanmaz çelik"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "20 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Hidrolik kriko"
+   ],
+   [
+    "Kriko",
+    "3 t (şasi 6 t’ye dayanıklı)"
+   ],
+   [
+    "Malzeme",
+    "Gıdayla temas eden parçalar paslanmaz çelik"
+   ]
+  ]
+ },
+ "KP3000": {
+  "name": "KP3000 Dikey Balonlu Pnömatik Meyve ve Üzüm Presi (50 Litre)",
+  "short": "KP3000 50 litrelik sepetli dikey pnömatik meyve ve üzüm presi. Kompresörle şişirilen balon, meyve ve üzümü yaklaşık 3 tonluk kuvvetle sıkar.",
+  "body": [
+   "KP3000, şişirilebilir bir balon üzerine kurulu dikey bir pnömatik üzüm presidir. Kompresörden gelen hava 50 litrelik sepetin içindeki balonu genişletir ve posa yaklaşık 3 tonluk bir kuvvetle sepet duvarlarına bastırılır; kullanıcının vida çevirmesi ya da kriko pompalaması gerekmez.",
+   "Bu yöntem sıkımdaki bedensel yükü ortadan kaldırır. Sepet patlatılmış üzüm veya öğütülmüş meyveyle doldurulduktan sonra işi kompresör yapar; balon genişledikçe sepetin her yanında eşit basınç oluşur ve su akar.",
+   "Güç kaynağı basınçlı hava olduğundan sahada bir kompresöre ihtiyacınız olacaktır. Atölyesinde zaten kompresör bulunan üreticiler için bu balonlu pres, 50 litrelik meyve ve üzüm partilerini işlemenin rahat bir yoludur."
+  ],
+  "features": [
+   "50 L sepet",
+   "Pnömatik balonlu sıkım",
+   "Yaklaşık 3 tonluk sıkma kuvveti",
+   "Hava kompresörüyle çalışır"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "50 L"
+   ],
+   [
+    "Güç kaynağı",
+    "Hava kompresörü"
+   ],
+   [
+    "Basınç",
+    "Yaklaşık 3 t"
+   ]
+  ]
+ },
+ "PT650": {
+  "name": "PT650 Prestoo Meyve Öğütme Özellikli Hidrolik Pres Makinesi (50 Litre)",
+  "short": "PT650 Prestoo meyve öğütücülü hidrolik meyve presi: saatte 400–600 kg öğütme, 50 litrelik sepet. 1–6 ton arası ayarlanabilir piston, 220 V ile çalışır.",
+  "body": [
+   "Öğütme ve sıkma genellikle iki ayrı makine ve aralarında bolca taşıma demektir. PT650 Prestoo bu iki adımı tek ünitede birleştirir: meyve ve sebzeyi aromasını kaybettirmeden ve çekirdeklerini kırmadan öğüten bir meyve değirmeni ile suyu çıkaran bir hidrolik meyve presi.",
+   "Değirmen saatte 400–600 kg işler ve öğütülen meyve 50 litrelik sepete gider. Sıkımı, kuvveti 1 ile 6 ton arasında istenen değere ayarlanabilen hidrolik bir piston yapar; böylece yumuşak meyveyi nazikçe sıkabilir, sert meyveye yüksek su verimi için daha fazla basınç uygulayabilirsiniz.",
+   "Makine 220 V ev elektriğiyle çalışır; bu da onu çiftlik binasına veya küçük bir işleme odasına kurmayı kolaylaştırır. Gıdayla temas eden tüm parçalar paslanmaz çeliktir. Ayrı bir meyve değirmeniniz varsa PT650E, aynı presi dahili değirmen olmadan sunar."
+  ],
+  "features": [
+   "Meyve değirmeni ve hidrolik pres bir arada",
+   "Saatte 400–600 kg öğütme kapasitesi",
+   "1–6 ton arası ayarlanabilir piston kuvveti",
+   "50 L sepet",
+   "220 V ev elektriğiyle çalışır",
+   "Gıdayla temas eden parçalar paslanmaz çelik"
+  ],
+  "specs": [
+   [
+    "Değirmen kapasitesi",
+    "400–600 kg/saat"
+   ],
+   [
+    "Sepet hacmi",
+    "50 L"
+   ],
+   [
+    "Sıkma kuvveti",
+    "1–6 t ayarlı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdayla temas eden parçalar paslanmaz çelik"
+   ]
+  ]
+ },
+ "PT650E": {
+  "name": "PT650E Pistonlu Meyve ve Üzüm Presi (50 Litre)",
+  "short": "PT650E 50 litrelik sepetli, 1–6 ton ayarlanabilir kuvvetli hidrolik pistonlu üzüm presi. Meyve ve sebzeden yüksek su verimi için 220 V elektrikli pres.",
+  "body": [
+   "Üzüm, elma, yumuşak meyveler ve sebzeler suyunu vermek için farklı basınç ister. PT650E; meyve, sebze ve özellikle üzüm için tasarlanmış hidrolik pistonlu bir prestir. Piston kuvveti, sepetteki ürüne göre 1 ile 6 ton arasında ayarlanabilir.",
+   "50 litrelik sepet patlatılmış üzüm veya öğütülmüş meyveyle doldurulur, sıkımı elektrikle çalışan piston yapar. Manuel vidalı prese kıyasla bu hidrolik üzüm presi hiçbir bedensel güç gerektirmeden çok daha fazla kuvvet uygular ve her partiden aldığınız su miktarını artırır.",
+   "220 V ev elektriğiyle çalışır ve gıdayla temas eden tüm parçaları paslanmaz çeliktir. PT650E, PT650 Prestoo’nun yalnızca pres olan versiyonudur; bu nedenle zaten bir meyve değirmeni veya üzüm sap ayırma ve patlatma makinesi olan üreticilere uygundur."
+  ],
+  "features": [
+   "Hidrolik piston, 1–6 ton ayarlı",
+   "50 L sepet",
+   "220 V ev elektriğiyle çalışır",
+   "Özellikle üzüm sıkımı için tasarlandı",
+   "Gıdayla temas eden parçalar paslanmaz çelik"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "50 L"
+   ],
+   [
+    "Sıkma kuvveti",
+    "1–6 t ayarlı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdayla temas eden parçalar paslanmaz çelik"
+   ]
+  ]
+ },
+ "SH50": {
+  "name": "SH50 50 Litre Kriko ile Sıkım Yapılan Üzüm ve Meyve Presi",
+  "short": "SH50 50 litrelik sepetli, krikoyla çalışan üzüm presi; gıdayla temas eden parçalar paslanmaz çelik. Yüksek basınçlı sıkım için ahşap takoz ve süzme filesiyle gelir.",
+  "body": [
+   "Bazı meyveler, el vidasının sağlayabileceğinden daha fazla kuvvet ister. SH50, yüksek basınç gerektiren sıkma işleri için tasarlanmış krikolu bir üzüm presidir; baskı plakasını 50 litrelik sepete hidrolik bir kriko indirir.",
+   "Kullanıma hazır gelir: standart donanımda bir ahşap takoz ve bir süzme filesi bulunur, böylece üzüm veya meyve hazırlanır hazırlanmaz sıkıma başlayabilirsiniz. Kriko uzun bir vidanın yerini aldığı için yüksek basınca bir kolu zorlayarak çevirmeden ulaşılır.",
+   "Meyve suyuyla temas eden tüm parçalar paslanmaz çeliktir; bu da yoğun hasat günlerinde temizliği kolaylaştırır. 50 litrelik sepetiyle SH50, küçük şarap ve elma şarabı üreticilerine Kriko20’den daha büyük hacimde krikolu sıkım imkânı verir."
+  ],
+  "features": [
+   "50 L sepet",
+   "Yüksek basınç için hidrolik krikolu sıkım",
+   "Ahşap takoz ve süzme filesi dahil",
+   "Gıdayla temas eden parçalar paslanmaz çelik"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "50 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Hidrolik kriko"
+   ],
+   [
+    "Malzeme",
+    "Gıdayla temas eden parçalar paslanmaz çelik"
+   ]
+  ]
+ },
+ "SP18W": {
+  "name": "SP18W 18 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "SP18W üzüm, meyve ve sebze için ahşap sepetli 18 litrelik manuel meyve sıkma presi. Evde küçük partilerle taze meyve suyu için elle çevrilen vidalı pres.",
+  "body": [
+   "Birkaç kasa üzüm ya da bahçeden toplanan elmalar için çoğu zaman basit bir vidalı pres yeterlidir. SP18W, geleneksel ahşap sepetli ve gövdesi gıdaya uygun boyayla kaplanmış 18 litrelik bir manuel meyve sıkma presidir.",
+   "Her sıkım hazırlanmış meyveyle başlar: doğranmış meyve ve sebze ya da önceden patlatılmış üzüm ahşap hazneye konur. Kolu saat yönünde çevirmek plakayı yükün üzerine indirir. Su kesildiğinde sepet çıkarılır, posa ayrı bir kapta gevşetilerek biraz daha su almak için ikinci kez sıkılabilir.",
+   "Motoru ya da elektrik kablosu olmadığından bu üzüm presi bahçede, mahzende veya çiftlikte hiçbir kurulum gerektirmeden kullanılabilir."
+  ],
+  "features": [
+   "18 L geleneksel ahşap sepet",
+   "Elle çevrilen vida mekanizması",
+   "Posa ikinci kez sıkılabilir",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "18 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, ahşap"
+   ]
+  ]
+ },
+ "SP30S": {
+  "name": "SP30S 30 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "SP30S 30 litrelik sepetli manuel meyve ve üzüm sıkma presi. Patlatılmış üzüm, meyve ve sebzeden su çıkarmak için elle çevrilen vidalı pres.",
+  "body": [
+   "30 litrelik sepet, SP30S’e elle çevrilen bir presin sadeliğini korurken ciddi miktarda ev partisi için yeterli alan sağlar. Üzüm, meyve ve sebze için, köklü vidalı sıkma prensibiyle çalışan bir manuel meyve sıkma presidir.",
+   "İşlem üç adımdan oluşur. Sepeti doğranmış meyve veya sebzeyle ya da taneleri patlatılmış üzümle doldurun. Üstteki kolu saat yönünde çevirin; baskı plakası posayı bastırır ve su akar. Akış durduğunda sepeti çıkarın, posayı başka bir kaba aktarın ve gerekirse ikinci sıkım için hazırlayın.",
+   "Pres gıdaya uygun boyayla kaplanmıştır ve elektrik gerektirmez. 30 litrelik kapasitesi bu üzüm presini, her hasatta düzenli miktarda sıkım yapan aileler ve küçük üreticiler için iyi bir seçenek yapar."
+  ],
+  "features": [
+   "30 L sepet",
+   "Manuel vida, elektrik gerekmez",
+   "Posa yeniden sıkılabilir",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "30 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "SSP-14S": {
+  "name": "SSP-14S 14 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "SSP-14S üzüm, meyve ve sebze için kompakt manuel meyve sıkma presi. Evde taze meyve suyu için paslanmaz çelik sepetli, elle çevrilen vidalı pres.",
+  "body": [
+   "Üzüm, elma, yumuşak meyve veya sebzeden taze su almak isteyen ev kullanıcıları ve hobi üreticileri işe başlamak için büyük bir prese ihtiyaç duymaz. SSP-14S, paslanmaz çelik sepet ve gıdaya uygun boyalı gövde üzerine kurulu kompakt bir manuel meyve sıkma presidir.",
+   "Kullanımı basittir. Doğranmış meyve veya sebze ya da taneleri patlatılmış üzüm sepete konur; üstteki kol saat yönünde çevrilerek baskı plakası indirilir; su kesildiğinde sepet çıkarılır, posa ayrı bir kaba boşaltılıp yeniden sıkılabilir.",
+   "Meyveyle temas eden parça paslanmaz çelik sepettir; bu da her kullanımdan sonra temizliği hızlandırır. Elle çalıştığı için bu küçük üzüm presi mutfak masasından bahçe kulübesine kadar her yerde kullanılabilir."
+  ],
+  "features": [
+   "Paslanmaz çelik sepet",
+   "Kompakt, elle çevrilen vidalı pres",
+   "Üzüm, meyve ve sebze için",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "15 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "SSP-18S": {
+  "name": "SSP-18S 18 Litre Manuel Meyve, Üzüm ve Sebze Sıkma Presi",
+  "short": "SSP-18S 18 litrelik paslanmaz çelik sepetli manuel üzüm presi. Vidayı çevirerek patlatılmış üzüm, meyve ve sebzeden elle taze meyve suyu sıkın.",
+  "body": [
+   "Çok tercih edilen 18 litrelik boyutta paslanmaz çelik sepet arıyorsanız SSP-18S doğrudan bir seçimdir. Bu manuel üzüm presi klasik vidalı sıkma prensibiyle çalışır; üzüm, meyve ve sebzeyi sıkar.",
+   "Sonucun büyük kısmı sıkım başlamadan belirlenir: taneleri patlatılan üzüm çok daha fazla su verir, meyve ve sebze ise doğranmalıdır. Sepet dolduktan sonra kolu saat yönünde çevirmek plakayı posanın üzerine indirir; posa gevşetildikten sonra yeniden sıkılabilir.",
+   "Gövde gıdaya uygun boyayla kaplanmıştır, paslanmaz çelik sepet ise sezon sonunda kolayca yıkanır. Manuel bir meyve sıkma presi olarak elektrik gerektirmez; evde meyve suyu yapımına, küçük meyve bahçelerine ve bahçe bağlarına uygundur."
+  ],
+  "features": [
+   "18 L paslanmaz çelik sepet",
+   "Klasik, elle çevrilen vida",
+   "Posa yeniden sıkılabilir",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Sepet hacmi",
+    "18 L"
+   ],
+   [
+    "Çalışma şekli",
+    "Manuel vidalı"
+   ],
+   [
+    "Malzeme",
+    "Gıdaya uygun boya, paslanmaz çelik"
+   ]
+  ]
+ },
+ "TSP45F": {
+  "name": "TSP45F Tommy Mini Mutfak Sıkma Presi",
+  "short": "TSP45F Tommy mini mutfak presi, 24 x 24 x 35 cm, paslanmaz çelik sepetli. Bu manuel meyve sıkma presi her seferde yaklaşık 1,5–2,5 kg meyve sıkar.",
+  "body": [
+   "Tommy, mutfak tezgâhına sığan küçük bir manuel meyve sıkma presidir; ölçüleri 24 x 24 x 35 cm’dir. Her seferde ortalama 1,5–2,5 kg doğranmış veya dilimlenmiş meyve ya da sebze alır.",
+   "Kullanımı büyük bir vidalı presle aynıdır, yalnızca tezgâh ölçeğindedir: hazırlanan meyve paslanmaz çelik sepete konur, üstteki kol saat yönünde çevrilir ve baskı plakası suyu sıkar. Ardından posa yeniden sıkılabilir.",
+   "Paslanmaz çelik sepeti ve gıdaya uygun boyalı gövdesiyle, az miktarda taze meyve suyunu elle yapmayı tercih eden herkes için pratik bir mutfak presidir. Elektrik gerektirmez, küçük boyutu sayesinde kullanımlar arasında kolayca kaldırılır."
+  ],
+  "features": [
+   "Her seferde yaklaşık 1,5–2,5 kg",
+   "Kompakt 24 x 24 x 35 cm boyut",
+   "Paslanmaz çelik sepet",
+   "Manuel çalışma, elektrik gerekmez"
+  ],
+  "specs": [
+   [
+    "Doldurma miktarı",
+    "Yaklaşık 1,5–2,5 kg"
+   ],
+   [
+    "Ölçüler",
+    "24 × 24 × 35 cm"
+   ],
+   [
+    "Malzeme",
+    "Paslanmaz çelik, gıdaya uygun boya"
+   ]
+  ]
+ },
+ "EFC1500": {
+  "name": "EFC1500 Meyve Öğütme Makinesi",
+  "short": "EFC1500 elektrikli meyve öğütme makinesi: 220 V, 1,5 kW, 2800 dev/dk motor. Sıkım veya fermantasyon için saatte 500–800 kg meyve ve sebze öğütür.",
+  "body": [
+   "Bütün meyve preste çok az su verir. Önce ezilerek püre hâline getirilmesi gerekir; bu da meyve ve sebzeyi sıkıma ya da doğrudan fermantasyona hazırlamak için yapılmış endüstriyel tip meyve öğütme makinesi EFC1500’ün işidir.",
+   "Öğütücüyü 2800 dev/dk hızda dönen 1,5 kW’lık bir motor çalıştırır; saatlik kapasite meyveye bağlı olarak 500–800 kg’dır. 220 V ev elektriğiyle çalıştığı için trifaze hat olmadan çiftlik binasına, elma şarabı atölyesine veya küçük bir işleme odasına kurulabilir.",
+   "Makine gıdaya uygun boyayla kaplanmıştır. Vidalı, krikolu veya hidrolik bir presin önüne konduğunda bu meyve öğütücü, yavaş bir el işini sepete hazır düzenli bir posa akışına dönüştürür."
+  ],
+  "features": [
+   "Saatte 500–800 kg kapasite",
+   "2800 dev/dk hızda 1,5 kW motor",
+   "220 V ev elektriğiyle çalışır",
+   "Meyveyi sıkıma veya fermantasyona hazırlar",
+   "Gıdaya uygun boya kaplama"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "500–800 kg/saat"
+   ],
+   [
+    "Motor",
+    "1,5 kW, 2.800 dev/dk"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "GCS": {
+  "name": "GCS Manuel Üzüm Patlatma (Kırma, Ezme) Makinesi",
+  "short": "GCS alüminyum merdaneli manuel üzüm patlatma makinesi; saatte ortalama 500–1000 kg taze üzüm kırar. Elle çalışır, elektrik gerektirmez.",
+  "body": [
+   "Üzüm prese ya da fermantasyon tankına girmeden önce tanelerin patlatılması gerekir. GCS, bu işi elle çevrilen alüminyum ezme merdaneleriyle yapan manuel bir üzüm patlatma makinesidir.",
+   "Kapasitesi saatte ortalama 500–1000 kg taze üzümdür; bu da hasat zamanı ev tipi şarap yapımı veya küçük bir bağ için fazlasıyla yeterlidir. Elle çalıştığı için GCS, üzüm nerede ise orada kullanılabilir: avluda, mahzende ya da presin yanında, elektriğe gerek olmadan.",
+   "Gövde gıdaya uygun boyayla kaplanmıştır, merdaneler alüminyumdur. Bu makinenin üzümü patlattığını ancak sapı ayırmadığını unutmayın; sapların şıraya karışmasını istemiyorsanız sap ayırma ve patlatma modellerinden birini seçin."
+  ],
+  "features": [
+   "Saatte 500–1000 kg taze üzüm",
+   "Alüminyum üzüm ezme merdaneleri",
+   "Elle çalışır, elektrik gerekmez",
+   "Gıdaya uygun boyalı gövde"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "500–1.000 kg/saat"
+   ],
+   [
+    "Güç kaynağı",
+    "Manuel"
+   ],
+   [
+    "Merdaneler",
+    "Alüminyum"
+   ]
+  ]
+ },
+ "LM30W": {
+  "name": "LM30W Manuel Üzüm Patlatma (Kırma, Ezme) Makinesi (Karıştırıcılı)",
+  "short": "LM30W karıştırıcılı, alüminyum merdaneli manuel üzüm patlatma makinesi. Küçük şaraphaneler ve hobi üreticileri için saatte ortalama 600–1300 kg taze üzüm patlatır.",
+  "body": [
+   "LM30W, küçük ve orta ölçekli işletmeler ile hobi şarap üreticileri için tasarlanmış kompakt bir manuel üzüm patlatma makinesidir. Kolu çevirmek alüminyum ezme merdanelerini döndürür; merdaneler üzüm tanelerini patlatarak suyun preste ya da fermantasyonda açığa çıkmasını sağlar.",
+   "Adından da anlaşılacağı gibi bu modelde ezme merdanelerine ek olarak bir karıştırıcı bulunur. Ortalama kapasite saatte 600–1300 kg taze üzümdür; temel GCS modelinden fazladır ve hasat biraz daha büyük olduğunda mantıklı bir seçimdir.",
+   "Gövdesi gıdaya uygun boyalıdır ve tamamen elle çalışır; kablo ya da priz derdi olmadan hasadın işlendiği her yere götürebilirsiniz. Bu gruptaki diğer patlatma makineleri gibi taneleri kırar ancak sap ayırma yapmaz."
+  ],
+  "features": [
+   "Saatte 600–1300 kg taze üzüm",
+   "Karıştırıcılı",
+   "Alüminyum ezme merdaneleri",
+   "Manuel çalışma, elektrik gerekmez"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "600–1.300 kg/saat"
+   ],
+   [
+    "Güç kaynağı",
+    "Manuel"
+   ],
+   [
+    "Merdaneler",
+    "Alüminyum"
+   ]
+  ]
+ },
+ "LM40W": {
+  "name": "LM40W Üzüm Sapı Ayırma ve Tane Patlatma Makinesi",
+  "short": "LM40W elektrikli üzüm sapı ayırma ve patlatma makinesi, 750 W, 1400 dev/dk motor. 220 V ev elektriğiyle saatte yaklaşık 1500–2000 kg taze üzüm işler.",
+  "body": [
+   "Sapları elle ayırmak her hasadı yavaşlatır. LM40W üzüm sapı ayırma ve patlatma makinesi, taneleri saptan ayırır ve tek geçişte patlatır; küçük ve orta ölçekli işletmelerin üretim ihtiyaçlarını karşılamak için tasarlanmıştır.",
+   "1400 dev/dk hızda dönen 750 W’lık motor makineye dengeli ve düzenli güç verir; ortalama kapasite saatte 1500–2000 kg taze üzümdür. 220 V ev elektriğiyle çalıştığından mahzende veya çiftlik binasında özel bir elektrik bağlantısı gerekmez.",
+   "Gövde gıdaya uygun boyayla kaplanmıştır. Sapları ayrılmış ve taneleri patlatılmış üzüm doğrudan prese veya fermantasyon tankına gider; böylece sezonun en yoğun günlerinde yavaş bir el işi ortadan kalkar."
+  ],
+  "features": [
+   "Tek geçişte sap ayırma ve patlatma",
+   "Saatte yaklaşık 1500–2000 kg üzüm",
+   "1400 dev/dk hızda 750 W motor",
+   "220 V ev elektriğiyle çalışır",
+   "Gıdaya uygun boyalı gövde"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 1.500–2.000 kg/saat taze üzüm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Gövde",
+    "Gıdaya uygun boyalı"
+   ]
+  ]
+ },
+ "LM50CAV": {
+  "name": "LM50CAV Üzüm Sapı Alma ve Üzüm Patlatma Makinesi",
+  "short": "LM50CAV üzüm sapı ayırma ve patlatma seti: KSP1 paslanmaz bunkerli sehpa üzerinde LM50SS. Saatte yaklaşık 2000 kg taze üzüm, 220 V ile 750 W motor.",
+  "body": [
+   "LM50CAV eksiksiz bir pakettir: LM50SS üzüm sapı ayırma ve patlatma makinesi ile paslanmaz çelik bunkerli KSP1 üzüm tahliye sehpası bir arada gelir. Üzüm makineye elle beslenmek yerine bunkere boşaltılabilir; bu da hasatta beslemeyi hızlandırır.",
+   "Makinenin kendisi yarı paslanmaz gövdelidir; gıdayla temas eden parçalarının çoğu paslanmaz çeliktir. 1400 dev/dk hızda dönen 750 W’lık motor tüm mekanizmayı rahatça çalıştırır, ortalama kapasite saatte 2000 kg taze üzümdür.",
+   "220 V ev elektriğiyle çalışır; paslanmaz çelik ve gıdaya uygun plastik boyayla kaplanmıştır. Sehpayı da isteyeceğini bilen küçük şaraphaneler için bu üzüm patlatma ve sap ayırma makinesini set olarak almak, iki parçayı ayrı ayrı tedarik etme zahmetini ortadan kaldırır."
+  ],
+  "features": [
+   "LM50SS makine ve KSP1 bunkerli sehpa",
+   "Saatte yaklaşık 2000 kg taze üzüm",
+   "1400 dev/dk hızda 750 W motor",
+   "Yarı paslanmaz gövde yapısı",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 2.000 kg/saat taze üzüm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Gövde",
+    "Yarı paslanmaz"
+   ]
+  ]
+ },
+ "LM50SS": {
+  "name": "LM50SS Üzüm Sapı Alma ve Üzüm Patlatma Makinesi",
+  "short": "LM50SS yarı paslanmaz gövdeli üzüm sapı ayırma ve patlatma makinesi, 750 W, 1400 dev/dk motor. 220 V ile saatte yaklaşık 2000 kg taze üzüm işler.",
+  "body": [
+   "Sap ayırma ve patlatma, hasattan sonraki ilk adımlardır; LM50SS ikisini birden saatte ortalama 2000 kg taze üzümle yapar. Saplar salkımdan ayrılır, taneler patlatılır ve üzüm prese ya da fermantasyon tankına hazır hâle gelir.",
+   "Dayanıklılığını yarı paslanmaz yapısına borçludur: üzümle temas eden parçaların çoğu paslanmaz çeliktir, gövdenin geri kalanı gıdaya uygun plastik boyayla kaplanmıştır. 1400 dev/dk hızda dönen 750 W’lık motor mekanizmayı zorlanmadan, düzenli şekilde çalıştırır.",
+   "Makine 220 V ev elektriğine takılır. Paslanmaz bunkerli bir tahliye sehpası da isterseniz aynı üzüm sap ayırma makinesi LM50CAV seti olarak sunulur; tamamen paslanmaz çelik gövdeli bir versiyonu da vardır."
+  ],
+  "features": [
+   "Saatte yaklaşık 2000 kg taze üzüm",
+   "Yarı paslanmaz gövde yapısı",
+   "Gıdayla temas eden parçaların çoğu paslanmaz",
+   "1400 dev/dk hızda 750 W motor",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 2.000 kg/saat taze üzüm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Gövde",
+    "Yarı paslanmaz"
+   ]
+  ]
+ },
+ "LM50SS1": {
+  "name": "LM50SS1 Üzüm Sapı Ayırma ve Dane Patlatma Makinesi",
+  "short": "LM50SS1 tam paslanmaz çelik üzüm sapı ayırma ve patlatma makinesi, 750 W, 1400 dev/dk motor. 220 V ev elektriğiyle saatte yaklaşık 2000 kg taze üzüm.",
+  "body": [
+   "Üzüm makineden doğrudan şıraya gidiyorsa hijyen önemlidir. LM50SS1’de hem gövde hem de üzümle temas eden tüm parçalar paslanmaz çeliktir; bu da yüksek hijyen standardı ve uzun kullanım ömrü demektir.",
+   "Bu üzüm sapı ayırma ve patlatma makinesi taneleri saptan ayırır ve saatte ortalama 2000 kg taze üzüm hızında patlatır. 1400 dev/dk hızda dönen 750 W’lık motor mekanizmanın tüm parçalarını zorlanmadan çalıştırır; makine 220 V ev elektriğiyle çalışır.",
+   "LM50 ailesinin profesyonel, tam paslanmaz üyesidir. Her partiden sonra ekipmanını temizleyen şaraphaneler, kolay yıkanan ve korozyona dayanıklı yüzeylerin farkını görecektir."
+  ],
+  "features": [
+   "Tam paslanmaz çelik gövde",
+   "Gıdayla temas eden tüm parçalar paslanmaz",
+   "Saatte yaklaşık 2000 kg taze üzüm",
+   "1400 dev/dk hızda 750 W motor",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 2.000 kg/saat taze üzüm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Gövde",
+    "Tam paslanmaz çelik"
+   ]
+  ]
+ },
+ "PRO2": {
+  "name": "PRO2 Profesyonel Yüksek Verimli Üzüm Sıkma Seti",
+  "short": "PRO2 üzüm sıkma seti: DMCAV sap ayırma ve patlatma makinesi ile 1–6 ton kuvvetli PT650E hidrolik pres. 220 V ile saatte yaklaşık 250–500 kg şıra.",
+  "body": [
+   "PRO2, küçük ölçekli şarap sıkımının kalbindeki iki makineyi bir araya getirir. DMCAV sap ayırma ve patlatma makinesi taneleri salkımdan ayırıp patlatır, ardından PT650E pistonlu pres şırayı 6 tona varan basınçla çıkararak çok yüksek su verimi sağlar.",
+   "Birlikte çalıştığında set saatte ortalama 250–500 kg şıra üretebilir; gerçek değer makinelerin nasıl kullanıldığına göre değişir. Sıkma kuvveti 1 ile 6 ton arasında ayarlanabilir; böylece nazik bir sıkım yapabilir ya da en yüksek verim için zorlayabilirsiniz.",
+   "Her iki makine de 220 V ev elektriğiyle çalışır ve üzüm ile şırayla temas eden tüm parçalar paslanmaz çeliktir. Manuel ekipmandan makineli bir üzüm patlatma ve sıkma hattına geçen üreticiler için bu set salkımdan şıraya kadar tüm süreci kapsar."
+  ],
+  "features": [
+   "DMCAV sap ayırma-patlatma ve PT650E pres",
+   "Saatte yaklaşık 250–500 kg şıra",
+   "1 ile 6 ton arası ayarlanabilir sıkma kuvveti",
+   "220 V ev elektriğiyle çalışır",
+   "Gıdayla temas eden parçalar paslanmaz çelik"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "Yaklaşık 250–500 kg şıra/saat"
+   ],
+   [
+    "Sıkma kuvveti",
+    "1–6 t ayarlı"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Malzeme",
+    "Gıdayla temas eden parçalar paslanmaz çelik"
+   ]
+  ]
+ },
+ "UT05": {
+  "name": "UT05 Manuel Üzüm Kırma ve Sap Ayırma Makinesi",
+  "short": "UT05 taneleri saptan ayırıp patlatan manuel üzüm kırma ve sap ayırma makinesi. Motorsuz, elle çalışarak saatte 400–700 kg taze üzüm işler.",
+  "body": [
+   "UT05 motor olmadan iki iş yapar: üzüm tanelerini salkımdan ayırır ve patlatır; böylece üzüm sıkıma veya fermantasyona hazır olur.",
+   "Saatte 400–700 kg taze üzüm kapasitesiyle bu manuel üzüm patlatma ve sap ayırma makinesi, sapı şıradan uzak tutmak isteyen ama elektrikli bir makineye ihtiyaç duymayan ev şarapçılarına ve küçük bağlara uygundur. Elle çalıştığı için prizden uzak yerler dahil her yere kurulabilir.",
+   "Gövde gıdaya uygun boyayla kaplanmıştır. Yalnızca üzümü patlatmanız yetiyorsa ve sapın kalması sorun değilse daha basit manuel patlatma makinelerinden biri işinizi görür; sapın şıradan ayrılmasını istiyorsanız UT05 her iki adımı da yapan manuel seçenektir."
+  ],
+  "features": [
+   "Sap ayırır ve üzümü patlatır",
+   "Saatte 400–700 kg taze üzüm",
+   "Elle çalışır, elektrik gerekmez",
+   "Gıdaya uygun boyalı gövde"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "400–700 kg/saat"
+   ],
+   [
+    "Güç kaynağı",
+    "Manuel"
+   ]
+  ]
+ },
+ "C2": {
+  "name": "C2 Zeytin Kırma Aleti",
+  "short": "C2 zeytin kırma aleti; kırma miktarı zeytinin iriliğine göre ayarlanır. Ev mutfakları için ceviz ve fındık kırma aleti olarak da kullanılabilir.",
+  "body": [
+   "C2, zeytini evde kuranlar için kullanışlı ve ekonomik bir zeytin kırma aletidir. Kırma miktarı zeytinin iriliğine göre ayarlanabilir; böylece küçük ve iri taneler aynı aletle işlenebilir.",
+   "Aynı alet ceviz ve fındık kırmak için de kullanılır; bu da onu zeytin mevsiminin dışında da işe yarar kılar. Tamamen manueldir ve elektrik gerektirmez; mutfak masasında da zeytinlikte de kullanılabilir."
+  ],
+  "features": [
+   "Farklı zeytin iriliklerine göre ayarlanır",
+   "Ceviz ve fındık da kırar",
+   "Manuel el aleti",
+   "Ev kullanımı için ekonomik seçenek"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Manuel"
+   ]
+  ]
+ },
+ "C50": {
+  "name": "C50 Ev Tipi Zeytin Kırma ve Çizme Makinesi, 2’si 1 Arada",
+  "short": "C50 ev tipi elektrikli zeytin kırma ve çizme makinesi, paslanmaz çelik. 2’si 1 arada: saatte 50–80 kg zeytin kırar veya 90–130 kg zeytin çizer.",
+  "body": [
+   "Sofralık zeytini evde hazırlamak, genellikle her zeytini tek tek elle kırmak ya da çizmek demektir. C50, bu iki işlevi tek ünitede birleştiren bir zeytin kırma makinesidir ve kendi zeytinini hazırlamak isteyenler için üretilmiştir.",
+   "Kırma modunda saatte 50–80 kg, çizme modunda saatte 90–130 kg zeytin işler. Sonuç boylamaya bağlıdır. Boylanmamış zeytinde kırma başarı oranı %60–80 civarındayken, iriliğine göre boylanmış ve kırmaya uygun zeytinde %95 ve üzerine çıkar. Bu yüzden zeytini önce boylamak emeğe fazlasıyla değer.",
+   "Makine paslanmaz çelikten üretilmiştir ve normal ev elektriğiyle çalışır; mutfakta, garajda veya çiftlik satış noktasında kullanılabilir."
+  ],
+  "features": [
+   "Zeytin kırma ve çizme tek makinede",
+   "Saatte 50–80 kg kırma",
+   "Saatte 90–130 kg çizme",
+   "Boylanmış zeytinde %95 ve üzeri başarı",
+   "Paslanmaz çelik yapı",
+   "Ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Kırma",
+    "50–80 kg/saat"
+   ],
+   [
+    "Çizme",
+    "90–130 kg/saat"
+   ],
+   [
+    "Malzeme",
+    "Paslanmaz çelik"
+   ],
+   [
+    "Elektrik",
+    "Ev elektriği"
+   ]
+  ]
+ },
+ "ZY100": {
+  "name": "ZY100 Zeytin Yaprağı Ayırma Makinesi",
+  "short": "ZY100 4 zamanlı benzinli motorlu zeytin yaprağı ayırma makinesi. Hasat filesinde toplanan zeytinden yaprağı, elektrik olmadan doğrudan zeytinlikte ayırır.",
+  "body": [
+   "Zeytin hasat filesine indirildiğinde beraberinde bolca yaprak da düşer. ZY100 zeytin yaprağı ayırma makinesi bu ayıklama işi için yapılmıştır: hasat sırasında filede toplanan zeytinlerden yaprakları ayırır.",
+   "Ürün ister yağ için fabrikaya gitsin ister sofralık olarak hazırlansın, temiz zeytin önemlidir ve yaprakları elle ayıklamak bir ekibin uzun zamanını alır. Bu işi zeytinliğin kenarında makineyle yapmak, kasaların tarladan daha temiz çıkması ve hasadın daha hızlı ilerlemesi demektir.",
+   "Makine 4 zamanlı benzinli bir motorla çalışır, bu yüzden şebeke elektriğine bağlı değildir. Bu da zeytin temizleme makinesini filelerin boşaltıldığı her yerde kolayca kullanılır kılar."
+  ],
+  "features": [
+   "Hasat edilen zeytinden yaprağı ayırır",
+   "Hasat filesinde toplanan zeytinle çalışır",
+   "4 zamanlı benzinli motor",
+   "Tarlada şebeke elektriği gerekmez"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "4 zamanlı benzinli motor"
+   ]
+  ]
+ },
+ "S90": {
+  "name": "S90 Paslanmaz Çelik Salça Karıştırma Makinesi (Ateş Yuvası ve Çelik Kazan Dahil)",
+  "short": "S90 paslanmaz çelik salça karıştırma makinesi seti: ateş yuvası ve 304 paslanmaz 166 L kazan, 90 x 30 cm. 220 V ile çalışan 1,0 BG motorla tahrik edilir.",
+  "body": [
+   "Büyük bir kazanda salça pişirmek, açık ateşin başında saatlerce karıştırmak demektir. S90 salça karıştırma makinesi bu işi motorlu bir karıştırıcıyla üstlenir; küçük ve orta ölçekli işletmeler ile salçasını evde kendisi yapan aileler için tasarlanmıştır.",
+   "Komple set olarak gelir: karıştırma makinesi, ateş yuvası ve çelik kazan. Kazan 90 cm çapında ve 30 cm derinliğindedir, 166 litre alır ve 304 paslanmaz çelikten üretilmiştir. Karıştırıcıyı 220 V ev elektriğiyle çalışan 1,0 BG’lik bir motor döndürür.",
+   "Salça uzun süre yüksek sıcaklıkta piştiği için S90 ısıya dayanıklı endüstriyel malzemelerden üretilmiştir. Karıştırmayı makine yaptığından, pişiren kişi kazanın başında durmak yerine ateşe ve salçanın kıvamına odaklanabilir."
+  ],
+  "features": [
+   "Ateş yuvası ve çelik kazanlı set",
+   "166 L kazan, 90 x 30 cm",
+   "304 paslanmaz çelik kazan",
+   "220 V ile 1,0 BG motor",
+   "Isıya dayanıklı endüstriyel malzemeler"
+  ],
+  "specs": [
+   [
+    "Kazan",
+    "90 × 30 cm, 166 L, 304 paslanmaz"
+   ],
+   [
+    "Motor",
+    "1 BG"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "BG300": {
+  "name": "BG300 Kemik Kırma ve Öğütme Makinesi",
+  "short": "BG300 kemik kırma ve öğütme makinesi, 380 V trifaze ile 5,5 kW motor. Taze veya kuru hayvan kemiklerini saatte 110–200 kg kapasiteyle 5–60 mm boyuta öğütür.",
+  "body": [
+   "BG300, taze ya da kuru hayvan kemiklerini kırmak için özel olarak tasarlanmış bir kemik öğütme makinesidir. Sığır, tavuk, balık ve koyun kemikleri ile diğer hayvan kemikleri işlenebilir.",
+   "Kırma mekanizmasını 5,5 kW’lık bir motor çalıştırır; kapasite kemiğin türüne ve durumuna göre saatte 110–200 kg’dır. Öğütme boyutu 5 ile 60 mm arasındadır; böylece çıktıyı sürecinizin bir sonraki adımına göre ayarlayabilirsiniz.",
+   "Bu kemik kırma makinesi 380 V trifaze elektrikle çalışır; bu nedenle sanayi elektriği olan bir atölyede, çiftlik işleme ünitesinde veya kasapta kullanılmalıdır. Düzenli miktarda kemik işleyen üreticiler için yavaş elle kırmanın yerini düzenli ve kontrollü bir öğütme süreci alır."
+  ],
+  "features": [
+   "Taze veya kuru hayvan kemiklerini kırar",
+   "Saatte 110–200 kg kapasite",
+   "5 ile 60 mm arası öğütme boyutu",
+   "5,5 kW motor",
+   "380 V trifaze elektrikle çalışır"
+  ],
+  "specs": [
+   [
+    "Kapasite",
+    "110–200 kg/saat"
+   ],
+   [
+    "Motor",
+    "5,5 kW"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ]
+  ]
+ },
+ "CTA1500": {
+  "name": "CTA1500 Mısır Taneleme Makinesi (2500 kg/Saat)",
+  "short": "CTA1500 elektrikli mısır taneleme makinesi; tamamen kurumuş koçanlardan saatte 2500 kg tane ayırır. 220 V ev elektriğiyle çalışan 1,5 kW motor.",
+  "body": [
+   "Bir sezonun mısırını elle tanelemek yavaş ve yorucu bir iştir. CTA1500 mısır taneleme makinesi taneleri koçandan saatte 2500 kg mısır hızında ayırır; bu da büyük miktarda mısırın işlenmesi gereken yoğun dönemler için idealdir.",
+   "1,5 kW’lık motoru verimli ve kesintisiz çalışma sağlar; 220 V ev elektriğiyle çalıştığı için trifaze hattı olmayan çiftliklerde de kullanılabilir. Kurutulmuş koçanların saklandığı yerde prize takın, taneleme işi orada yapılsın.",
+   "Önemli bir koşul var: makine yalnızca tamamen kurumuş koçanlı mısır için uygundur. Temiz bir ayırma için koçanların tanelemeden önce iyice kuruduğundan emin olun; nemli koçanlar bu makinenin kullanım amacının dışındadır."
+  ],
+  "features": [
+   "Saatte 2500 kg mısır",
+   "1,5 kW motor",
+   "220 V ev elektriğiyle çalışır",
+   "Yalnızca tamamen kuru koçanlar için"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,5 kW"
+   ],
+   [
+    "Kapasite",
+    "2.500 kg/saate kadar"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "DFC9": {
+  "name": "DFC9 Siklonlu Yem Kırma ve Öğütme Makinesi",
+  "short": "DFC9 siklonlu yem kırma makinesi, 220 V ev elektriğiyle 3,0 kW motor. Saatte 400–600 kg yem öğütür; 2 elekle 2 farklı öğütme boyutu sunar.",
+  "body": [
+   "DFC9, hazır yem satın almak yerine hayvan yemini tahıl ve diğer ürünlerden kendisi kırıp öğüten çiftlikler için yapılmış siklonlu bir yem kırma makinesidir.",
+   "Makineyle birlikte iki ayrı elek verilir; böylece 2 farklı boyutta öğütme yapabilirsiniz: ince 2 mm elek ve daha iri 3 mm elek. Elekleri değiştirerek aynı makineyle, beslediğiniz hayvanlara ve yemin kullanım şekline göre daha ince ya da daha iri yem elde edersiniz.",
+   "Değirmeni 220 V ev elektriğiyle çalışan 3,0 kW’lık bir motor döndürür, trifaze bağlantı gerekmez. Kapasite saatte ortalama 400–600 kg’dır; gerçek verim öğütülen ürünün türüne ve durumuna göre değişir."
+  ],
+  "features": [
+   "Saatte ortalama 400–600 kg",
+   "220 V ile 3,0 kW motor",
+   "Öğütülen yem siklonla toplanır",
+   "2 elek: 2 mm ve 3 mm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "3 kW"
+   ],
+   [
+    "Kapasite",
+    "400–600 kg/saat"
+   ],
+   [
+    "Elekler",
+    "2 mm ve 3 mm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "DM1509": {
+  "name": "DM1509 Un Değirmeni (Yem Kırma Özellikli)",
+  "short": "DM1509 taş ve çelik diskli un değirmeni, 220 V ile 0,9 kW motor. Saatte 40–60 kg buğday, mısır, pirinç ve diğer tahılları öğütür, yem de kırar.",
+  "body": [
+   "DM1509, taneli ürünleri una çevirmek için ev tipi bir un değirmenidir. Buğday, mısır, pirinç, karabuğday, nohut, soya, arpa ve çavdar öğütülebilir; kendi tahılından taze un isteyen haneler, fırıncılar ve küçük çiftlikler için uygundur.",
+   "Hem taş hem çelik disklerle donatılmıştır; taşlar 14 cm çapında ve 2 cm kalınlığındadır. Adından da anlaşılacağı gibi makine yalnızca un için değildir, yem kırmak için de kullanılabilir.",
+   "Değirmeni 220 V ev elektriğiyle çalışan 0,9 kW’lık bir motor döndürür. Kapasite saatte 40–60 kg’dır ve öğütülen ürüne bağlıdır. Büyük miktarda yem için ayrı bir yem kırma makinesi daha uygundur; ancak çiftlik mutfağında bu un değirmeni iki işi tek kompakt makinede karşılar."
+  ],
+  "features": [
+   "Taş ve çelik öğütme diskleri",
+   "Taşlar 14 cm çap, 2 cm kalınlık",
+   "Saatte 40–60 kg",
+   "220 V ile 0,9 kW motor",
+   "Buğday, mısır, pirinç, arpa, çavdar ve daha fazlası"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "0,9 kW"
+   ],
+   [
+    "Diskler",
+    "Taş ve çelik"
+   ],
+   [
+    "Taşlar",
+    "14 cm × 2 cm"
+   ],
+   [
+    "Kapasite",
+    "40–60 kg/saat"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EM25": {
+  "name": "Euromill 25 Hububat ve Bakliyat Değirmeni",
+  "short": "Euromill 25 hububat değirmeni: 25 L kova, 1,0 kW, 19000 dev/dk motor. Saatte 300 kg iri veya 100 kg ince öğütür, 4 elekle birlikte gelir.",
+  "body": [
+   "Euromill 25, normal 220 V ev elektriğiyle çalışan, hububat ve bakliyat için modern bir değirmendir. 19000 dev/dk hızda dönen 1,0 kW’lık motoru, iri öğütmede saatte 300 kg, ince öğütmede saatte 100 kg kapasite sağlar.",
+   "Değirmenle birlikte 2, 4, 6 ve 8 mm’lik dört elek verilir; böylece aynı makineyle ince un da iri kırma da elde edilebilir. Tipik kullanımlar arasında mısır unu yapmak, hayvan yemi için buğday, arpa ve yulafı öğütmek veya kırmak, şeker, tuz ya da karabiber öğütmek sayılabilir.",
+   "Tahıl 25 litrelik kovadan 3 cm’lik giriş ağzına beslenir. Trifaze elektrik olmadan çok yönlü bir hububat değirmeni arayan çiftlikler ve küçük gıda işletmeleri için Euromill 25, serinin pratik başlangıç modelidir."
+  ],
+  "features": [
+   "25 L kova",
+   "Saatte 300 kg iri, 100 kg ince",
+   "19000 dev/dk hızda 1,0 kW motor",
+   "4 elek: 2, 4, 6 ve 8 mm",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,0 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "300 kg/saat iri, 100 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "25 L kova"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EM25P": {
+  "name": "Euromill 25P Hububat ve Bakliyat Değirmeni (Plastik Kova)",
+  "short": "Euromill 25P, 25 L plastik kovalı hububat değirmeni. 220 V ile 1,0 kW, 19000 dev/dk motor; 4 elekle saatte 300 kg iri veya 100 kg ince öğütür.",
+  "body": [
+   "25P, plastik kovayla donatılmış Euromill 25 hububat değirmenidir. Mekanik olarak aynı makinedir: 220 V ev elektriğiyle çalışan, 19000 dev/dk hızda dönen 1,0 kW’lık motor; iri öğütmede saatte 300 kg, ince öğütmede saatte 100 kg kapasite.",
+   "Malzeme 25 litrelik plastik kovaya doldurulur ve değirmene 3 cm’lik giriş ağzından girer. 2, 4, 6 ve 8 mm’lik dört elek, çıktının ne kadar ince ya da iri olacağını seçmenizi sağlar.",
+   "Çiftlikte yem için buğday, arpa ve yulafı öğütür veya kırar, mısırı mısır ununa çevirir. Bir gıda atölyesinde şeker, tuz ya da karabiber de öğütebilir. Farklı malzemeden bir kova veya hiç kova istemiyorsanız Euromill 25’in diğer versiyonları da mevcuttur."
+  ],
+  "features": [
+   "25 L plastik kova",
+   "Saatte 300 kg iri, 100 kg ince",
+   "19000 dev/dk hızda 1,0 kW motor",
+   "2 ile 8 mm arası 4 elek",
+   "Tahıl, bakliyat, şeker, tuz ve biber öğütür"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,0 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "300 kg/saat iri, 100 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "25 L plastik kova"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EM25WL": {
+  "name": "Euromill 25WL Kovasız Tip Hububat ve Bakliyat Değirmeni",
+  "short": "Euromill 25WL kovasız hububat değirmeni, 1,0 kW, 19000 dev/dk motor ve 3 cm giriş ağzı. Saatte 300 kg iri veya 100 kg ince öğütür, 4 elek dahil.",
+  "body": [
+   "Her kurulumda değirmenin üstünde kova olması gerekmez. Euromill 25WL, Euromill 25 hububat değirmeninin kovasız versiyonudur; makineyi kendi kovasından, oluğundan veya kabından besleyen ya da sadece daha kompakt bir makine isteyen kullanıcılar içindir.",
+   "Performans aynıdır: 220 V ev elektriğiyle 19000 dev/dk hızda dönen 1,0 kW’lık motor; saatte 300 kg iri, 100 kg ince öğütme. Malzeme 3 cm’lik giriş ağzından girer.",
+   "2, 4, 6 ve 8 mm’lik dört elek dört farklı öğütme boyutu sunar. Bu kovasız hububat değirmenini mısır unu yapmak, yem için buğday, arpa ve yulafı öğütmek veya kırmak ya da şeker, tuz ve karabiber öğütmek için kullanabilirsiniz."
+  ],
+  "features": [
+   "3 cm giriş ağızlı kovasız tasarım",
+   "Saatte 300 kg iri, 100 kg ince",
+   "19000 dev/dk hızda 1,0 kW motor",
+   "4 elek: 2, 4, 6 ve 8 mm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,0 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "300 kg/saat iri, 100 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "Kovasız"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EM50": {
+  "name": "Euromill 50 Hububat ve Bakliyat Değirmeni",
+  "short": "Euromill 50 hububat ve bakliyat değirmeni: 50 L kova, 1,3 kW, 19000 dev/dk motor. 220 V ile saatte 350 kg iri veya 120 kg ince öğütür.",
+  "body": [
+   "Bir çiftlik tek seferde daha fazla tahıl öğütüyorsa, daha büyük kova ve daha güçlü motor zaman kazandırır. Euromill 50’nin kovası 50 litre alır; 19000 dev/dk hızda dönen 1,3 kW’lık motoruyla saatte 350 kg iri ya da 120 kg ince öğütür.",
+   "2, 4, 6 ve 8 mm’lik dört elek dahildir; böylece tek bir hububat değirmeni çok farklı işleri üstlenir: mısır unu, hayvan yemi için öğütülmüş veya kırılmış buğday, arpa ve yulaf, ayrıca şeker, tuz ve karabiber.",
+   "Değirmen 220 V ev elektriğiyle çalışır ve 3 cm’lik giriş ağzından beslenir. Daha büyük partiler öğüten ve küçük Euromill modellerinden daha büyük kova isteyen kümes hayvanı ve büyükbaş yetiştiricilerine, küçük değirmenlere ve gıda üreticilerine uygundur."
+  ],
+  "features": [
+   "50 L kova",
+   "Saatte 350 kg iri, 120 kg ince",
+   "19000 dev/dk hızda 1,3 kW motor",
+   "4 elek: 2, 4, 6 ve 8 mm",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,3 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "350 kg/saat iri, 120 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "50 L kova"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EM50P": {
+  "name": "Euromill 50P Hububat ve Bakliyat Değirmeni (Plastik Kova)",
+  "short": "Euromill 50P 50 L plastik kovalı hububat değirmeni, 19000 dev/dk hızda 1,3 kW motor. 220 V ile 4 elekte saatte 350 kg iri veya 120 kg ince öğütür.",
+  "body": [
+   "Euromill 50P, Euromill 50’nin 1,3 kW’lık tahrikini 50 litrelik plastik bir kovayla birleştirir. Motor 19000 dev/dk hızda döner; iri öğütmede saatte 350 kg, ince öğütmede saatte 120 kg verir.",
+   "Ne öğüteceğiniz size kalmış. Mısır, mısır ununa dönüşür; buğday, arpa ve yulaf hayvan yemi için öğütülebilir veya kırılabilir; şeker, tuz ve karabiber mutfak ya da küçük bir gıda işletmesi için öğütülebilir. 2, 4, 6 ve 8 mm’lik dört elek tane boyutunu belirler.",
+   "Malzeme 3 cm’lik giriş ağzından girer ve hububat değirmeninin tamamı 220 V ev elektriğiyle çalışır; ahırda veya atölyede özel bir elektrik bağlantısı gerekmez."
+  ],
+  "features": [
+   "50 L plastik kova",
+   "Saatte 350 kg iri, 120 kg ince",
+   "19000 dev/dk hızda 1,3 kW motor",
+   "2 ile 8 mm arası 4 elek",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,3 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "350 kg/saat iri, 120 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "50 L plastik kova"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EM60": {
+  "name": "Euromill 60 Hububat ve Bakliyat Değirmeni",
+  "short": "Euromill 60 hububat ve bakliyat değirmeni: 60 L kova, 1,3 kW, 19000 dev/dk motor. 220 V ile saatte 350 kg iri veya 120 kg ince öğütür, biber de çeker.",
+  "body": [
+   "Daha az doldurma, makinenin başında daha az beklemek demektir. Euromill 60’ta 60 litrelik kova, 19000 dev/dk hızda dönen 1,3 kW’lık bir motorla birleşir. İri öğütmede saatte 350 kg, ince öğütmede saatte 120 kg verir.",
+   "Dört elek dört farklı öğütme boyutu sağlar. Bu hububat değirmeninin tipik kullanımları; mısır unu yapmak, yem için buğday, arpa ve yulafı öğütmek veya kırmak, şeker ve tuz öğütmek ve biberler giriş ağzına uygun boyuttaysa karabiber ya da kırmızı biber çekmektir.",
+   "Malzeme 3 cm’lik giriş ağzından beslenir ve değirmen 220 V ev elektriğiyle çalışır. Uzun süreler boyunca öğütme yapan ve kovayı daha seyrek doldurmak isteyen çiftlikler ve küçük üreticiler için iyi bir seçimdir."
+  ],
+  "features": [
+   "60 L kova",
+   "Saatte 350 kg iri, 120 kg ince",
+   "19000 dev/dk hızda 1,3 kW motor",
+   "4 öğütme boyutu için 4 elek",
+   "Karabiber ve kırmızı biber de çeker"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,3 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "350 kg/saat iri, 120 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "60 L kova"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "EMC": {
+  "name": "Euromill Kompakt Hububat ve Bakliyat Değirmeni (Kovasız)",
+  "short": "Euromill Kompakt kovasız hububat değirmeni, 220 V ile 1,0 kW, 19000 dev/dk motor. Saatte 300 kg iri veya 100 kg ince öğütür, 2 elek dahildir.",
+  "body": [
+   "Euromill Kompakt, hububat değirmenini temel unsurlarına indirger. Kovası yoktur ve 2 öğütme boyutu için 2 elekle gelir; yalnızca bir iri ve bir ince ayara ihtiyaç duyan kullanıcılar için işi basit tutar.",
+   "İçinde 19000 dev/dk hızda dönen 1,0 kW’lık bir motor bulunur; 220 V ev elektriğiyle saatte 300 kg iri, 100 kg ince öğütür. Malzeme, seçtiğiniz bir kaptan veya oluktan 3 cm’lik giriş ağzına beslenir.",
+   "Kullanım alanları arasında mısır unu yapmak, hayvan yemi için buğday, arpa ve yulafı öğütmek veya kırmak, biberler uygun boyutta olduğu sürece şeker, tuz, karabiber ya da kırmızı biber öğütmek bulunur."
+  ],
+  "features": [
+   "Kovasız kompakt tasarım",
+   "Saatte 300 kg iri, 100 kg ince",
+   "19000 dev/dk hızda 1,0 kW motor",
+   "2 öğütme boyutu için 2 elek",
+   "3 cm giriş ağzı"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "1,0 kW, 19.000 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "300 kg/saat iri, 100 kg/saat ince"
+   ],
+   [
+    "Kova",
+    "Kovasız"
+   ],
+   [
+    "Giriş ağzı",
+    "3 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "GM100": {
+  "name": "GM100 Ev Tipi Taş Un Değirmeni (370 Watt)",
+  "short": "GM100 ev tipi taş un değirmeni, 370 W, 1400 dev/dk motor. 1000 gramlık kovadan dakikada yaklaşık 100 gram (saatte 5–6 kg) un öğütür.",
+  "body": [
+   "Taze öğütülmüş unun tadı farklıdır; GM100 ile tahılları ve kuru gıdaları evde, tam ihtiyacınız kadar öğütebilirsiniz. Bu ev tipi taş un değirmeni buğday, mısır, pirinç, çavdar ve daha birçok ürünü alır ve seçtiğiniz incelikte öğütür.",
+   "Taşları 1400 dev/dk hızda dönen 370 W’lık bir elektrik motoru çevirir. Verim dakikada yaklaşık 100 gram, yani saatte 5–6 kg undur; üstteki kova 1000 gram alır, böylece küçük partiler ihtiyaç oldukça öğütülebilir.",
+   "26 x 20 x 42 cm ölçüsüyle değirmen mutfak tezgâhına sığar ve 220 V ev elektriğiyle çalışır. Ara sıra ekmek yapanlar için pratik bir seçimdir; her gün öğütme yapacaksanız GM200 daha güçlü bir motor sunar."
+  ],
+  "features": [
+   "Evde taşla öğütme",
+   "1400 dev/dk hızda 370 W motor",
+   "Saatte yaklaşık 5–6 kg un",
+   "1000 gramlık üst kova",
+   "Kompakt 26 x 20 x 42 cm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "370 W, 1.400 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "Yaklaşık 5–6 kg/saat"
+   ],
+   [
+    "Kova",
+    "1 kg"
+   ],
+   [
+    "Ölçüler",
+    "26 × 20 × 42 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "GM200": {
+  "name": "GM200 Ev Tipi Taş Un Değirmeni (550 Watt)",
+  "short": "GM200 günlük kullanım için 550 W, 1400 dev/dk motorlu ev tipi taş un değirmeni. 220 V ile dakikada 150–180 gram, saatte yaklaşık 9–10 kg un öğütür.",
+  "body": [
+   "Her gün ekmek yapan haneler için GM200, iki ev tipi taş değirmenin daha güçlü olanıdır. 550 W’lık motoru GM100’den daha fazla güç verir; bu da öğütmeyi daha rahat ve dengeli hâle getirir, ölçüler ise aynı kalır: 26 x 20 x 42 cm.",
+   "Motor 1400 dev/dk hızda döner ve dakikada 150–180 gram, saatte yaklaşık 9–10 kg un üretir. Üstteki kova 1000 gram alır; farklı tahılları ve kuru gıdaları, unu haftalarca saklamadan, tam ihtiyacınız kadar taze öğütebilirsiniz.",
+   "Bu ev tipi un değirmeni 220 V ev elektriğiyle çalışır; mutfakta, küçük bir fırında veya taze öğütülmüş un satan bir çiftlik dükkânında günlük kullanıma uygundur."
+  ],
+  "features": [
+   "1400 dev/dk hızda 550 W motor",
+   "Dakikada 150–180 gram un",
+   "Saatte yaklaşık 9–10 kg",
+   "1000 gramlık üst kova",
+   "Günlük kullanım için taşla öğütme"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "550 W, 1.400 dev/dk"
+   ],
+   [
+    "Kapasite",
+    "Yaklaşık 9–10 kg/saat"
+   ],
+   [
+    "Kova",
+    "1 kg"
+   ],
+   [
+    "Ölçüler",
+    "26 × 20 × 42 cm"
+   ],
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ]
+  ]
+ },
+ "KPM55": {
+  "name": "Pelletmaster Pelet Yapma Makinesi",
+  "short": "Pelletmaster pelet yapma makinesi, 380 V sanayi elektriğiyle çalışan 5,5 kW motor. 85 x 70 x 112 cm gövdesiyle saatte 70–80 kg pelet üretir.",
+  "body": [
+   "Pelletmaster, peleti dışarıdan almak yerine kendi peletini yerinde üretmek isteyen çiftlikler ve atölyeler için bir pelet yapma makinesidir.",
+   "Makineyi 5,5 kW’lık bir motor çalıştırır, verim saatte 70–80 kg’dır. 380 V sanayi elektriği gerektirir; bu yüzden kurmayı planladığınız yerde trifaze bağlantı olup olmadığını kontrol edin. Sanayi elektriği olan bir atölye veya çiftlik binası makine için en doğal yerdir.",
+   "Makinenin ölçüleri 85 x 70 x 112 cm’dir; çalışma alanını düzenlerken bunu hesaba katmakta fayda var. Makineyi hammaddenin hazırlandığı yere yakın konumlandırmak, hem besleme hem de biten peletlerin toplanması sırasında taşımayı en aza indirir."
+  ],
+  "features": [
+   "Saatte 70–80 kg pelet",
+   "5,5 kW motor",
+   "380 V sanayi elektriğiyle çalışır",
+   "Ölçüler 85 x 70 x 112 cm"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "5,5 kW"
+   ],
+   [
+    "Kapasite",
+    "70–80 kg/saat"
+   ],
+   [
+    "Ölçüler",
+    "85 × 70 × 112 cm"
+   ],
+   [
+    "Elektrik",
+    "380 V"
+   ]
+  ]
+ },
+ "MT100": {
+  "name": "MT100 Mısır Taneleme Aleti (Koçan Ayırma)",
+  "short": "MT100 döküm gövdeli, elle çalışan mısır taneleme aleti; taneleri koçandan ayırır. Elle saatte ortalama 300–400 mısır koçanı işler.",
+  "body": [
+   "MT100, mısır tanelerini motor olmadan koçandan ayırmaya yarayan manuel bir mısır taneleme aletidir. Döküm gövdelidir ve saatte ortalama 300–400 koçan işler.",
+   "Kümes hayvanı yetiştiricilerine, küçük çiftçilere ve yem ya da un için az miktarda mısır taneleyen herkese uygundur. Elektrik gerektirmediği için ahırda, avluda veya tarlada kullanılabilir. Günlük daha büyük miktarlar için bir sonraki adım elektrikli mısır taneleme makinesidir."
+  ],
+  "features": [
+   "Saatte 300–400 mısır koçanı",
+   "Döküm gövde yapısı",
+   "Elle çalışır, elektrik gerekmez",
+   "Taneleri koçandan ayırır"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Manuel"
+   ],
+   [
+    "Kapasite",
+    "300–400 koçan/saat"
+   ],
+   [
+    "Gövde",
+    "Döküm demir"
+   ]
+  ]
+ },
+ "MT50": {
+  "name": "MT50 Mısır Taneleme Aleti (Koçan Ayırma)",
+  "short": "MT50 taneleri koçandan ayıran manuel mısır taneleme aleti. Kendi mısırınızdan mısır unu yapmak veya kümes hayvanlarını beslemek için kullanışlı bir el aleti.",
+  "body": [
+   "MT50, mısır tanelerini koçandan ayıran basit bir manuel mısır taneleme aletidir. Evde mısır unu yapan, mısırı koçandan ayırması gereken ya da kümes hayvanı besleyip onlara kendi mısırını veren herkes için faydalı bir alettir.",
+   "Elle çalıştığı için MT50 elektrik gerektirmez; mısırın saklandığı her yerde, ahırda, depoda veya avluda kullanılabilir. Daha büyük miktarlarda mısır için daha yüksek kapasiteli ya da elektrikli bir mısır taneleme makinesi işi daha hızlı bitirir."
+  ],
+  "features": [
+   "Mısır tanelerini koçandan ayırır",
+   "Elle çalışır, elektrik gerekmez",
+   "Mısır unu veya kümes hayvanı yemi için",
+   "Mısırın saklandığı her yerde kullanılır"
+  ],
+  "specs": [
+   [
+    "Güç kaynağı",
+    "Manuel"
+   ]
+  ]
+ },
+ "OHFP150": {
+  "name": "OH-FP150 Yem Peleti Yapma Makinesi 4 kW",
+  "short": "OH-FP150 dişli kutusu tahrikli, 380 V trifaze yem peleti makinesi. 3,8 mm delikli 150 mm kalıpla saatte 150 kg’a kadar yem peleti üretir.",
+  "body": [
+   "Kendi yem peletini yapmak, çiftliğin öğütülmüş tahıl ve diğer bileşenleri sıkı ve kolay taşınan bir yeme dönüştürmesini sağlar. OH-FP150, peleti yerinde üretmek isteyen küçük ve orta ölçekli işletmeler için tasarlanmış kompakt bir yem peleti yapma makinesidir.",
+   "Güç 380 V trifaze hattan gelir, tahrik bir dişli kutusu üzerinden aktarılır. En yüksek kapasite saatte 150 kg pelettir. Standart kalıp 150 mm’dir ve 3,8 mm deliklidir; bu da bitmiş peletin çapını belirler.",
+   "Kullanımı başlat ve durdur butonlarıyla basit tutulmuştur. Eksiksiz bir yem hattı için pelet makinesini bir yem kırma makinesinin arkasına yerleştirin; böylece öğütülen malzeme doğrudan makineye girer. Kurulacağı yerde trifaze bağlantı bulunduğundan emin olun."
+  ],
+  "features": [
+   "Saatte 150 kg’a kadar pelet",
+   "380 V trifaze elektrikle çalışır",
+   "Tahrik dişli kutusuyla aktarılır",
+   "3,8 mm delikli 150 mm kalıp",
+   "Başlat ve durdur butonlu kumanda"
+  ],
+  "specs": [
+   [
+    "Motor",
+    "4,5 kW"
+   ],
+   [
+    "Elektrik",
+    "380 V trifaze"
+   ]
+  ]
+ },
+ "ROCKET1": {
+  "name": "ROCKET1 Bigbag Çuval Boşaltma Roketi",
+  "short": "ROCKET1 bigbag çuval boşaltma roketi, 45 cm yükseklik ve 14 cm çap. Malzemenin yoğunluğuna bağlı olarak dakikada 150–400 kg hızla bigbag boşaltır.",
+  "body": [
+   "Bir bigbag çuvalı keserek boşaltmak hem dağınıklık yaratır hem de kontrol etmesi zordur. ROCKET1, dökme malzemenin çuvaldan düzenli ve kontrollü bir akışla çıkmasını sağlayan bir bigbag boşaltma roketidir.",
+   "45 cm yüksekliğinde ve 14 cm çapındadır. Akış hızı, boşaltılan malzemenin yoğunluğuna bağlı olarak dakikada 150–400 kg’dır; hafif malzemeler aralığın alt ucunda, yoğun malzemeler üst ucunda akar. Biraz daha uzun bir versiyonu olan ROCKET1B de mevcuttur."
+  ],
+  "features": [
+   "Yükseklik 45 cm, çap 14 cm",
+   "Dakikada 150–400 kg akış",
+   "Akış malzeme yoğunluğuna bağlı",
+   "Bigbag çuvalları kontrollü boşaltır"
+  ],
+  "specs": [
+   [
+    "Yükseklik",
+    "45 cm"
+   ],
+   [
+    "Çap",
+    "14 cm"
+   ],
+   [
+    "Akış",
+    "150–400 kg/dk (malzemeye bağlı)"
+   ]
+  ]
+ },
+ "ROCKET1B": {
+  "name": "ROCKET1B Bigbag Çuval Boşaltma Roketi",
+  "short": "ROCKET1B bigbag çuval boşaltma roketi, 48 cm yükseklik ve 14 cm çap. Dökme malzemeyi yoğunluğuna bağlı olarak dakikada 150–400 kg hızla boşaltır.",
+  "body": [
+   "ROCKET1B, bigbag çuvalları kesmeden boşaltmaya yarayan bir bigbag boşaltma roketidir. 48 cm yüksekliğinde ve 14 cm çapındadır; ROCKET1’den biraz daha uzundur.",
+   "Malzeme roketten dakikada 150–400 kg hızla akar. Kesin hız, boşalttığınız malzemenin yoğunluğuna bağlıdır: hafif malzeme alt değere, yoğun malzeme üst değere yakın akar. İster küçük kapları dolduruyor ister sürecinizin bir sonraki adımını besliyor olun, işinizi görür."
+  ],
+  "features": [
+   "Yükseklik 48 cm, çap 14 cm",
+   "Dakikada 150–400 kg akış",
+   "Hız malzeme yoğunluğuna bağlı",
+   "Bigbag çuvallardan kontrollü boşaltma"
+  ],
+  "specs": [
+   [
+    "Yükseklik",
+    "48 cm"
+   ],
+   [
+    "Çap",
+    "14 cm"
+   ],
+   [
+    "Akış",
+    "150–400 kg/dk (malzemeye bağlı)"
+   ]
+  ]
+ },
+ "63230Y": {
+  "name": "63230Y 20 Litre Balonlu Pres Filesi",
+  "short": "63230Y 20 litrelik balonlu presler için naylon süzme filesi. Su fileden süzülürken meyve posasını yerinde tutan yedek pres filesi.",
+  "body": [
+   "Bu yedek süzme filesi 20 litrelik balonlu presler için üretilmiştir. Naylondan yapılmıştır ve Türkiye’de üretilmektedir.",
+   "Balonlu preste file, balon genişlerken posayı tutar ve su fileden geçer; bu da posanın ve kabukların meyve suyuna karışmasını önlemeye yardımcı olur. Sipariş vermeden önce teknik özelliklerdeki uyumluluk listesini kontrol edin ve hasat sezonu için elinizde bir yedek bulundurun."
+  ],
+  "features": [
+   "20 L balonlu presler için",
+   "Naylon süzme malzemesi",
+   "Türkiye’de üretilmiştir",
+   "Uyumluluk teknik özelliklerde belirtilmiştir"
+  ],
+  "specs": [
+   [
+    "Malzeme",
+    "Naylon"
+   ],
+   [
+    "Uyumlu makineler",
+    "Speidel / Grifo 20 L balonlu pres"
+   ]
+  ]
+ },
+ "63273Y": {
+  "name": "63273Y 40 Litre Balonlu Pres Filesi",
+  "short": "63273Y 40 litrelik balonlu presler için yedek naylon süzme filesi. Su akarken posa ve kabukları preste tutar; yeni hasat için hazır yedek file.",
+  "body": [
+   "Süzme fileleri her sıkım sezonunda aşınır ve yırtık bir file posanın meyve suyuna geçmesine yol açar. 63273Y, 40 litrelik balonlu preslere uygun ölçüde, Türkiye’de üretilmiş naylon bir yedek süzme filesidir.",
+   "Posayı fileye doldurun ve her zamanki gibi sıkın: naylon file katı kısımları tutarken suyun geçmesine izin verir. Mahzende bir yedek file bulundurmak, hasar gören bir filenin hasadı hiçbir zaman durdurmaması demektir. Uyumlu olduğu presler için teknik özelliklere bakın."
+  ],
+  "features": [
+   "40 L balonlu preslere uygun ölçü",
+   "Naylon süzme malzemesi",
+   "Türkiye’de üretilmiştir",
+   "Posa ve kabukları tutar"
+  ],
+  "specs": [
+   [
+    "Malzeme",
+    "Naylon"
+   ],
+   [
+    "Uyumlu makineler",
+    "Speidel / Grifo 40 L balonlu pres"
+   ]
+  ]
+ },
+ "63286Y": {
+  "name": "63286Y 90 Litre Balonlu Pres Filesi",
+  "short": "63286Y 90 litrelik balonlu presler için naylon süzme filesi. Sıkım sırasında suyu meyve ve üzüm posasından ayıran, Türkiye’de üretilmiş yedek pres filesi.",
+  "body": [
+   "Daha büyük balonlu presler için 63286Y, 90 litre boyutunda bir yedek süzme filesidir. Naylondan yapılmıştır ve Türkiye’de üretilmektedir.",
+   "File, presin içinde posayı sarar; balon genişlediğinde su fileden dışarı akar, posa içeride kalır. Bu boyutuyla mahzen ölçeğindeki üzüm veya meyve partileri için uygun filedir; uyumlu pres modelleri teknik özelliklerde listelenmiştir."
+  ],
+  "features": [
+   "90 L balonlu presler için",
+   "Naylon süzme malzemesi",
+   "Türkiye’de üretilmiştir",
+   "Suyu posadan ayırır"
+  ],
+  "specs": [
+   [
+    "Malzeme",
+    "Naylon"
+   ],
+   [
+    "Uyumlu makineler",
+    "Speidel / Grifo 90 L balonlu pres"
+   ]
+  ]
+ },
+ "63840Y": {
+  "name": "63840Y 180 Litre Balonlu Pres Filesi",
+  "short": "63840Y 180 litrelik balonlu presler için yedek naylon süzme filesi. Büyük partilerle sıkım yapan şaraphaneler ve meyve işletmeleri için Türkiye’de üretilmiştir.",
+  "body": [
+   "63840Y, 180 litrelik balonlu presler için üretilmiş bir yedek süzme filesidir. Küçük boyutları gibi naylondan yapılmıştır ve Türkiye’de üretilmektedir.",
+   "Bu boyuttaki presler büyük üzüm ve meyve partileri için kullanılır; bu yüzden süzme filesi sezon boyunca yoğun çalışır. Aşınmış bir fileyi değiştirmek suyun posa ve kabuktan arınmış kalmasını sağlar. Sipariş vermeden önce uyumlu pres modelleri için teknik özellikleri kontrol edin."
+  ],
+  "features": [
+   "180 L balonlu presler için",
+   "Naylon süzme malzemesi",
+   "Türkiye’de üretilmiştir",
+   "Posa ve kabukları sudan uzak tutar"
+  ],
+  "specs": [
+   [
+    "Malzeme",
+    "Naylon"
+   ],
+   [
+    "Uyumlu makineler",
+    "Speidel / Grifo 180 L balonlu pres"
+   ]
+  ]
+ },
+ "CKS130RN": {
+  "name": "CKS130 Serisi Ceviz Soyma Makinesi Rende Takımı (9 Parça)",
+  "short": "170 L kazanlı CKS130 serisi ceviz soyma makinesi için 9 parçalık yedek rende takımı. CKS130EKO, CKS130EKOD, CKS130 ve CKS130D modelleriyle uyumludur.",
+  "body": [
+   "Rendeler, ceviz soyma makinesinin çalışan yüzeyleridir: kazan dönerken cevizlerin yeşil kabuğunu sürterek alırlar. Bu yedek takım, kazan hacmi 170 litre olan CKS130 serisi ceviz soyma makineleri için 9 rende içerir.",
+   "Takım CKS130EKO, CKS130EKOD, CKS130 ve CKS130D modelleriyle uyumludur. Aşınmış rendeleri komple takım olarak değiştirmek, yeşil kabuk soymanın tüm kazanda eşit kalmasını sağlar."
+  ],
+  "features": [
+   "9 parçalık rende takımı",
+   "170 L kazanlı CKS130 serisi için",
+   "CKS130EKO, CKS130EKOD, CKS130, CKS130D ile uyumlu",
+   "Yeşil kabuk soyma performansını geri kazandırır"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "9 rende"
+   ],
+   [
+    "Uyumlu makineler",
+    "CKS130 serisi (EKO, EKOD, standart, D)"
+   ]
+  ]
+ },
+ "CKS130S": {
+  "name": "CKS130180 Serisi Ceviz Soyma Makineleriyle Uyumlu Ceviz Eleme Sehpası",
+  "short": "CKS130 serisi ceviz soyma makineleri için ceviz eleme sehpası. Soyulan cevizi makine çıkışında eler; montaj için çıkışa bir delik açılması gerekir.",
+  "body": [
+   "Bu eleme sehpası 130 serisi ceviz soyma makineleriyle birlikte çalışmak üzere tasarlanmıştır. Ceviz soyma makinesinin çıkışına yerleştirilir; böylece soyulan cevizler makineden çıkarken elekten geçer.",
+   "Lütfen montajın tak-çalıştır olmadığını unutmayın: sehpayı takmak için makinenin çıkış bölümüne uygun ölçüde bir delik açılması gerekir."
+  ],
+  "features": [
+   "CKS130 serisi soyma makineleri için eleme sehpası",
+   "Soyma makinesinin çıkışına takılır",
+   "Montaj için delik açılması gerekir",
+   "Soyulan cevizi eler"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "CKS130 / CKS130180 serisi soyma makineleri"
+   ]
+  ]
+ },
+ "CKS40RN": {
+  "name": "CKS40 Ceviz Soyma Makinesi Rende Takımı (6 Parça)",
+  "short": "40 L kazanlı CKS40 ceviz soyma makinesi için 6 parçalık yedek rende takımı. Aşınan rendeleri değiştirerek yeşil kabuk soyma performansını geri kazanın.",
+  "body": [
+   "CKS40, 40 litrelik kazanı olan kompakt ceviz soyma makinesidir; bu yedek takım, cevizin yeşil kabuğunu almak için kullandığı 6 rendeyi içerir.",
+   "Rendeler her hasatta çalıştıkça aşınır ve aşınmış yüzeyler kabuğu daha yavaş alır. Yeni bir takım takmak ceviz soyma makinesini normal performansına döndürür. Takım yalnızca CKS40 ile uyumludur."
+  ],
+  "features": [
+   "6 parçalık rende takımı",
+   "40 L kazanlı CKS40 için",
+   "Yeşil kabuk soymayı geri kazandırır",
+   "Yalnızca CKS40 ile uyumlu"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "6 rende"
+   ],
+   [
+    "Uyumlu makineler",
+    "CKS40"
+   ]
+  ]
+ },
+ "CKS80RN": {
+  "name": "CKS80 Ceviz Soyma Makinesi Rende Takımı (7 Parça)",
+  "short": "80 L kazanlı CKS80 ve CKS80D ceviz soyma makinesi için 7 parçalık yedek rende takımı. Ceviz soyma makinenizde yeşil kabuk soymayı verimli tutar.",
+  "body": [
+   "Bu yedek takım, kazan hacmi 80 litre olan CKS80 ceviz soyma makinesi için 7 rende içerir. Hem CKS80 hem de CKS80D ceviz soyma makinelerine uyar.",
+   "Yeşil kabuğu alma işini asıl rendeler yapar; bu yüzden durumları, cevizin ne kadar hızlı ve temiz soyulduğunu doğrudan etkiler. Atölyede bir yedek takım bulundurmak, aşınmış rendelerin hasat sırasında değil hasattan önce değiştirilebilmesi demektir."
+  ],
+  "features": [
+   "7 parçalık rende takımı",
+   "80 L kazanlı CKS80 serisi için",
+   "CKS80 ve CKS80D ile uyumlu",
+   "Yeşil kabuk soyma için yedek takım"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "7 rende"
+   ],
+   [
+    "Uyumlu makineler",
+    "CKS80, CKS80D"
+   ]
+  ]
+ },
+ "CKS90160S": {
+  "name": "CKS90160 Serisi Ceviz Soyma Makineleriyle Uyumlu Ceviz Eleme Sehpası",
+  "short": "CKS90160 serisi ceviz soyma makineleri için ceviz eleme sehpası. Cevizi elemek için makine çıkışına takılır; montaj için bir delik açılması gerekir.",
+  "body": [
+   "CKS90160S, CKS90160 serisi ceviz soyma makineleri için yapılmış bir eleme sehpasıdır. Ceviz soyma makinesinin çıkışına takıldığında soyulan cevizlerin makineden çıkarken elenmesini sağlar.",
+   "Montajdan önce, sehpayı takmak için makinenin çıkış bölümüne uygun ölçüde bir delik açılması gerektiğini unutmayın. İlk cevizler geldiğinde soyma makinesi ve sehpanın birlikte çalışmaya hazır olması için bunu hasat başlamadan planlayın."
+  ],
+  "features": [
+   "CKS90160 serisi soyma makineleri için eleme sehpası",
+   "Soyma makinesinin çıkışına takılır",
+   "Montaj için delik açılması gerekir",
+   "Soyulan cevizi eler"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "CKS90160 serisi soyma makineleri"
+   ]
+  ]
+ },
+ "EM10": {
+  "name": "Euromill-25 İçin Elektrik Motoru",
+  "short": "EM10 Euromill-25 serisi yem kırma makineleri ve un değirmenleri için yedek elektrik motoru. 19000 dev/dk hızda 1,0 kW, 110 V / 220 V gerilimle uyumlu.",
+  "body": [
+   "EM10, Euromill-25 serisi yem kırma makineleri ve un değirmenleri için yedek bir elektrik motorudur. Değirmeninizin orijinal motorunun yenilenmesi gerektiğinde değiştirilecek parça budur.",
+   "19000 dev/dk hızda 1,0 kW güç verir; bu Euromill-25 makineleriyle aynı değerdir, böylece değişimden sonra performans dengeli ve verimli kalır. Motor 110 V ve 220 V sistemlerle uyumludur; bu da değirmen farklı elektrik kaynaklarıyla kullanıldığında işe yarar."
+  ],
+  "features": [
+   "Euromill-25 serisi için yedek motor",
+   "19000 dev/dk hızda 1,0 kW",
+   "110 V / 220 V gerilim uyumu",
+   "Yem kırma makineleri ve un değirmenleri için"
+  ],
+  "specs": [
+   [
+    "Güç",
+    "1,0 kW, 19.000 dev/dk"
+   ],
+   [
+    "Uyumlu makineler",
+    "Euromill 25 serisi"
+   ]
+  ]
+ },
+ "EM13": {
+  "name": "Euromill-50 İçin Elektrik Motoru",
+  "short": "EM13 Euromill-50 ve Euromill-60 hububat değirmenleri için yedek elektrik motoru. Büyük Euromill makinelerine uygun, 19000 dev/dk hızda dönen 1,3 kW motor.",
+  "body": [
+   "EM13, daha büyük Euromill hububat değirmenleri olan Euromill-50 ve Euromill-60 serileri için yedek elektrik motorudur. Bu değirmenlerden birinin motorunun yenilenmesi gerektiğinde sipariş edilecek parça budur.",
+   "Değeri 19000 dev/dk hızda 1,3 kW’tır; Euromill 50 ve 60 makineleri için belirtilen motorla aynıdır, bu sayede değirmen değişimden sonra normal öğütme hızını korur. Daha küçük Euromill-25 serisi için uygun motor ise EM10’dur."
+  ],
+  "features": [
+   "Euromill-50 ve 60 için yedek motor",
+   "19000 dev/dk hızda 1,3 kW",
+   "Orijinal değirmen motoruyla aynı değer",
+   "Euromill-25 serisi makineler için değildir"
+  ],
+  "specs": [
+   [
+    "Güç",
+    "1,3 kW, 19.000 dev/dk"
+   ],
+   [
+    "Uyumlu makineler",
+    "Euromill 50 ve 60 serisi"
+   ]
+  ]
+ },
+ "KA001": {
+  "name": "Alet ve Kullanım Kılavuzu Saklama Tüpü",
+  "short": "Alet ve kullanım kılavuzu saklama tüpü, 8,2 x 31 cm. Küçük aletleri, kullanım kılavuzunu ve evrakı kaybolmasın diye makinenizle bir arada tutar.",
+  "body": [
+   "Küçük aletler ve kullanım kılavuzu tam da ihtiyaç duyulduğunda ortadan kaybolur. Bu saklama tüpü onlara sabit bir yer verir; böylece ait oldukları makineyle bir arada kalırlar.",
+   "Tüp 8,2 x 31 cm ölçüsündedir; rulo yapılmış bir kılavuz, belgeler veya ince el aletleri için uygun bir boyuttur. Basit bir aksesuardır ama sezonun ortasında evrak ya da alet aramakla geçen zamanı kurtarır."
+  ],
+  "features": [
+   "Aletler ve kılavuzlar için saklama",
+   "Ölçü 8,2 x 31 cm",
+   "Belgeleri rulo hâlinde bir arada tutar",
+   "Basit saklama aksesuarı"
+  ],
+  "specs": [
+   [
+    "Ölçü",
+    "8,2 × 31 cm"
+   ]
+  ]
+ },
+ "KA1300": {
+  "name": "KA1300 Ceviz Kurutma Makineleri İçin Ceviz Karıştırıcı Ataşman (1300E ile Uyumlu)",
+  "short": "KA1300 ceviz karıştırıcı ataşmanı, 1300E dahil 1300 serisi kuruyemiş kurutma makineleri için. 220 V ile çalışır, cevizin içinde birçok eksende serbest hareket eder.",
+  "body": [
+   "Kurutma sırasında kurutucudaki cevizlerin çevrilmesi ve hareket hâlinde tutulması gerekir. KA1300, 1300E modeli dahil 1300 serisi ceviz kurutma makineleri için bu iş amacıyla yapılmış bir karıştırıcı ataşmandır.",
+   "220 V ev elektriğiyle çalışır ve birden çok eksende serbestçe hareket edecek şekilde tasarlanmıştır. Zaten bir 1300 serisi kuruyemiş kurutma makinesine sahip olan üreticiler için mevcut makineye uyan, kolay bir ek donanımdır."
+  ],
+  "features": [
+   "1300 serisi ceviz kurutma makineleri için",
+   "1300E modeliyle uyumlu",
+   "Birden çok eksende serbest hareket",
+   "220 V ev elektriğiyle çalışır"
+  ],
+  "specs": [
+   [
+    "Elektrik",
+    "220 V monofaze"
+   ],
+   [
+    "Uyumlu makineler",
+    "1300 serisi kurutma makineleri"
+   ]
+  ]
+ },
+ "KE100": {
+  "name": "KE100 Grifo Üzüm Patlatma Makineleri İçin Sap Ayırma Eleği Seti",
+  "short": "Grifo P serisi üzüm patlatma makineleri için KE100 sap ayırma eleği seti: patlatılmış üzümden sapı ayıran paslanmaz çelik elek ve gıdaya uygun plastik kasa.",
+  "body": [
+   "KE100, Grifo P serisi üzüm patlatma makinelerine bir sap ayırma adımı ekler. Set, paslanmaz çelik bir elek ve gıdaya uygun plastik bir kasadan oluşur.",
+   "Patlatılmış üzüm üzüm patlatma makinesinden çıkarken elek sapları tutar, taneler ve su alttaki kasaya geçer. Bu sayede ayrı bir sap ayırma makinesine gerek kalmadan sap şıradan uzak tutulur; her iki parça da her partiden sonra kolayca durulanır."
+  ],
+  "features": [
+   "Paslanmaz çelik sap ayırma eleği",
+   "Gıdaya uygun plastik kasa dahil",
+   "Grifo P serisi üzüm patlatma makinelerine uyar",
+   "Sapı şıradan uzak tutar"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Grifo P serisi"
+   ]
+  ]
+ },
+ "KE1001": {
+  "name": "KE1001 Grifo Üzüm Patlatma Makineleri İçin Sap Ayırma Eleği",
+  "short": "Grifo P serisi üzüm patlatma makineleri için KE1001 paslanmaz çelik sap ayırma eleği, 51 x 71 x 12 cm, 3 cm delikli. Sapı patlatılmış üzümden ayırır.",
+  "body": [
+   "KE1001, patlatmadan sonra üzüm saplarını ayırmak için paslanmaz çelik bir elektir. Grifo P serisi üzüm patlatma makineleri için üretilmiştir.",
+   "Elek 51 cm genişliğinde, 71 cm uzunluğunda ve 12 cm derinliğindedir; delikleri 3 cm’dir. Taneler ve su deliklerden aşağı düşer, saplar ise üstte kalır ve elle alınabilir. Patlatılmış üzümü ve suyu sıkım ya da fermantasyon için toplamak üzere altına bir kasa veya kap yerleştirin."
+  ],
+  "features": [
+   "Paslanmaz çelik elek",
+   "51 x 71 x 12 cm",
+   "3 cm delik çapı",
+   "Grifo P serisi üzüm patlatma makinelerine uyar"
+  ],
+  "specs": [
+   [
+    "Ölçü",
+    "51 × 71 × 12 cm"
+   ],
+   [
+    "Uyumlu makineler",
+    "Grifo P serisi"
+   ]
+  ]
+ },
+ "KE1002": {
+  "name": "KE1002 Üzüm Sapı Ayırma İçin Plastik Kasa",
+  "short": "KE1002 üzüm sap ayırma için gıdaya uygun PE plastik kasa; KE1001 sap ayırma eleğinin altına yerleşir, patlatılmış üzümü ve suyu toplar.",
+  "body": [
+   "KE1002, KE1001 üzüm sap ayırma eleğiyle birlikte çalışmak üzere tasarlanmış, gıdaya uygun PE’den yapılmış plastik bir kasadır. Eleğin altına yerleştirildiğinde, saplar üstte kalırken aşağı düşen patlatılmış taneleri ve suyu toplar.",
+   "Gıdaya uygun PE her üzüm partisinden sonra kolayca yıkanır; kasa ayrıca patlatılmış üzümü prese veya fermantasyon tankına taşımak için de kullanılabilir."
+  ],
+  "features": [
+   "Gıdaya uygun PE plastik kasa",
+   "KE1001 sap ayırma eleğine uyar",
+   "Patlatılmış üzümü ve suyu toplar",
+   "Her partiden sonra kolay yıkanır"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "KE1001"
+   ]
+  ]
+ },
+ "KE201": {
+  "name": "KE201 Kriko20 Pres İçin Süzme Filesi",
+  "short": "Krikolu Kriko20 üzüm presi için KE201 süzme filesi. Su akarken posa ve kabukları tutan, dayanıklı ve kolay temizlenen naylon file.",
+  "body": [
+   "KE201, krikolu Kriko20 presi için yapılmış bir süzme filesidir. Her sıkımdan sonra kolayca temizlenen dayanıklı naylondan üretilmiştir.",
+   "Sepette süzme filesi kullanmak, su geçerken posayı ve kabukları içeride tutar; böylece meyve suyu daha temiz çıkar ve her sıkımın sonunda posa daha kolay alınır."
+  ],
+  "features": [
+   "Kriko20 presi için süzme filesi",
+   "Dayanıklı naylon malzeme",
+   "Sıkımdan sonra kolay temizlenir",
+   "Posa ve kabukları tutar"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Kriko20"
+   ]
+  ]
+ },
+ "KE202": {
+  "name": "KE202 Kriko20 Pres İçin Çelik Filtre",
+  "short": "Kriko20 üzüm presi için KE202 paslanmaz çelik filtre; teknik özelliklerde listelenen 20 L hidropreslere de uyar. Fileye alternatif, durulanarak temizlenen filtre.",
+  "body": [
+   "KE202, krikolu Kriko20 presi için paslanmaz çelik bir filtredir. Teknik özelliklerde listelenen 20 litrelik hidropreslerle de uyumludur.",
+   "Paslanmaz çelik, kumaş bir filenin istediği özeni gerektirmez: üzüm ya da meyve partileri arasında durulanarak temizlenir ve doğrudan prese geri takılabilir. Her yıl krikolu pres veya hidropres kullanan üreticilere uygundur."
+  ],
+  "features": [
+   "Paslanmaz çelik filtre",
+   "Kriko20 presine uyar",
+   "Listelenen 20 L hidropreslere de uyar",
+   "Partiler arasında durulanarak temizlenir"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Kriko20, Speidel / Grifo 20 L"
+   ]
+  ]
+ },
+ "KSP1": {
+  "name": "KSP1 Paslanmaz Bunkerli Üzüm Tahliye Sehpası",
+  "short": "DM, SM, DEN ve P serisi üzüm patlatma makineleri için KSP1 paslanmaz çelik bunkerli üzüm tahliye sehpası. Kasaları doğrudan boşaltarak hasatta hızlı besleme.",
+  "body": [
+   "Üzüm patlatma makinesini avuç avuç elle beslemek tüm hasadı yavaşlatır. KSP1, makinenin üzerine oturan paslanmaz çelik bunkerli bir üzüm tahliye sehpasıdır; dolu kasaları boşaltırsınız, üzüm patlatma makinesine kendiliğinden akar.",
+   "Bunker bölümü paslanmaz çelikten üretilmiştir. Sehpa DM, SM, DEN ve P serisi üzüm patlatma ve sap ayırma makineleriyle uyumludur; ayrıntılar için teknik özelliklere bakın."
+  ],
+  "features": [
+   "Paslanmaz çelik bunker bölümü",
+   "DM, SM, DEN ve P serisi makinelere uyar",
+   "Kasalar doğrudan boşaltılır",
+   "Hasatta beslemeyi hızlandırır"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Grifo DM, SM, DEN, P serisi"
+   ]
+  ]
+ },
+ "MSK110": {
+  "name": "MSK110 Şişe Mantarı Takma (Tıpalama) Aleti",
+  "short": "MSK110 mantar tıpaları düz ve sağlam takan şişe tıpalama aleti. 375 ml, 750 ml ve 1,5 litrelik şarap veya meyve suyu şişeleri için sağlam bir mantar takma aleti.",
+  "body": [
+   "Sıkım ve fermantasyondan sonra son adım, mantarı düzgün şekilde takmaktır. MSK110, mantar tıpaları şişelere düz ve sağlam bir şekilde yerleştirmek için tasarlanmış sağlam bir şişe tıpalama aletidir.",
+   "375 ml, 750 ml ve 1,5 litrelik şişelerle çalışır; böylece tek bir alet yarım şişeleri, standart şişeleri ve büyük boyları karşılar. Şarap veya meyve suyu şişeleyen ev şarapçıları ve küçük üreticiler için her mantarın aynı şekilde oturmasına yardımcı olur."
+  ],
+  "features": [
+   "Sağlam şişe tıpalama aleti",
+   "375 ml, 750 ml ve 1,5 L şişeler için",
+   "Mantarı düz ve sağlam takar",
+   "Ev şarapçıları ve küçük üreticiler için"
+  ],
+  "specs": [
+   [
+    "Şişeler",
+    "375 ml, 750 ml, 1,5 L"
+   ]
+  ]
+ },
+ "PF650F": {
+  "name": "PF650F PT650 Pres İçin Sıkım ve Süzme Filesi (Kalın Tip)",
+  "short": "PT650 hidrolik pres için PF650F kalın tip süzme filesi. Özel üretim, kaplamalı kalın naylon; dayanıklıdır ve sıkımlar arasında kolayca temizlenir.",
+  "body": [
+   "PF650F, PT650 presi için daha kalın ve ağır hizmet tipi olarak özel üretilmiş bir sıkım ve süzme filesidir. Kolay temizlenen, kaplamalı ve dayanıklı naylondan yapılmıştır.",
+   "Hidrolik pres süzme filesine büyük bir kuvvet uygular; bu yüzden kalın bir file tekrarlanan sıkımlara daha iyi dayanır. File su akarken posayı ve kabukları tutar, hızlı bir durulama ile bir sonraki partiye hazır olur."
+  ],
+  "features": [
+   "Ağır hizmet tipi kalın süzme filesi",
+   "Kaplamalı, dayanıklı naylon",
+   "Kolay temizlenir",
+   "PT650 presi için üretilmiştir"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "PT650"
+   ]
+  ]
+ },
+ "PL1900": {
+  "name": "Boost1900Z Ceviz Ayıklama Makinesi İçin Yükseltme Platformu (Tekerleksiz)",
+  "short": "Boost1900Z boş ve çürük ceviz ayırma makinesi için tekerleksiz yükseltme platformu; makinenin C200 2+1 ceviz boylama makinesiyle aynı hatta çalışmasını sağlar.",
+  "body": [
+   "Bir ceviz ayıklama hattında cevizlerin bir makineden diğerine geçebilmesi için makinelerin doğru yükseklikte durması gerekir. Bu yükseltme platformu, Boost1900Z boş ve çürük ceviz ayırma makinesini yükselterek C200 2+1 ceviz boylama makinesiyle birlikte çalışmasını sağlar.",
+   "Paket yalnızca yükseltme platformunu içerir ve tekerleksiz versiyondur. Ayırma ve boylama makineleri işleme alanında sabit bir konumda kurulduğunda tercih edilecek aksesuardır."
+  ],
+  "features": [
+   "Tekerleksiz yükseltme platformu",
+   "Boost1900Z ceviz ayırma makinesine uyar",
+   "C200 2+1 boylama makinesiyle hizalanır",
+   "Sabit ceviz ayıklama hatları için"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "Boost 1900Z ve C200"
+   ]
+  ]
+ },
+ "SPDK1": {
+  "name": "Speedy Ot İlaçlama Makinesi Kapağı ve Fırçası",
+  "short": "Speedy ot ilaçlama makinesi koruma kapağı ve kapak fırçası seti. SPD1, SPD2 ve SPDEKO modelleri için yedek parça: pakette 1 kapak ve 1 fırça bulunur.",
+  "body": [
+   "Bu set, Speedy ot ilaçlama makinesi için yedek bir koruma kapağı ve ona uyan fırçayı içerir. Pakette 1 koruma kapağı ve 1 koruma kapağı fırçası bulunur.",
+   "Parçalar SPD1, SPD2 ve SPDEKO modelleriyle uyumludur. İkisi tek pakette geldiği için kapak ve fırçası aynı anda değiştirilebilir. Biri hasar görmüş veya aşınmışsa bu set ilaçlama makinesini orijinal donanımına kavuşturur."
+  ],
+  "features": [
+   "1 koruma kapağı dahil",
+   "1 koruma kapağı fırçası dahil",
+   "SPD1, SPD2 ve SPDEKO ile uyumlu",
+   "Ot ilaçlama makinesini orijinal donanımına döndürür"
+  ],
+  "specs": [
+   [
+    "Uyumlu makineler",
+    "SPD1, SPD2, SPDEKO"
+   ]
+  ]
+ },
+ "YC301A": {
+  "name": "NANO İlaçlama Aparatı Nozulu (1 Adet, Yedek Uçlarıyla)",
+  "short": "Yedek uç ve yedek iç parçalı NANO ot ilaçlama nozul seti. Pülverizatör pompanızdan 2–5 bar ile çalışır, tek nozulla 4,5–5 m püskürtme genişliği sağlar.",
+  "body": [
+   "Bu, NANO ot ilaçlama aparatının nozuludur ve set olarak gelir: 1 NANO nozul seti, 1 yedek NANO uç ve dar girişli 1 yedek NANO iç parça. Basıncını pülverizatörün pompasından alır.",
+   "NANO XN nozulları 2–5 bar basınçta çalışır. Tek bir nozul en fazla 4,5–5 metre püskürtme genişliği verir. 16 km/sa’e kadar hızlarda kullanıma uygundur; bunun üzerinde püskürtme deseni kayabilir, bu yüzden ot ilaçlama makinenizle eşit bir uygulama için bu sınıra uyun."
+  ],
+  "features": [
+   "1 nozul seti, yedek uç ve yedek iç parça",
+   "2–5 bar basınçta çalışır",
+   "Nozul başına 4,5–5 m’ye kadar püskürtme genişliği",
+   "16 km/sa’e kadar hızlar için uygun"
+  ],
+  "specs": [
+   [
+    "İçerik",
+    "1 nozul seti, 1 yedek uç, 1 yedek iç parça"
+   ]
+  ]
+ }
+}
