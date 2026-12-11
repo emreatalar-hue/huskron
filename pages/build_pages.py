@@ -5,7 +5,8 @@ translated header, footer, plant section and quote form from site/<lang>/index.h
 import html, importlib, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "pages")); sys.path.insert(0, os.path.join(ROOT, "i18n"))
+sys.path.insert(0, os.path.join(ROOT, "pages")); sys.path.insert(0, os.path.join(ROOT, "i18n")); sys.path.insert(0, os.path.join(ROOT, "products"))
+import money   # ES/FR/IT prices in EUR at the daily ECB rate; same RATE_EUR everywhere
 SITE = os.path.join(ROOT, "site")
 BASE = "https://huskron.com"
 LANGS = ["en", "es", "fr", "ar", "ru", "it", "tr"]
@@ -127,6 +128,11 @@ def block(s, start, end_tag):
 def build(lang):
     home = open(os.path.join(SITE, "" if lang == "en" else lang, "index.html"), encoding="utf-8").read()
     C = importlib.import_module("c_" + lang); U = dict(C.UI); U.update(importlib.import_module("cart_ship").X[lang]); importlib.import_module("ship_pages").apply(C.PAGES, lang)
+    if money.is_eur(lang):   # currency paragraphs describe the euro prices (terms "Prices", shipping "Payment")
+        t = C.PAGES["terms"]["sections"]; t[1] = (t[1][0], [money.TERMS_PRICE[lang]], t[1][2])
+        pay = C.PAGES["shipping"]["sections"][1]
+        assert re.search(r"d[óo]l+ar", pay[1][1]), (lang, "shipping currency paragraph not found")
+        C.PAGES["shipping"]["sections"][1] = (pay[0], [pay[1][0], money.PAY_NOTE[lang]] + pay[1][2:], pay[2])
     trm = importlib.import_module("tr_" + lang) if lang != "en" else None
     js_s = trm.JS if trm else {"preview": "Preview only: on huskron.com this form will send your request to the sales team."}
     sent = U["cart_sent"]
@@ -200,7 +206,7 @@ def build(lang):
         if slug in ("shipping", "privacy", "terms", "cart"):
             body = body.replace("padding-top:24px;padding-bottom:0", "padding-top:24px", 1)
         html_open = re.search(r"<html[^>]*>", home).group(0)
-        js = JS.replace("__RATES__", open(os.path.join(ROOT, "data/shipping_rates.json")).read().strip() or "{}").replace("__ISO__", json.dumps(ISO)).replace("__SENT__", json.dumps(sent, ensure_ascii=False)).replace("__PREVIEW__", json.dumps(js_s["preview"], ensure_ascii=False))
+        js = money.set_js_rate(JS).replace("__RATES__", open(os.path.join(ROOT, "data/shipping_rates.json")).read().strip() or "{}").replace("__ISO__", json.dumps(ISO)).replace("__SENT__", json.dumps(sent, ensure_ascii=False)).replace("__PREVIEW__", json.dumps(js_s["preview"], ensure_ascii=False))
         out = (h.replace(re.search(r"<html[^>]*>", h).group(0), html_open) + "</head>\n<body>\n" + home[home.index('<a class="skip"'):home.index("</a>", home.index('<a class="skip"')) + 4] + "\n"
                + hd + "\n" + crumbs + '\n<main id="main">\n' + body + "\n</main>\n" + ft + "\n" + ck + mb + "\n" + js + "\n</body>\n</html>\n")
         d = os.path.join(SITE, "" if lang == "en" else lang, slug); os.makedirs(d, exist_ok=True)

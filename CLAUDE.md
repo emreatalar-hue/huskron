@@ -12,6 +12,7 @@
 - Hiçbir üründe ücretsiz kargo yoktur; her ürün sepete eklenebilir, sipariş sonrası navlun teklifi ayrıca gönderilir.
 - Listelenen tüm ürünler stokta ve satışa açık görünür.
 - Para birimi: İspanyolca/İtalyanca/Fransızca EUR, Rusça/Arapça USD.
+- ES/FR/IT sayfalarında fiyatlar EUR'dur; kur ECB günlük referans kurudur (`data/eur_rate.json`, her gün `.github/workflows/eur-kur.yml` ile güncellenir, tek para yardımcısı `products/money.py`). Fiyatı olmayan ürünlerde sepet yerine "teklif iste" gösterilir (Emre'nin kararı, 2026-12-11).
 - Sitede Emre'nin kendi WhatsApp numarası kalır; üretim tesisi 9.000 m² olarak yazılır.
 - Temiz, SEO dostu kod; hreflang ve sitemap tutarlı kalır.
 

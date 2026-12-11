@@ -4,13 +4,32 @@ Exits 1 on any blocking error. Checks: required files, server.js syntax, JSON-LD
 inline script syntax (node --check, one page per template type and language), internal links,
 hreflang targets, sitemap URLs, Docker files, image names vs the photo manifest.
 Site rules (CLAUDE.md): no free-shipping wording in any of the 7 languages, no zero shipping rate and only
-InStock availability in JSON-LD, every product card has an add-to-cart button, footer "English" link points to
-the English version of the same page, at most one robots meta per page, no duplicate or cut-off <title>."""
+InStock availability in JSON-LD, every product card with a price has an add-to-cart button (cards without a price:
+request-a-quote button, no cart button), no data-usd="0", footer "English" link points to the English version of the
+same page, at most one robots meta per page, no duplicate or cut-off <title>.
+Currency (products/money.py, data/eur_rate.json): the rate file must exist and be valid; ES/FR/IT pages show EUR
+(no static "$" price, JSON-LD priceCurrency EUR), EN/RU/AR/TR JSON-LD priceCurrency USD; every static price equals
+the money helper's value for its data-usd; RATE_EUR in every page equals the rate in data/eur_rate.json."""
 import csv, glob, html, json, os, re, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 errors, warns = [], []
 def err(m): errors.append(m)
+sys.path.insert(0, os.path.join(ROOT, "products"))
+try:
+    import money   # loads and validates data/eur_rate.json
+except ValueError as e:
+    money = None; err(f"EUR rate: {e}")
+EUR_LANGS = ("es", "fr", "it")
+PV = re.compile(r'<span class="(?:pr )?pv" data-usd="(\d+)">([^<]*)</span>')
+STATIC_USD = re.compile(r"\$\s?\d|\d\s?\$")   # "$445", "445 $", "US$445"
+def ld_currencies(o, out):
+    if isinstance(o, dict):
+        if "priceCurrency" in o: out.append(o["priceCurrency"])
+        for v in o.values(): ld_currencies(v, out)
+    elif isinstance(o, list):
+        for v in o: ld_currencies(v, out)
+    return out
 
 for f in ["index.html", "sitemap.xml", "robots.txt", "404.html"]:
     if not os.path.exists(os.path.join(SITE, f)): err(f"missing site/{f}")
@@ -67,9 +86,26 @@ broken, js_done, kinds = {}, set(), set()
 for f in pages:
     rel = os.path.relpath(f, SITE)
     h = open(f, encoding="utf-8").read()
+    lang_ = rel.split(os.sep)[0]
+    plang = lang_ if lang_ in ("es", "fr", "ar", "ru", "it", "tr") else "en"
+    want_cur = "EUR" if plang in EUR_LANGS else "USD"
     for m in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
-        try: ld_walk(json.loads(m), rel)
-        except Exception as e: err(f"{rel}: invalid JSON-LD ({e})")
+        try: o = json.loads(m)
+        except Exception as e: err(f"{rel}: invalid JSON-LD ({e})"); continue
+        ld_walk(o, rel)
+        for c in set(ld_currencies(o, [])):
+            if c != want_cur: err(f"{rel}: JSON-LD priceCurrency {c} (this language uses {want_cur})")
+    # currency: no zero price data, static prices match the money helper, one client rate
+    if re.search(r'data-usd="0*"', h): err(f"{rel}: data-usd=\"0\" (a product without a price must not be sold through the cart)")
+    if money:
+        for usd, txt in PV.findall(h):
+            if html.unescape(txt) != money.price_txt(int(usd), plang):
+                err(f"{rel}: static price '{txt}' for data-usd={usd} should be '{money.price_txt(int(usd), plang)}'"); break
+        for r_ in set(re.findall(r"RATE_EUR=([0-9.]+)", h)):
+            if r_ != money.js_rate(): err(f"{rel}: RATE_EUR={r_} differs from data/eur_rate.json ({money.js_rate()})")
+    if plang in EUR_LANGS:
+        sm_ = STATIC_USD.search(re.sub(r"<script\b.*?</script>", "", h, flags=re.S))
+        if sm_: err(f"{rel}: static dollar price '{sm_.group(0)}' on a EUR page")
     fm = FREE.search(h)
     if fm: err(f"{rel}: free-shipping wording '{fm.group(0)}'")
     if len(re.findall(r'<meta name="robots"', h)) > 1: err(f"{rel}: more than one robots meta tag")
@@ -83,13 +119,21 @@ for f in pages:
     for c in CARD.findall(h):
         if not re.search(r'href="(?:/[a-z]{2})?/products/[^"]+"', c): continue
         name = (re.search(r"<h3>(?:<a[^>]*>)?([^<]*)", c) or [None, "?"])[1]
-        if 'btn-sm q"' in c: err(f"{rel}: product card '{name}' has a quote-only button")
         b = re.search(r'<button class="btn [^"]*\badd\b[^"]*"[^>]*>', c)
+        if 'class="pv"' not in c and 'class="pr pv"' not in c:   # no list price: quote button only
+            if b: err(f"{rel}: product card '{name}' has no price but an add-to-cart button")
+            if 'class="btn btn-line btn-sm rfq"' not in c: err(f"{rel}: product card '{name}' has no price and no request-quote button")
+            continue
+        if 'btn-sm q"' in c: err(f"{rel}: product card '{name}' has a quote-only button")
         if not b: err(f"{rel}: product card '{name}' has no add-to-cart button")
         elif is_home and not all(f'{a}="' in b.group(0) for a in ("data-sku", "data-mode", "data-desi")):
             err(f"{rel}: homepage card '{name}' add button lacks data-sku/data-mode/data-desi")
+    # product page without a list price: request a quote, never the cart
+    if re.search(r'<div class="pbox"><p class="price pq">', h):
+        acts_ = re.search(r'<div class="acts">(.*?)</div>', h, re.S)
+        if acts_ and re.search(r'class="btn [^"]*\badd\b', acts_.group(1)): err(f"{rel}: product without a price has an add-to-cart button")
+        if not acts_ or 'rfq' not in acts_.group(1): err(f"{rel}: product without a price has no request-quote button")
     # footer "English" link = English version of this page (non-English pages)
-    lang_ = rel.split(os.sep)[0]
     if lang_ in ("es", "fr", "ar", "ru", "it", "tr"):
         fe = re.search(r'<footer class="band">.*?<a href="([^"]*)" hreflang="en"', h, re.S)
         ae = re.search(r'<link rel="alternate" hreflang="en" href="https://huskron\.com([^"]*)"', h)

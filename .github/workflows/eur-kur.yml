@@ -1,0 +1,72 @@
+# ES/FR/IT sayfalarındaki EUR fiyatlarını her gün ECB referans kuruyla günceller (Emre'nin onayı, 2026-12-11).
+# Akış: tools/eur_rate.py kuru çeker ve data/eur_rate.json'a yazar (kur aynıysa dosyaya dokunmaz; ECB'ye
+# ulaşılamazsa son kur kalır). Kur değiştiyse site yeniden üretilir; build_all.sh sonunda tools/predeploy_check.py
+# çalışır. Derleme ya da ön kontrol düşerse hiçbir şey gönderilmez. Başarılıysa yalnız data/eur_rate.json ve site/
+# main'e gönderilir; Easypanel otomatik dağıtımı yayına alır.
+name: EUR kuru (ECB)
+
+on:
+  schedule:
+    - cron: "20 3 * * *"   # 03:20 UTC = 06:20 İstanbul
+  workflow_dispatch:
+
+concurrency:
+  group: eur-kur
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  kur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ECB kurunu çek
+        id: kur
+        run: |
+          python3 tools/eur_rate.py
+          if git diff --quiet -- data/eur_rate.json; then
+            echo "degisti=0" >> "$GITHUB_OUTPUT"
+            echo "Kur değişmedi; yapılacak bir şey yok."
+          else
+            echo "degisti=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Node
+        if: steps.kur.outputs.degisti == '1'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Derleme bağımlılıkları
+        if: steps.kur.outputs.degisti == '1'
+        run: python3 -m pip install --disable-pip-version-check babel openpyxl
+
+      - name: Siteyi üret ve ön kontrol (predeploy)
+        if: steps.kur.outputs.degisti == '1'
+        run: mkdir -p dist && ./build_all.sh
+
+      - name: Kur ve siteyi gönder
+        if: steps.kur.outputs.degisti == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/eur_rate.json site
+          if git diff --cached --quiet; then
+            echo "Gönderilecek değişiklik yok."
+            exit 0
+          fi
+          OZET=$(python3 -c "import json;d=json.load(open('data/eur_rate.json'));print(f\"1 EUR = {d['usd_per_eur']} USD, 1 USD = {d['eur_per_usd']} EUR ({d['date']})\")")
+          git commit -m "EUR kuru güncellendi: $OZET" -m "ECB günlük referans kuruyla ES/FR/IT sayfalarındaki EUR fiyatları, JSON-LD ve RATE_EUR yeniden üretildi (eur-kur.yml, ön kontrol geçti)."
+          git push origin HEAD:main

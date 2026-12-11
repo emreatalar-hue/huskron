@@ -273,6 +273,10 @@ nav.crumbs,nav.subnav{grid-area:auto;border-top:0;margin-top:0}
 @media(max-width:1000px){.catgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:880px){.pd,.ov,.pq{grid-template-columns:minmax(0,1fr)}.bb{position:static}}
 @media(max-width:600px){.catgrid{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.pbox .price{font-size:34px}.sheet th{width:42%}.sheet th,.sheet td{padding:11px 12px;font-size:14px}}
+/* products without a list price: "price on request" text wraps freely, smaller than a price (11 Dec 2026) */
+.price.pq{white-space:normal;overflow-wrap:anywhere;min-width:0;flex:1 1 8em;font-size:16px;line-height:1.25}.pbox .price.pq{font-size:22px;line-height:1.25}
+/* long catalog headings (e.g. RU "Профессиональные…") must not widen the page on phones; desktop unchanged (12 Dec 2026) */
+@media(max-width:600px){h1#h1{font-size:clamp(26px,8vw,36px);overflow-wrap:anywhere;hyphens:auto}}
 </style>
 </head>
 <body>
@@ -304,7 +308,7 @@ nav.crumbs,nav.subnav{grid-area:auto;border-top:0;margin-top:0}
   <p class="sd">NANO Eco weed spraying applicator. Spreads herbicide like fine, even rain at 2–5 bar, over a 2.5–10 m width; nozzles carry a 4-year warranty.</p>
   <dl class="facts"><div><dt>Power</dt><dd>Sprayer pump</dd></div><div><dt>Working pressure</dt><dd>2–5 bar</dd></div><div><dt>Working width</dt><dd>About 2.5–10 m</dd></div></dl>
   <div class="pbox"><p class="price"><span class="pv" data-usd="150">$150</span><small>Excl. shipping</small></p></div>
-  <p class="curnote" hidden>Euro prices are indicative (1 USD = 0.91 EUR). Orders are invoiced in US dollars.</p>
+  <p class="curnote" hidden>Euro prices are indicative (1 USD = 0.92123 EUR). Orders are invoiced in US dollars.</p>
   <div class="acts"><button class="btn btn-acc add" type="button" data-sku="YC300EKO" data-name="NANO Eco Weed Spraying Applicator" data-usd="150" data-url="/products/weed-sprayer-yc300eko/" data-mode="order" data-desi="">Add to cart</button><a class="btn btn-line" href="#quote">Request a quote</a></div>
   <p class="ship"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span>Shipping is not included. After you place your order we send you a separate freight quote for your country.</span></p>
   <ul class="trust"><li>Card or bank transfer payment</li><li>CE Declaration of Conformity supplied with every machine</li><li>Sales support in 7 languages</li></ul>
@@ -368,7 +372,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  fetch('/api/form',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>{if(!r.ok)throw 0;ok.hidden=false;ok.textContent=sent||HKM[0];fm.reset();if(done)done()})
  .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
 
- const RATE_EUR=0.91,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
+ const RATE_EUR=0.92123,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  let CUR='';try{CUR=localStorage.getItem('hk-cur')||''}catch(e){}
  if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(r)?'EUR':'USD'))}
  const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return new Intl.NumberFormat((document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':''),{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v).toLocaleString('en-US')}};

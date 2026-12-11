@@ -72,3 +72,9 @@ for _l in UI: UI[_l].update(_P[_l])
 from ui_ship2 import P2 as _P2
 for _l in UI:
     UI[_l].update(_P2[_l]); UI[_l]["add_q"] = UI[_l]["add"]
+
+# Products without a list price (TBK300, KDMSETYAP, KDMSETYAP2, ROTOSETYAP, 11 Dec 2026): no cart button,
+# "price on quote" text and a request-a-quote button (rq) instead.
+_PQ = {"en": "Price on request", "es": "Precio a consultar", "fr": "Prix sur demande", "ar": "السعر عند الطلب",
+       "ru": "Цена по запросу", "it": "Prezzo su richiesta", "tr": "Talep üzerine fiyat"}
+for _l in UI: UI[_l]["pq"] = _PQ[_l]

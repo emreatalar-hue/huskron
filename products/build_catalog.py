@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "products")); sys.path.insert(0, os.path.j
 from ui import UI
 from cats_i18n import cat as catname, intro as catintro
 from avail import LANGS, load_tr, slugify
+import money
 import importlib
 
 SITE = os.path.join(ROOT, "site"); BASE = "https://huskron.com"; E = html.escape
@@ -108,29 +109,32 @@ def page(l, title, desc, canon, alts, ld, body, og_img=None, target=None):
             f'<script>function hkImg(i){{var f=i.getAttribute("data-fb");if(f&&i.src!==f){{i.removeAttribute("data-fb");i.src=f}}else{{i.remove()}}}}</script>\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n')
     head = sh["head"].replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + meta, 1)
-    js = JS.replace("__ADDED__", json.dumps(sh["added"], ensure_ascii=False)).replace("__PREVIEW__", json.dumps(sh["preview"], ensure_ascii=False))
+    js = money.set_js_rate(JS).replace("__ADDED__", json.dumps(sh["added"], ensure_ascii=False)).replace("__PREVIEW__", json.dumps(sh["preview"], ensure_ascii=False))
     return (head.replace(re.search(r"<html[^>]*>", head).group(0), sh["html"]) + "</head>\n<body>\n" + sh["skip"] + "\n" + hd + "\n" + body
             + "\n</main>\n" + ft + "\n" + sh["ck"] + sh["mbar"] + "\n" + js + "\n</body>\n</html>\n")
 
-def price_txt(u): return "${:,.0f}".format(u)
+def price_txt(u, l): return money.price_txt(u, l)   # ES/FR/IT: EUR at the daily ECB rate; other languages: USD
+# WhatsApp number: single source in pages/build_pages.py (WA_NUMBER)
+WA = re.search(r'^WA_NUMBER\s*=\s*"(\d{10,15})"', open(os.path.join(ROOT, "pages/build_pages.py"), encoding="utf-8").read(), re.M).group(1)
 def imgtag(src, fb, alt, w, h, lazy):
     return (f'<img src="{E(src)}"' + (f' data-fb="{E(fb)}"' if fb else "") + f' alt="{E(alt)}" width="{w}" height="{h}"'
             + (' loading="lazy"' if lazy else ' fetchpriority="high"') + ' onerror="hkImg(this)">')
 def addattrs(p, l):
     c = content(p, l)
-    usd = f'{p["price_usd"]:.0f}' if p["price_usd"] is not None else "0"
+    assert p["price_usd"], f'{p["sku"]}: products without a price get no cart button'
+    usd = f'{p["price_usd"]:.0f}'
     desi = p["ship"]["desi"] if p["ship"]["desi"] is not None else ""
     return f' data-sku="{E(p["sku"])}" data-name="{E(c["name"])}" data-usd="{usd}" data-url="{purl(p, l)}" data-mode="{p["ship"]["mode"]}" data-desi="{desi}"'
 
 def card(p, l):
     U = UI[l]; c = content(p, l); u = purl(p, l)
     spec = c["specs"][0][1] if c["specs"] else ""
-    if p["price_usd"] is None:
-        buy = f'<p class="price">{E(U["onreq_card"])}</p><button class="btn btn-line btn-sm add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button>'
+    if p["price_usd"] is None:   # no list price: request a quote on the product page, never the cart
+        buy = f'<p class="price pq">{E(U["pq"])}</p><a class="btn btn-line btn-sm rfq" href="{u}#quote">{E(U["rq"])}</a>'
     elif p["online"]:
-        buy = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["incl"])}</small></p><button class="btn btn-acc btn-sm add" type="button"{addattrs(p, l)}>{E(U["add"])}</button>'
+        buy = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"], l)}</span><small>{E(U["incl"])}</small></p><button class="btn btn-acc btn-sm add" type="button"{addattrs(p, l)}>{E(U["add"])}</button>'
     else:
-        buy = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["onquote"])}</small></p><button class="btn btn-line btn-sm add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button>'
+        buy = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"], l)}</span><small>{E(U["onquote"])}</small></p><button class="btn btn-line btn-sm add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button>'
     return (f'<li class="card"><figure class="ph" data-sku="{E(p["sku"])}">{imgtag(p["images"][0]["file"], SRC.get(p["sku"]), c["name"], 400, 300, True)}'
             f'<span class="tag">{E(catname(p["leaf"], l))}</span></figure><div class="cb"><h3><a href="{u}">{E(c["name"])}</a></h3>'
             f'<p class="spec">{E(spec)}</p><div class="buy">{buy}</div></div></li>')
@@ -158,14 +162,15 @@ def product_page(p, l):
             f'<li><button type="button" aria-current="{str(i == 0).lower()}" aria-label="{i + 1}">{i + 1}<img src="{E(im["file"])}" alt="{E(alt(i))}" width="152" height="116" loading="lazy" onerror="this.remove()"></button></li>'
             for i, im in enumerate(imgs[:8])) + "</ul>"
     facts = "".join(f"<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>" for a, b in c["specs"][:4])
-    if p["price_usd"] is None:
-        pr = f'<p class="price">{E(U["onreq"])}</p>'
-        acts = f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button><a class="btn btn-line" href="#quote">{E(U["rq"])}</a>'
+    if p["price_usd"] is None:   # no list price: quote form and WhatsApp instead of the cart
+        pr = f'<p class="price pq">{E(U["pq"])}</p>'
+        acts = (f'<a class="btn btn-acc rfq" href="#quote">{E(U["rq"])}</a>'
+                f'<a class="btn btn-line" href="https://wa.me/{WA}" rel="noopener">{E(U["wa"])}</a>')
     elif p["online"]:
-        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["incl"])}</small></p>'
+        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"], l)}</span><small>{E(U["incl"])}</small></p>'
         acts = f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add"])}</button><a class="btn btn-line" href="#quote">{E(U["rq"])}</a>'
     else:
-        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>{E(U["exw"])}</small></p>'
+        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"], l)}</span><small>{E(U["exw"])}</small></p>'
         acts = f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add_q"])}</button><a class="btn btn-line" href="{pre(l)}contact/#whatsapp">{E(U["wa"])}</a>'
     ship = f'<p class="ship">{TRUCK}<span>{E(U["ship_on"] if p["online"] else U["ship_q"])}</span></p>'
     rows = "".join(f'<tr><th scope="row">{E(a)}</th><td>{E(b)}</td></tr>' for a, b in c["specs"])
@@ -176,13 +181,15 @@ def product_page(p, l):
         related = (f'<section class="band" aria-labelledby="hr" style="padding-top:0"><div class="wrap"><div class="head"><h2 id="hr">{E(U["more"].format(cat=(catname(p["leaf"], l) if l == "en" else catname(p["leaf"], l).lower())))}</h2>{see}</div>'
                    f'<ul class="grid catgrid">{"".join(card(q, l) for q in rel)}</ul></div></section>')
     quote = sh["quote"].replace('id="qp"', f'id="qp" value="{E(c["name"])} ({E(p["sku"])})"', 1)
-    offer = {"@type": "Offer", "url": canon, "priceCurrency": "USD", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"}
-    if p["price_usd"] is not None: offer["price"] = f'{p["price_usd"]:.0f}'
+    offer = None
+    if p["price_usd"] is not None:   # products without a price get no offers block
+        price, cur = money.offer_price(p["price_usd"], l)
+        offer = {"@type": "Offer", "url": canon, "priceCurrency": cur, "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "price": price}
     crumb_cat = [{"@type": "ListItem", "position": 2, "name": catname(p["leaf"], l), "item": BASE + curl(p["leaf"], l)}] if cat_has(p["leaf"], l) else []
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Product", "@id": canon + "#product", "name": c["name"], "sku": p["sku"], "mpn": p["sku"], "description": c["short"],
          "category": catname(p["leaf"], l), "brand": {"@type": "Brand", "name": "Huskron"}, "image": [BASE + im["file"] for im in imgs[:8]], "url": canon,
-         "additionalProperty": [{"@type": "PropertyValue", "name": a, "value": b} for a, b in c["specs"]], **({"offers": offer} if p["price_usd"] is not None else {})},
+         "additionalProperty": [{"@type": "PropertyValue", "name": a, "value": b} for a, b in c["specs"]], **({"offers": offer} if offer else {})},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)}] + crumb_cat +
             [{"@type": "ListItem", "position": 2 + len(crumb_cat), "name": c["name"], "item": canon}]}]}
     crumbs = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(l)}">{E(U["home"])}</a></li>'
@@ -245,7 +252,7 @@ def cat_page(leaf, l):
             f'<a href="{curl(s, l)}"' + (' aria-current="page"' if s == leaf else "") + f'>{E(catname(s, l))}</a>' for s in sibs) + "</nav>"
     prices = [q["price_usd"] for q in items if q["price_usd"]]
     it = catintro(leaf, l) or U["cgeneric"].format(cat=catname(leaf, l))
-    frm = U["cfrm"].format(p=price_txt(min(prices))) if prices else ""
+    frm = U["cfrm"].format(p=price_txt(min(prices), l)) if prices else ""
     title = U["ctitle"].format(cat=catname(leaf, l)); desc = U["cdesc"].format(intro=it, n=len(items), frm=frm)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": catname(leaf, l), "url": canon, "description": it, "inLanguage": l,
@@ -253,7 +260,7 @@ def cat_page(leaf, l):
              {"@type": "ListItem", "position": i + 1, "url": BASE + purl(q, l), "name": content(q, l)["name"]} for i, q in enumerate(items)]}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)},
                                                        {"@type": "ListItem", "position": 2, "name": catname(leaf, l), "item": canon}]}]}
-    count = U["models"].format(n=len(items)) + (" · " + U["frm"].format(p=price_txt(min(prices))) if prices else "")
+    count = U["models"].format(n=len(items)) + (" · " + U["frm"].format(p=price_txt(min(prices), l)) if prices else "")
     body = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(l)}">{E(U["home"])}</a></li><li aria-current="page">{E(catname(leaf, l))}</li></ol></nav>\n'
             f'<main id="main"><section class="band" style="padding-top:24px" aria-labelledby="h1"><div class="wrap">'
             f'<div class="head"><div><p class="kicker">{E(catname(top, l))}</p><h1 id="h1">{E(catname(leaf, l))}</h1><p>{E(it)}</p><p class="count">{E(count)}</p></div></div>'

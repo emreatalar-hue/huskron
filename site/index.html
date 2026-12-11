@@ -267,7 +267,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-
     <label class="chip"><input type="radio" name="scale" value="3"><span>Plant</span></label></div></fieldset>
    <ul class="res" id="res" aria-live="polite"></ul>
    <p class="fn">Every machine can be ordered online. Shipping is quoted after your order.</p>
-   <p class="curnote" hidden>Euro prices are indicative (1 USD = 0.91 EUR). Orders are invoiced in US dollars.</p>
+   <p class="curnote" hidden>Euro prices are indicative (1 USD = 0.92123 EUR). Orders are invoiced in US dollars.</p>
   </div>
  </div>
 </section>
@@ -323,7 +323,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-
 
 <section class="band" id="shop" aria-labelledby="h-shop" style="background:var(--soft)">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">Order online</p><h2 id="h-shop">Buy nut processing machines online</h2><p><strong>Prices exclude shipping.</strong> After your order we send a freight quote; for complete lines, please <a href="/contact/" style="white-space:nowrap">contact us</a>.</p><p class="curnote" hidden>Euro prices are indicative (1 USD = 0.91 EUR). Orders are invoiced in US dollars.</p></div><a class="btn btn-line" href="/shop/">All online machines</a></div>
+  <div class="head"><div><p class="kicker">Order online</p><h2 id="h-shop">Buy nut processing machines online</h2><p><strong>Prices exclude shipping.</strong> After your order we send a freight quote; for complete lines, please <a href="/contact/" style="white-space:nowrap">contact us</a>.</p><p class="curnote" hidden>Euro prices are indicative (1 USD = 0.92123 EUR). Orders are invoiced in US dollars.</p></div><a class="btn btn-line" href="/shop/">All online machines</a></div>
   <div class="filters" role="group" aria-label="Filter by step">
    <button type="button" aria-pressed="true" data-f="all">All</button><button type="button" aria-pressed="false" data-f="hull">Hullers</button><button type="button" aria-pressed="false" data-f="dry">Dryers</button><button type="button" aria-pressed="false" data-f="sort">Sorting &amp; grading</button><button type="button" aria-pressed="false" data-f="crack">Crackers</button><button type="button" aria-pressed="false" data-f="harvest">Harvest</button>
   </div>
@@ -456,7 +456,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  ['K500','500 L tray dryer',707,'dry','wah',1,'nut-dryer-k500'],['K500M','500 L diesel-heated tray dryer',857,'dry','wah',1,'nut-dryer-k500m'],['1300E','1,300 L electric dryer',1980,'dry','wah',2,'nut-dryer-1300e'],['1300KE','1,300 L dryer with mixer',2593,'dry','wah',2,'nut-dryer-1300ke'],['2600E','2,800 L programmable dryer',4321,'dry','wah',2,'nut-dryer-2600e'],['5200E','5,200 L programmable dryer',7563,'dry','wah',3,'nut-dryer-5200e'],['6500G','6,500 L gas dryer',11402,'dry','wah',3,'nut-dryer-6500g'],['MX20E','9,500 L multi-layer dryer',15727,'dry','wah',3,'nut-dryer-mx20e'],['MX25E','25,000 L multi-layer dryer',25027,'dry','wah',3,'nut-dryer-mx25e'],
  ['Boost 500Z','Shell and empty nut separator',455,'sort','wah',1,'nut-separator-boost500z'],['B130E','2 + 1 walnut grader',964,'sort','w',2,'walnut-grader-b130e'],['B130F','2 + 1 hazelnut grader',1021,'sort','h',2,'hazelnut-grader-b130f'],['C200E','2 + 1 drum grader',1938,'sort','w',2,'walnut-grader-c200e'],['Boost 1900E','Empty and rotten nut separator',2270,'sort','w',2,'walnut-separator-boost1900e'],['C300E','3 + 1 drum grader',2954,'sort','w',3,'walnut-grader-c300e'],['Boost 3200Z','Professional empty-nut separator',6386,'sort','w',3,'walnut-separator-boost3200z'],['Boost 5100Z','High-capacity separator',9463,'sort','w',3,'walnut-separator-boost5100z'],
  ['CKK45','Walnut and hazelnut cracker',177,'crack','wh',1,'nut-cracker-ckk45'],['C25 PRO','Disk cracker, no grading needed',468,'crack','wah',1,'nut-cracker-c25-pro'],['CKK50','Electric cracker',564,'crack','wh',2,'nut-cracker-ckk50'],['CFSET','Cracker and shell fan set',925,'crack','wah',2,'cracking-set-cfset'],['CBFSET1','Cracking and shell separation set',1159,'crack','wah',2,'cracking-set-cbfset1'],['FAN80','Hazelnut cracker with shell separation',1525,'crack','h',2,'hazelnut-cracker-fan80'],['Multicracker50','Conical cracker, walnut to apricot',2677,'crack','wah',2,'nut-cracker-multicracker50'],['CKK200','Grading cracker',3541,'crack','wh',3,'nut-cracker-ckk200'],['BFK200','Almond cracking and shell line',8402,'crack','a',3,'almond-cracking-line-bfk200'],['CKAPRO1','Cracking and shell–kernel line',13264,'crack','w',3,'walnut-cracking-line-ckapro1']];
- const RATE_EUR=0.91,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
+ const RATE_EUR=0.92123,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
  let CUR='USD';
  try{CUR=localStorage.getItem('hk-cur')||'';}catch(e){}

@@ -7,6 +7,8 @@ python3 build.py preview  -> ../preview/     relative paths, for the artifact pr
 import html, importlib, json, os, re, sys
 from pathlib import Path
 from babel import Locale
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../products"))
+import money   # one rate and one formatter for all generators (ES/FR/IT in EUR, ECB daily rate)
 
 ROOT = Path(__file__).resolve().parent
 SRC = (ROOT.parent / "index.html").read_text(encoding="utf-8")
@@ -102,6 +104,12 @@ def build(lang, mode):
         body = body.replace("Preview only: on huskron.com this form will send your request to the sales team.", js["preview"])
         body = body.replace("b.textContent='Added'", f"b.textContent='{js['added']}'")
 
+    # currency: client rate, currency note and (ES/FR/IT) static euro prices from products/money.py
+    body = money.set_curnote(money.set_js_rate(body), lang)
+    if money.is_eur(lang):
+        body = money.pv_static(body, lang)
+        body = body.replace('data-cur="USD" aria-pressed="true"', 'data-cur="USD" aria-pressed="false"', 1).replace('data-cur="EUR" aria-pressed="false"', 'data-cur="EUR" aria-pressed="true"', 1)
+
     # internal links get the language prefix on the live site
     if lang != "en":
         # product and category pages exist in English only for now: keep those links unprefixed
@@ -130,6 +138,9 @@ def build(lang, mode):
 
     # ---- head
     meta = d["META"]
+    if money.is_eur(lang):   # "from $177" in the meta texts -> euro amount at the same rate
+        usd_re = re.compile(r"\$(\d[\d,]*)|(\d[\d,]*)\s?\$")
+        meta = {k: (usd_re.sub(lambda m: money.price_txt(int((m.group(1) or m.group(2)).replace(",", "")), lang), v) if isinstance(v, str) else v) for k, v in meta.items()}
     if lang != "en":
         head = head.replace('<html lang="en" dir="ltr">', f'<html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">')
         head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(meta['title'])}</title>", head)
@@ -167,7 +178,8 @@ def build(lang, mode):
     items = []
     for i, (sku, ln, slug, price, online) in enumerate(PRODUCTS):
         url = f"{BASE}/products/{slug}/" if lang == "en" or slug not in _pa[lang] else f"{BASE}/{lang}/products/{slug}/"
-        offer = {"@type": "Offer", "price": str(price), "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url}
+        o_price, o_cur = money.offer_price(price, lang)
+        offer = {"@type": "Offer", "price": o_price, "priceCurrency": o_cur, "availability": "https://schema.org/InStock", "url": url}
         items.append({"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": text(lang, ln, d), "sku": sku,
                       "image": BASE + MAINIMG.get(sku, f"/images/products/{slug}.jpg"), "brand": {"@type": "Brand", "name": "Huskron"}, "url": url, "offers": offer}})
     faq = [(238, 239), (240, 241), (242, 243)]
