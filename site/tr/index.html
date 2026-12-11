@@ -267,7 +267,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-
     <label class="chip"><input type="radio" name="scale" value="3"><span>Tesis</span></label></div></fieldset>
    <ul class="res" id="res" aria-live="polite"></ul>
    <p class="fn">Tüm makineler online sipariş edilir. Nakliye siparişten sonra fiyatlanır.</p>
-   <p class="curnote" hidden>Euro fiyatları yaklaşıktır (1 USD = 0,92123 EUR). Siparişler ABD doları ile faturalanır.</p>
+   <p class="curnote" hidden>Euro fiyatları yaklaşıktır (1 USD = 0,92421 EUR). Siparişler ABD doları ile faturalanır.</p>
   </div>
  </div>
 </section>
@@ -323,7 +323,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-
 
 <section class="band" id="shop" aria-labelledby="h-shop" style="background:var(--soft)">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">Online sipariş</p><h2 id="h-shop">Kuruyemiş işleme makinelerini online satın alın</h2><p><strong>Fiyatlar kargo hariçtir.</strong> Siparişten sonra nakliye teklifi gönderiyoruz; komple hatlar için lütfen <a href="/tr/contact/" style="white-space:nowrap">bize ulaşın</a>.</p><p class="curnote" hidden>Euro fiyatları yaklaşıktır (1 USD = 0,92123 EUR). Siparişler ABD doları ile faturalanır.</p></div><a class="btn btn-line" href="/tr/shop/">Tüm online makineler</a></div>
+  <div class="head"><div><p class="kicker">Online sipariş</p><h2 id="h-shop">Kuruyemiş işleme makinelerini online satın alın</h2><p><strong>Fiyatlar kargo hariçtir.</strong> Siparişten sonra nakliye teklifi gönderiyoruz; komple hatlar için lütfen <a href="/tr/contact/" style="white-space:nowrap">bize ulaşın</a>.</p><p class="curnote" hidden>Euro fiyatları yaklaşıktır (1 USD = 0,92421 EUR). Siparişler ABD doları ile faturalanır.</p></div><a class="btn btn-line" href="/tr/shop/">Tüm online makineler</a></div>
   <div class="filters" role="group" aria-label="Aşamaya göre filtrele">
    <button type="button" aria-pressed="true" data-f="all">Tümü</button><button type="button" aria-pressed="false" data-f="hull">Soyma</button><button type="button" aria-pressed="false" data-f="dry">Kurutma</button><button type="button" aria-pressed="false" data-f="sort">Ayıklama ve boylama</button><button type="button" aria-pressed="false" data-f="crack">Kırma</button><button type="button" aria-pressed="false" data-f="harvest">Hasat</button>
   </div>
@@ -456,7 +456,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  ['K500','500 L katlı kurutma kasası',707,'dry','wah',1,'nut-dryer-k500'],['K500M','500 L dizel ısıtmalı katlı kurutma',857,'dry','wah',1,'nut-dryer-k500m'],['1300E','1.300 L elektrikli kurutma',1980,'dry','wah',2,'nut-dryer-1300e'],['1300KE','1.300 L mikserli kurutma',2593,'dry','wah',2,'nut-dryer-1300ke'],['2600E','2.800 L programlanabilir kurutma',4321,'dry','wah',2,'nut-dryer-2600e'],['5200E','5.200 L programlanabilir kurutma',7563,'dry','wah',3,'nut-dryer-5200e'],['6500G','6.500 L gazlı kurutma',11402,'dry','wah',3,'nut-dryer-6500g'],['MX20E','9.500 L katlı kurutma',15727,'dry','wah',3,'nut-dryer-mx20e'],['MX25E','25.000 L katlı kurutma',25027,'dry','wah',3,'nut-dryer-mx25e'],
  ['Boost 500Z','Kabuk ve boş ceviz ayırma',455,'sort','wah',1,'nut-separator-boost500z'],['B130E','2 + 1 ceviz boylama',964,'sort','w',2,'walnut-grader-b130e'],['B130F','2 + 1 fındık boylama',1021,'sort','h',2,'hazelnut-grader-b130f'],['C200E','2 + 1 tamburlu boylama',1938,'sort','w',2,'walnut-grader-c200e'],['Boost 1900E','Boş ve çürük ceviz ayırma',2270,'sort','w',2,'walnut-separator-boost1900e'],['C300E','3 + 1 tamburlu boylama',2954,'sort','w',3,'walnut-grader-c300e'],['Boost 3200Z','Profesyonel boş ceviz ayırma',6386,'sort','w',3,'walnut-separator-boost3200z'],['Boost 5100Z','Yüksek kapasiteli ayırma',9463,'sort','w',3,'walnut-separator-boost5100z'],
  ['CKK45','Ceviz ve fındık kırma',177,'crack','wh',1,'nut-cracker-ckk45'],['C25 PRO','Diskli kırma, boylama istemez',468,'crack','wah',1,'nut-cracker-c25-pro'],['CKK50','Elektrikli kırma makinesi',564,'crack','wh',2,'nut-cracker-ckk50'],['CFSET','Kırma ve fan seti',925,'crack','wah',2,'cracking-set-cfset'],['CBFSET1','Kırma ve kabuk ayırma seti',1159,'crack','wah',2,'cracking-set-cbfset1'],['FAN80','Kabuk ayırmalı fındık kırma',1525,'crack','h',2,'hazelnut-cracker-fan80'],['Multicracker50','Konik kırma, cevizden kayısı çekirdeğine',2677,'crack','wah',2,'nut-cracker-multicracker50'],['CKK200','Boylayarak kıran makine',3541,'crack','wh',3,'nut-cracker-ckk200'],['BFK200','Badem kırma hattı',8402,'crack','a',3,'almond-cracking-line-bfk200'],['CKAPRO1','Kırma ve kabuk–iç ayırma hattı',13264,'crack','w',3,'walnut-cracking-line-ckapro1']];
- const RATE_EUR=0.92123,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
+ const RATE_EUR=0.92421,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
  let CUR='USD';
  try{CUR=localStorage.getItem('hk-cur')||'';}catch(e){}

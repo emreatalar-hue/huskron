@@ -268,7 +268,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-
     <label class="chip"><input type="radio" name="scale" value="3"><span>Завод</span></label></div></fieldset>
    <ul class="res" id="res" aria-live="polite"></ul>
    <p class="fn">Все машины можно заказать онлайн. Доставка рассчитывается после заказа.</p>
-   <p class="curnote" hidden>Цены в евро ориентировочные (1 USD = 0,92123 EUR). Заказы выставляются в долларах США.</p>
+   <p class="curnote" hidden>Цены в евро ориентировочные (1 USD = 0,92421 EUR). Заказы выставляются в долларах США.</p>
   </div>
  </div>
 </section>
@@ -324,7 +324,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-
 
 <section class="band" id="shop" aria-labelledby="h-shop" style="background:var(--soft)">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">Купить онлайн</p><h2 id="h-shop">Купить оборудование для орехов онлайн</h2><p><strong>Цены без доставки.</strong> После заказа пришлём расчёт доставки; по полным линиям, пожалуйста, <a href="/ru/contact/" style="white-space:nowrap">свяжитесь с нами</a>.</p><p class="curnote" hidden>Цены в евро ориентировочные (1 USD = 0,92123 EUR). Заказы выставляются в долларах США.</p></div><a class="btn btn-line" href="/ru/shop/">Все машины онлайн</a></div>
+  <div class="head"><div><p class="kicker">Купить онлайн</p><h2 id="h-shop">Купить оборудование для орехов онлайн</h2><p><strong>Цены без доставки.</strong> После заказа пришлём расчёт доставки; по полным линиям, пожалуйста, <a href="/ru/contact/" style="white-space:nowrap">свяжитесь с нами</a>.</p><p class="curnote" hidden>Цены в евро ориентировочные (1 USD = 0,92421 EUR). Заказы выставляются в долларах США.</p></div><a class="btn btn-line" href="/ru/shop/">Все машины онлайн</a></div>
   <div class="filters" role="group" aria-label="Фильтр по этапу">
    <button type="button" aria-pressed="true" data-f="all">Все</button><button type="button" aria-pressed="false" data-f="hull">Очистка</button><button type="button" aria-pressed="false" data-f="dry">Сушилки</button><button type="button" aria-pressed="false" data-f="sort">Сортировка</button><button type="button" aria-pressed="false" data-f="crack">Орехоколы</button><button type="button" aria-pressed="false" data-f="harvest">Сбор урожая</button>
   </div>
@@ -457,7 +457,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  ['K500','Ящичная сушилка 500 л',707,'dry','wah',1,'nut-dryer-k500'],['K500M','Дизельная ящичная сушилка 500 л',857,'dry','wah',1,'nut-dryer-k500m'],['1300E','Электрическая сушилка 1 300 л',1980,'dry','wah',2,'nut-dryer-1300e'],['1300KE','Сушилка 1 300 л с миксером',2593,'dry','wah',2,'nut-dryer-1300ke'],['2600E','Программируемая сушилка 2 800 л',4321,'dry','wah',2,'nut-dryer-2600e'],['5200E','Программируемая сушилка 5 200 л',7563,'dry','wah',3,'nut-dryer-5200e'],['6500G','Газовая сушилка 6 500 л',11402,'dry','wah',3,'nut-dryer-6500g'],['MX20E','Многоярусная сушилка 9 500 л',15727,'dry','wah',3,'nut-dryer-mx20e'],['MX25E','Многоярусная сушилка 25 000 л',25027,'dry','wah',3,'nut-dryer-mx25e'],
  ['Boost 500Z','Сепаратор скорлупы и пустых орехов',455,'sort','wah',1,'nut-separator-boost500z'],['B130E','Калибровщик ореха 2 + 1',964,'sort','w',2,'walnut-grader-b130e'],['B130F','Калибровщик фундука 2 + 1',1021,'sort','h',2,'hazelnut-grader-b130f'],['C200E','Барабанный калибровщик 2 + 1',1938,'sort','w',2,'walnut-grader-c200e'],['Boost 1900E','Сепаратор пустых и гнилых орехов',2270,'sort','w',2,'walnut-separator-boost1900e'],['C300E','Барабанный калибровщик 3 + 1',2954,'sort','w',3,'walnut-grader-c300e'],['Boost 3200Z','Профессиональный сепаратор пустых орехов',6386,'sort','w',3,'walnut-separator-boost3200z'],['Boost 5100Z','Сепаратор высокой производительности',9463,'sort','w',3,'walnut-separator-boost5100z'],
  ['CKK45','Орехокол для грецкого ореха и фундука',177,'crack','wh',1,'nut-cracker-ckk45'],['C25 PRO','Дисковый орехокол без калибровки',468,'crack','wah',1,'nut-cracker-c25-pro'],['CKK50','Электрический орехокол',564,'crack','wh',2,'nut-cracker-ckk50'],['CFSET','Комплект: орехокол и вентилятор',925,'crack','wah',2,'cracking-set-cfset'],['CBFSET1','Комплект колки и отделения скорлупы',1159,'crack','wah',2,'cracking-set-cbfset1'],['FAN80','Орехокол для фундука с отделением скорлупы',1525,'crack','h',2,'hazelnut-cracker-fan80'],['Multicracker50','Конический орехокол, от ореха до абрикосовой косточки',2677,'crack','wah',2,'nut-cracker-multicracker50'],['CKK200','Орехокол с калибровкой',3541,'crack','wh',3,'nut-cracker-ckk200'],['BFK200','Линия колки миндаля',8402,'crack','a',3,'almond-cracking-line-bfk200'],['CKAPRO1','Линия колки и отделения скорлупы',13264,'crack','w',3,'walnut-cracking-line-ckapro1']];
- const RATE_EUR=0.92123,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
+ const RATE_EUR=0.92421,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
  let CUR='USD';
  try{CUR=localStorage.getItem('hk-cur')||'';}catch(e){}
