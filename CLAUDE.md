@@ -1,0 +1,31 @@
+# huskron.com – çalışma kuralları
+
+Çalışma dili Türkçedir; commit mesajları ve raporlar Türkçe yazılır.
+
+## Yapı
+- Statik HTML (`site/`, `./build_all.sh` ile üretilir) + `server.js` (Node, formlar). GitHub `emreatalar-hue/huskron` → Easypanel (`batipro`, otomatik dağıtım). Bellek limiti 1024 MB.
+- `main`'e her gönderim otomatik olarak yayına çıkar.
+
+## Site kuralları (Emre'nin kararları)
+- Diller: İngilizce (açılış dili), İspanyolca, Fransızca, Arapça, Rusça, İtalyanca, Türkçe. Bir metin değişirse tüm dillerde güncellenir.
+- Yalnız adı Kadıoğlu, Kadmec veya Nutmec ile başlayan kadmec.com ürünleri listelenir; başka marka yok.
+- Hiçbir üründe ücretsiz kargo yoktur; her ürün sepete eklenebilir, sipariş sonrası navlun teklifi ayrıca gönderilir.
+- Listelenen tüm ürünler stokta ve satışa açık görünür.
+- Para birimi: İspanyolca/İtalyanca/Fransızca EUR, Rusça/Arapça USD.
+- Sitede Emre'nin kendi WhatsApp numarası kalır; üretim tesisi 9.000 m² olarak yazılır.
+- Temiz, SEO dostu kod; hreflang ve sitemap tutarlı kalır.
+
+<!-- EKIP-MODU:BASLANGIC -->
+## Ekip modu (Emre'nin kalıcı kuralı)
+
+Bu depodaki her iş aşağıdaki zincirle yapılır. Ana oturum **şef ajandır**; alt ajanlar `.claude/agents/` altındadır.
+
+1. **Şef:** İşin boyutunu belirler. Küçük iş (tek metin, tek düzeltme) → PM atlanır. Büyük iş (birden çok sayfa, yeni bölüm, yeniden tasarım, veri/entegrasyon) → tam zincir. Geri alınması zor kararlar Emre'ye sorulur.
+2. **PM (`pm`):** Görevleri, sorumlu uzmanı, ölçülebilir kabul kriterlerini ve paralel çalışabilecek işleri çıkarır.
+3. **Uzmanlar:** `gelistirici` (kod, veri, yönlendirme), `icerik-seo` (metin, SEO, çeviri), `tasarim` (düzen, görsel, mobil). Birbirinden bağımsız görevler paralel yürütülür. Uzmanlar yayınlamaz.
+4. **Kontrol (`kontrol`), zorunlu:** İşi yapan ajandan ayrı, onun çalışmasını görmemiş taze bir ajan; yalnız talep, kabul kriterleri ve değişiklik verilir. **ONAY** ya da **RET + gerekçe** döner. RET → uzmana geri, düzelt, yeni bir kontrol ajanıyla tekrar. En çok 3 tur; geçmezse Emre'ye bildirilir.
+5. **Yayın:** Yalnız ONAY alan değişiklik `main`'e gönderilir (her push otomatik yayına çıkar). Gönderimden önce depo kontrolü: `mkdir -p dist && ./build_all.sh && node --check server.js` (build_all.sh sonunda tools/predeploy_check.py çalışır).
+6. **Kapanış:** Emre'ye kısa özet: ne değişti, kontrol sonucu, yayında mı.
+
+Her ajan sıfırdan başlar: ona bu dosyadaki site kurallarını ve görevi eksiksiz ama öz ver. Kontrol aşaması hiçbir zaman atlanmaz.
+<!-- EKIP-MODU:BITIS -->
