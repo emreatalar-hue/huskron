@@ -30,7 +30,6 @@ PRODUCTS = [("CKS40",106,"walnut-huller-cks40",445,1),("CKS80D",109,"walnut-hull
             ("BOOST1900Z",137,"walnut-separator-boost1900z",3080,0),("Nutmec280ED2",140,"walnut-huller-nutmec280ed2",3423,0),("BKS3000",142,"almond-huller-bks3000",3482,0),
             ("BOOST3200Z",144,"walnut-separator-boost3200z",6386,0),("5200E",146,"nut-dryer-5200e",7563,0),("MAGNUM 2",148,"horizontal-walnut-huller-magnum-2",8402,0),
             ("CKAPRO1",150,"walnut-cracking-line-ckapro1",13264,0),("MX20E",152,"nut-dryer-mx20e",15727,0)]
-EU = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split()
 COUNTRIES = "AF DZ AR AM AU AZ BA BG BF CL EG FR GE GR IN IQ IT JO KZ KG LB MX MD MA PE PT RO RU SA RS ES SY TJ TN TR TM UA US UZ".split()
 
 EN_NOTES = re.findall(r"\['[^']+','([^']+)',\d+,'", SRC)
@@ -123,7 +122,9 @@ def build(lang, mode):
     sel = "".join(f'<option value="{link(lang, l, mode)}"{" selected" if l == lang else ""}>{l.upper()}</option>' for l in LANGS)
     body = re.sub(r'<select class="lang" id="lang" aria-label="[^"]*">.*?</select>', lambda m: re.sub(r">.*</select>", ">" + sel + "</select>", m.group(0), flags=re.S), body, flags=re.S)
     foot = "".join(f'<li><a href="{link(lang, l, mode)}" hreflang="{l}" lang="{l}"{" dir=\"rtl\"" if l == "ar" else ""}>{NAMES[l]}</a></li>' for l in LANGS)
-    body = re.sub(r'(<h2>[^<]*</h2><ul>)<li><a href="/" hreflang="en".*?</ul>', lambda m: m.group(1) + foot + "</ul>", body, flags=re.S)
+    # the English link may already carry this language's prefix (href="/es/") after the internal-link pass above
+    body, nfoot = re.subn(r'(<h2>[^<]*</h2><ul>)<li><a href="/(?:[a-z]{2}/)?" hreflang="en".*?</ul>', lambda m: m.group(1) + foot + "</ul>", body, count=1, flags=re.S)
+    assert nfoot == 1, (lang, "footer language list not found")
 
     body = body.replace('href="/" aria-label=', f'href="{link(lang, lang, mode)}" aria-label=')
 
@@ -159,11 +160,13 @@ def build(lang, mode):
         for f in ("favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.webmanifest"):
             head = head.replace(f'href="/{f}"', f'href="{up}{f}"')
     # ---- JSON-LD
-    ship = {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": "USD"},
-            "shippingDestination": [{"@type": "DefinedRegion", "addressCountry": c} for c in ["US"] + EU]}
+    # product URLs in this page's language where the product page exists in it (same rule as the card links)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../products"))
+    from avail import availability
+    _pa = availability()[0]
     items = []
     for i, (sku, ln, slug, price, online) in enumerate(PRODUCTS):
-        url = f"{BASE}/products/{slug}/"
+        url = f"{BASE}/products/{slug}/" if lang == "en" or slug not in _pa[lang] else f"{BASE}/{lang}/products/{slug}/"
         offer = {"@type": "Offer", "price": str(price), "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url}
         items.append({"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": text(lang, ln, d), "sku": sku,
                       "image": BASE + MAINIMG.get(sku, f"/images/products/{slug}.jpg"), "brand": {"@type": "Brand", "name": "Huskron"}, "url": url, "offers": offer}})

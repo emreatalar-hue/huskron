@@ -37,8 +37,7 @@ for r in rows:
     feat=''.join(f"<li>{html.escape(x)}</li>" for x in d['features'])
     tab=''.join(f"<tr><th>{html.escape(a)}</th><td>{html.escape(b)}</td></tr>" for a,b in d['specs'])
     body=''.join(f"<p>{html.escape(p)}</p>" for p in d['body'] if p.strip())
-    ship=("<p>Free shipping to the USA and Europe. To order from other countries, please contact us.</p>" if not quote else
-          "<p>This machine is built and shipped to order. Request a quote and we will confirm price, lead time and freight to your country.</p>")
+    ship="<p>Shipping is not included. After you place your order we send you a separate freight quote for your country.</p>"
     desc=f"{body}<h3>Key features</h3><ul>{feat}</ul><h3>Specifications</h3><table>{tab}</table>{ship}"
     r['Short description']=d['short'];r['Description']=desc
     r['Images']=', '.join('https://huskron.com'+x['file'] for x in imgs)

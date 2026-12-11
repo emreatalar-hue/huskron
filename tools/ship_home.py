@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Post-process built homepages: shipping class on cards, finder and cart (desi rule, 2 Dec 2026)."""
-import json, os, re, sys
+import html, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "products"))
 from ui import UI
@@ -17,13 +17,16 @@ def fix_card(m, U):
     a = re.search(r'href="(?:/[a-z]{2})?/products/([^/"]+)/"', c)
     if not a or a.group(1) not in HKS or 'class="pv"' not in c: return c
     mode, desi, sku = HKS[a.group(1)]
+    # every product can be added to the cart (rule of 9 Dec 2026): quote-only links become cart buttons
+    c = re.sub(r'<a class="btn btn-line btn-sm q" href="#quote"[^>]*>[^<]*</a>',
+               lambda _: f'<button class="btn btn-acc btn-sm add" type="button">{html.escape(U["add"], quote=False)}</button>', c, count=1)
     attrs = f' data-sku="{sku}" data-mode="{"quote" if mode == "q" else "order"}" data-desi="{desi}"'
     if mode == "q":
-        c = re.sub(r'(<span class="pv"[^>]*>[^<]*</span>)', r'\1<small>' + U["onquote"] + '</small>', c, 1)
+        c = re.sub(r'(<span class="pv"[^>]*>[^<]*</span>)', r'\1<small>' + U["onquote"] + '</small>', c, count=1)
         c = re.sub(r'<button class="btn btn-acc btn-sm add" type="button">[^<]*</button>',
-                   f'<button class="btn btn-line btn-sm add" type="button"{attrs}>{U["add_q"]}</button>', c, 1)
+                   f'<button class="btn btn-line btn-sm add" type="button"{attrs}>{U["add_q"]}</button>', c, count=1)
     else:
-        c = re.sub(r'(<span class="pv"[^>]*>[^<]*</span>)', r'\1<small>' + U["incl"] + '</small>', c, 1)
+        c = re.sub(r'(<span class="pv"[^>]*>[^<]*</span>)', r'\1<small>' + U["incl"] + '</small>', c, count=1)
         c = c.replace('<button class="btn btn-acc btn-sm add" type="button">', f'<button class="btn btn-acc btn-sm add" type="button"{attrs}>', 1)
     return c
 

@@ -16,7 +16,6 @@ SITE = os.path.join(ROOT, "site"); BASE = "https://huskron.com"; E = html.escape
 P = json.load(open(os.path.join(ROOT, "dist/huskron-products-en.json"), encoding="utf-8"))
 URL = json.load(open(os.path.join(ROOT, "products/url_map.json")))
 SRC = {r["SKU"]: r["Images"].split(",")[0].strip() for r in csv.DictReader(open(os.path.join(ROOT, "data/huskron-products-en.csv"), encoding="utf-8"))}
-EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"]
 TR = {l: ({} if l == "en" else load_tr(l)) for l in LANGS}
 SHIP = json.load(open(os.path.join(ROOT, "products/ship.json"), encoding="utf-8"))
 for p in P:
@@ -44,6 +43,17 @@ def cut(t, n):
     w = t[:n].rsplit(" ", 1)[0].rstrip(" ,;:–-(").split(" ")
     while len(w) > 2 and (w[-1].lower().strip(",;:") in _WEAK or w[-1] in ("–", "-", "/")): w.pop()
     return " ".join(w).rstrip(" ,;:–-(")
+# Product page titles are never cut inside the name (word cuts left titles ending in a preposition or a half noun
+# phrase; text after a middle bracket often carries the product type). A long name may only lose bracket groups at
+# its very END, e.g. "… Cracker Tool (Wooden Base Included)"; otherwise the full name is kept.
+TITLE_MAX = 60
+TRAIL = re.compile(r"\s\([^()]*\)$")
+def tcut(t, n=TITLE_MAX):
+    while len(t) > n:
+        m = TRAIL.search(t)
+        if not m or m.start() < 18: break
+        t = t[:m.start()].rstrip()
+    return t
 def meta_desc(s):
     if len(s) <= 156: return s
     a = s[:156].rsplit(". ", 1)[0] + "."
@@ -203,10 +213,26 @@ def product_page(p, l):
 </div></section>
 {quote}
 {related}"""
-    title = (p["meta_title"] if l == "en" else cut(c["name"], 52) + " | Huskron")
+    title = TITLE[l][p["sku"]]
     desc = p["meta_description"] if l == "en" else meta_desc(c["short"])
     target = lambda x: purl(p, x) if has(p, x) else pre(x)
     return page(l, title, desc, canon, alts, ld, body, BASE + imgs[0]["file"], target)
+
+# Product page titles: full name (or name without a trailing qualifier); variants that would share a title get the model code.
+SUFFIX = " | Huskron"
+def _titles(l):
+    items = [p for p in P if has(p, l)]
+    name = {p["sku"]: (p["name"] if l == "en" else content(p, l)["name"]) for p in items}
+    b = {s: tcut(n) for s, n in name.items()}
+    count = {}
+    for t in b.values(): count[t.lower()] = count.get(t.lower(), 0) + 1
+    return {p["sku"]: (b[p["sku"]] + (" – " + p["sku"] if count[b[p["sku"]].lower()] > 1 else "")) + SUFFIX for p in items}
+TITLE = {l: _titles(l) for l in LANGS}
+# name -> title manifest, checked by tools/predeploy_check.py (a title may only drop trailing bracket groups)
+json.dump({(f"{l}/" if l != "en" else "") + f"products/{p['url_slug']}/index.html":
+           {"sku": p["sku"], "name": p["name"] if l == "en" else content(p, l)["name"], "title": TITLE[l][p["sku"]]}
+           for l in LANGS for p in P if has(p, l)},
+          open(os.path.join(ROOT, "dist/title-manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 def cat_page(leaf, l):
     U = UI[l]; items = sorted(BYCAT[leaf], key=lambda q: (q["price_usd"] is None, q["price_usd"] or 0))

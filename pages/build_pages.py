@@ -11,7 +11,7 @@ BASE = "https://huskron.com"
 LANGS = ["en", "es", "fr", "ar", "ru", "it", "tr"]
 ISO = ['AD', 'AE', 'AF', 'AG', 'AL', 'AM', 'AO', 'AR', 'AT', 'AU', 'AZ', 'BA', 'BB', 'BD', 'BE', 'BF', 'BG', 'BH', 'BI', 'BJ', 'BN', 'BO', 'BR', 'BS', 'BT', 'BW', 'BY', 'BZ', 'CA', 'CD', 'CF', 'CG', 'CH', 'CI', 'CL', 'CM', 'CN', 'CO', 'CR', 'CU', 'CV', 'CY', 'CZ', 'DE', 'DJ', 'DK', 'DM', 'DO', 'DZ', 'EC', 'EE', 'EG', 'ER', 'ES', 'ET', 'FI', 'FJ', 'FR', 'GA', 'GB', 'GD', 'GE', 'GH', 'GM', 'GN', 'GQ', 'GR', 'GT', 'GW', 'GY', 'HK', 'HN', 'HR', 'HT', 'HU', 'ID', 'IE', 'IL', 'IN', 'IQ', 'IR', 'IS', 'IT', 'JM', 'JO', 'JP', 'KE', 'KG', 'KH', 'KM', 'KN', 'KR', 'KW', 'KZ', 'LA', 'LB', 'LC', 'LI', 'LK', 'LR', 'LS', 'LT', 'LU', 'LV', 'LY', 'MA', 'MC', 'MD', 'ME', 'MG', 'MK', 'ML', 'MM', 'MN', 'MR', 'MT', 'MU', 'MV', 'MW', 'MX', 'MY', 'MZ', 'NA', 'NE', 'NG', 'NI', 'NL', 'NO', 'NP', 'NZ', 'OM', 'PA', 'PE', 'PG', 'PH', 'PK', 'PL', 'PS', 'PT', 'PY', 'QA', 'RO', 'RS', 'RU', 'RW', 'SA', 'SB', 'SC', 'SD', 'SE', 'SG', 'SI', 'SK', 'SL', 'SM', 'SN', 'SO', 'SR', 'SS', 'ST', 'SV', 'SY', 'SZ', 'TD', 'TG', 'TH', 'TJ', 'TL', 'TM', 'TN', 'TO', 'TR', 'TT', 'TW', 'TZ', 'UA', 'UG', 'US', 'UY', 'UZ', 'VE', 'VN', 'VU', 'WS', 'XK', 'YE', 'ZA', 'ZM', 'ZW']
 SLUGS = ["contact", "about", "processing-plants", "shipping", "cart", "privacy", "terms"]
-WA_NUMBER = ""          # international format without + or spaces, e.g. "905321234567". Empty = show e-mail note.
+WA_NUMBER = "905321714864"   # +90 532 171 48 64, international format without + or spaces; must not be empty
 E = html.escape
 
 def pre(l): return "/" if l == "en" else f"/{l}/"
@@ -156,6 +156,7 @@ def build(lang):
                 f'<meta property="og:description" content="{E(P["desc"])}"><meta property="og:url" content="{canon}"><meta property="og:locale" content="{loc}">\n'
                 f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n')
         h = head.replace("<meta charset=\"utf-8\">", "<meta charset=\"utf-8\">\n" + meta, 1)
+        if slug == "cart": h = re.sub(r'<meta name="robots" content="index[^"]*">\n?', "", h)   # one robots tag: noindex
         has_form = slug in ("contact", "processing-plants")
         hd = header if has_form else header.replace('href="#quote"', f'href="{url(lang, "contact")}#quote"')
         mb = mbar if has_form else mbar.replace('href="#quote"', f'href="{url(lang, "contact")}#quote"')
@@ -167,7 +168,8 @@ def build(lang):
                f'<h1 id="h1">{E(P["h1"])}</h1>' + (f'<p class="lead">{E(P["lead"])}</p>' if P["lead"] else ""))
         body = ""
         if slug == "contact":
-            wa = (f'<a class="btn btn-acc" href="https://wa.me/{WA_NUMBER}" rel="noopener">{E(U["wa_btn"])}</a>' if WA_NUMBER else f'<p>{E(U["wa_none"])}</p>')
+            assert re.fullmatch(r"\d{10,15}", WA_NUMBER), "WA_NUMBER must be set (digits only)"
+            wa = f'<a class="btn btn-acc" href="https://wa.me/{WA_NUMBER}" rel="noopener">{E(U["wa_btn"])}</a>'
             body = top + (f'<div class="cgrid"><div class="cbox"><h2>{E(U["email_h"])}</h2><a class="big" href="mailto:sales@huskron.com">sales@huskron.com</a><p>{E(U["email_p"])}</p></div>'
                           f'<div class="cbox" id="whatsapp"><h2>{E(U["wa_h"])}</h2><p>{E(U["wa_p"])}</p>{wa}</div>'
                           f'<div class="cbox"><h2>{E(U["langs_h"])}</h2><p>{E(U["langs_p"])}</p></div></div></div></section>') + quote

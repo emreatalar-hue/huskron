@@ -2,6 +2,7 @@
 # Full rebuild of huskron.com into site/
 set -e
 cd "$(dirname "$0")"
+mkdir -p dist
 (cd data && python3 compile.py >/dev/null)
 for d in $(python3 -c "import json;print(' '.join(json.load(open('products/cats.json'))))") products shop professional; do
   for l in "" es fr ar ru it tr; do rm -rf "site/$l/$d"; done

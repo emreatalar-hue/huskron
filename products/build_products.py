@@ -17,7 +17,6 @@ OLD = json.load(open(os.path.join(ROOT, "products/old_slugs.json")))       # hom
 OLD_BY_SKU = {v: k for k, v in OLD.items()}
 SRC = {r["SKU"]: r["Images"].split(",")[0].strip()
        for r in csv.DictReader(open(os.path.join(ROOT, "data/huskron-products-en.csv")))}
-EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"]
 
 KEY = {"Walnut Hullers":"walnut-huller","Almond Hullers":"almond-huller","Hazelnut Threshers":"hazelnut-thresher",
  "Pistachio Hullers":"pistachio-huller","Nut Dryers":"nut-dryer","Sorting & Grading":"nut-sorter","Nut Crackers":"nut-cracker",
@@ -269,7 +268,7 @@ def quote_form(p):
 
 def shipping(p):
     if p["online"]:
-        return f'<p class="ship">{TRUCK}<span>Free shipping to the USA and Europe. To order from other countries, please <a href="#quote">contact us</a>.</span></p>'
+        return f'<p class="ship">{TRUCK}<span>Shipping is not included. After you place your order we send you a separate freight quote for your country.</span></p>'
     return f'<p class="ship">{TRUCK}<span>Shipped worldwide by sea or road. Freight is quoted to your door together with the machine.</span></p>'
 
 def product_page(p):
@@ -288,7 +287,7 @@ def product_page(p):
         pr = '<p class="price">Price on request</p>'
         acts = '<a class="btn btn-acc" href="#quote">Request a quote</a>'
     elif p["online"]:
-        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>Incl. free shipping to the USA and EU</small></p>'
+        pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>Excl. shipping</small></p>'
         acts = f'<button class="btn btn-acc add" type="button"{addattrs(p)}>Add to cart</button><a class="btn btn-line" href="#quote">Request a quote</a>'
     else:
         pr = f'<p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"])}</span><small>Ex works, freight quoted separately</small></p>'
@@ -306,9 +305,6 @@ def product_page(p):
     offer = {"@type": "Offer", "url": canon, "priceCurrency": "USD", "availability": "https://schema.org/InStock",
              "itemCondition": "https://schema.org/NewCondition", "seller": {"@id": BASE + "/#org"}}
     if p["price_usd"] is not None: offer["price"] = f'{p["price_usd"]:.0f}'
-    if p["online"]:
-        offer["shippingDetails"] = {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": "USD"},
-            "shippingDestination": [{"@type": "DefinedRegion", "addressCountry": c} for c in ["US"] + EU]}
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Product", "@id": canon + "#product", "name": p["name"], "sku": p["sku"], "mpn": p["sku"],
          "description": p["short"], "category": p["category"], "brand": {"@type": "Brand", "name": "Huskron"},
@@ -362,7 +358,7 @@ def cat_page(leaf, items):
     prices = [q["price_usd"] for q in items if q["price_usd"]]
     intro = INTRO.get(leaf, f"{leaf} from Huskron, manufactured in Turkey and shipped worldwide.")
     title = f"{leaf} – Prices & Specifications | Huskron"
-    desc = f"{intro} {len(items)} models" + (f" from ${min(prices):,.0f}" if prices else "") + ". Free shipping to the USA and Europe up to $3,000."
+    desc = f"{intro} {len(items)} models" + (f" from ${min(prices):,.0f}" if prices else "") + ". Prices in US dollars, excluding shipping."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": leaf, "url": canon, "description": intro,
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
@@ -376,7 +372,7 @@ def cat_page(leaf, items):
  <div class="head"><div><p class="kicker">{E(top)}</p><h1 id="h1">{E(leaf)}</h1><p>{E(intro)}</p><p class="count">{len(items)} models{f" · from {price_txt(min(prices))}" if prices else ""}</p></div></div>
  {sub}
  <ul class="grid catgrid">{"".join(card(q, depth) for q in items)}</ul>
- <p class="shipnote">Free shipping to the USA and Europe on machines up to $3,000. To order from other countries, please contact us.</p>
+ <p class="shipnote">All machines can be added to the cart. Prices exclude shipping: after your order we send a separate freight quote for your country.</p>
 </div></section>
 """
     out += tail(depth, link("", depth) + "#quote" if MODE == "site" else link("", depth) + "#quote")

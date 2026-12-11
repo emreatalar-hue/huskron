@@ -2,8 +2,11 @@
 """Pre-deploy check for the built site (run after build_all.sh, before every push).
 Exits 1 on any blocking error. Checks: required files, server.js syntax, JSON-LD validity,
 inline script syntax (node --check, one page per template type and language), internal links,
-hreflang targets, sitemap URLs, Docker files, image names vs the photo manifest."""
-import csv, glob, json, os, re, subprocess, sys, tempfile
+hreflang targets, sitemap URLs, Docker files, image names vs the photo manifest.
+Site rules (CLAUDE.md): no free-shipping wording in any of the 7 languages, no zero shipping rate and only
+InStock availability in JSON-LD, every product card has an add-to-cart button, footer "English" link points to
+the English version of the same page, at most one robots meta per page, no duplicate or cut-off <title>."""
+import csv, glob, html, json, os, re, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 errors, warns = [], []
@@ -21,6 +24,42 @@ if node:
 r = subprocess.run([sys.executable, "-c", "import ast,sys;ast.parse(open(sys.argv[1]).read())", os.path.join(ROOT, "deploy/img/fetch_images.py")], capture_output=True, text=True)
 if r.returncode: err("fetch_images.py syntax: " + r.stderr[-300:])
 
+# free-shipping wording, all site languages (rule: no product ships free)
+FREE = re.compile("|".join([
+    r"\bfree[ -](?:shipping|delivery|freight)\b", r"\bships? free\b", r"\b(?:shipping|delivery) is free\b",  # en
+    r"env[ií]os? (?:gratis|gratuitos?)", r"transporte gratuito",                                         # es
+    r"livraisons? (?:gratuites?|offertes?)", r"frais de port (?:offerts|gratuits)", r"port gratuit",     # fr
+    r"spedizion[ei] gratuit[ae]", r"spedizion[ei] gratis", r"trasporto gratuito",                                                 # it
+    r"ücretsiz (?:kargo|nakliye|gönderim|teslimat)", r"(?:kargo|nakliye) ücretsiz", r"kargo bedava", r"bedava kargo",                   # tr
+    r"бесплатн\w* (?:доставк|пересылк)", r"доставк\w* бесплатн",                                       # ru
+    r"شحن مجان", r"الشحن المجان", r"توصيل مجان",                                                       # ar
+]), re.I)
+def ld_walk(o, rel):
+    if isinstance(o, dict):
+        if "availability" in o and o["availability"] != "https://schema.org/InStock":
+            err(f"{rel}: JSON-LD availability is not InStock ({o['availability']})")
+        sr = o.get("shippingRate")
+        if isinstance(sr, dict) and str(sr.get("value", "")).strip() in ("0", "0.0", "0.00"):
+            err(f"{rel}: JSON-LD shippingRate value 0 (free shipping)")
+        for v in o.values(): ld_walk(v, rel)
+    elif isinstance(o, list):
+        for v in o: ld_walk(v, rel)
+# a title must not end in a preposition/conjunction, a dangling dash or an unclosed bracket (cut-off titles)
+TITLE_WEAK = set("""a an and or of for with to the in on by from at as into via
+de del la el los las y e o u con para por en al sin sobre du des le les et ou avec pour sur dans à au aux sans par
+di da dal dei degli delle il lo gli ed su nel della dello alla ad per tra fra senza
+и или для с со в на по от к из до без под при над о об ve ile veya için bir
+و أو مع من في على إلى عن ل""".split())
+def bad_title_end(t):
+    t = re.sub(r"\s*\|\s*Huskron$", "", t).strip()
+    if t.count("(") != t.count(")"): return "unclosed bracket"
+    if re.search(r"[–—\-/,;:(]$", t): return "dangling punctuation"
+    w = t.split()[-1] if t.split() else ""
+    if w.lower() in TITLE_WEAK or w.endswith(("'", "’")): return f"ends with '{w}'"
+    return None
+CARD = re.compile(r'<li class="card"[^>]*>.*?</li>', re.S)
+titles = {}
+
 pages = sorted(glob.glob(os.path.join(SITE, "**", "index.html"), recursive=True))
 exists = lambda p: os.path.isfile(os.path.join(SITE, p.lstrip("/"))) or os.path.isfile(os.path.join(SITE, p.lstrip("/"), "index.html"))
 manifest = {r["file"] for r in csv.DictReader(open(os.path.join(ROOT, "deploy/img/image-manifest.csv"), encoding="utf-8"))}
@@ -29,8 +68,34 @@ for f in pages:
     rel = os.path.relpath(f, SITE)
     h = open(f, encoding="utf-8").read()
     for m in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
-        try: json.loads(m)
+        try: ld_walk(json.loads(m), rel)
         except Exception as e: err(f"{rel}: invalid JSON-LD ({e})")
+    fm = FREE.search(h)
+    if fm: err(f"{rel}: free-shipping wording '{fm.group(0)}'")
+    if len(re.findall(r'<meta name="robots"', h)) > 1: err(f"{rel}: more than one robots meta tag")
+    tm = re.search(r"<title>(.*?)</title>", h, re.S)
+    if tm:
+        titles.setdefault(tm.group(1).strip(), []).append(rel)
+        be = bad_title_end(html.unescape(tm.group(1).strip()))
+        if be: err(f"{rel}: title looks cut off ({be}): {tm.group(1).strip()}")
+    # every product card can be added to the cart
+    is_home = rel in ("index.html",) or re.fullmatch(r"(es|fr|ar|ru|it|tr)/index\.html", rel)
+    for c in CARD.findall(h):
+        if not re.search(r'href="(?:/[a-z]{2})?/products/[^"]+"', c): continue
+        name = (re.search(r"<h3>(?:<a[^>]*>)?([^<]*)", c) or [None, "?"])[1]
+        if 'btn-sm q"' in c: err(f"{rel}: product card '{name}' has a quote-only button")
+        b = re.search(r'<button class="btn [^"]*\badd\b[^"]*"[^>]*>', c)
+        if not b: err(f"{rel}: product card '{name}' has no add-to-cart button")
+        elif is_home and not all(f'{a}="' in b.group(0) for a in ("data-sku", "data-mode", "data-desi")):
+            err(f"{rel}: homepage card '{name}' add button lacks data-sku/data-mode/data-desi")
+    # footer "English" link = English version of this page (non-English pages)
+    lang_ = rel.split(os.sep)[0]
+    if lang_ in ("es", "fr", "ar", "ru", "it", "tr"):
+        fe = re.search(r'<footer class="band">.*?<a href="([^"]*)" hreflang="en"', h, re.S)
+        ae = re.search(r'<link rel="alternate" hreflang="en" href="https://huskron\.com([^"]*)"', h)
+        want = ae.group(1) if ae else "/"
+        if not fe: err(f"{rel}: footer English link missing")
+        elif fe.group(1) != want: err(f"{rel}: footer English link {fe.group(1)} should be {want}")
     if "<title>" not in h or 'name="description"' not in h: err(f"{rel}: missing title or meta description")
     for u in re.findall(r'(?:href|src)="(/[^"#?]*)', h):
         if u.startswith("/images/products/"):
@@ -50,6 +115,31 @@ for f in pages:
         with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as t: t.write(js)
         r = subprocess.run(["node", "--check", t.name], capture_output=True, text=True); os.unlink(t.name)
         if r.returncode: err(f"{rel}: inline script syntax error: {r.stderr.strip().splitlines()[-1] if r.stderr else ''}")
+# WhatsApp: the number must be set and every contact page must link to it
+_wa = re.search(r'^WA_NUMBER\s*=\s*"([^"]*)"', open(os.path.join(ROOT, "pages/build_pages.py"), encoding="utf-8").read(), re.M)
+if not _wa or not re.fullmatch(r"\d{10,15}", _wa.group(1)): err("pages/build_pages.py: WA_NUMBER is empty or invalid")
+else:
+    for _l in ("", "es/", "fr/", "ar/", "ru/", "it/", "tr/"):
+        _f = os.path.join(SITE, _l + "contact/index.html")
+        if os.path.exists(_f) and f'href="https://wa.me/{_wa.group(1)}"' not in open(_f, encoding="utf-8").read():
+            err(f"{_l}contact/index.html: WhatsApp link missing")
+# product titles come from the product name: only bracket groups at the END of the name may be dropped
+TM = os.path.join(ROOT, "dist/title-manifest.json")
+if os.path.exists(TM):
+    for rel, m in json.load(open(TM, encoding="utf-8")).items():
+        t = m["title"]
+        t = t[:-len(" | Huskron")] if t.endswith(" | Huskron") else t
+        if t.endswith(" – " + m["sku"]): t = t[:-len(" – " + m["sku"])]
+        n = m["name"]
+        while n != t and re.search(r"\s\([^()]*\)$", n): n = re.sub(r"\s\([^()]*\)$", "", n).rstrip()
+        if n != t: err(f"{rel}: title is not the product name (only trailing brackets may be dropped): '{m['title']}' vs '{m['name']}'")
+        if not os.path.exists(os.path.join(SITE, rel)): err(f"title manifest: missing page {rel}")
+        else:
+            got = re.search(r"<title>(.*?)</title>", open(os.path.join(SITE, rel), encoding="utf-8").read(4000), re.S)
+            if not got or html.unescape(got.group(1).strip()) != m["title"]: err(f"{rel}: page title differs from the title manifest")
+else: err("dist/title-manifest.json missing (run build_all.sh)")
+dups = {t: v for t, v in titles.items() if len(v) > 1}
+for t, v in list(dups.items())[:20]: err(f"duplicate title '{t}' on {len(v)} pages, e.g. {v[:2]}")
 for u, rel in list(broken.items())[:30]: err(f"broken link {u} (e.g. in {rel})")
 if len(broken) > 30: err(f"... {len(broken) - 30} more broken links")
 sm = open(os.path.join(SITE, "sitemap.xml"), encoding="utf-8").read()
