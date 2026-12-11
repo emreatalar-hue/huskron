@@ -18,13 +18,34 @@ function getMailer() {
     auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS } });
   return mailer;
 }
-const hits = new Map(); // simple limit: 8 form posts per IP per hour
-function limited(ip) { const now = Date.now(), a = (hits.get(ip) || []).filter(t => now - t < 3600e3); a.push(now); hits.set(ip, a); return a.length > 8; }
+// Form rate limit: 8 posts per client IP per hour. Per-IP list holds at most LIMIT timestamps (blocked posts are not
+// recorded); the map is pruned periodically and capped in size.
+const HOUR = 3600e3, LIMIT = 8, MAX_HITS = 10000, hits = new Map();
+function limited(ip) {
+  const now = Date.now(), a = (hits.get(ip) || []).filter(t => now - t < HOUR);
+  const blocked = a.length >= LIMIT;
+  if (!blocked) a.push(now);
+  hits.delete(ip); hits.set(ip, a);                                    // re-insert: Map order = least recently used first
+  while (hits.size > MAX_HITS) hits.delete(hits.keys().next().value);
+  return blocked;
+}
+setInterval(() => { const now = Date.now();
+  for (const [ip, a] of hits) { const b = a.filter(t => now - t < HOUR); b.length ? hits.set(ip, b) : hits.delete(ip); }
+}, 10 * 60e3).unref();
+// Client IP: the reverse proxy (Easypanel/Traefik) appends the address it saw as the last X-Forwarded-For entry.
+// Earlier entries are client-supplied and cannot be trusted. TRUST_PROXY_HOPS = number of trusted proxies (default 1, 0 = none).
+const HOPS = process.env.TRUST_PROXY_HOPS == null ? 1 : Math.max(0, +process.env.TRUST_PROXY_HOPS || 0);
+function clientIp(req) {
+  const xff = String(req.headers["x-forwarded-for"] || "").split(",").map(s => s.trim()).filter(Boolean);
+  const ip = HOPS && xff.length ? xff[Math.max(0, xff.length - HOPS)] : req.socket.remoteAddress;
+  return String(ip || "unknown").slice(0, 64);
+}
 const clean = v => String(v == null ? "" : v).slice(0, 5000).replace(/\r/g, "");
+const oneLine = v => clean(v).replace(/[\r\n\t\x00-\x1f\x7f]+/g, " ").trim();
 const LABEL = { quote: "Quote request", "product-quote": "Product quote request", contact: "Contact request", order: "Order / quote list" };
 
 async function form(req, res) {
-  const ip = (req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim();
+  const ip = clientIp(req);
   let body = "";
   for await (const c of req) { body += c; if (body.length > 100000) return send(res, 413, "{}"); }
   let d; try { d = JSON.parse(body); } catch (e) { return send(res, 400, '{"ok":false}'); }
@@ -40,11 +61,19 @@ async function form(req, res) {
   if (!m) { console.log("[form] SMTP not configured\n" + text); return send(res, 503, '{"ok":false}'); }
   try {
     await m.sendMail({ from: process.env.MAIL_FROM || process.env.SMTP_USER, to: process.env.MAIL_TO || "sales@huskron.com", replyTo: email,
-      subject: `[Huskron] ${kind} – ${clean(d.name || d.company || email).slice(0, 80)} (${clean(d.country)})`, text });
+      subject: `[Huskron] ${kind} – ${oneLine(d.name || d.company || email).slice(0, 80)} (${oneLine(d.country).slice(0, 60)})`, text });
     send(res, 200, '{"ok":true}');
   } catch (e) { console.error("[form] mail error", e.message); send(res, 502, '{"ok":false}'); }
 }
-function send(res, code, body, type = "application/json") { res.writeHead(code, { "Content-Type": type, "Cache-Control": "no-store", ...SEC }); res.end(body); }
+function send(res, code, body, type = "application/json") {
+  if (res.headersSent) return res.end();
+  res.writeHead(code, { "Content-Type": type, "Cache-Control": "no-store", ...SEC }); res.end(body);
+}
+function redirect(res, location) {
+  // only same-site absolute paths ("/x") or our own https origin; never protocol-relative ("//host") or header-breaking values
+  if (!/^(\/(?![\/\\])|https:\/\/[a-z0-9.-]+(:\d+)?\/)[\x21-\x7e]*$/.test(location)) return send(res, 400, "Bad request", "text/plain");
+  res.writeHead(301, { Location: location, ...SEC }); res.end();
+}
 
 function serveFile(req, res, file, code = 200) {
   const ext = path.extname(file).toLowerCase(), type = TYPES[ext] || "application/octet-stream";
@@ -55,29 +84,54 @@ function serveFile(req, res, file, code = 200) {
   res.writeHead(code, h);
   if (req.method === "HEAD") return res.end();
   const s = fs.createReadStream(file);
+  s.on("error", () => res.destroy());
   gz ? s.pipe(zlib.createGzip()).pipe(res) : s.pipe(res);
 }
 
-http.createServer((req, res) => {
-  let u; try { u = new URL(req.url, "http://x"); } catch (e) { return send(res, 400, "Bad request", "text/plain"); }
-  const host = (req.headers.host || "").toLowerCase();
-  if (host.startsWith("www.")) { res.writeHead(301, { Location: "https://" + host.slice(4) + req.url }); return res.end(); }
-  if (u.pathname === "/api/form") return req.method === "POST" ? form(req, res) : send(res, 405, "{}");
+const BAD_CHARS = /[\x00-\x1f\x7f-\uffff\\]/;    // control, non-ASCII and backslash characters in a decoded path
+function handle(req, res) {
+  const raw = String(req.url || "");
+  if (!raw.startsWith("/") || raw.startsWith("//") || BAD_CHARS.test(raw)) return send(res, 400, "Bad request", "text/plain");
+  let u; try { u = new URL(raw, "http://x"); } catch (e) { return send(res, 400, "Bad request", "text/plain"); }
+  const host = String(req.headers.host || "").toLowerCase();
+  if (host.startsWith("www.")) {
+    const bare = host.slice(4);
+    if (!/^[a-z0-9.-]+(:\d+)?$/.test(bare)) return send(res, 400, "Bad request", "text/plain");
+    return redirect(res, "https://" + bare + u.pathname + u.search);
+  }
+  if (u.pathname === "/api/form") return req.method === "POST" ? form(req, res).catch(e => fail(res, e)) : send(res, 405, "{}");
   if (u.pathname === "/healthz") return send(res, 200, "ok", "text/plain");
   if (req.method !== "GET" && req.method !== "HEAD") return send(res, 405, "Method not allowed", "text/plain");
   let p; try { p = decodeURIComponent(u.pathname); } catch (e) { return send(res, 400, "Bad request", "text/plain"); }
-  const file = path.normalize(path.join(ROOT, p));
-  if (!file.startsWith(ROOT)) return send(res, 403, "Forbidden", "text/plain");
+  // reject control/non-ASCII characters, leading "//" and dot segments hidden behind encoded slashes ("%2F..%2F")
+  if (BAD_CHARS.test(p) || p.startsWith("//") || path.posix.normalize(p) !== p) return send(res, 400, "Bad request", "text/plain");
+  const file = path.join(ROOT, p);
+  if (file !== ROOT && !file.startsWith(ROOT + path.sep)) return send(res, 403, "Forbidden", "text/plain");
   fs.stat(file, (err, st) => {
-    if (!err && st.isDirectory()) {
-      if (!p.endsWith("/")) { res.writeHead(301, { Location: p + "/" + u.search }); return res.end(); }
-      const idx = path.join(file, "index.html");
-      return fs.access(idx, e => e ? notFound(req, res) : serveFile(req, res, idx));
-    }
-    if (!err && st.isFile()) return serveFile(req, res, file);
-    notFound(req, res);
+    try {
+      if (!err && st.isDirectory()) {
+        if (!p.endsWith("/")) return redirect(res, u.pathname + "/" + u.search);
+        const idx = path.join(file, "index.html");
+        return fs.access(idx, e => e ? notFound(req, res) : serveFile(req, res, idx));
+      }
+      if (!err && st.isFile()) return serveFile(req, res, file);
+      notFound(req, res);
+    } catch (e) { fail(res, e); }
   });
-}).listen(PORT, () => console.log("huskron on :" + PORT));
+}
+function fail(res, e) {
+  console.error("[http] error", e && e.message);
+  try { if (!res.headersSent) send(res, 500, "Server error", "text/plain"); else res.destroy(); } catch (_) { res.destroy(); }
+}
+const server = http.createServer((req, res) => { try { handle(req, res); } catch (e) { fail(res, e); } });
+server.on("clientError", (e, sock) => { if (sock.writable) sock.end("HTTP/1.1 400 Bad Request\r\nConnection: close\r\n\r\n"); else sock.destroy(); });
+if (require.main === module) {
+  server.listen(PORT, () => console.log("huskron on :" + PORT));
+  // last line of defence: log unexpected errors instead of taking the whole site down
+  process.on("uncaughtException", e => console.error("[uncaught]", e && e.stack || e));
+  process.on("unhandledRejection", e => console.error("[unhandled]", e && e.stack || e));
+}
+module.exports = { limited, hits, LIMIT, MAX_HITS };   // for tools/test_server.js
 
 function notFound(req, res) {
   const f = path.join(ROOT, "404.html");
