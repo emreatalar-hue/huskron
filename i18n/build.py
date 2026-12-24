@@ -137,6 +137,7 @@ def build(lang, mode):
     if lang in ("es", "fr", "it", "ru", "ar"):
         body, k = re.subn(r'<span class="seg" role="group".*?</button></span>', f'<bdi dir="ltr">{"EUR" if money.is_eur(lang) else "USD"}</bdi>', body, flags=re.S)
         assert k == 1, lang
+        if money.is_eur(lang): body = body.replace('M12 3v18M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6', 'M18 6.5A7 7 0 1 0 18 17.5M4 10.5h9M4 13.5h8')
     # ---- language menu and footer links
     sel = "".join(f'<option value="{link(lang, l, mode)}"{" selected" if l == lang else ""}>{l.upper()}</option>' for l in LANGS)
     body = re.sub(r'<select class="lang" id="lang" aria-label="[^"]*">.*?</select>', lambda m: re.sub(r">.*</select>", ">" + sel + "</select>", m.group(0), flags=re.S), body, flags=re.S)

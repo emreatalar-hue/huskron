@@ -33,7 +33,7 @@ PAGES = {
                  "After you send your order, we confirm stock and email you a separate freight quote for your country, with packing. You pay only after you approve the total.",
                  "When your order leaves our plant, we email you the tracking or shipping details."], []),
    ("Payment", ["You can pay by card or by bank transfer. After you send an order request we confirm availability and send a secure payment link or our bank details.",
-                "Prices are listed in US dollars. Euro amounts on the site are converted for information at a fixed rate; the amount on your confirmation is the amount you pay."], []),
+                "Prices are listed in US dollars. Euro amounts on the site are converted for information at the daily European Central Bank reference rate; the amount on your confirmation is the amount you pay."], []),
    ("Duties and taxes", ["Import duties or taxes may apply in your country. We tell you about any amounts we know of before you pay."], []),
   ]),
 "privacy": dict(title="Privacy Policy | Huskron", desc="How Huskron collects, uses and protects personal data from website visitors and customers.",

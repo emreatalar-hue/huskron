@@ -165,7 +165,7 @@ def order(items, leaf=None):
 def endtile(l): return f'<li class="endt"><a href="#quote"><b>{SHELL[l]["need"]}</b><span class="btn btn-line">{E(UI[l]["rq"])}</span></a></li>'
 def card(p, l, idx=0):
     U = UI[l]; c = content(p, l); u = purl(p, l)
-    spec = c["specs"][0][1] if c["specs"] else ""
+    spec = next((b for _, b in c["specs"] if re.search(r"[^\W\d]", b)), "") if c["specs"] else ""   # a bare number says nothing without its label
     if p["price_usd"] is None:   # no list price: request a quote on the product page, never the cart
         buy = f'<p class="price pq">{E(U["pq"])}</p><a class="btn btn-line btn-sm rfq" href="{u}#quote">{E(U["rq"])}</a>'
     elif p["online"]:
