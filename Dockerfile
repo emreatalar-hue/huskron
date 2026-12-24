@@ -25,7 +25,7 @@ ENV NODE_ENV=production PORT=3000 NODE_OPTIONS=--max-old-space-size=256 \
     NPM_CONFIG_UPDATE_NOTIFIER=false NPM_CONFIG_FUND=false NPM_CONFIG_AUDIT=false
 COPY package.json ./
 RUN npm install --omit=dev
-COPY server.js ./
+COPY server.js tr-ip.txt ./
 # pre-deploy checks: server code parses and the site is complete
 RUN node --check server.js
 COPY site ./site

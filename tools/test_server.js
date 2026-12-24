@@ -45,6 +45,19 @@ const check = (ok, msg) => { console.log((ok ? "ok   " : "FAIL ") + msg); if (!o
       check([400, 403, 404].includes(r.status), `GET ${p} -> ${r.status}`);
       check(!r.location || !r.location.startsWith("//"), `GET ${p} Location not protocol-relative (${r.location})`);
     }
+    // Türkiye: English pages -> /tr/, everything else untouched
+    const TR = "78.160.0.1", US = "8.8.8.8", go = (p, h) => raw(port, `GET ${p} HTTP/1.1`, h);
+    for (const [p, h, want, msg] of [
+      ["/", { "X-Forwarded-For": TR }, "/tr/", "TR visitor"], ["/nut-dryers/?a=1", { "X-Forwarded-For": TR }, "/tr/nut-dryers/?a=1", "TR visitor, inner page"],
+      ["/", { "X-Forwarded-For": "2a02:e0::1" }, "/tr/", "TR visitor, IPv6"], ["/", { "X-Forwarded-For": TR, Cookie: "a=b; hk_lang=tr" }, "/tr/", "TR visitor, chose Turkish"],
+      ["/", { "X-Forwarded-For": US }, null, "US visitor"], ["/", { "X-Forwarded-For": `${TR}, ${US}` }, null, "forged first address"],
+      ["/", { "X-Forwarded-For": TR, Cookie: "hk_lang=en" }, null, "TR visitor, chose English"], ["/es/", { "X-Forwarded-For": TR }, null, "TR visitor on Spanish"],
+      ["/tr/", { "X-Forwarded-For": TR }, null, "already Turkish"], ["/", { "X-Forwarded-For": TR, "User-Agent": "Googlebot/2.1" }, null, "crawler"], ["/robots.txt", { "X-Forwarded-For": TR }, null, "file"]]) {
+      const r = await go(p, h); check(r.location === want && r.status === (want ? 302 : 200), `${msg}: ${p} -> ${r.status} ${r.location}`);
+    }
+    const { parseFeed } = require(SERVER);
+    const pf = parseFeed("<item><g:id>A1</g:id><g:price>22410.00 TRY</g:price></item><item><g:id><![CDATA[B 2]]></g:id><g:price>100 TRY</g:price><g:sale_price>90.50 TRY</g:sale_price></item><item><g:id>C</g:id><g:price>5 USD</g:price></item><item><g:id>D</g:id><g:price>0.00 TRY</g:price></item>");
+    check(JSON.stringify(pf) === '{"A1":22410,"B 2":90.5}', "merchant XML parser " + JSON.stringify(pf));
     const www = await raw(port, "GET /es?x=1 HTTP/1.1", { Host: "www.huskron.com" });
     check(www.status === 301 && www.location === "https://huskron.com/es?x=1", `www redirect -> ${www.status} ${www.location}`);
     const dir = await raw(port, "GET /es HTTP/1.1").catch(e => ({ status: 0, err: e.message }));

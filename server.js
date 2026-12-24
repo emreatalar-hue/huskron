@@ -1,6 +1,6 @@
 // Huskron web server: serves the static site in ./site and forwards form requests by e-mail.
 // Env: PORT (3000), SMTP_HOST, SMTP_PORT (587), SMTP_USER, SMTP_PASS, SMTP_SECURE ("true" for port 465), MAIL_TO, MAIL_FROM
-const http = require("http"), fs = require("fs"), path = require("path"), zlib = require("zlib");
+const http = require("http"), fs = require("fs"), net = require("net"), path = require("path"), zlib = require("zlib");
 const ROOT = path.join(__dirname, "site"), PORT = +process.env.PORT || 3000;
 const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8",
   ".json": "application/json", ".xml": "application/xml; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".svg": "image/svg+xml",
@@ -65,6 +65,58 @@ async function form(req, res) {
     send(res, 200, '{"ok":true}');
   } catch (e) { console.error("[form] mail error", e.message); send(res, 502, '{"ok":false}'); }
 }
+// Visitors from Türkiye get the Turkish pages (Emre's rule, 2026-12-24): an English page answers with a 302 to its /tr/ version.
+// Country comes from the client IP (tr-ip.txt, tools/tr_ip.py); no outside service is asked. A language picked in the menu is kept
+// in the hk_lang cookie and always wins. Crawlers, other languages, files and forms are never redirected. If the proxy hides
+// the client address, the small script in the English pages does the same by time zone (tools/tl_pass.py).
+const TR_NET = new net.BlockList();
+try {
+  for (const l of fs.readFileSync(path.join(__dirname, "tr-ip.txt"), "utf8").split("\n")) {
+    const [a, n] = l.trim().split("/"); if (n) TR_NET.addSubnet(a, +n, a.includes(":") ? "ipv6" : "ipv4");
+  }
+} catch (e) { console.error("[tr-ip]", e.message); }
+const plainIp = req => clientIp(req).replace(/^::ffff:/i, "");
+function fromTR(req) { const ip = plainIp(req), v = net.isIP(ip); return v > 0 && TR_NET.check(ip, v === 6 ? "ipv6" : "ipv4"); }
+const BOT = /bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i, OTHER_LANG = /^\/(?:es|fr|ar|ru|it|tr)\//;
+function wantsTurkish(req, p) {
+  if (OTHER_LANG.test(p) || BOT.test(req.headers["user-agent"] || "")) return false;
+  const c = /(?:^|;\s*)hk_lang=([a-z]{2})/.exec(req.headers.cookie || "");
+  return (!c || c[1] === "tr") && fromTR(req);
+}
+
+// TL prices: the kadmec.com merchant XML can only be read from this server's address. It is fetched on request (tools/tl_fiyat.py,
+// three times a day), at most once every 6 hours, or 30 minutes after a failure; visitors never wait for it.
+const TL_FEED = process.env.KADMEC_FEED || "https://kadmec.com/?merchant-xml";
+const tl = { data: null, at: 0, tried: 0, busy: null, err: "" };
+const xmlTag = (i, k) => { const m = new RegExp(`<(?:g:)?${k}>([\\s\\S]*?)</(?:g:)?${k}>`).exec(i); return m ? m[1].replace(/<!\[CDATA\[|\]\]>/g, "").trim() : ""; };
+const amount = v => (/^[0-9.]+/.exec(v.replace(/^TRY\s*/, "")) || [0])[0] * 1 || 0;
+function parseFeed(xml) {
+  const prices = {};
+  for (const m of xml.matchAll(/<item\b[\s\S]*?<\/item>/g)) {
+    const id = xmlTag(m[0], "id"), pr = xmlTag(m[0], "price"), sale = amount(xmlTag(m[0], "sale_price")), p = amount(pr);
+    if (id && p > 0 && /TRY/.test(pr)) prices[id] = sale > 0 && sale < p ? sale : p;
+  }
+  return prices;
+}
+async function tlFetch() {
+  tl.tried = Date.now();
+  try {
+    const r = await fetch(TL_FEED, { headers: { "User-Agent": "huskron-sync/1.0 (+https://huskron.com)" }, signal: AbortSignal.timeout(120e3) });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    if (+r.headers.get("content-length") > 60e6) throw new Error("too large");
+    const parts = []; let size = 0;
+    for await (const c of r.body) { size += c.length; if (size > 60e6) throw new Error("too large"); parts.push(c); }
+    const prices = parseFeed(Buffer.concat(parts).toString("utf8")), n = Object.keys(prices).length;
+    if (n < 100) throw new Error("only " + n + " prices");
+    tl.data = { updated: new Date().toISOString(), count: n, prices }; tl.at = Date.now(); tl.err = "";
+  } catch (e) { tl.err = String(e.message).slice(0, 80); console.error("[tl-fiyat]", tl.err); }
+}
+async function tlPrices(res) {
+  const now = Date.now();
+  if (now - tl.at > 6 * HOUR && now - tl.tried > 30 * 60e3 && !tl.busy) tl.busy = tlFetch().finally(() => { tl.busy = null; });
+  if (tl.busy) await tl.busy;
+  tl.data ? send(res, 200, JSON.stringify(tl.data)) : send(res, 503, JSON.stringify({ ok: false, error: tl.err }));
+}
 function send(res, code, body, type = "application/json") {
   if (res.headersSent) return res.end();
   res.writeHead(code, { "Content-Type": type, "Cache-Control": "no-store", ...SEC }); res.end(body);
@@ -100,6 +152,8 @@ function handle(req, res) {
     return redirect(res, "https://" + bare + u.pathname + u.search);
   }
   if (u.pathname === "/api/form") return req.method === "POST" ? form(req, res).catch(e => fail(res, e)) : send(res, 405, "{}");
+  if (u.pathname === "/api/tl-fiyat") return req.method === "GET" ? tlPrices(res).catch(e => fail(res, e)) : send(res, 405, "{}");
+  if (u.pathname === "/api/ulke") return send(res, 200, JSON.stringify({ tr: fromTR(req), ip: /^(?:10|127|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.|^f[cd]|^::1$|^unknown$/i.test(plainIp(req)) ? "private" : "public" }));
   if (u.pathname === "/healthz") return send(res, 200, "ok", "text/plain");
   if (req.method !== "GET" && req.method !== "HEAD") return send(res, 405, "Method not allowed", "text/plain");
   let p; try { p = decodeURIComponent(u.pathname); } catch (e) { return send(res, 400, "Bad request", "text/plain"); }
@@ -111,8 +165,12 @@ function handle(req, res) {
     try {
       if (!err && st.isDirectory()) {
         if (!p.endsWith("/")) return redirect(res, u.pathname + "/" + u.search);
-        const idx = path.join(file, "index.html");
-        return fs.access(idx, e => e ? notFound(req, res) : serveFile(req, res, idx));
+        const idx = path.join(file, "index.html"), page = () => fs.access(idx, e => e ? notFound(req, res) : serveFile(req, res, idx));
+        if (!wantsTurkish(req, p)) return page();
+        return fs.access(path.join(ROOT, "tr", p, "index.html"), e => {
+          if (e) return page();
+          res.writeHead(302, { Location: "/tr" + u.pathname + u.search, "Cache-Control": "private, no-store", ...SEC }); res.end();
+        });
       }
       if (!err && st.isFile()) return serveFile(req, res, file);
       notFound(req, res);
@@ -131,7 +189,7 @@ if (require.main === module) {
   process.on("uncaughtException", e => console.error("[uncaught]", e && e.stack || e));
   process.on("unhandledRejection", e => console.error("[unhandled]", e && e.stack || e));
 }
-module.exports = { limited, hits, LIMIT, MAX_HITS };   // for tools/test_server.js
+module.exports = { limited, hits, LIMIT, MAX_HITS, parseFeed };   // for tools/test_server.js
 
 function notFound(req, res) {
   const f = path.join(ROOT, "404.html");

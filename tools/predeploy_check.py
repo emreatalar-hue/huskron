@@ -8,7 +8,8 @@ InStock availability in JSON-LD, every product card with a price has an add-to-c
 request-a-quote button, no cart button), no data-usd="0", footer "English" link points to the English version of the
 same page, at most one robots meta per page, no duplicate or cut-off <title>.
 Currency (products/money.py, data/eur_rate.json): the rate file must exist and be valid; ES/FR/IT pages show EUR
-(no static "$" price, JSON-LD priceCurrency EUR), EN/RU/AR/TR JSON-LD priceCurrency USD; every static price equals
+(no static "$" price, JSON-LD priceCurrency EUR), EN/RU/AR JSON-LD priceCurrency USD; TR pages show the TL havale price
+from data/tl_fiyat.json (tools/tl_pass.py): no dollar or euro price, label on every price, product page price = list; every static price equals
 the money helper's value for its data-usd; RATE_EUR in every page equals the rate in data/eur_rate.json."""
 import csv, glob, html, json, os, re, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -34,7 +35,7 @@ def ld_currencies(o, out):
 for f in ["index.html", "sitemap.xml", "robots.txt", "404.html"]:
     if not os.path.exists(os.path.join(SITE, f)): err(f"missing site/{f}")
 DEP = "deploy/" if os.path.exists(os.path.join(ROOT, "deploy/server.js")) else ""   # project layout vs repo layout
-for f in [DEP + "server.js", DEP + "package.json", DEP + "Dockerfile", "deploy/img/fetch_images.py", "deploy/img/image-manifest.csv"]:
+for f in [DEP + "server.js", "tr-ip.txt", DEP + "package.json", DEP + "Dockerfile", "deploy/img/fetch_images.py", "deploy/img/image-manifest.csv"]:
     if not os.path.exists(os.path.join(ROOT, f)): err(f"missing {f}")
 node = subprocess.run(["node", "--version"], capture_output=True).returncode == 0
 if node:
@@ -76,6 +77,9 @@ def bad_title_end(t):
     w = t.split()[-1] if t.split() else ""
     if w.lower() in TITLE_WEAK or w.endswith(("'", "’")): return f"ends with '{w}'"
     return None
+OLDS = json.load(open(os.path.join(ROOT, "products/old_slugs.json")))
+SLUG2SKU = {v: k for k, v in json.load(open(os.path.join(ROOT, "products/url_map.json"))).items()}
+TLP = json.load(open(os.path.join(ROOT, "data/tl_fiyat.json"), encoding="utf-8"))["prices"]
 CARD = re.compile(r'<li class="card"[^>]*>.*?</li>', re.S)
 titles = {}
 
@@ -88,7 +92,7 @@ for f in pages:
     h = open(f, encoding="utf-8").read()
     lang_ = rel.split(os.sep)[0]
     plang = lang_ if lang_ in ("es", "fr", "ar", "ru", "it", "tr") else "en"
-    want_cur = "EUR" if plang in EUR_LANGS else "USD"
+    want_cur = "TRY" if plang == "tr" else "EUR" if plang in EUR_LANGS else "USD"
     for m in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
         try: o = json.loads(m)
         except Exception as e: err(f"{rel}: invalid JSON-LD ({e})"); continue
@@ -103,6 +107,25 @@ for f in pages:
                 err(f"{rel}: static price '{txt}' for data-usd={usd} should be '{money.price_txt(int(usd), plang)}'"); break
         for r_ in set(re.findall(r"RATE_EUR=([0-9.]+)", h)):
             if r_ != money.js_rate(): err(f"{rel}: RATE_EUR={r_} differs from data/eur_rate.json ({money.js_rate()})")
+    if "hk_lang=" not in h: err(f"{rel}: language-choice script missing (tools/tl_pass.py)")
+    if plang == "tr":
+        vis = re.sub(r"<script\b.*?</script>", "", h, flags=re.S)
+        bad = re.search(r"\$\s?\d|\d\s?\$|ABD dolar|data-usd=\"\d+\">|class=\"curnote\"", vis)
+        if bad: err(f"{rel}: dollar price or text '{bad.group(0)}' on a Turkish page")
+        if len(re.findall(r'<p class="price"><small[^>]*>Havale fiyatı</small>', h)) != len(re.findall(r'<p class="price">', h)): err(f"{rel}: price without the 'Havale fiyatı' label")
+        hk = re.search(r"const HKTL=(\{.*?\});", h)
+        if hk:
+            for sl_, v_ in json.loads(hk.group(1)).items():
+                if v_ != TLP.get(SLUG2SKU.get(sl_) or OLDS.get(sl_)): err(f"{rel}: script TL price {sl_}={v_} differs from data/tl_fiyat.json")
+        if rel.replace(os.sep, "/") == "tr/index.html":
+            fs_ = re.findall(r"\['[^'\]]+','[^'\]]*',\d+,'(?:harvest|hull|dry|sort|crack)','[a-z]+',\d,'([a-z0-9-]+)'\]", h); hk_ = json.loads(hk.group(1)) if hk else {}
+            if len(fs_) < 45 or any(x not in hk_ for x in fs_): err(f"{rel}: finder machine without a TL price {[x for x in fs_ if x not in hk_]}")
+            if "M12 3v18M17 7H9.5" in h: err(f"{rel}: dollar icon")
+        pm = re.fullmatch(r"tr/products/([a-z0-9-]+)/index\.html", rel.replace(os.sep, "/"))
+        if pm:
+            v = TLP.get(SLUG2SKU.get(pm.group(1)))
+            got = re.search(r'<div class="pbox"><p class="price">.*?data-tl="([\d.]+)"', h)
+            if got and float(got.group(1)) != v: err(f"{rel}: TL price {got.group(1)} should be {v}")
     if plang in EUR_LANGS:
         sm_ = STATIC_USD.search(re.sub(r"<script\b.*?</script>", "", h, flags=re.S))
         if sm_: err(f"{rel}: static dollar price '{sm_.group(0)}' on a EUR page")

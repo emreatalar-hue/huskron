@@ -14,4 +14,5 @@ python3 products/build_catalog.py
 python3 pages/build_pages.py
 python3 tools/sitemap.py
 cp site_404.html site/404.html
+python3 tools/tl_pass.py
 python3 tools/predeploy_check.py

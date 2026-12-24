@@ -1,13 +1,16 @@
+# Günde üç kez: ayrıca /tr/ sayfalarının TL havale fiyatlarını (kadmec.com XML, tools/tl_fiyat.py) yeniler (2026-12-24).
 # ES/FR/IT sayfalarındaki EUR fiyatlarını her gün ECB referans kuruyla günceller (Emre'nin onayı, 2026-12-11).
 # Akış: tools/eur_rate.py kuru çeker ve data/eur_rate.json'a yazar (kur aynıysa dosyaya dokunmaz; ECB'ye
 # ulaşılamazsa son kur kalır). Kur değiştiyse site yeniden üretilir; build_all.sh sonunda tools/predeploy_check.py
 # çalışır. Derleme ya da ön kontrol düşerse hiçbir şey gönderilmez. Başarılıysa yalnız data/eur_rate.json ve site/
 # main'e gönderilir; Easypanel otomatik dağıtımı yayına alır.
-name: EUR kuru (ECB)
+name: Fiyatlar (EUR kuru ve TL havale)
 
 on:
   schedule:
-    - cron: "20 3 * * *"   # 03:20 UTC = 06:20 İstanbul
+    - cron: "20 3 * * *"    # 06:20 İstanbul
+    - cron: "20 10 * * *"   # 13:20 İstanbul
+    - cron: "20 16 * * *"   # 19:20 İstanbul
   workflow_dispatch:
 
 concurrency:
@@ -32,13 +35,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: ECB kurunu çek
+      - name: ECB kurunu ve TL fiyatlarını çek
         id: kur
         run: |
           python3 tools/eur_rate.py
-          if git diff --quiet -- data/eur_rate.json; then
+          python3 tools/tl_fiyat.py
+          if git diff --quiet -- data/eur_rate.json data/tl_fiyat.json; then
             echo "degisti=0" >> "$GITHUB_OUTPUT"
-            echo "Kur değişmedi; yapılacak bir şey yok."
+            echo "Kur ve TL fiyatları değişmedi; yapılacak bir şey yok."
           else
             echo "degisti=1" >> "$GITHUB_OUTPUT"
           fi
@@ -62,11 +66,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/eur_rate.json site
+          git add -- data/eur_rate.json data/tl_fiyat.json site
           if git diff --cached --quiet; then
             echo "Gönderilecek değişiklik yok."
             exit 0
           fi
           OZET=$(python3 -c "import json;d=json.load(open('data/eur_rate.json'));print(f\"1 EUR = {d['usd_per_eur']} USD, 1 USD = {d['eur_per_usd']} EUR ({d['date']})\")")
-          git commit -m "EUR kuru güncellendi: $OZET" -m "ECB günlük referans kuruyla ES/FR/IT sayfalarındaki EUR fiyatları, JSON-LD ve RATE_EUR yeniden üretildi (eur-kur.yml, ön kontrol geçti)."
+          if git diff --cached --quiet -- data/tl_fiyat.json; then TL="TL fiyatları aynı"; else TL="TL havale fiyatları yenilendi"; fi
+          git commit -m "Fiyatlar güncellendi: $OZET; $TL" -m "ECB kuruyla ES/FR/IT EUR fiyatları, kadmec.com XML'inden /tr/ havale fiyatları yeniden üretildi (ön kontrol geçti)."
           git push origin HEAD:main
