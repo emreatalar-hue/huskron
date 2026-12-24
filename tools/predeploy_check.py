@@ -37,6 +37,13 @@ for f in ["index.html", "sitemap.xml", "robots.txt", "404.html"]:
 DEP = "deploy/" if os.path.exists(os.path.join(ROOT, "deploy/server.js")) else ""   # project layout vs repo layout
 for f in [DEP + "server.js", "tr-ip.txt", DEP + "package.json", DEP + "Dockerfile", "deploy/img/fetch_images.py", "deploy/img/image-manifest.csv"]:
     if not os.path.exists(os.path.join(ROOT, f)): err(f"missing {f}")
+# every file the Dockerfile copies from the repository must pass the .dockerignore allow-list, or the build stops
+_di = [l.strip() for l in open(os.path.join(ROOT, ".dockerignore")) if l.strip() and not l.startswith("#")]
+if "*" in _di:
+    for l in open(os.path.join(ROOT, "Dockerfile"), encoding="utf-8"):
+        if l.startswith("COPY ") and "--from=" not in l:
+            for src in l.split()[1:-1]:
+                if "!" + src.strip("/") not in [x.rstrip("/") for x in _di]: err(f"Dockerfile copies {src}, but .dockerignore leaves it out")
 node = subprocess.run(["node", "--version"], capture_output=True).returncode == 0
 if node:
     r = subprocess.run(["node", "--check", os.path.join(ROOT, DEP + "server.js")], capture_output=True, text=True)
