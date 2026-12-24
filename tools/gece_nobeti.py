@@ -141,7 +141,10 @@ def ekran(R, sayfalar, cikti):
         const r=e.getBoundingClientRect();
         if(r.width<2||r.height<2||r.left>=W||r.right<=0||(r.right<=W+2&&r.left>=-2)||elenir(e))continue;
         k.push(e.tagName+'.'+String(e.getAttribute('class')||'').slice(0,50)+' ['+Math.round(r.left)+'..'+Math.round(r.right)+'] '+(e.innerText||'').trim().slice(0,40));if(k.length>3)break}
-      return {tasma:document.documentElement.scrollWidth-W,k,
+      const kok=getComputedStyle(document.documentElement).overflowX,govde=getComputedStyle(document.body).overflowX,gizli=v=>v==='hidden'||v==='clip';
+      // Kök kaydırma gizliyse scrollWidth ekran dışındaki menüleri de sayar; ziyaretçi taşma görmez.
+      const kapali=gizli(kok)||(kok==='visible'&&gizli(govde));
+      return {tasma:kapali?0:document.documentElement.scrollWidth-W,k,
         gorsel:[...document.images].filter(i=>i.complete&&!i.naturalWidth&&i.getAttribute('src')&&i.getBoundingClientRect().width>1).map(i=>i.currentSrc||i.src).slice(0,5)}}"""
     KAYDIR = """async()=>{const t=Date.now();for(let y=0;y<document.documentElement.scrollHeight&&Date.now()-t<15000;y+=innerHeight*0.8){
       scrollTo({top:y,behavior:'instant'});await new Promise(r=>setTimeout(r,120))}await new Promise(r=>setTimeout(r,1200));scrollTo({top:0,behavior:'instant'});await new Promise(r=>setTimeout(r,200))}"""
