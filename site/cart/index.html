@@ -52,7 +52,7 @@ h2{font-size:clamp(46px,6.4vw,104px)}h3{font-size:26px}
 p,ul,ol,dl,dd,figure{margin:0}a{color:inherit}button{font:inherit}img{max-width:100%}
 .lc{text-transform:none}
 h2 .sub{display:block;font:600 clamp(19px,1.8vw,26px)/1.35 var(--b);text-transform:none;letter-spacing:0;margin-top:14px;color:var(--acc);max-width:36em}
-.wrap{max-width:1560px;margin:0 auto}
+.wrap{max-width:none}
 .band{padding:clamp(56px,7vw,112px) var(--px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:8px 26px;border-radius:0;font:600 17px/1.2 var(--b);text-align:center;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s}
 .btn-acc{background:var(--acc);color:#0D0C0B}.btn-acc:hover{background:#FFBE45}
@@ -107,7 +107,7 @@ body:has(.hx) header{margin-bottom:calc(-1*var(--hh))}
 .strip ul{list-style:none;margin:0;padding:0 var(--px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 32px;font:600 16px/1.3 var(--b)}
 .strip li{display:flex;align-items:center;gap:10px;padding:14px 0;min-height:60px}.strip svg{flex:none;width:22px;height:22px;stroke:var(--acc)}
 .strip .seg{display:inline-flex;border:1px solid #6B665E}
-.strip .seg button{border:0;background:transparent;color:var(--ink);font:600 14px var(--b);min-height:34px;min-width:48px;padding:0 10px;cursor:pointer}
+.strip .seg button{border:0;background:transparent;color:var(--ink);font:600 14px var(--b);min-height:42px;min-width:50px;padding:0 10px;cursor:pointer}
 .strip .seg button[aria-pressed=true]{background:var(--acc);color:#0D0C0B}
 .hx.cat::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BB3 42%,#0D0C0B4D 76%,#0D0C0B99 100%),linear-gradient(90deg,#0D0C0B8C 0%,#0D0C0B00 62%)}[dir=rtl] .hx.cat::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BB3 42%,#0D0C0B4D 76%,#0D0C0B99 100%),linear-gradient(270deg,#0D0C0B8C 0%,#0D0C0B00 62%)}
 @media(max-width:700px){.hero{min-height:calc(100svh - 72px)}.hero h1 .big{font-size:min(var(--hsm,21vw),24svh)}.hero h1 .sub{margin-top:18px}.hero .in{padding-bottom:22px}.hero .row{gap:16px;margin-top:10px}.cta{width:100%;gap:8px}.cta .btn{flex:1 1 150px;padding:6px 10px;font-size:16px}}
@@ -175,13 +175,13 @@ fieldset{border:0;margin:0;padding:0}
 .stage{position:relative;flex:1 1 0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;padding:26px;background:#1E1B18;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
 .stage:hover,.stage:focus-visible{flex-grow:1.7}.stage:focus-visible{outline-offset:-6px}
 .stage>:not(.cov,.sh,.mc){position:relative;z-index:1}
-.stage>.sh{position:absolute;inset:0;background:linear-gradient(0deg,#0D0C0BF2 0%,#0D0C0BC4 38%,#0D0C0B00 78%)}
+.stage>.sh{position:absolute;inset:0;background:linear-gradient(0deg,#0D0C0BF2 0%,#0D0C0BD6 46%,#0D0C0B00 82%)}
 .stage>.mc{position:absolute;inset-inline:0;top:0;height:56%;width:100%;padding:26px 18px 0;object-fit:contain}
 .stage .n{font:900 clamp(34px,3.5vw,58px)/1 var(--d);text-transform:uppercase;display:block;order:0}.stage .n i{font-style:normal;color:var(--acc);display:block;font-size:.62em;margin-bottom:4px}
 .stage h3{font:600 17px/1.35 var(--b);text-transform:none;margin-top:10px;text-wrap:wrap}.stage p{font-size:16px;line-height:1.4;color:#CFCAC0;margin-top:6px}
 .stage em{font:800 28px/1.1 var(--d);font-style:normal;color:var(--acc);margin-top:12px}
 .stage.am{background:var(--acc);color:#0D0C0B}.stage.am .n i,.stage.am em{color:#0D0C0B}.stage.am p{color:#2B1D03}
-@media(max-width:1100px){.stages{flex-direction:column;height:auto}.stage{flex:none;min-height:300px}.stage>.mc{inset-inline:auto 12px;top:12px;height:calc(100% - 24px);width:42%;padding:0}.stage:has(.mc)>:not(.mc){max-width:54%}}
+@media(max-width:1100px){.stages{flex-direction:column;height:auto}.stage{flex:none;min-height:320px}.stage>.sh{background:linear-gradient(0deg,#0D0C0BF2 0%,#0D0C0BD9 62%,#0D0C0B40 100%)}.stage>.mc{inset-inline:auto 12px;top:12px;height:calc(100% - 24px);width:42%;padding:0}.stage:has(.mc)>:not(.mc){max-width:54%}}
 /* size guide */
 .sizes{margin-top:40px;border-top:2px solid var(--line)}
 .sz{display:grid;grid-template-columns:minmax(200px,270px) minmax(0,1fr) 130px 130px;gap:24px;align-items:center;text-decoration:none;padding:14px 0;border-bottom:2px solid var(--line)}
@@ -199,7 +199,7 @@ fieldset{border:0;margin:0;padding:0}
 .plant{position:relative;padding:0;background:var(--dark)}
 .plant .hallp{position:relative;min-height:min(820px,92svh);display:flex;align-items:flex-end;overflow:hidden}
 .plant .hallp::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0D0C0B 0%,#0D0C0B99 45%,#0D0C0B00 80%)}
-.plant .hallp .head{position:relative;z-index:1;padding:120px var(--px) 48px;width:100%}.plant h2{font-size:clamp(54px,8.6vw,142px);max-width:9.5em}.plant .head p:not(.kicker){color:#DAD5CB;font-size:20px}
+.plant .hallp .head{position:relative;z-index:1;padding:130px var(--px) 48px;width:100%;background:linear-gradient(0deg,#0D0C0B 0%,#0D0C0BD1 calc(100% - 120px),#0D0C0B00 100%)}.plant h2{font-size:clamp(54px,8.6vw,142px);max-width:9.5em}.plant .head p:not(.kicker){color:#DAD5CB;font-size:20px}
 .flow{list-style:none;margin:0;padding:0 var(--px);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 24px;counter-reset:f}
 .flow li{counter-increment:f;border-top:2px solid var(--acc);padding:18px 0 8px}
 .flow li::before{content:counter(f);font:900 64px/.9 var(--d);color:var(--ink)}
@@ -222,7 +222,7 @@ fieldset{border:0;margin:0;padding:0}
 form{background:var(--dark);color:var(--ink);padding:clamp(20px,3vw,44px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:end}
 label{display:flex;flex-direction:column;gap:7px;font:600 16px/1.3 var(--b)}.full{grid-column:1/-1}
 input,select,textarea{font:500 17px var(--b);color:var(--ink);background:#1E1B18;border:1px solid #6B665E;border-radius:0;min-height:52px;padding:10px 14px;width:100%}
-input::placeholder,textarea::placeholder{color:#A39D92;opacity:1}
+input{text-overflow:ellipsis}input::placeholder,textarea::placeholder{text-overflow:ellipsis;color:#A39D92;opacity:1}
 textarea{min-height:120px;resize:vertical}.ok{grid-column:1/-1;background:#2A2622;border-inline-start:4px solid var(--acc);padding:14px 16px}
 @media(max-width:960px){.qf{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
 /* questions */
@@ -232,9 +232,10 @@ details.q,.faq details{border-top:2px solid var(--line)}.faq details:last-child{
 .faq p{color:#CFCAC0;padding-bottom:24px;max-width:50em}
 footer{background:var(--dark);color:var(--dmute);font-size:17px;border-top:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:1.5fr repeat(3,minmax(0,1fr));gap:36px}
+[dir=rtl] footer .wm{justify-content:flex-end}
 footer h2{font:600 17px var(--b);text-transform:none;color:var(--ink);margin-bottom:10px}
 footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;align-items:center;min-height:40px}footer a{text-decoration:none}footer a:hover{color:var(--acc)}
-.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:16px}.legal a{display:inline-block;padding:8px 0}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:16px}.legal span+span{display:flex;flex-wrap:wrap;gap:0 24px}.legal a{display:inline-block;padding:8px 0}
 @media(max-width:1000px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.ft>div:first-child{grid-column:1/-1}}
 .mbar{display:none}
 @media(max-width:700px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:7;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--dark);border-top:1px solid var(--line)}.mbar .btn{flex:1;min-height:50px;padding:6px 10px;font-size:16px}body:has(.mbar){padding-bottom:72px}.mbar .price{flex:none;align-self:center;font-size:30px;padding-inline:4px 8px}.mbar .price small{font-size:13px;margin:0 0 2px}}
@@ -250,20 +251,20 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
 /* information pages + cart (foundry design) */
 .crumbs{font:500 16px/1.4 var(--b);color:#DAD5CB}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 8px}
-.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li+li::before{content:"/";margin-inline-end:8px;color:#A39D92}
+.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li:not(:last-child)::after{content:"/";margin-inline-start:8px;color:#A39D92}
 .crumbs a{text-decoration:none;padding:4px 0}.crumbs a:hover{color:var(--acc);text-decoration:underline}
 .hx.info h1{font-size:min(var(--ts,11vw),150px);line-height:.98;margin-top:8px;max-width:11em;text-wrap:balance}
 .hx.info .kicker{margin:16px 0 0}.hx.info .lead{max-width:42em;margin-top:22px;font-size:21px;color:#E4DFD5}
 .hx.info.pic{min-height:clamp(420px,66svh,640px)}
 .hx.info.pic::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BCC 45%,#0D0C0B80 80%,#0D0C0BB3 100%)}
-[dir=rtl] .hx.info h1{line-height:1.25}
+html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.info h1{line-height:1.13}[dir=rtl] .hx.info h1{line-height:1.25}@media(max-width:700px){.crumbs li{min-height:40px}.crumbs a{padding:9px 0}}
 .pg{padding:clamp(32px,4vw,64px) var(--px) clamp(56px,7vw,104px)}
 .doc>section{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px clamp(32px,5vw,96px);border-top:2px solid var(--line);padding:clamp(28px,3vw,48px) 0}
 .doc h2{font-size:clamp(34px,3.6vw,58px)}.doc p{color:#DAD5CB;max-width:42em}.doc p+p,.doc p+ul,.doc ul+p{margin-top:14px}
 .doc ul{list-style:none;padding:0;max-width:42em}.doc li{display:flex;gap:12px;padding:5px 0;color:#DAD5CB}.doc li::before{content:"";flex:none;width:9px;height:9px;margin-top:10px;background:var(--acc)}
 .cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
 .cbox{background:#1E1B18;padding:clamp(24px,2.6vw,40px);display:flex;flex-direction:column;gap:14px}
-.cbox h2{font-size:clamp(38px,3.6vw,56px)}.cbox p{color:#CFCAC0}.cbox .big{font:600 22px/1.3 var(--b);color:var(--acc);text-underline-offset:5px;overflow-wrap:anywhere}
+.cbox h2{font-size:clamp(38px,3.6vw,56px)}.cbox p{color:#CFCAC0}.cbox .big{font:600 22px/1.3 var(--b);color:var(--acc);text-underline-offset:5px;overflow-wrap:anywhere;padding:7px 0}
 .cbox .btn{align-self:flex-start;margin-top:auto}.cbox#whatsapp{background:var(--acc);color:#0D0C0B}.cbox#whatsapp p{color:#2B1D03}.cbox#whatsapp .btn{background:#0D0C0B;color:#F4F1EA}
 .ctab{width:100%;border-collapse:collapse}
 .ctab th,.ctab td{padding:18px 12px 18px 0;text-align:start;border-bottom:2px solid var(--line);vertical-align:middle}
@@ -281,6 +282,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
 @media(max-width:1000px){.howto{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.howto{grid-template-columns:minmax(0,1fr)}}
 .howto li{counter-increment:h;background:#1E1B18;padding:20px 22px;font-size:17px;line-height:1.4}.howto li::before{content:counter(h);display:block;font:900 54px/1 var(--d);color:var(--acc);margin-bottom:6px}
 .cart-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,4vw,72px);align-items:start}
+#ook{font-size:20px;padding:22px 24px;grid-column:1/-1;order:-1}
 #cart>.lead{font-size:22px}
 #oform{grid-template-columns:minmax(0,1fr);background:#191613;border-top:6px solid var(--acc)}
 #oform h2{font-size:clamp(34px,3.2vw,50px)}#oform>p{color:#CFCAC0}
@@ -312,7 +314,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
 </header>
 <main id="main">
 <section class="hx info" aria-labelledby="h1" style="--ts:max(11.0vw,40px)"><div class="in"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Your cart</li></ol></nav><p class="kicker">Cart</p><h1 id="h1">Your cart</h1></div></section>
-<section class="pg"><ol class="howto" aria-label="How to order"><li>Add the machines you need to your cart.</li><li>Send the order with your country and delivery address.</li><li>We confirm stock and send a separate freight quote for your country.</li><li>You approve, pay by card or bank transfer, and we dispatch from our plant.</li></ol><div class="cart-wrap"><div id="cart" data-t="{&quot;empty&quot;: &quot;Your cart is empty.&quot;, &quot;browse&quot;: &quot;Browse machines&quot;, &quot;item&quot;: &quot;Machine&quot;, &quot;qty&quot;: &quot;Qty&quot;, &quot;price&quot;: &quot;Price&quot;, &quot;total&quot;: &quot;Total&quot;, &quot;remove&quot;: &quot;Remove&quot;, &quot;ship&quot;: &quot;Shipping is not included; we send the freight quote after your order.&quot;, &quot;order&quot;: &quot;Online order&quot;, &quot;quote&quot;: &quot;Quote list&quot;, &quot;qnote&quot;: &quot;Shipping not included. We send a firm price with packing and freight to your country.&quot;, &quot;ship_h&quot;: &quot;Shipping&quot;, &quot;shipp&quot;: &quot;Quoted separately after your order&quot;, &quot;sub&quot;: &quot;Subtotal&quot;, &quot;csel&quot;: &quot;Select your country&quot;, &quot;sent&quot;: &quot;Thank you. Your order request has been sent; we will confirm it by email within one working day.&quot;, &quot;preview&quot;: &quot;Preview only: on huskron.com this sends your order request to the sales team.&quot;, &quot;home&quot;: &quot;/#shop&quot;}"></div><form id="oform" novalidate hidden><h2>Send your order</h2><p>We confirm availability and send a separate freight quote for your country. Nothing is charged before you approve the total.</p><label>Full name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Phone<input type="tel" name="phone" autocomplete="tel"></label><label>Country<select name="country" autocomplete="country" required></select></label><label>Delivery address<textarea name="address" autocomplete="street-address" required></textarea></label><label>Notes<textarea name="note"></textarea></label><input type="hidden" name="items" id="oitems"><button class="btn btn-acc" type="submit">Send order</button><p class="ok" id="ook" role="status" hidden></p></form></div></section>
+<section class="pg"><ol class="howto" aria-label="How to order"><li>Add the machines you need to your cart.</li><li>Send the order with your country and delivery address.</li><li>We confirm stock and send a separate freight quote for your country.</li><li>You approve, pay by card or bank transfer, and we dispatch from our plant.</li></ol><div class="cart-wrap"><div id="cart" data-t="{&quot;empty&quot;: &quot;Your cart is empty.&quot;, &quot;browse&quot;: &quot;Browse machines&quot;, &quot;item&quot;: &quot;Machine&quot;, &quot;qty&quot;: &quot;Qty&quot;, &quot;price&quot;: &quot;Price&quot;, &quot;total&quot;: &quot;Total&quot;, &quot;remove&quot;: &quot;Remove&quot;, &quot;ship&quot;: &quot;Shipping is not included; we send the freight quote after your order.&quot;, &quot;order&quot;: &quot;Online order&quot;, &quot;quote&quot;: &quot;Quote list&quot;, &quot;qnote&quot;: &quot;Shipping not included. We send a firm price with packing and freight to your country.&quot;, &quot;ship_h&quot;: &quot;Shipping&quot;, &quot;shipp&quot;: &quot;Quoted separately after your order&quot;, &quot;sub&quot;: &quot;Subtotal&quot;, &quot;csel&quot;: &quot;Select your country&quot;, &quot;sent&quot;: &quot;Thank you. Your order request has been sent; we will confirm it by email within one working day.&quot;, &quot;preview&quot;: &quot;Preview only: on huskron.com this sends your order request to the sales team.&quot;, &quot;home&quot;: &quot;/#shop&quot;}"></div><p class="ok" id="ook" role="status" hidden></p><form id="oform" novalidate hidden><h2>Send your order</h2><p>We confirm availability and send a separate freight quote for your country. Nothing is charged before you approve the total.</p><label>Full name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Phone<input type="tel" name="phone" autocomplete="tel"></label><label>Country<select name="country" autocomplete="country" required></select></label><label>Delivery address<textarea name="address" autocomplete="street-address" required></textarea></label><label>Notes<textarea name="note"></textarea></label><input type="hidden" name="items" id="oitems"><button class="btn btn-acc" type="submit">Send order</button></form></div></section>
 </main>
 <footer class="band">
  <div class="wrap">
@@ -323,7 +325,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
    <div><h2>Company</h2><ul><li><a href="/processing-plants/">Processing plants</a></li><li><a href="/about/">About us</a></li><li><a href="/shipping/">Shipping &amp; payment</a></li><li><a href="/contact/">Contact</a></li></ul></div>
    <div><h2>Language</h2><ul><li><a href="/cart/" hreflang="en" lang="en">English</a></li><li><a href="/es/cart/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/cart/" hreflang="fr" lang="fr">Français</a></li><li><a href="/ar/cart/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="/ru/cart/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/it/cart/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/cart/" hreflang="tr" lang="tr">Türkçe</a></li></ul></div>
   </div>
-  <div class="legal"><span>© 2026 Huskron</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms of sale</a> · <a href="#" id="ck-open">Cookie settings</a></span></div>
+  <div class="legal"><span>© 2026 Huskron</span><span><a href="/privacy/">Privacy</a> <a href="/terms/">Terms of sale</a> <a href="#" id="ck-open">Cookie settings</a></span></div>
  </div>
 </footer>
 <div class="ck" id="ck" role="dialog" aria-label="Cookie consent" hidden>
@@ -347,9 +349,9 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
  const RATE_EUR=0.9365,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
- let CUR='';try{CUR=localStorage.getItem('hk-cur')||''}catch(e){}
+ let CUR='';try{CUR=document.documentElement.lang==='en'&&localStorage.getItem('hk-cur')||''}catch(e){}
  if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(r)?'EUR':'USD'))}
- const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v)}};
+ const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return (s=>document.documentElement.lang==='ar'?'\u2066'+s.replace(/\u200f/g,'')+'\u2069':s)(new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v)))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v)}};
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const ck=document.getElementById('ck');let cs='';try{cs=localStorage.getItem('hk-consent')||''}catch(e){}
  const setC=v=>{try{localStorage.setItem('hk-consent',v)}catch(e){}gtag('consent','update',{analytics_storage:v==='grant'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});ck.hidden=true};
@@ -391,7 +393,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
    if(b.dataset.r!==undefined){it.splice(+b.dataset.r,1)}else if(b.dataset.k!==undefined){const x=it[+b.dataset.k];x.qty=Math.max(1,x.qty+(+b.dataset.d))}save(it);draw()});
   draw();
   const of=document.getElementById('oform'),ook=document.getElementById('ook');
-  of.addEventListener('submit',e=>{e.preventDefault();if(!of.checkValidity()){of.reportValidity();return}if(hkLive)return hkSend(of,'order',ook,()=>{save([]);draw()},T.sent);ook.hidden=false;ook.textContent=T.preview});
+  of.addEventListener('submit',e=>{e.preventDefault();if(!of.checkValidity()){of.reportValidity();return}if(hkLive)return hkSend(of,'order',ook,()=>{save([]);draw();ook.scrollIntoView({block:'center'})},T.sent);ook.hidden=false;ook.textContent=T.preview});
  }
 }
 </script>

@@ -20,10 +20,13 @@ URL = json.load(open(os.path.join(ROOT, "products/url_map.json")))
 SRC = {r["SKU"]: r["Images"].split(",")[0].strip() for r in csv.DictReader(open(os.path.join(ROOT, "data/huskron-products-en.csv"), encoding="utf-8"))}
 TR = {l: ({} if l == "en" else load_tr(l)) for l in LANGS}
 SHIP = json.load(open(os.path.join(ROOT, "products/ship.json"), encoding="utf-8"))
+# photos listed in the manifest that kadmec.com no longer serves (checked 2026-12-24)
+GONE = {"multicracker50-conical-professional-walnut-almond-hazelnut-apricot-2.webp"} | {f"c10-pro-disc-system-electric-walnut-almond-hazelnut-cracker-{i}.webp" for i in (2, 3, 4)}
 for p in P:
     p["leaf"] = p["category"].split(" > ")[-1]; p["top"] = p["category"].split(" > ")[0]
     p["cat_slug"] = slugify(p["leaf"]); p["url_slug"] = URL[p["sku"]]
     p["ship"] = SHIP[p["sku"]]
+    p["images"] = [im for im in p["images"] if os.path.basename(im["file"]) not in GONE] or p["images"]
     k = {"C3": 1, "C3A": 3}.get(p["sku"])   # first photo without the Turkish text box
     if k: p["images"].insert(0, p["images"].pop(k))
     p["online"] = p["ship"]["mode"] == "order"
@@ -155,7 +158,7 @@ DKSIZE = dk.SIZE
 PARTS = {"YC301AUC2", "YC301AUC4", "NANO1", "APT1", "NANO2", "NANOKB2", "NANO3", "XN1", "cikcik", "HMA100K", "HMA100", "X75S", "X75L", "KDM300EKO", "KDM505T", "KDM300", "ROCKET1", "ROCKET1B", "MGF1", "GMG1x"}
 PART_CATS = {"Spare Parts & Accessories", "Trimmer Heads & Accessories", "Harvest Spare Parts"}
 LEAD = {"Weed Sprayers": ["SPD2", "NANO600", "SPD1", "NANOM2"]}   # shown first; then price order, attachments and parts last
-def part(p): return p["sku"] in PARTS or p["leaf"] in PART_CATS
+def part(p): return p["sku"] in PARTS or p["leaf"] in PART_CATS or (p["leaf"] == "Inter-row Cultivators" and "Compatible" in p["name"])
 def order(items, leaf=None):
     ld = LEAD.get(leaf, [])
     return sorted(items, key=lambda q: (ld.index(q["sku"]) if q["sku"] in ld else 99, part(q), q["price_usd"] is None, q["price_usd"] or 0))
@@ -198,7 +201,7 @@ def val(b, l="en"):
     else: return ltr_(b, l)
     return s + (f' <span class="nt">{E(note[:1].upper() + note[1:])}</span>' if note else "")
 
-def cover(name, alt="", sizes="100vw", hi=False):
+def cover(name, alt="", sizes="(max-width:700px) 60vw, 100vw", hi=False):
     """Background photo: dk:<scene> from /images/dk (two sizes) or a product photo file."""
     pr = ' fetchpriority="high"' if hi else ' loading="lazy"'
     if name.startswith("dk:"):
@@ -213,7 +216,10 @@ def product_page(p, l):
     cut = dk.CUT.get(p["sku"])
     main = imgtag(imgs[0]["file"], SRC.get(p["sku"]), alt(0), 800, 600, False)
     if cut: main = f'<img class="cut" src="/images/dk/c-{cut[0]}.webp" alt="{E(alt(0))}" width="{DKSIZE[cut[0]][0]}" height="{DKSIZE[cut[0]][1]}" fetchpriority="high">'
-    ghost = dk.BIG.get(p["sku"], p["sku"]); gs = min(22, 51 / (len(ghost) * .44)); gm = min(34, 90 / (len(ghost) * .44))
+    ghost = dk.BIG.get(p["sku"], p["sku"])
+    if l == "ru": ghost = ghost.replace(" L", " л")
+    elif l == "ar": ghost = ghost.replace(" L", "")
+    gw = dk.width(ghost.replace("л", "L"), l); gs = min(22, 47.5 / gw); gm = min(34, 88 / gw)   # photo column on desktop, full width on phones
     shots = [im["file"] for im in imgs[1:] if os.path.basename(im["file"]) in SCENES][:3]
     prow = (f'<section class="prow{" p2" if len(shots) == 2 else ""}" aria-label="{E(dk.PAGE[l]["photos"])}">'
             + "".join(f'<img src="{E(s)}" alt="{E(c["name"])}" width="800" height="800" loading="lazy" onerror="this.remove()">' for s in shots) + "</section>") if len(shots) > 1 else ""
@@ -262,9 +268,9 @@ def product_page(p, l):
               + (f'<li><a href="{curl(p["leaf"], l)}">{E(catname(p["leaf"], l))}</a></li>' if cat_has(p["leaf"], l) else "")
               + f'<li aria-current="page">{E(p["sku"])}</li></ol></nav>')
     body = f"""<main id="main">
-<section class="ph0" aria-labelledby="h1">
+<section class="ph0{"" if cut else " flat"}" aria-labelledby="h1" style="--gs:{gs:.1f}vw;--gm:{gm:.1f}vw">
  {crumbs}
- <p class="ghost" lang="en" aria-hidden="true" style="--gs:{gs:.1f}vw;--gm:{gm:.1f}vw">{E(ghost)}</p>
+ <p class="ghost" lang="en" aria-hidden="true">{E(ghost)}</p>
  <div class="pd">
  <div class="gal"><figure class="ph" id="gm" data-sku="{E(p['sku'])}">{main}</figure>{thumbs}</div>
  <div class="bb">
@@ -272,7 +278,7 @@ def product_page(p, l):
   <div class="model"><span>{E(U['model'])} {E(p['sku'])}</span><span class="stock">{E(U['stock'])}</span><span>{E(U['made'])}</span></div>
   <p class="sd">{E(c['short'])}</p>
   <div class="pbox">{pr}</div>
-  {sh['curnote']}
+  {sh['curnote'] if p['price_usd'] is not None else ''}
   <div class="acts">{acts}</div>
   {ship}
   {'<dl class="facts">' + facts + '</dl>' if facts else ''}

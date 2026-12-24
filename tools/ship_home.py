@@ -77,6 +77,9 @@ for lang in UI:
     inj = f"<script>const HKS={json.dumps(HKS, separators=(',', ':'))},HKQ={json.dumps(U['add_q'], ensure_ascii=False)},PFX={json.dumps(pfx)};</script>\n<script>\n{{"
     assert "<script>\n{\nconst HKM=" in h, lang
     h = h.replace("<script>\n{\nconst HKM=", inj + "\nconst HKM=", 1)
+    if lang != "en":   # finder results open (and put in the cart) the page of this language
+        for a in ("href=\"/products/'+esc(m[6])", "data-url=\"/products/'+esc(m[6])"):
+            assert a in h, (lang, a); h = h.replace(a, a.replace("/products/", pfx))
     open(f, "w", encoding="utf-8").write(h)
     print(lang, "cards/finder/cart patched:", n1, n2, n3, "HKS" in h)
 

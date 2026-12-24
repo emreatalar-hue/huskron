@@ -17,7 +17,7 @@ def tl(v):
 SLUG = re.compile(r"/tr/products/([a-z0-9-]+)/")
 PV = re.compile(r'<span class="((?:pr )?pv)" data-usd="\d+">[^<]*</span>')
 PV_NOTE = re.compile(PV.pattern + r"(<small>KDV dahil, kargo hariç</small>)?")
-FMT = ("const TLF=n=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n)+' TL',"
+FMT = ("const TLF=n=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n)+'\u00a0TL',"
        "TLS=u=>HKTL[(String(u||'').match(/products\\/([^/]+)/)||[])[1]]||0;")
 
 # Turkish pages, shipping inside Türkiye (Emre's rule, 2026-12-24, same as pesinkaca.com): included in the price from ESIK TL;
@@ -146,11 +146,27 @@ GEO = ("var c=/(?:^|; )hk_lang=([a-z]{2})/.exec(d.cookie),z='';try{z=Intl.DateTi
        "if((!c||c[1]==='tr')&&/^(Europe\\/Istanbul|Asia\\/Istanbul|Turkey)$/.test(z)&&/(^|\\.)huskron\\.com$/.test(location.hostname)&&!/bot|crawl|spider|lighthouse/i.test(navigator.userAgent)){"
        "var l=d.querySelector('link[rel=alternate][hreflang=tr]');if(l)location.replace(l.getAttribute('href')+location.search+location.hash)}")
 
+U_ = r"(?:kg/sa(?:at)?|kg/h|кг/ч|kg|кг|كغ|mm|мм|cm|см|kW|кВт|كيلوواط|ml|m²|m³|m|м|L|л|لترًا|لتر|V|В|فولت|W|Вт|TL|t|т|cc|hp|HP|litre|litres|litros|litri|литров)"
+NB1 = re.compile(r"(?<=\d) (?=" + U_ + r"(?![\w²³]))"); NB2 = re.compile(r"(?<=\d) (?=\d{3}(?!\d))"); NB3 = re.compile(r"(\d) ([+×]) (?=\d)"); NB4 = re.compile(r"(?<=\d)([–-])(?=\d)")
+def glue(t, arabic=False):
+    """Visible text: a number never parts from its unit, its thousands or its range at a line end."""
+    i = t.index("<body>"); out = []; skip = None
+    for part in re.split(r"(<[^>]+>)", t[i:]):
+        if part.startswith("<"):
+            m = re.match(r"<(/?)(script|style|textarea|option|select)\b", part)
+            if m: skip = None if m.group(1) else m.group(2)
+        elif not skip and part.strip() and part != UCUZ and any(c.isdigit() for c in part):
+            part = NB3.sub("\\1\u00a0\\2\u00a0", NB2.sub("\u00a0", NB1.sub("\u00a0", part)))
+            if arabic: part = NB4.sub("\u2060\\1\u2060", part)
+        out.append(part)
+    return t[:i] + "".join(out)
+
 n = 0
 for f in sorted(glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True)):
     rel = os.path.relpath(f, SITE).replace(os.sep, "/"); t = open(f, encoding="utf-8").read()
     if "hk_lang=" in t: continue
     if rel.startswith("tr/"): t = turkish(t, rel); n += 1
+    if "<body>" in t: t = glue(t, rel.startswith("ar/"))
     english = not re.match(r"(?:es|fr|ar|ru|it|tr)/", rel) and rel != "404.html"
     t = t.replace("</head>", KEEP + (GEO if english else "") + "})(document)</script>\n</head>", 1)
     open(f, "w", encoding="utf-8").write(t)

@@ -57,7 +57,7 @@ h2{font-size:clamp(46px,6.4vw,104px)}h3{font-size:26px}
 p,ul,ol,dl,dd,figure{margin:0}a{color:inherit}button{font:inherit}img{max-width:100%}
 .lc{text-transform:none}
 h2 .sub{display:block;font:600 clamp(19px,1.8vw,26px)/1.35 var(--b);text-transform:none;letter-spacing:0;margin-top:14px;color:var(--acc);max-width:36em}
-.wrap{max-width:1560px;margin:0 auto}
+.wrap{max-width:none}
 .band{padding:clamp(56px,7vw,112px) var(--px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:8px 26px;border-radius:0;font:600 17px/1.2 var(--b);text-align:center;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s}
 .btn-acc{background:var(--acc);color:#0D0C0B}.btn-acc:hover{background:#FFBE45}
@@ -112,7 +112,7 @@ body:has(.hx) header{margin-bottom:calc(-1*var(--hh))}
 .strip ul{list-style:none;margin:0;padding:0 var(--px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 32px;font:600 16px/1.3 var(--b)}
 .strip li{display:flex;align-items:center;gap:10px;padding:14px 0;min-height:60px}.strip svg{flex:none;width:22px;height:22px;stroke:var(--acc)}
 .strip .seg{display:inline-flex;border:1px solid #6B665E}
-.strip .seg button{border:0;background:transparent;color:var(--ink);font:600 14px var(--b);min-height:34px;min-width:48px;padding:0 10px;cursor:pointer}
+.strip .seg button{border:0;background:transparent;color:var(--ink);font:600 14px var(--b);min-height:42px;min-width:50px;padding:0 10px;cursor:pointer}
 .strip .seg button[aria-pressed=true]{background:var(--acc);color:#0D0C0B}
 .hx.cat::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BB3 42%,#0D0C0B4D 76%,#0D0C0B99 100%),linear-gradient(90deg,#0D0C0B8C 0%,#0D0C0B00 62%)}[dir=rtl] .hx.cat::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BB3 42%,#0D0C0B4D 76%,#0D0C0B99 100%),linear-gradient(270deg,#0D0C0B8C 0%,#0D0C0B00 62%)}
 @media(max-width:700px){.hero{min-height:calc(100svh - 72px)}.hero h1 .big{font-size:min(var(--hsm,21vw),24svh)}.hero h1 .sub{margin-top:18px}.hero .in{padding-bottom:22px}.hero .row{gap:16px;margin-top:10px}.cta{width:100%;gap:8px}.cta .btn{flex:1 1 150px;padding:6px 10px;font-size:16px}}
@@ -180,13 +180,13 @@ fieldset{border:0;margin:0;padding:0}
 .stage{position:relative;flex:1 1 0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;padding:26px;background:#1E1B18;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
 .stage:hover,.stage:focus-visible{flex-grow:1.7}.stage:focus-visible{outline-offset:-6px}
 .stage>:not(.cov,.sh,.mc){position:relative;z-index:1}
-.stage>.sh{position:absolute;inset:0;background:linear-gradient(0deg,#0D0C0BF2 0%,#0D0C0BC4 38%,#0D0C0B00 78%)}
+.stage>.sh{position:absolute;inset:0;background:linear-gradient(0deg,#0D0C0BF2 0%,#0D0C0BD6 46%,#0D0C0B00 82%)}
 .stage>.mc{position:absolute;inset-inline:0;top:0;height:56%;width:100%;padding:26px 18px 0;object-fit:contain}
 .stage .n{font:900 clamp(34px,3.5vw,58px)/1 var(--d);text-transform:uppercase;display:block;order:0}.stage .n i{font-style:normal;color:var(--acc);display:block;font-size:.62em;margin-bottom:4px}
 .stage h3{font:600 17px/1.35 var(--b);text-transform:none;margin-top:10px;text-wrap:wrap}.stage p{font-size:16px;line-height:1.4;color:#CFCAC0;margin-top:6px}
 .stage em{font:800 28px/1.1 var(--d);font-style:normal;color:var(--acc);margin-top:12px}
 .stage.am{background:var(--acc);color:#0D0C0B}.stage.am .n i,.stage.am em{color:#0D0C0B}.stage.am p{color:#2B1D03}
-@media(max-width:1100px){.stages{flex-direction:column;height:auto}.stage{flex:none;min-height:300px}.stage>.mc{inset-inline:auto 12px;top:12px;height:calc(100% - 24px);width:42%;padding:0}.stage:has(.mc)>:not(.mc){max-width:54%}}
+@media(max-width:1100px){.stages{flex-direction:column;height:auto}.stage{flex:none;min-height:320px}.stage>.sh{background:linear-gradient(0deg,#0D0C0BF2 0%,#0D0C0BD9 62%,#0D0C0B40 100%)}.stage>.mc{inset-inline:auto 12px;top:12px;height:calc(100% - 24px);width:42%;padding:0}.stage:has(.mc)>:not(.mc){max-width:54%}}
 /* size guide */
 .sizes{margin-top:40px;border-top:2px solid var(--line)}
 .sz{display:grid;grid-template-columns:minmax(200px,270px) minmax(0,1fr) 130px 130px;gap:24px;align-items:center;text-decoration:none;padding:14px 0;border-bottom:2px solid var(--line)}
@@ -204,7 +204,7 @@ fieldset{border:0;margin:0;padding:0}
 .plant{position:relative;padding:0;background:var(--dark)}
 .plant .hallp{position:relative;min-height:min(820px,92svh);display:flex;align-items:flex-end;overflow:hidden}
 .plant .hallp::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0D0C0B 0%,#0D0C0B99 45%,#0D0C0B00 80%)}
-.plant .hallp .head{position:relative;z-index:1;padding:120px var(--px) 48px;width:100%}.plant h2{font-size:clamp(54px,8.6vw,142px);max-width:9.5em}.plant .head p:not(.kicker){color:#DAD5CB;font-size:20px}
+.plant .hallp .head{position:relative;z-index:1;padding:130px var(--px) 48px;width:100%;background:linear-gradient(0deg,#0D0C0B 0%,#0D0C0BD1 calc(100% - 120px),#0D0C0B00 100%)}.plant h2{font-size:clamp(54px,8.6vw,142px);max-width:9.5em}.plant .head p:not(.kicker){color:#DAD5CB;font-size:20px}
 .flow{list-style:none;margin:0;padding:0 var(--px);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 24px;counter-reset:f}
 .flow li{counter-increment:f;border-top:2px solid var(--acc);padding:18px 0 8px}
 .flow li::before{content:counter(f);font:900 64px/.9 var(--d);color:var(--ink)}
@@ -227,7 +227,7 @@ fieldset{border:0;margin:0;padding:0}
 form{background:var(--dark);color:var(--ink);padding:clamp(20px,3vw,44px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:end}
 label{display:flex;flex-direction:column;gap:7px;font:600 16px/1.3 var(--b)}.full{grid-column:1/-1}
 input,select,textarea{font:500 17px var(--b);color:var(--ink);background:#1E1B18;border:1px solid #6B665E;border-radius:0;min-height:52px;padding:10px 14px;width:100%}
-input::placeholder,textarea::placeholder{color:#A39D92;opacity:1}
+input{text-overflow:ellipsis}input::placeholder,textarea::placeholder{text-overflow:ellipsis;color:#A39D92;opacity:1}
 textarea{min-height:120px;resize:vertical}.ok{grid-column:1/-1;background:#2A2622;border-inline-start:4px solid var(--acc);padding:14px 16px}
 @media(max-width:960px){.qf{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
 /* questions */
@@ -237,9 +237,10 @@ details.q,.faq details{border-top:2px solid var(--line)}.faq details:last-child{
 .faq p{color:#CFCAC0;padding-bottom:24px;max-width:50em}
 footer{background:var(--dark);color:var(--dmute);font-size:17px;border-top:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:1.5fr repeat(3,minmax(0,1fr));gap:36px}
+[dir=rtl] footer .wm{justify-content:flex-end}
 footer h2{font:600 17px var(--b);text-transform:none;color:var(--ink);margin-bottom:10px}
 footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;align-items:center;min-height:40px}footer a{text-decoration:none}footer a:hover{color:var(--acc)}
-.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:16px}.legal a{display:inline-block;padding:8px 0}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:16px}.legal span+span{display:flex;flex-wrap:wrap;gap:0 24px}.legal a{display:inline-block;padding:8px 0}
 @media(max-width:1000px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.ft>div:first-child{grid-column:1/-1}}
 .mbar{display:none}
 @media(max-width:700px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:7;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--dark);border-top:1px solid var(--line)}.mbar .btn{flex:1;min-height:50px;padding:6px 10px;font-size:16px}body:has(.mbar){padding-bottom:72px}.mbar .price{flex:none;align-self:center;font-size:30px;padding-inline:4px 8px}.mbar .price small{font-size:13px;margin:0 0 2px}}
@@ -251,20 +252,20 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
 /* Arabic, right to left: Changa for headings, Plex Arabic for text; no letter-spacing, more line height */
 :root{--d:'Big Shoulders Display',Changa,sans-serif;--b:Barlow,'IBM Plex Sans Arabic',system-ui,sans-serif}
 h1,h2{line-height:1.28;letter-spacing:0!important}.hero h1 .big{line-height:1.12;letter-spacing:0}h2{font-size:clamp(38px,4.8vw,78px)}
-.stage .n{line-height:1.3}.sz .pr,.res .p,.price,.stage em .pv,.count .pv,.bar i{direction:ltr}.stage em .pv,.count .pv{display:inline-block}.price{text-align:right}.hx .cov{transform-origin:70% 50%}
+.stage .n{line-height:1.3}.sz .pr,.res .p,.price,.stage em .pv,.count .pv{direction:ltr}.stage em .pv,.count .pv{display:inline-block}.price{text-align:right}.hx .cov{transform-origin:70% 50%}
 :root{--hs:21vw;--hsm:30vw}
 @media(max-width:1200px){.hd nav{display:none}.mm{display:block}.tools{margin-inline-start:auto!important}}
 /* product + category pages (foundry design) */
 .crumbs{font:500 16px/1.4 var(--b);color:var(--mute)}
 nav.crumbs{padding:16px var(--px) 0}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 8px}
-.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li+li::before{content:"/";margin-inline-end:8px;color:#A39D92}
+.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li:not(:last-child)::after{content:"/";margin-inline-start:8px;color:#A39D92}
 .crumbs a{text-decoration:none;padding:4px 0}.crumbs a:hover{color:var(--acc);text-decoration:underline}
 .hx .crumbs{padding:0;color:#DAD5CB}
 /* category opening */
 .hx.cat{min-height:clamp(420px,62svh,600px)}
 .hx.cat h1{font-size:min(var(--ts,14vw),190px);line-height:.94;margin-top:8px;text-wrap:balance;hyphens:manual}
-[dir=rtl] .hx.cat h1{line-height:1.3}:lang(tr) .hx.cat h1{line-height:1.08}
+html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.cat h1{line-height:1.12;margin-top:14px}[dir=rtl] .hx.cat h1{line-height:1.3}
 .hx.cat .kicker{margin:14px 0 0}
 .hx.cat .hp{max-width:44em;margin-top:20px;font-size:19px;color:#E4DFD5}.count{font:800 30px/1.1 var(--d);color:var(--acc);margin-top:16px}
 .hx.cat .cov{object-position:50% 45%}
@@ -278,7 +279,7 @@ nav.crumbs{padding:16px var(--px) 0}
 .ghost{font:900 min(var(--gs,20vw),300px)/.8 var(--d);text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap;color:var(--ink);direction:ltr;margin-top:14px;user-select:none;text-align:start}
 [dir=rtl] .ghost{text-align:right}
 .pd{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,4vw,72px);align-items:start;margin-top:-3.2vw}
-@media(min-width:1001px){.gal{position:sticky;top:104px}.pd{margin-top:calc(-.62*min(var(--gs,20vw),300px))}.bb{padding:24px 30px}.gal{margin-top:calc(.62*min(var(--gs,20vw),300px) - 3.2vw)}}
+@media(min-width:1001px){.flat .gal{margin-top:calc(.62*min(var(--gs,20vw),300px) + 22px)!important}.gal{position:sticky;top:104px}.pd{margin-top:calc(-.62*min(var(--gs,20vw),300px))}.bb{padding:24px 30px}.gal{margin-top:calc(.62*min(var(--gs,20vw),300px) - 3.2vw)}}
 .gal .ph{position:relative;aspect-ratio:1/.8;background:var(--paper);display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);overflow:hidden}
 .gal .ph::before{content:attr(data-sku);grid-area:1/1;place-self:center;font:900 60px var(--d);color:#0D0C0B33}.gal .ph:has(img)::before{content:none}
 .gal .ph img{grid-area:1/1;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
@@ -289,7 +290,7 @@ nav.crumbs{padding:16px var(--px) 0}
 .thumbs button[aria-current=true]{box-shadow:0 0 0 3px var(--acc)}
 .thumbs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--paper)}
 .bb{background:#0D0C0BE6;padding:clamp(20px,2.4vw,36px);border-top:6px solid var(--acc)}
-.bb h1{font-size:clamp(30px,2.8vw,46px);line-height:1.02;hyphens:manual}[dir=rtl] .bb h1{line-height:1.3}
+.bb h1{font-size:clamp(30px,2.8vw,46px);line-height:1.02;hyphens:manual}html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) :is(.bb h1,.endt b){line-height:1.13}[dir=rtl] .bb h1{line-height:1.3}
 .model{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;font:600 16px/1.3 var(--b);color:var(--mute)}
 .model .stock{color:#8FD19E}.model .stock::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#8FD19E;margin-inline-end:7px}
 .bb .sd{margin-top:16px;color:#DAD5CB}
@@ -320,14 +321,15 @@ nav.crumbs{padding:16px var(--px) 0}
 .sheet caption span{display:none}
 .sheet th,.sheet td{text-align:start;padding:18px 0;border-top:2px solid var(--line);vertical-align:baseline}
 .sheet th{width:36%;font:500 19px/1.35 var(--b);color:var(--mute);padding-inline-end:24px}
+.sheet th{hyphens:auto;overflow-wrap:break-word}
 .sheet td{font:600 21px/1.4 var(--b)}
 .sheet .v1{font:900 clamp(44px,5.4vw,84px)/1 var(--d)}.sheet .v2{font:800 clamp(30px,3.2vw,46px)/1.1 var(--d)}.sheet .nt{display:inline-block;font:500 18px/1.4 var(--b);color:#CFCAC0;margin-inline-start:18px}
 [dir=rtl] .sheet .v1,[dir=rtl] .sheet .v2{line-height:1.35}
 .prow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.prow img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
 .prow.p2{grid-template-columns:repeat(2,minmax(0,1fr))}.prow.p2 img{aspect-ratio:4/3}
 .rel h2{font-size:clamp(42px,5vw,80px)}
-@media(max-width:1000px){.ghost{font-size:min(var(--gm,30vw),260px)}.pd,.ov{grid-template-columns:minmax(0,1fr)}.pd{margin-top:-3.5vw}.bb{margin-inline:calc(-1*var(--px));padding-inline:var(--px)}}
-@media(max-width:700px){.sheet th{width:40%;font-size:16px;padding-inline-end:14px}.sheet td{font-size:17px}.sheet th,.sheet td{padding:13px 0}.sheet .nt{display:block;margin:4px 0 0;font-size:16px}.prow,.prow.p2{display:flex;overflow-x:auto}.prow img,.prow.p2 img{flex:0 0 78vw;width:78vw;height:78vw;aspect-ratio:auto}.inside figure{aspect-ratio:1}.inside figure .cov{object-position:60% 50%}.cap{padding-block:24px}.cap p{font-size:18px}.gal .ph{aspect-ratio:1/.76}.hx.cat{min-height:0}.hx.cat .in{padding-bottom:28px}.hx.cat .hp{font-size:18px}.thumbs button{width:68px;height:56px}
+@media(max-width:1000px){.ghost{font-size:min(var(--gm,30vw),260px)}.pd,.ov{grid-template-columns:minmax(0,1fr)}.pd{margin-top:-3.5vw}.flat .pd{margin-top:16px}.bb{margin-inline:calc(-1*var(--px));padding-inline:var(--px)}}
+@media(max-width:700px){.sheet th{width:42%;font-size:16px;padding-inline-end:16px}.crumbs li{min-height:40px}.crumbs a{padding:9px 0}.sheet td{font-size:17px}.sheet th,.sheet td{padding:13px 0}.sheet .nt{display:block;margin:4px 0 0;font-size:16px}.prow,.prow.p2{display:flex;overflow-x:auto}.prow img,.prow.p2 img{flex:0 0 78vw;width:78vw;height:78vw;aspect-ratio:auto}.inside figure{aspect-ratio:1}.inside figure .cov{object-position:60% 50%}.cap{padding-block:24px}.cap p{font-size:18px}.gal .ph{aspect-ratio:1/.76}.hx.cat{min-height:0}.hx.cat .in{padding-bottom:28px}.hx.cat .hp{font-size:18px}.thumbs button{width:68px;height:56px}
 .catgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.catgrid .card{padding:14px 12px}.catgrid .card .ph{margin:10px -12px;aspect-ratio:1}.catgrid .card .ph[data-cut]{height:auto;margin:10px 0}.catgrid .code{font-size:min(calc(var(--cs,50px)*.56),28px)}.catgrid .card h3{font-size:15px}.catgrid .spec{font-size:14px}.catgrid .buy{flex-direction:column;align-items:stretch;gap:8px;flex-wrap:nowrap}.catgrid .buy .price{flex:none;font-size:29px}.catgrid .buy .price small{font-size:13px}.catgrid .buy .price.pq{font-size:16px}.catgrid .buy .btn{flex:none;width:100%;padding:6px;font-size:15px}}
 /* closing tile fills the row that machines leave open */
@@ -362,7 +364,7 @@ nav.crumbs{padding:16px var(--px) 0}
  </div>
 <script>addEventListener("scroll",function(){document.querySelector("header").classList.toggle("scr",scrollY>40)},{passive:true})</script>
 </header>
-<main id="main"><section class="hx cat" aria-labelledby="h1" style="--ts:clamp(44px,14.0vw,170px)"><img class="cov" src="/images/dk/olive.webp" srcset="/images/dk/olive-s.webp 760w, /images/dk/olive.webp 1203w" sizes="100vw" alt="" width="1203" height="903" fetchpriority="high"><div class="in"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li aria-current="page">هزازات الأشجار</li></ol></nav><p class="kicker">الحصاد</p><h1 id="h1">هزازات الأشجار</h1><p class="hp">هزازات أشجار بالحبل تعمل بعمود إدارة الجرار لحصاد الجوز واللوز والفستق والزيتون.</p><p class="count">7 طرازًا · ابتداءً من <span class="pv" data-usd="438">$438</span></p></div></section>
+<main id="main"><section class="hx cat" aria-labelledby="h1" style="--ts:clamp(44px,14.0vw,170px)"><img class="cov" src="/images/dk/olive.webp" srcset="/images/dk/olive-s.webp 760w, /images/dk/olive.webp 1203w" sizes="(max-width:700px) 60vw, 100vw" alt="" width="1203" height="903" fetchpriority="high"><div class="in"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li aria-current="page">هزازات الأشجار</li></ol></nav><p class="kicker">الحصاد</p><h1 id="h1">هزازات الأشجار</h1><p class="hp">هزازات أشجار بالحبل تعمل بعمود إدارة الجرار لحصاد الجوز واللوز والفستق والزيتون.</p><p class="count">7 طرازًا · ابتداءً من <span class="pv" data-usd="438">$438</span></p></div></section>
 <nav class="subnav" aria-label="الحصاد"><a href="/ar/tree-shakers/" aria-current="page">هزازات الأشجار</a><a href="/ar/olive-harvesters/">آلات حصاد الزيتون</a><a href="/ar/harvest-nets-trailers/">شباك ومقطورات الحصاد</a><a href="/ar/harvest-spare-parts/">قطع غيار الحصاد</a></nav><section class="full" aria-label="هزازات الأشجار"><ul class="grid catgrid" style="margin:0"><li class="card" data-tone="a"><figure class="ph" data-sku="HM600EKO" data-cut><img src="/images/dk/c-veko.webp" alt="Vibrope Eco هزاز الأشجار بالحبل (Olive S)" width="730" height="385" loading="lazy"></figure><div class="cb"><h3><a href="/ar/products/tree-shaker-vibrope-eko/"><span class="code" lang="en" style="--cs:54px">HM600EKO</span> <span class="nm"><bdi dir="ltr">Vibrope Eco</bdi> هزاز الأشجار بالحبل (<bdi dir="ltr">Olive S</bdi>)</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="438">$438</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600EKO" data-name="Vibrope Eco هزاز الأشجار بالحبل (Olive S)" data-usd="438" data-url="/ar/products/tree-shaker-vibrope-eko/" data-mode="order" data-desi="">أضف إلى السلة</button></div></div></li><li class="card" data-tone="a"><figure class="ph" data-sku="HM600" data-cut><img src="/images/dk/c-vibrope.webp" alt="Vibrope هزاز وحاصد الأشجار بالحبل" width="876" height="708" loading="lazy"></figure><div class="cb"><h3><a href="/ar/products/tree-shaker-hm600/"><span class="code" lang="en" style="--cs:54px">HM600</span> <span class="nm"><bdi dir="ltr">Vibrope</bdi> هزاز وحاصد الأشجار بالحبل</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="446">$446</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600" data-name="Vibrope هزاز وحاصد الأشجار بالحبل" data-usd="446" data-url="/ar/products/tree-shaker-hm600/" data-mode="order" data-desi="102.4">أضف إلى السلة</button></div></div></li><li class="card" data-tone="a"><figure class="ph" data-sku="HM600X" data-cut><img src="/images/dk/c-vx.webp" alt="Vibrope X هزاز الأشجار بالحبل بعلبة تروس (مكبسية)" width="642" height="793" loading="lazy"></figure><div class="cb"><h3><a href="/ar/products/tree-shaker-vibrope-x/"><span class="code" lang="en" style="--cs:54px">HM600X</span> <span class="nm"><bdi dir="ltr">Vibrope X</bdi> هزاز الأشجار بالحبل بعلبة تروس (مكبسية)</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="593">$593</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600X" data-name="Vibrope X هزاز الأشجار بالحبل بعلبة تروس (مكبسية)" data-usd="593" data-url="/ar/products/tree-shaker-vibrope-x/" data-mode="order" data-desi="">أضف إلى السلة</button></div></div></li><li class="card" data-tone="d"><figure class="ph" data-sku="HM600MS"><img src="/images/products/vibrope-master-tree-shaker-with-crane-sling-adjustable-1.webp" data-fb="https://kadmec.com/wp-content/uploads/2024/05/vibrope-3-ton-sapanli-model-agac-silkeleme-makinesiiiddi.jpg" alt="Vibrope Master هزاز الأشجار مع حمالة رافعة (قابل للضبط)" width="400" height="300" loading="lazy" onerror="hkImg(this)"></figure><div class="cb"><h3><a href="/ar/products/tree-shaker-hm600ms/"><span class="code" lang="en" style="--cs:54px">HM600MS</span> <span class="nm"><bdi dir="ltr">Vibrope Master</bdi> هزاز الأشجار مع حمالة رافعة (قابل للضبط)</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="661">$661</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600MS" data-name="Vibrope Master هزاز الأشجار مع حمالة رافعة (قابل للضبط)" data-usd="661" data-url="/ar/products/tree-shaker-hm600ms/" data-mode="order" data-desi="116.7">أضف إلى السلة</button></div></div></li><li class="card" data-tone="a"><figure class="ph" data-sku="HM600M" data-cut><img src="/images/dk/c-vm.webp" alt="Vibrope Master هزاز الأشجار بالحبل (قابل للضبط، طراز ثقيل)" width="519" height="666" loading="lazy"></figure><div class="cb"><h3><a href="/ar/products/tree-shaker-vibrope-master/"><span class="code" lang="en" style="--cs:54px">HM600M</span> <span class="nm"><bdi dir="ltr">Vibrope Master</bdi> هزاز الأشجار بالحبل (قابل للضبط، طراز ثقيل)</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="668">$668</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600M" data-name="Vibrope Master هزاز الأشجار بالحبل (قابل للضبط، طراز ثقيل)" data-usd="668" data-url="/ar/products/tree-shaker-vibrope-master/" data-mode="order" data-desi="116.7">أضف إلى السلة</button></div></div></li><li class="card" data-tone="d"><figure class="ph" data-sku="HM600Z"><img src="/images/products/master-rope-olive-harvester-short-rope-adjustable-heavy-model-1.webp" data-fb="https://kadmec.com/wp-content/uploads/2025/10/halatli-zeytin-hasat-makinesi.jpg" alt="Master آلة حصاد الزيتون بالحبل (حبل قصير، قابلة للضبط، طراز ثقيل)" width="400" height="300" loading="lazy" onerror="hkImg(this)"></figure><div class="cb"><h3><a href="/ar/products/tree-shaker-hm600z/"><span class="code" lang="en" style="--cs:54px">HM600Z</span> <span class="nm"><bdi dir="ltr">Master</bdi> آلة حصاد الزيتون بالحبل (حبل قصير، قابلة للضبط، طراز ثقيل)</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="671">$671</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600Z" data-name="Master آلة حصاد الزيتون بالحبل (حبل قصير، قابلة للضبط، طراز ثقيل)" data-usd="671" data-url="/ar/products/tree-shaker-hm600z/" data-mode="order" data-desi="">أضف إلى السلة</button></div></div></li><li class="card" data-tone="a"><figure class="ph" data-sku="HM600V" data-cut><img src="/images/dk/c-vega.webp" alt="VEGA آلة حصاد الجوز بأربع أرجل" width="862" height="829" loading="lazy"></figure><div class="cb"><h3><a href="/ar/products/walnut-harvester-vega/"><span class="code" lang="en" style="--cs:54px">HM600V</span> <span class="nm"><bdi dir="ltr">VEGA</bdi> آلة حصاد الجوز بأربع أرجل</span></a></h3><p class="spec">عمود إدارة الجرار</p><div class="buy"><p class="price"><span class="pv" data-usd="834">$834</span><small>لا يشمل الشحن</small></p><button class="btn btn-acc btn-sm add" type="button" data-sku="HM600V" data-name="VEGA آلة حصاد الجوز بأربع أرجل" data-usd="834" data-url="/ar/products/walnut-harvester-vega/" data-mode="order" data-desi="">أضف إلى السلة</button></div></div></li><li class="endt"><a href="#quote"><b>أخبرنا بما تحتاجه</b><span class="btn btn-line">اطلب عرض سعر</span></a></li></ul></section><p class="shipnote" style="padding-top:26px">يمكن إضافة جميع الآلات إلى السلة. الأسعار لا تشمل الشحن، وبعد طلبكم نرسل عرض شحن منفصلًا لبلدكم.</p><section class="band" id="quote" aria-labelledby="h-quote">
  <div class="wrap qf">
   <aside><p class="kicker">عرض سعر</p><h2 id="h-quote">أخبرنا بما تحتاجه</h2><p>للخطوط الكاملة والمشاريع الخاصة وطلبات الموزعين. نرد بالإنجليزية والإسبانية والفرنسية والعربية والروسية والإيطالية والتركية.</p>
@@ -391,7 +393,7 @@ nav.crumbs{padding:16px var(--px) 0}
    <div><h2>الشركة</h2><ul><li><a href="/ar/processing-plants/">مصانع المعالجة</a></li><li><a href="/ar/about/">من نحن</a></li><li><a href="/ar/shipping/">الشحن والدفع</a></li><li><a href="/ar/contact/">اتصل بنا</a></li></ul></div>
    <div><h2>اللغة</h2><ul><li><a href="/tree-shakers/" hreflang="en" lang="en">English</a></li><li><a href="/es/tree-shakers/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/tree-shakers/" hreflang="fr" lang="fr">Français</a></li><li><a href="/ar/tree-shakers/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="/ru/tree-shakers/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/it/tree-shakers/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/tree-shakers/" hreflang="tr" lang="tr">Türkçe</a></li></ul></div>
   </div>
-  <div class="legal"><span>© 2026 Huskron</span><span><a href="/ar/privacy/">الخصوصية</a> · <a href="/ar/terms/">شروط البيع</a> · <a href="#" id="ck-open">إعدادات ملفات الارتباط</a></span></div>
+  <div class="legal"><span>© 2026 Huskron</span><span><a href="/ar/privacy/">الخصوصية</a> <a href="/ar/terms/">شروط البيع</a> <a href="#" id="ck-open">إعدادات ملفات الارتباط</a></span></div>
  </div>
 </footer>
 <div class="ck" id="ck" role="dialog" aria-label="الموافقة على ملفات تعريف الارتباط" hidden>
@@ -415,9 +417,9 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
 
  const RATE_EUR=0.9365,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
- let CUR='';try{CUR=localStorage.getItem('hk-cur')||''}catch(e){}
+ let CUR='';try{CUR=document.documentElement.lang==='en'&&localStorage.getItem('hk-cur')||''}catch(e){}
  if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(r)?'EUR':'USD'))}
- const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return new Intl.NumberFormat((document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':''),{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v).toLocaleString('en-US')}};
+ const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return (s=>document.documentElement.lang==='ar'?'\u2066'+s.replace(/\u200f/g,'')+'\u2069':s)(new Intl.NumberFormat((document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':''),{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v)))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v).toLocaleString('en-US')}};
  document.querySelectorAll('.pv').forEach(e=>e.textContent=fmt(+e.dataset.usd));
  document.querySelectorAll('.curnote').forEach(n=>n.hidden=CUR!=='EUR');
  const gm=document.getElementById('gm');
@@ -435,7 +437,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  const hkAdd=b=>{const d=b.dataset,it=hkItems(),x=it.find(i=>i.sku===d.sku);if(x)x.qty++;else it.push({sku:d.sku,name:d.name,usd:+d.usd,url:d.url,qty:1,mode:d.mode||'order',desi:d.desi?+d.desi:null});
   try{localStorage.setItem('hk-cart-items',JSON.stringify(it));localStorage.setItem('hk-cart',hkCount())}catch(e){}};
  const cc=document.getElementById('cc');cc.textContent=hkCount();
- document.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;hkAdd(b);cc.textContent=hkCount();const t=b.textContent;b.textContent="تمت الإضافة";setTimeout(()=>b.textContent=t,1400)});
+ document.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;hkAdd(b);cc.textContent=hkCount();const t=b.dataset.l||(b.dataset.l=b.textContent);b.textContent="تمت الإضافة";setTimeout(()=>b.textContent=t,1400)});
  document.getElementById('lang').addEventListener('change',e=>{location.href=e.target.value});
  const f=document.getElementById('qform'),ok=document.getElementById('qok');
  if(f)f.addEventListener('submit',e=>{e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}if(hkLive)return hkSend(f,'product-quote',ok);ok.hidden=false;ok.textContent="معاينة: على huskron.com سيرسل هذا النموذج طلبك إلى فريق المبيعات."});

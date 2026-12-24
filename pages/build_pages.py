@@ -22,20 +22,20 @@ CSS = r"""
 /* information pages + cart (foundry design) */
 .crumbs{font:500 16px/1.4 var(--b);color:#DAD5CB}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 8px}
-.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li+li::before{content:"/";margin-inline-end:8px;color:#A39D92}
+.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li:not(:last-child)::after{content:"/";margin-inline-start:8px;color:#A39D92}
 .crumbs a{text-decoration:none;padding:4px 0}.crumbs a:hover{color:var(--acc);text-decoration:underline}
 .hx.info h1{font-size:min(var(--ts,11vw),150px);line-height:.98;margin-top:8px;max-width:11em;text-wrap:balance}
 .hx.info .kicker{margin:16px 0 0}.hx.info .lead{max-width:42em;margin-top:22px;font-size:21px;color:#E4DFD5}
 .hx.info.pic{min-height:clamp(420px,66svh,640px)}
 .hx.info.pic::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BCC 45%,#0D0C0B80 80%,#0D0C0BB3 100%)}
-[dir=rtl] .hx.info h1{line-height:1.25}
+html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.info h1{line-height:1.13}[dir=rtl] .hx.info h1{line-height:1.25}@media(max-width:700px){.crumbs li{min-height:40px}.crumbs a{padding:9px 0}}
 .pg{padding:clamp(32px,4vw,64px) var(--px) clamp(56px,7vw,104px)}
 .doc>section{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px clamp(32px,5vw,96px);border-top:2px solid var(--line);padding:clamp(28px,3vw,48px) 0}
 .doc h2{font-size:clamp(34px,3.6vw,58px)}.doc p{color:#DAD5CB;max-width:42em}.doc p+p,.doc p+ul,.doc ul+p{margin-top:14px}
 .doc ul{list-style:none;padding:0;max-width:42em}.doc li{display:flex;gap:12px;padding:5px 0;color:#DAD5CB}.doc li::before{content:"";flex:none;width:9px;height:9px;margin-top:10px;background:var(--acc)}
 .cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
 .cbox{background:#1E1B18;padding:clamp(24px,2.6vw,40px);display:flex;flex-direction:column;gap:14px}
-.cbox h2{font-size:clamp(38px,3.6vw,56px)}.cbox p{color:#CFCAC0}.cbox .big{font:600 22px/1.3 var(--b);color:var(--acc);text-underline-offset:5px;overflow-wrap:anywhere}
+.cbox h2{font-size:clamp(38px,3.6vw,56px)}.cbox p{color:#CFCAC0}.cbox .big{font:600 22px/1.3 var(--b);color:var(--acc);text-underline-offset:5px;overflow-wrap:anywhere;padding:7px 0}
 .cbox .btn{align-self:flex-start;margin-top:auto}.cbox#whatsapp{background:var(--acc);color:#0D0C0B}.cbox#whatsapp p{color:#2B1D03}.cbox#whatsapp .btn{background:#0D0C0B;color:#F4F1EA}
 .ctab{width:100%;border-collapse:collapse}
 .ctab th,.ctab td{padding:18px 12px 18px 0;text-align:start;border-bottom:2px solid var(--line);vertical-align:middle}
@@ -53,6 +53,7 @@ CSS = r"""
 @media(max-width:1000px){.howto{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.howto{grid-template-columns:minmax(0,1fr)}}
 .howto li{counter-increment:h;background:#1E1B18;padding:20px 22px;font-size:17px;line-height:1.4}.howto li::before{content:counter(h);display:block;font:900 54px/1 var(--d);color:var(--acc);margin-bottom:6px}
 .cart-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,4vw,72px);align-items:start}
+#ook{font-size:20px;padding:22px 24px;grid-column:1/-1;order:-1}
 #cart>.lead{font-size:22px}
 #oform{grid-template-columns:minmax(0,1fr);background:#191613;border-top:6px solid var(--acc)}
 #oform h2{font-size:clamp(34px,3.2vw,50px)}#oform>p{color:#CFCAC0}
@@ -77,9 +78,9 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
  const RATE_EUR=0.91,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
- let CUR='';try{CUR=localStorage.getItem('hk-cur')||''}catch(e){}
+ let CUR='';try{CUR=document.documentElement.lang==='en'&&localStorage.getItem('hk-cur')||''}catch(e){}
  if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(r)?'EUR':'USD'))}
- const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v)}};
+ const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return (s=>document.documentElement.lang==='ar'?'\u2066'+s.replace(/\u200f/g,'')+'\u2069':s)(new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v)))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v)}};
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const ck=document.getElementById('ck');let cs='';try{cs=localStorage.getItem('hk-consent')||''}catch(e){}
  const setC=v=>{try{localStorage.setItem('hk-consent',v)}catch(e){}gtag('consent','update',{analytics_storage:v==='grant'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});ck.hidden=true};
@@ -121,7 +122,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
    if(b.dataset.r!==undefined){it.splice(+b.dataset.r,1)}else if(b.dataset.k!==undefined){const x=it[+b.dataset.k];x.qty=Math.max(1,x.qty+(+b.dataset.d))}save(it);draw()});
   draw();
   const of=document.getElementById('oform'),ook=document.getElementById('ook');
-  of.addEventListener('submit',e=>{e.preventDefault();if(!of.checkValidity()){of.reportValidity();return}if(hkLive)return hkSend(of,'order',ook,()=>{save([]);draw()},T.sent);ook.hidden=false;ook.textContent=T.preview});
+  of.addEventListener('submit',e=>{e.preventDefault();if(!of.checkValidity()){of.reportValidity();return}if(hkLive)return hkSend(of,'order',ook,()=>{save([]);draw();ook.scrollIntoView({block:'center'})},T.sent);ook.hidden=false;ook.textContent=T.preview});
  }
 }
 </script>"""
@@ -184,7 +185,7 @@ def build(lang):
         w = max(len(x) for x in re.split(r"[\s-]", P["h1"])); cap = 11 if len(P["h1"]) <= 20 else (8 if len(P["h1"]) <= 40 else 6)
         ts = f"--ts:max({min(cap, 88 / (w * .47)):.1f}vw,{min(40, int(3.4 * 88 / (w * .5)))}px)"
         top = (f'<section class="hx info{" pic" if photo else ""}" aria-labelledby="h1" style="{ts}">'
-               + (f'<img class="cov" src="/images/dk/{photo}.webp" srcset="/images/dk/{photo}-s.webp 760w, /images/dk/{photo}.webp 1203w" sizes="100vw" alt="" width="1203" height="903" fetchpriority="high">' if photo else "")
+               + (f'<img class="cov" src="/images/dk/{photo}.webp" srcset="/images/dk/{photo}-s.webp 760w, /images/dk/{photo}.webp 1203w" sizes="(max-width:700px) 60vw, 100vw" alt="" width="1203" height="903" fetchpriority="high">' if photo else "")
                + f'<div class="in">{crumbs}<p class="kicker">{E(P["kicker"])}</p><h1 id="h1">{E(P["h1"])}</h1>' + (f'<p class="lead">{E(P["lead"])}</p>' if P["lead"] else "") + '</div></section>\n<section class="pg">')
         if slug == "cart": mb = ""   # one action on the cart page: send the order
         body = ""
@@ -198,7 +199,7 @@ def build(lang):
             T = dict(empty=U["cart_empty"], browse=U["cart_browse"], item=U["cart_item"], qty=U["cart_qty"], price=U["cart_price"], total=U["cart_total"],
                      remove=U["cart_remove"], ship=U["cart_ship"], order=U["c_order"], quote=U["c_quote"], qnote=U["c_qnote"], ship_h=U["c_ship"], shipp=U["c_shipp"], sub=U["c_sub"], csel=U["c_csel"], sent=U["cart_sent"], preview=U["cart_preview"], home=pre(lang) + "#shop")
             steps = "".join(f"<li>{E(x)}</li>" for x in U["c_steps"])
-            body = top + (f'<ol class="howto" aria-label="{E(U["c_how"])}">{steps}</ol><div class="cart-wrap"><div id="cart" data-t="{E(json.dumps(T, ensure_ascii=False))}"></div>'
+            body = top + (f'<ol class="howto" aria-label="{E(U["c_how"])}">{steps}</ol><div class="cart-wrap"><div id="cart" data-t="{E(json.dumps(T, ensure_ascii=False))}"></div><p class="ok" id="ook" role="status" hidden></p>'
                           f'<form id="oform" novalidate hidden>'
                           f'<h2>{E(U["cart_order_h"])}</h2><p>{E(U["cart_order_p"])}</p>'
                           f'<label>{E(U["cart_name"])}<input name="name" autocomplete="name" required></label>'
@@ -208,7 +209,7 @@ def build(lang):
                           f'<label>{E(U["cart_addr"])}<textarea name="address" autocomplete="street-address" required></textarea></label>'
                           f'<label>{E(U["cart_note"])}<textarea name="note"></textarea></label>'
                           f'<input type="hidden" name="items" id="oitems">'
-                          f'<button class="btn btn-acc" type="submit">{E(U["cart_send"])}</button><p class="ok" id="ook" role="status" hidden></p></form></div></section>')
+                          f'<button class="btn btn-acc" type="submit">{E(U["cart_send"])}</button></form></div></section>')
         else:
             secs = ""
             for h2, paras, bullets in P.get("sections", []):
