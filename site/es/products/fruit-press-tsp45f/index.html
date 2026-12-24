@@ -41,7 +41,6 @@
 @font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(/fonts/barlow-latin-ext-500.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2113}
 @font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(/fonts/barlow-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2012-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
 @font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(/fonts/barlow-latin-ext-600.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2113}
-@font-face{font-family:'Archivo';font-weight:900;font-display:swap;src:url(/fonts/archivo-900.woff2) format('woff2');unicode-range:U+0041-005A}
 /* DÖKÜMHANE (foundry). Charcoal and hot-metal amber, huge condensed capitals, the real machines as the picture.
    Fonts are self-hosted in /fonts; the family stacks per language are set at the end of this block by i18n/build.py. */
 :root{color-scheme:dark;--bg:#0D0C0B;--panel:#191613;--soft:#1E1B18;--ink:#F4F1EA;--mute:#B9B3A8;--line:#3A352F;--acc:#F5A10C;--acc-ink:#F5A10C;--dark:#0D0C0B;--on:#F4F1EA;--dmute:#B9B3A8;--paper:#F4F1EA;
@@ -70,9 +69,9 @@ h2 .sub{display:block;font:600 clamp(19px,1.8vw,26px)/1.35 var(--b);text-transfo
 /* header */
 header{position:sticky;top:0;z-index:6;background:var(--dark);color:var(--on);transition:background .25s}
 .hd{display:flex;align-items:center;gap:20px;height:var(--hh);padding:0 var(--px)}
-.logo{text-decoration:none;color:var(--on);padding:13px 0;flex:none}.logo small{display:none}
-.wm{display:flex;align-items:center;gap:1px;font:900 30px/.8 Archivo,Impact,sans-serif;letter-spacing:.03em;color:var(--on);white-space:nowrap;direction:ltr}
-.wm svg{width:24px;height:23px;flex:none;display:block}
+.logo{text-decoration:none;color:var(--on);padding:10px 0;flex:none}
+/* logo: fixed outlines (tools/logo.py), the broken O sits exactly between the capitals */
+.wm{display:block;width:186px}.wm img{display:block;width:100%;height:auto}
 .hd nav{margin-inline-start:auto}
 .hd nav ul{display:flex;list-style:none;margin:0;padding:0}
 .hd nav a{display:block;padding:12px 11px;text-decoration:none;font:600 16px/1.2 var(--b);white-space:nowrap}
@@ -88,8 +87,8 @@ header{position:sticky;top:0;z-index:6;background:var(--dark);color:var(--on);tr
 .mm ul{position:absolute;inset-inline-end:0;top:56px;width:min(300px,86vw);list-style:none;margin:0;padding:8px 22px;background:#191613;border:1px solid #6B665E;z-index:9}
 .mm li+li{border-top:1px solid var(--line)}.mm li a{display:flex;align-items:center;min-height:54px;text-decoration:none;font:600 18px/1.25 var(--b)}
 @media(max-width:1560px){.hd nav a{font-size:15px;padding:12px 8px}}
-@media(max-width:700px){:root{--hh:70px}.hd{gap:10px}.tools{gap:6px}.tools .btn{display:none}.wm{font-size:24px}.wm svg{width:19px;height:18px}.lang{width:60px}.mm summary{padding:0 11px}}
-@media(max-width:360px){.wm{font-size:21px}.cart{width:38px}.hd{gap:6px}}
+@media(max-width:700px){:root{--hh:70px}.hd{gap:10px}.tools{gap:6px}.tools .btn{display:none}.wm{width:146px}.lang{width:60px}.mm summary{padding:0 11px}}
+@media(max-width:360px){.wm{width:128px}.cart{width:38px}.hd{gap:6px}}
 /* pages that open with a photo: the header lies on it until the visitor scrolls */
 body:has(.hx) header:not(.scr){background:linear-gradient(180deg,#0D0C0BD9,#0D0C0B00)}
 body:has(.hx) header{margin-bottom:calc(-1*var(--hh))}
@@ -235,7 +234,6 @@ details.q,.faq details{border-top:2px solid var(--line)}.faq details:last-child{
 .faq p{color:#CFCAC0;padding-bottom:24px;max-width:50em}
 footer{background:var(--dark);color:var(--dmute);font-size:17px;border-top:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:1.5fr repeat(3,minmax(0,1fr));gap:36px}
-[dir=rtl] footer .wm{justify-content:flex-end}
 footer h2{font:600 17px var(--b);text-transform:none;color:var(--ink);margin-bottom:10px}
 footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;align-items:center;min-height:40px}footer a{text-decoration:none}footer a:hover{color:var(--acc)}
 .legal{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:16px}.legal span+span{display:flex;flex-wrap:wrap;gap:0 24px}.legal a{display:inline-block;padding:8px 0}
@@ -345,8 +343,7 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.cat h1{line-heigh
 <header>
  <div class="hd">
   <a class="logo" href="/es/" aria-label="Inicio de Huskron">
-   <span class="wm" aria-hidden="true"><span>HUSKR</span><svg viewBox="0 0 84 80"><g transform="rotate(24 42 40)"><path d="M40 2A38 38 0 0 0 40 78L40 62A22 22 0 0 1 40 18Z" fill="#F4F1EA"/><path d="M44 2A38 38 0 0 1 44 78L44 62A22 22 0 0 0 44 18Z" fill="#F5A10C"/></g></svg><span>N</span></span>
-   <small>AGRICULTURAL INDUSTRY</small>
+   <span class="wm" aria-hidden="true"><img src="/images/huskron-logo.svg" alt="" width="186" height="38"></span>
   </a>
   <nav aria-label="Principal"><ul>
    <li><a href="/es/walnut-hullers/">Peladoras</a></li><li><a href="/es/nut-dryers/">Secadoras</a></li><li><a href="/es/sorting-grading/">Limpieza y calibrado</a></li><li><a href="/es/nut-crackers/">Partidoras</a></li><li><a href="/es/tree-shakers/">Cosecha</a></li><li><a href="/es/processing-plants/">Plantas de proceso</a></li><li><a href="/es/contact/">Contacto</a></li>
@@ -409,7 +406,7 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.cat h1{line-heigh
 <footer class="band">
  <div class="wrap">
   <div class="ft">
-   <div><span class="wm" aria-label="Huskron"><span>HUSKR</span><svg viewBox="0 0 84 80" aria-hidden="true"><g transform="rotate(24 42 40)"><path d="M40 2A38 38 0 0 0 40 78L40 62A22 22 0 0 1 40 18Z" fill="#F4F1EA"/><path d="M44 2A38 38 0 0 1 44 78L44 62A22 22 0 0 0 44 18Z" fill="#F5A10C"/></g></svg><span>N</span></span>
+   <div><span class="wm" aria-label="Huskron"><img src="/images/huskron-logo.svg" alt="" width="186" height="38"></span>
     <p style="margin-top:16px;max-width:26em">Maquinaria de cosecha y procesado para productores de nuez, almendra, avellana y aceituna. Fabricada en Turquía.</p><p style="margin-top:12px;max-width:26em">Huskron es una marca de Batı Teknoloji y distribuidor de Kadıoğlu Makine.</p><p style="margin-top:12px"><a href="mailto:sales@huskron.com">sales@huskron.com</a></p></div>
    <div><h2>Máquinas</h2><ul><li><a href="/es/walnut-hullers/">Peladoras de nueces</a></li><li><a href="/es/nut-dryers/">Secadoras de frutos secos</a></li><li><a href="/es/sorting-grading/">Limpieza y calibrado</a></li><li><a href="/es/nut-crackers/">Partidoras</a></li><li><a href="/es/tree-shakers/">Vibradores de árboles</a></li></ul></div>
    <div><h2>Empresa</h2><ul><li><a href="/es/processing-plants/">Plantas de proceso</a></li><li><a href="/es/about/">Quiénes somos</a></li><li><a href="/es/shipping/">Envío y pago</a></li><li><a href="/es/contact/">Contacto</a></li></ul></div>

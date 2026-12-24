@@ -219,7 +219,6 @@ def _faces(lang):
         if lang == "ar":
             L += [("Changa", "800 900", "changa-800", _ARA)] + [("IBM Plex Sans Arabic", w, f"plexar-{w}", _ARA) for w in (500, 600)]
             pre = ["changa-800", "plexar-500"]
-    L.append(("Archivo", 900, "archivo-900", "U+0041-005A"))
     css = "".join(f"@font-face{{font-family:'{f}';font-weight:{w};font-display:swap;src:url(/fonts/{n}.woff2) format('woff2');unicode-range:{r}}}\n" for f, w, n, r in L)
     return "".join(f'<link rel="preload" href="/fonts/{n}.woff2" as="font" type="font/woff2" crossorigin>' for n in pre), css
 
