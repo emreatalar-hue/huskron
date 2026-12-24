@@ -232,7 +232,7 @@
   "short": "Elektronik devir ayarı, zamanlayıcı ve eleme sehpası olan 180 litrelik ceviz soyma makinesi. 220 V ile parti başına 100–120 kg ceviz soyar.",
   "body": [
    "CKS130180D, 180 litrelik rendeli serinin başlıca seçeneklerini bir araya getirir. Elektronik sürücü kazan devrini hassas şekilde ayarlamanızı sağlar, zamanlayıcı her çevrimi kendiliğinden bitirir, eleme sehpası da cevizler kazandan çıkarken gevşek kabuğu ayırır.",
-   "Devir ayarı neden önemli? Sezon başında kabuk sıkıdır, sonlarına doğru yumuşar; ince kabuklu çeşitler de kolay iz alır. Devir ayarıyla ceviz soyma makinesini her partiyi aynı şekilde çalıştırmak yerine elinizdeki mahsule göre ayarlayabilirsiniz. Tork kontrolü ve motor koruması, kazan doluyken tahrik sistemini korur.",
+   "Devir ayarı neden önemli? Sezon başında kabuk sıkıdır, sonlarına doğru yumuşar; ince kabuklu çeşitler de kolay iz alır. Devir ayarıyla ceviz soyma makinesini her partiyi aynı şekilde çalıştırmak yerine elinizdeki mahsule göre ayarlayabilirsiniz. Kazan tam yüklüyken tork kontrolü ve motor koruması tahrik sistemini korumaya devam eder.",
    "Kazan parti başına yaklaşık 100 ila 120 kg ceviz alır ve 1,2 mm ST37 çelik rendelerle kaplıdır. Her şey 220 V ev elektriğiyle çalışır; bu da makineyi trifaze elektriği olmayan çiftlikler için eksiksiz bir soyma istasyonu yapar."
   ],
   "features": [
@@ -308,7 +308,7 @@
   "body": [
    "EKOD versiyonu, ekonomik 180 litrelik kazana hassas devir ayarlı elektronik sürücü ve çevrim zamanlayıcısı ekler. Devri çeşide ve kabuğun durumuna göre, süreyi de ihtiyaca göre ayarlayın; makine başında kimse beklemeden çevrimi tamamlar.",
    "Uygulamada işçilikten tasarruf ettiren zamanlayıcıdır: tek kişi kazanı doldurup çevrimi başlatabilir, makine çalışırken bir önceki partiyi yıkayabilir ya da ayıklayabilir. Tork kontrolü ve motor koruması, kazan tam doluyken tahrik sistemini güvende tutar.",
-   "180 litrelik kazan 1,2 mm ST37 çelik rendelerle kaplıdır ve parti başına yaklaşık 100 ila 120 kg ceviz alır. Serinin diğer modelleri gibi bu ceviz soyma makinesi de 220 V ev elektriğiyle çalışır. Eleme sehpası yoktur; sehpalı model isterseniz CKS130180D’ye bakın."
+   "Tek seferde kazana konan miktar yaklaşık 100–120 kg cevizdir; 180 litrelik kazanın iç yüzeyini 1,2 mm kalınlığında ST37 çelik rendeler kaplar. Serinin diğer modelleri gibi bu ceviz soyma makinesi de 220 V ev elektriğiyle çalışır. Eleme sehpası yoktur; sehpalı model isterseniz CKS130180D’ye bakın."
   ],
   "features": [
    "Elektronik devir ayarlı sürücü",
@@ -528,7 +528,7 @@
   "short": "Fuji devir ayarlı sürücü ve zamanlayıcılı 180 litrelik çelik bıçaklı ceviz soyma makinesi. 220 V ile parti başına 100–120 kg kontrollü soyma.",
   "body": [
    "CKS90160D, tam elektronik kumandalı 180 litrelik bıçaklı soyma makinesidir. Fuji elektronik sürücü kazan devrinin hassas ayarını sağlar, zamanlayıcı da her çevrimin süresini sabitlemenize izin verir; böylece günün ilk partisinden sonuncusuna kadar sonuç aynı kalır.",
-   "Çelik bıçaklar yeşil kabuğu hızlı ve güvenli şekilde alır. Bıçaklar kabuğa rendeden daha doğrudan etki ettiği için, partide ince kabuklu cevizler olduğunda devri düşürebilmek işe yarar. Tork kontrolü ve motor koruması tam yükte tahrik sistemini korur.",
+   "Çelik bıçaklar yeşil kabuğu hızlı ve güvenli şekilde alır. Bıçaklar kabuğa rendeden daha doğrudan etki ettiği için, partide ince kabuklu cevizler olduğunda devri düşürebilmek işe yarar. Yük arttığında motoru ve aktarma organlarını tork kontrolü ile motor koruması güvenceye alır.",
    "Kazan parti başına yaklaşık 100 ila 120 kg ceviz alır. Bu ceviz soyma makinesi 220 V ev elektriğiyle çalıştığı için trifaze bağlantıya gerek kalmadan küçük ve orta ölçekli üreticilere uyar. Bu modelde eleme sehpası yoktur."
   ],
   "features": [
@@ -1303,7 +1303,7 @@
   "short": "5.200 L silolu pelet ısıtmalı kurutma makinesi. Pelet, ceviz ya da fındık kabuğu yakar; programlanabilir kumandayla bir yükte 2–3 ton kuruyemiş kurutur.",
   "body": [
    "Ceviz ve fındık işleyenler sezonu yığınla kabukla kapatır. 5200P bu kabukları değerlendirebilir: brülörü pelet, ceviz kabuğu ya da fındık kabuğuyla çalışır; kumanda, fan ve helezonu ise 380 V sanayi elektriği çalıştırır.",
-   "5.200 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 2 ila 3 ton ceviz, fındık ya da badem alır. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrollü ve verimli tutar.",
+   "5.200 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 2 ila 3 ton ceviz, fındık ya da badem alır. Kumanda panosunda fanı, sıcaklığı ve helezonu ayrı ayrı yönetirsiniz; karıştırıcının iki saatlik her dönemde kaç dakika döneceğini siz belirlersiniz, sıcaklığı da hassas sensörler izler.",
    "Yükseklik ayarı, kolay yer değiştirme için çeki demiri ve çuval ya da konveyör bandı için boşaltma ağızları bu kurutma makinesini tamamlar. İşletmesinde zaten bulunabilecek granül bir yakıtla kurutmak isteyen üreticilere uygundur."
   ],
   "features": [
@@ -1592,8 +1592,8 @@
   "name": "6500P Pelet Isıtmalı Programlanabilir Ceviz, Fındık, Badem Kurutma Makinesi 6.500 L",
   "short": "Pelet, ceviz kabuğu ya da fındık kabuğu yakan 6.500 L pelet ısıtmalı kurutma makinesi. Programlanabilir kumandayla bir yükte 3–3,5 ton kurutur.",
   "body": [
-   "6500P, kabuk ve pelet ısıtmayı silo tipi kurutma serisinin en büyük boyutuna taşır. Brülörü pelet, ceviz kabuğu ya da fındık kabuğu yakar; bu da işletmesinde zaten kabuk atığı çıkan üreticilere uygundur. Fan, helezon ve kumanda 380 V sanayi elektriğiyle çalışır.",
-   "6.500 litrelik silo, ürüne ve neme göre bir yükte yaklaşık 3 ila 3,5 ton ceviz, fındık, badem ve diğer kuruyemişleri kurutur. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi her 2 saatlik dönem içinde programlanabilir; hassas sıcaklık sensörleri kurutmayı kontrollü ve verimli tutar.",
+   "6500P, kabuk ve pelet ısıtmayı silo tipi kurutma serisinin en büyük boyutuna taşır. Brülörü pelet, ceviz kabuğu ya da fındık kabuğu yakar; bu da işletmesinde zaten kabuk atığı çıkan üreticilere uygundur. Isı brülörden gelir; 380 V sanayi elektriği yalnız fan, helezon ve kumanda için gerekir.",
+   "Bir yükte kurutulan ürün, cinsine ve nemine bağlı olarak yaklaşık 3–3,5 tondur; 6.500 litrelik silo ceviz, fındık, badem ve benzeri kuruyemişlere uygundur. Karıştırıcı, iki saatlik dönemler içinde sizin girdiğiniz süre kadar çalışır. Fan, helezon ve sıcaklık birbirinden bağımsız ayarlanır; hassas sensörler sıcaklığı izleyerek kurutmayı kontrollü tutar.",
    "Çeki demiri ve yükseklik ayarı kurutucunun yerini değiştirmeyi kolaylaştırır; iki boşaltma ağzı çuvala ya da konveyör bandına hizmet eder. Kabuk yakıtı bol olduğunda ve hasat serinin en büyük silosunu gerektirdiğinde bu yüksek kapasiteli kurutma makinesini seçin."
   ],
   "features": [
@@ -1795,7 +1795,7 @@
   "short": "Kurutucu ve konveyör seti: 5.200 L programlanabilir 5200E elektrikli kurutma makinesi ve 4 m Nutmec5 açılı konveyör. Ortalama 9,5 kWh, kurutucu 380 V.",
   "body": [
    "İki ayrı makine, tek bir kurutma akışı. Bu set, 5200E programlanabilir elektrikli ceviz kurutma makinesini 4 metrelik Nutmec5 açılı konveyörle birleştirir; böylece silo kasa kaldırmadan doldurulup boşaltılabilir.",
-   "5200E, ceviz, fındık ve badem için 5.200 litrelik bir siloya sahiptir. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi programlanabilir, hassas sıcaklık sensörleri kurutma havasını izler. Ortalama enerji tüketimi 9,5 kWh’tir; tüm rezistanslar, fan ve karıştırıcı devredeyken en fazla 18,5 kWh’e çıkar. Kurutucu 380 V trifaze elektrik gerektirir.",
+   "5200E, ceviz, fındık ve badem için 5.200 litrelik bir siloya sahiptir. Fan, sıcaklık ve helezon bağımsız kontrol edilir, karıştırıcı süresi programlanabilir, hassas sıcaklık sensörleri kurutma havasını izler. Setin kurutma makinesi ortalama 9,5 kWh enerji harcar; rezistansların hepsi, fan ve karıştırıcı aynı anda çalıştığında bu değer en fazla 18,5 kWh olur. Kurutucu 380 V trifaze elektrik gerektirir.",
    "Nutmec5 konveyör 220 V monofaze elektrikle çalışır ve uyumlu makinelerin hem yüklenmesinde hem boşaltılmasında kullanılabilir. Dengeli yapısı sayesinde iş başka bir makineye geçtiğinde tek kişi onu kolayca taşıyabilir."
   ],
   "features": [
@@ -2372,7 +2372,7 @@
   "short": "Ahşap altlıklı Taşkıran C3A kollu kırma aleti. Dişlerde kuvveti 60 kat artırarak ceviz, badem, fındık ve kayısı çekirdeğini kolayca kırar.",
   "body": [
    "Taşkıran C3A, C3 ile aynı kol mekanizmasını kullanır ama ahşap bir altlık üzerinde gelir; masada sağlam durur ve işe hazırdır. Kola uygulanan 50 kg’lık itiş, kırma dişlerinde 3 tona kadar kuvvet oluşturur.",
-   "Bu kaldıraç sayesinde ceviz, badem, kayısı çekirdeği ve fındık kolayca açılır, içler de kalite kaybı olmadan bütün çıkar. Elektrik gerektirmez. Bu ceviz kırma aleti mutfaklar, pazar tezgâhları ve küçük partiler hâlinde elle kırım yapan üreticiler için çok uygundur."
+   "Bu kaldıraç sayesinde ceviz, badem, kayısı çekirdeği ve fındık kolayca açılır, içler de kalite kaybı olmadan bütün çıkar. Çalışması için prize ya da motora ihtiyaç yoktur. Bu ceviz kırma aleti mutfaklar, pazar tezgâhları ve küçük partiler hâlinde elle kırım yapan üreticiler için çok uygundur."
   ],
   "features": [
    "Sağlam kurulum için ahşap altlık",

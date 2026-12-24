@@ -9,13 +9,15 @@
 ## Site kuralları (Emre'nin kararları)
 - Diller: İngilizce (açılış dili), İspanyolca, Fransızca, Arapça, Rusça, İtalyanca, Türkçe. Bir metin değişirse tüm dillerde güncellenir.
 - Yalnız adı Kadıoğlu, Kadmec veya Nutmec ile başlayan kadmec.com ürünleri listelenir; başka marka yok.
-- Hiçbir üründe ücretsiz kargo yoktur; her ürün sepete eklenebilir, sipariş sonrası navlun teklifi ayrıca gönderilir.
+- Türkçe sayfalarda fiyatlara KDV ve Türkiye içi kargo dahildir (Emre'nin kararı, 2026-12-24; metinler `tools/tl_pass.py` KARGO). Yurt dışına teslimatta nakliye teklifi ayrıca gönderilir.
+- Diğer dillerde hiçbir üründe ücretsiz kargo yoktur; her ürün sepete eklenebilir, sipariş sonrası navlun teklifi ayrıca gönderilir.
 - Listelenen tüm ürünler stokta ve satışa açık görünür.
 - Para birimi: İspanyolca/İtalyanca/Fransızca EUR, Rusça/Arapça USD.
 - ES/FR/IT sayfalarında fiyatlar EUR'dur; kur ECB günlük referans kurudur (`data/eur_rate.json`, her gün `.github/workflows/eur-kur.yml` ile güncellenir, tek para yardımcısı `products/money.py`). Fiyatı olmayan ürünlerde sepet yerine "teklif iste" gösterilir (Emre'nin kararı, 2026-12-11).
 - Türkiye'den girenler (IP; olmazsa saat dilimi) Türkçe sayfaya yönlenir; dil menüsünden seçilen dil `hk_lang` çerezinde tutulur ve her zaman kazanır. IP listesi `tr-ip.txt` (`tools/tr_ip.py`).
-- Türkçe sayfalarda fiyat, kadmec.com merchant XML'indeki TL fiyatıdır ve "Havale fiyatı" diye yazılır (KDV dahil, kargo hariç; Emre'nin kararı, 2026-12-24). Akış: `server.js` `/api/tl-fiyat` (XML'i yalnız sunucu okuyabilir) → `tools/tl_fiyat.py` → `data/tl_fiyat.json` → `tools/tl_pass.py`. XML'de bulunmayan ürünün son fiyatı kalır.
+- Türkçe sayfalarda fiyat, kadmec.com merchant XML'indeki TL fiyatıdır ve "Havale fiyatı" diye yazılır (Emre'nin kararı, 2026-12-24). Akış: `server.js` `/api/tl-fiyat` (XML'i yalnız sunucu okuyabilir) → `tools/tl_fiyat.py` → `data/tl_fiyat.json` → `tools/tl_pass.py`. XML'de bulunmayan ürünün son fiyatı kalır.
 - Sitede Emre'nin kendi WhatsApp numarası kalır; üretim tesisi 9.000 m² olarak yazılır.
+- Ürün açıklamaları özgündür; Kadıoğlu metniyle ortaklık `tools/ozgunluk.py` ile ölçülür.
 - Temiz, SEO dostu kod; hreflang ve sitemap tutarlı kalır.
 
 <!-- EKIP-MODU:BASLANGIC -->

@@ -90,10 +90,21 @@ const TL_FEED = process.env.KADMEC_FEED || "https://kadmec.com/?merchant-xml";
 const tl = { data: null, at: 0, tried: 0, busy: null, err: "" };
 const xmlTag = (i, k) => { const m = new RegExp(`<(?:g:)?${k}>([\\s\\S]*?)</(?:g:)?${k}>`).exec(i); return m ? m[1].replace(/<!\[CDATA\[|\]\]>/g, "").trim() : ""; };
 const amount = v => (/^[0-9.]+/.exec(v.replace(/^TRY\s*/, "")) || [0])[0] * 1 || 0;
-function parseFeed(xml) {
+// Originality check: for each product, 32-bit hashes of the 5-word sequences in the supplier's text. The text itself is never
+// published; tools/ozgunluk.py compares our descriptions with these fingerprints.
+function fingerprint(text) {
+  const w = text.replace(/&[a-z#0-9]+;|<[^>]*>/gi, " ").toLocaleLowerCase("tr").match(/[\p{L}\p{N}]+/gu) || [], out = new Set();
+  for (let i = 0; i + 5 <= w.length; i++) {
+    let h = 2166136261; for (const b of Buffer.from(w.slice(i, i + 5).join(" "))) h = Math.imul(h ^ b, 16777619) >>> 0;
+    out.add(h);
+  }
+  return Buffer.from(Uint32Array.from(out).buffer).toString("base64");
+}
+function parseFeed(xml, prints) {
   const prices = {};
   for (const m of xml.matchAll(/<item\b[\s\S]*?<\/item>/g)) {
     const id = xmlTag(m[0], "id"), pr = xmlTag(m[0], "price"), sale = amount(xmlTag(m[0], "sale_price")), p = amount(pr);
+    if (id && prints) prints[id] = fingerprint(xmlTag(m[0], "description"));
     if (id && p > 0 && /TRY/.test(pr)) prices[id] = sale > 0 && sale < p ? sale : p;
   }
   return prices;
@@ -106,16 +117,16 @@ async function tlFetch() {
     if (+r.headers.get("content-length") > 60e6) throw new Error("too large");
     const parts = []; let size = 0;
     for await (const c of r.body) { size += c.length; if (size > 60e6) throw new Error("too large"); parts.push(c); }
-    const prices = parseFeed(Buffer.concat(parts).toString("utf8")), n = Object.keys(prices).length;
+    const prints = {}, prices = parseFeed(Buffer.concat(parts).toString("utf8"), prints), n = Object.keys(prices).length;
     if (n < 100) throw new Error("only " + n + " prices");
-    tl.data = { updated: new Date().toISOString(), count: n, prices }; tl.at = Date.now(); tl.err = "";
+    tl.data = { updated: new Date().toISOString(), count: n, prices }; tl.prints = prints; tl.at = Date.now(); tl.err = "";
   } catch (e) { tl.err = String(e.message).slice(0, 80); console.error("[tl-fiyat]", tl.err); }
 }
-async function tlPrices(res) {
+async function tlPrices(res, prints) {
   const now = Date.now();
   if (now - tl.at > 6 * HOUR && now - tl.tried > 30 * 60e3 && !tl.busy) tl.busy = tlFetch().finally(() => { tl.busy = null; });
   if (tl.busy) await tl.busy;
-  tl.data ? send(res, 200, JSON.stringify(tl.data)) : send(res, 503, JSON.stringify({ ok: false, error: tl.err }));
+  tl.data ? send(res, 200, JSON.stringify(prints ? tl.prints : tl.data)) : send(res, 503, JSON.stringify({ ok: false, error: tl.err }));
 }
 function send(res, code, body, type = "application/json") {
   if (res.headersSent) return res.end();
@@ -152,7 +163,7 @@ function handle(req, res) {
     return redirect(res, "https://" + bare + u.pathname + u.search);
   }
   if (u.pathname === "/api/form") return req.method === "POST" ? form(req, res).catch(e => fail(res, e)) : send(res, 405, "{}");
-  if (u.pathname === "/api/tl-fiyat") return req.method === "GET" ? tlPrices(res).catch(e => fail(res, e)) : send(res, 405, "{}");
+  if (u.pathname === "/api/tl-fiyat") return req.method === "GET" ? tlPrices(res, u.searchParams.has("ozet")).catch(e => fail(res, e)) : send(res, 405, "{}");
   if (u.pathname === "/api/ulke") return send(res, 200, JSON.stringify({ tr: fromTR(req), ip: /^(?:10|127|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.|^f[cd]|^::1$|^unknown$/i.test(plainIp(req)) ? "private" : "public" }));
   if (u.pathname === "/healthz") return send(res, 200, "ok", "text/plain");
   if (req.method !== "GET" && req.method !== "HEAD") return send(res, 405, "Method not allowed", "text/plain");
@@ -189,7 +200,7 @@ if (require.main === module) {
   process.on("uncaughtException", e => console.error("[uncaught]", e && e.stack || e));
   process.on("unhandledRejection", e => console.error("[unhandled]", e && e.stack || e));
 }
-module.exports = { limited, hits, LIMIT, MAX_HITS, parseFeed };   // for tools/test_server.js
+module.exports = { limited, hits, LIMIT, MAX_HITS, parseFeed, fingerprint };   // for tools/test_server.js
 
 function notFound(req, res) {
   const f = path.join(ROOT, "404.html");

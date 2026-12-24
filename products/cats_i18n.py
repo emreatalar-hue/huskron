@@ -83,5 +83,38 @@ INTRO = {
   "it":"Scuotitori a fune azionati dalla presa di forza del trattore per la raccolta di noci, mandorle, pistacchi e olive.",
   "tr":"Ceviz, badem, antep fıstığı ve zeytin hasadı için traktör kuyruk milinden çalışan halatlı ağaç silkeleme makineleri."},
 }
+# Turkish introductions for the other categories (original texts, 2026-12-24)
+for _k, _v in {
+ "Plant Units & Conveyors": "Ayrı ayrı makineleri tek bir akışa bağlayan konveyörler, bekletme kasaları ve hazır tesis üniteleri; cevizi elle taşımadan bir istasyondan ötekine geçirin.",
+ "Almond Hullers": "Bademin yeşil dış kabuğunu ayıran elektrikli ve traktör tahrikli makineler; küçük bahçeden sürekli çalışan çift tamburlu modele kadar.",
+ "Pistachio Hullers": "Antep fıstığının taze dış kabuğunu hasadın hemen ardından ayırmak için geliştirilmiş soyma makinesi.",
+ "Hazelnut Threshers": "Fındığı zurufundan ayırıp temizleyen elektrikli patoz; harman işini traktör bağlamadan yapın.",
+ "Weed Sprayers": "Bağ, bahçe ve tarla için NANO ve HERBA ot ilaçlama aparatları, Elektrojet ilaçlama cihazları, tek ve çift yönlü ilaçlama makineleri, nozullar ve yedek uçlar.",
+ "Inter-row Cultivators": "Ağaç ve asma sıralarının arasındaki otu ilaçsız temizleyen, gövdeye gelince duyargasıyla geri çekilen çapa makineleri.",
+ "Branch Sweepers & Shredders": "Budama sonrası sıra aralarında kalan dalları süpüren, toplayan ve parçalayan traktör ekipmanları.",
+ "Soil & Tree Removal": "Toprağı işleyen diskarolar, gübre dağıtıcı ve ağaç, fidan, kazık sökme ekipmanları.",
+ "Pruning Machines": "Bağda ve bodur meyve bahçesinde filiz alma ve şekil budamasını traktör üzerinden yapan bıçaklı makineler.",
+ "Mowers & Mulchers": "Sıra aralarında ve ağaç diplerinde ot biçen, biçileni yerinde parçalayan traktör ekipmanları.",
+ "Bay Leaf Machines": "Defne yaprağını daldan hızla ayıran, elle sıyırma işini ortadan kaldıran elektrikli makine.",
+ "Olive Harvesters": "Zeytini dalından titreşimle düşüren silkeleme aparatları ile uzun günlerde makinenin ağırlığını omzunuzdan alan askılar.",
+ "Harvest Spare Parts": "Vibrope ve HMX silkeleme makineleri için halat, sapan, kanca ve bağlantı parçaları; hasat ortasında makineniz durmasın.",
+ "Harvest Nets & Trailers": "Silkelenen ürünü toplayıp yapraktan ayıran hasat römorku; yerden toplama işini kısaltır.",
+ "Fruit & Grape Presses": "Üzüm, elma ve diğer meyvelerden evde ya da küçük işletmede su çıkaran manuel, balonlu ve hidrolik presler.",
+ "Grape Crushers & Destemmers": "Üzümü ezen ve sapından ayıran el çevirmeli ve elektrikli makineler; şıra, pekmez ve şarap hazırlığı için.",
+ "Fruit Mills": "Meyve ve sebzeyi preslemeden önce parçalayan değirmen; pres daha çok su verir.",
+ "Olive Tools": "Sofralık zeytini kırmak, çizmek ve yapraktan ayırmak için pratik ev ve atölye aletleri.",
+ "Tomato Paste Mixers": "Ateş üzerinde salçayı dibini tutturmadan karıştıran, paslanmaz çelik motorlu kazan.",
+ "Mills & Feed Machines": "Tahılı un ya da yem inceliğinde öğüten değirmenler, mısır taneleme makineleri ve pelet yapma makineleri.",
+ "Meat & Bone Grinders": "Taze ve kuru kemiği yeme katılacak inceliğe getiren sanayi tipi öğütücü.",
+ "Poultry Equipment": "Kuluçkadan kümese kadar: kuluçka makineleri, civciv ısıtıcıları, folluklar, otomatik kapılar ve havalandırma fanları.",
+ "Greenhouses": "Evde fide, sebze ve erkenci ürün yetiştirmek için kurulumu kolay tünel seralar.",
+ "Camping Stoves & Grills": "Açık havada pişirmek için çanta tipi mangal, kamp ve çadır için portatif sobalar, ev ve atölye için döküm üstlü kuzine.",
+ "Caravan & Trailer": "Karavanın arkasında bisiklet taşımak ve traktörle römork çekmek için bağlantı ekipmanları.",
+ "Lawn Tools": "Çimi havalandıran, toprağı bastırıp düzelten silindirler ve yaprak toplama tırmıkları.",
+ "Firewood Tools": "Kütüğü keserken sabit tutan odun kapanı ve traktör kuyruk milinden çalışan kütük yarma makinesi.",
+ "Trimmer Heads & Accessories": "Motorlu tırpanlar için misina başlıkları, bıçaklı ve fırçalı başlıklar; yaygın markalara uyum bilgisi her üründe yazar.",
+ "Spare Parts & Accessories": "Soyma makineleri, presler ve ilaçlama aparatları için rende, file, nozul ve tamamlayıcı parçalar."
+}.items():
+    INTRO.setdefault(_k, {})["tr"] = _v
 def intro(name, lang):
     return INTRO.get(name, {}).get(lang)

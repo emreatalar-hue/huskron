@@ -276,7 +276,7 @@
   "short": "OE-PRC dişli Kolay Başlık misina başlığı. Misina, başlık sökülmeden doğrudan içinden geçirilerek takılır; motorlu tırpan kısa sürede işe döner.",
   "body": [
    "Çoğu tırpan başlığına yeni misina takmak için başlığı açmak gerekir. Kolay Başlık ise misinanın başlık sökülmeden içinden geçirilerek takılacağı şekilde tasarlanmıştır; böylece motorlu tırpanın işler arasında boşta beklediği süre kısalır.",
-   "Bu versiyon OE-PRC diş bağlantılıdır. Sipariş vermeden önce motorlu tırpanınızın milindeki dişi kontrol edin; Kolay Başlık ayrıca Alpina-Castor, Stihl ve HQ-JON bağlantılarıyla da listelenmiştir. Aynı başlığın Eko versiyonu da sunulmaktadır."
+   "Bu modelin bağlantı dişi OE-PRC’dir. Sipariş vermeden önce motorlu tırpanınızın milindeki dişi kontrol edin; Kolay Başlık ayrıca Alpina-Castor, Stihl ve HQ-JON bağlantılarıyla da listelenmiştir. Aynı başlığın Eko versiyonu da sunulmaktadır."
   ],
   "features": [
    "Motorlu tırpanlar için Kolay Başlık",
@@ -540,7 +540,7 @@
   "short": "Alpina-Castor dişli motorlu tırpanlar için Teco misina başlığı. Dayanıklı yapılı, sade ve vurmasız bir başlıktır; günlük işte misina hızla değişir.",
   "body": [
    "Alpina-Castor motorlu tırpanlar için Teco misina başlığı, gösterişsiz bir seçenektir. Sade ve dayanıklı, vurmasız bir başlıktır: misina yere vurularak beslenmez, bu yüzden bakımı gereken bir besleme mekanizması yoktur.",
-   "Bu sadelik, taşlı tarla kenarları ve çit hatları boyunca yapılan zorlu işlere uygundur. Misina aşındığında hızla değiştirilir. Sipariş vermeden önce motorlu tırpanınızın dişini doğrulayın."
+   "Bu sadelik, taşlı tarla kenarları ve çit hatları boyunca yapılan zorlu işlere uygundur. Aşınan misinanın yerine yenisi kısa sürede takılır. Sipariş vermeden önce motorlu tırpanınızın dişini doğrulayın."
   ],
   "features": [
    "Alpina-Castor diş bağlantısı",

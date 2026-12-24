@@ -62,7 +62,7 @@ T = {
 244:"Ceviz, badem, fındık ve zeytin üreticileri için hasat ve işleme makineleri. Türkiye'de üretilir.",
 246:"Makineler",247:"Ceviz soyma makineleri",248:"Kurutma makineleri",249:"Silkeleme makineleri",250:"Hakkımızda",251:"Kargo ve ödeme",252:"Dil",
 259:"Gizlilik",260:"Satış koşulları",262:"Huskron ana sayfa",263:"Ana menü",264:"Sepet",265:"Aşamaya göre filtrele",
-286:"ör. Magnum 3 veya günlük 10 tonluk ceviz hattı",287:"Kapasite, elektrik, teslim limanı",
+286:"ör. Magnum 3 veya günlük 10 tonluk ceviz hattı",287:"Kapasite, elektrik, teslimat adresi",
 }
 NOTES = ["Halatlı silkeleme makinesi","Halatlı silkeleme, ağır model","Ceviz için dört ayaklı silkeleme","Şanzımanlı halatlı silkeleme","Yaprak ayırmalı hasat treyleri",
 "40 L rendeli soyma","80 L rendeli soyma","100 L mikserli soyma","180 L rendeli soyma","180 L bıçaklı soyma","350 L soyma, 380 V","190 L traktörlü soyma","280 L, 2 kat hızlı, traktörlü","Sürekli çalışan yatay soyma","3 m çift tamburlu yatay soyma",

@@ -725,7 +725,7 @@
   "body": [
    "Sapları elle ayırmak her hasadı yavaşlatır. LM40W üzüm sapı ayırma ve patlatma makinesi, taneleri saptan ayırır ve tek geçişte patlatır; küçük ve orta ölçekli işletmelerin üretim ihtiyaçlarını karşılamak için tasarlanmıştır.",
    "1400 dev/dk hızda dönen 750 W’lık motor makineye dengeli ve düzenli güç verir; ortalama kapasite saatte 1500–2000 kg taze üzümdür. 220 V ev elektriğiyle çalıştığından mahzende veya çiftlik binasında özel bir elektrik bağlantısı gerekmez.",
-   "Gövde gıdaya uygun boyayla kaplanmıştır. Sapları ayrılmış ve taneleri patlatılmış üzüm doğrudan prese veya fermantasyon tankına gider; böylece sezonun en yoğun günlerinde yavaş bir el işi ortadan kalkar."
+   "Makinenin gövdesinde gıdayla temasa uygun boya kullanılmıştır. Sapları ayrılmış ve taneleri patlatılmış üzüm doğrudan prese veya fermantasyon tankına gider; böylece sezonun en yoğun günlerinde yavaş bir el işi ortadan kalkar."
   ],
   "features": [
    "Tek geçişte sap ayırma ve patlatma",
@@ -879,7 +879,7 @@
   "body": [
    "UT05 motor olmadan iki iş yapar: üzüm tanelerini salkımdan ayırır ve patlatır; böylece üzüm sıkıma veya fermantasyona hazır olur.",
    "Saatte 400–700 kg taze üzüm kapasitesiyle bu manuel üzüm patlatma ve sap ayırma makinesi, sapı şıradan uzak tutmak isteyen ama elektrikli bir makineye ihtiyaç duymayan ev şarapçılarına ve küçük bağlara uygundur. Elle çalıştığı için prizden uzak yerler dahil her yere kurulabilir.",
-   "Gövde gıdaya uygun boyayla kaplanmıştır. Yalnızca üzümü patlatmanız yetiyorsa ve sapın kalması sorun değilse daha basit manuel patlatma makinelerinden biri işinizi görür; sapın şıradan ayrılmasını istiyorsanız UT05 her iki adımı da yapan manuel seçenektir."
+   "Dış yüzeyi gıdaya uygun boyalıdır. Yalnızca üzümü patlatmanız yetiyorsa ve sapın kalması sorun değilse daha basit manuel patlatma makinelerinden biri işinizi görür; sapın şıradan ayrılmasını istiyorsanız UT05 her iki adımı da yapan manuel seçenektir."
   ],
   "features": [
    "Sap ayırır ve üzümü patlatır",
@@ -1690,7 +1690,7 @@
   "name": "63286Y 90 Litre Balonlu Pres Filesi",
   "short": "63286Y 90 litrelik balonlu presler için naylon süzme filesi. Sıkım sırasında suyu meyve ve üzüm posasından ayıran, Türkiye’de üretilmiş yedek pres filesi.",
   "body": [
-   "Daha büyük balonlu presler için 63286Y, 90 litre boyutunda bir yedek süzme filesidir. Naylondan yapılmıştır ve Türkiye’de üretilmektedir.",
+   "Daha büyük balonlu presler için 63286Y, 90 litre boyutunda bir yedek süzme filesidir. Malzemesi naylondur, üretimi Türkiye’de yapılır.",
    "File, presin içinde posayı sarar; balon genişlediğinde su fileden dışarı akar, posa içeride kalır. Bu boyutuyla mahzen ölçeğindeki üzüm veya meyve partileri için uygun filedir; uyumlu pres modelleri teknik özelliklerde listelenmiştir."
   ],
   "features": [
