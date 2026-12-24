@@ -16,7 +16,7 @@ PAGES = {
   kicker="Chi siamo", h1="Macchine per frutta a guscio, dalla Turchia al mondo", lead="Huskron è il marchio export di un costruttore turco di macchine per la raccolta e la lavorazione destinate ai produttori di noci, mandorle, nocciole, pistacchi e olive.",
   sections=[
    ("Cosa costruiamo", ["La nostra gamma segue il raccolto dall’albero al gheriglio: scuotitori a fune, smallatrici per noci e mandorle, essiccatoi, separatori di noci vuote, calibratrici e schiaccianoci, fino alle linee di lavorazione complete.",
-                        "Le macchine sono progettate e costruite nel nostro stabilimento di 9.000 m² in Turchia."], []),
+                        "Le macchine sono progettate e costruite nello stabilimento di 9.000 m² in Turchia."], []),
    ("Perché i produttori ci scelgono", [], ["Macchine per ogni dimensione, dalle smallatrici da 40 L alle linee industriali", "Oltre 10.000 scuotitori a fune Vibrope in uso", "Prezzi pubblicati su ogni pagina prodotto", "Dichiarazione di conformità CE fornita con ogni macchina", "Assistenza commerciale in sette lingue"]),
    ("Lavorate con noi", ["Cerchiamo rivenditori e distributori. Raccontateci il vostro mercato e vi invieremo le condizioni per i rivenditori."], []),
   ]),
@@ -31,7 +31,7 @@ PAGES = {
   sections=[
    ("Spedizione", ["Tutte le macchine e i ricambi del sito si possono aggiungere al carrello. I prezzi sono franco fabbrica, spedizione esclusa.",
                    "Ricevuto l’ordine, confermiamo la disponibilità e vi inviamo via e-mail un preventivo di trasporto separato, imballo compreso. Pagate solo dopo aver approvato il totale.",
-                   "Quando l’ordine lascia il nostro stabilimento, vi inviamo via e-mail il tracciamento o i dati di spedizione."], []),
+                   "Quando l’ordine lascia lo stabilimento, vi inviamo via e-mail il tracciamento o i dati di spedizione."], []),
    ("Pagamento", ["Potete pagare con carta o con bonifico bancario. Dopo la richiesta d’ordine confermiamo la disponibilità e vi inviamo un link di pagamento sicuro o le nostre coordinate bancarie.",
                   "I prezzi sono in dollari USA. Gli importi in euro sul sito sono una conversione indicativa a cambio fisso; l’importo della conferma è quello che pagate."], []),
    ("Dazi e imposte", ["Nel vostro paese possono essere dovuti dazi o imposte d’importazione. Vi comunichiamo gli importi a noi noti prima del pagamento."], []),

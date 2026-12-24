@@ -31,7 +31,7 @@ PAGES = {
   sections=[
    ("Livraison", ["Toutes les machines et pièces du site peuvent être ajoutées au panier. Les prix s’entendent départ usine, hors livraison.",
                   "Après réception de votre commande, nous confirmons le stock et vous envoyons par e-mail un devis de fret séparé, emballage compris. Vous ne payez qu’après avoir validé le total.",
-                  "Lorsque votre commande quitte notre usine, nous vous envoyons par e-mail le suivi ou les détails d’expédition."], []),
+                  "Lorsque votre commande quitte l’usine, nous vous envoyons par e-mail le suivi ou les détails d’expédition."], []),
    ("Paiement", ["Vous pouvez payer par carte ou par virement bancaire. Après votre demande de commande, nous confirmons la disponibilité et vous envoyons un lien de paiement sécurisé ou nos coordonnées bancaires.",
                  "Les prix sont indiqués en dollars US. Les montants en euros sur le site sont une conversion indicative à taux fixe ; le montant de votre confirmation est celui que vous payez."], []),
    ("Droits et taxes", ["Des droits ou taxes d’importation peuvent s’appliquer dans votre pays. Nous vous indiquons les montants dont nous avons connaissance avant le paiement."], []),

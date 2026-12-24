@@ -44,7 +44,7 @@ KARGO = [
  ("Fiyatlara kargo dahil değildir. Siparişinizden sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Fiyatlara KDV dahildir. " + GENEL),
  ("Siparişi ülkeniz ve teslimat adresinizle gönderin.", "Siparişi teslimat adresinizle gönderin."),
  ("Stoku onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Stoku onaylıyor, ödeme bilgilerini gönderiyoruz."),
- ("Onaylarsınız, kartla veya havaleyle ödersiniz, fabrikamızdan sevk ederiz.", "Kartla veya havaleyle ödersiniz, adresinize kargolarız."),
+ ("Onaylarsınız, kartla veya havaleyle ödersiniz, fabrikadan sevk ederiz.", "Kartla veya havaleyle ödersiniz, adresinize kargolarız."),
  ("Stok durumunu onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz. Toplamı onaylamadan hiçbir ücret alınmaz.", "Stok durumunu onaylayıp ödeme bilgilerini gönderiyoruz. Türkiye içi kargo sepette hesaplanır. Siz onaylamadan hiçbir ücret alınmaz."),
  ("Kargo ücreti dahil değildir; nakliye teklifini siparişinizden sonra gönderiyoruz.", "Türkiye içi kargo fiyata dahildir."),
  ("Kargo hariç. Ambalaj ve ülkenize nakliye dahil kesin fiyat gönderiyoruz.", "Kesin fiyatı ambalaj ve teslimat dahil gönderiyoruz."),

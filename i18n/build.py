@@ -9,6 +9,8 @@ from pathlib import Path
 from babel import Locale
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../products"))
 import dk
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../pages"))
+import firma
 import money   # one rate and one formatter for all generators (ES/FR/IT in EUR, ECB daily rate)
 
 ROOT = Path(__file__).resolve().parent
@@ -190,7 +192,7 @@ def build(lang, mode):
                       "image": BASE + MAINIMG.get(sku, f"/images/products/{slug}.jpg"), "brand": {"@type": "Brand", "name": "Huskron"}, "url": url, "offers": offer}})
     faq = [(238, 239), (240, 241), (242, 243)]
     graph = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Organization", "@id": f"{BASE}/#org", "name": "Huskron", "url": f"{BASE}/", "logo": f"{BASE}/logo.png", "slogan": "Agricultural Industry",
+        {"@type": "Organization", "@id": f"{BASE}/#org", "name": "Huskron", "url": f"{BASE}/", "logo": f"{BASE}/logo.png", "slogan": "Agricultural Industry", "parentOrganization": firma.LD,
          "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "sales@huskron.com", "availableLanguage": LANGS}},
         {"@type": "WebSite", "@id": f"{BASE}/#site", "url": f"{BASE}/", "name": "Huskron", "publisher": {"@id": f"{BASE}/#org"}, "inLanguage": lang},
         {"@type": "ItemList", "name": text(lang, 100, d), "itemListElement": items},

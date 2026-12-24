@@ -31,7 +31,7 @@ PAGES = {
   sections=[
    ("Envío", ["Todas las máquinas y repuestos del sitio se pueden añadir al carrito. Los precios son en fábrica y no incluyen el envío.",
               "Tras recibir su pedido, confirmamos el stock y le enviamos por correo un presupuesto de flete aparte para su país, con embalaje. Solo paga cuando aprueba el total.",
-              "Cuando su pedido sale de nuestra planta, le enviamos por correo el seguimiento o los datos del envío."], []),
+              "Cuando su pedido sale de la planta, le enviamos por correo el seguimiento o los datos del envío."], []),
    ("Pago", ["Puede pagar con tarjeta o por transferencia bancaria. Tras su solicitud de pedido confirmamos la disponibilidad y le enviamos un enlace de pago seguro o nuestros datos bancarios.",
              "Los precios se indican en dólares estadounidenses. Los importes en euros del sitio son una conversión informativa a tipo fijo; el importe de su confirmación es el que paga."], []),
    ("Aranceles e impuestos", ["Pueden aplicarse aranceles o impuestos de importación en su país. Le informamos de los importes que conozcamos antes de que pague."], []),

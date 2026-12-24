@@ -31,7 +31,7 @@ PAGES = {
   sections=[
    ("Kargo", ["Sitedeki tüm makineler ve parçalar sepete eklenebilir. Fiyatlar fabrika teslimdir, kargo dahil değildir.",
               "Siparişinizi aldıktan sonra stoku onaylıyor ve ülkenize göre ambalaj dahil nakliye teklifini e-postayla ayrıca gönderiyoruz. Toplamı onayladıktan sonra ödeme yaparsınız.",
-              "Siparişiniz fabrikamızdan çıktığında takip veya sevkiyat bilgilerini e-postayla iletiriz."], []),
+              "Siparişiniz fabrikadan çıktığında takip veya sevkiyat bilgilerini e-postayla iletiriz."], []),
    ("Ödeme", ["Kredi kartı veya banka havalesiyle ödeyebilirsiniz. Sipariş talebinizden sonra stok durumunu teyit edip güvenli bir ödeme bağlantısı veya banka bilgilerimizi gönderiyoruz.",
               "Sitedeki fiyatlar Türk lirası cinsinden havale fiyatlarıdır; KDV dahil, kargo hariçtir. Kartla ödemek isterseniz tutarı sipariş onayında bildiririz."], []),
    ("Gümrük ve vergiler", ["Ülkenizde ithalat vergisi veya gümrük ücreti çıkabilir. Bildiğimiz tutarları ödeme öncesinde size bildiriyoruz."], []),

@@ -17,6 +17,8 @@
 - Türkiye'den girenler (IP; olmazsa saat dilimi) Türkçe sayfaya yönlenir; dil menüsünden seçilen dil `hk_lang` çerezinde tutulur ve her zaman kazanır. IP listesi `tr-ip.txt` (`tools/tr_ip.py`).
 - Türkçe sayfalarda fiyat, kadmec.com merchant XML'indeki TL fiyatıdır ve "Havale fiyatı" diye yazılır (Emre'nin kararı, 2026-12-24). Akış: `server.js` `/api/tl-fiyat` (XML'i yalnız sunucu okuyabilir) → `tools/tl_fiyat.py` → `data/tl_fiyat.json` → `tools/tl_pass.py`. XML'de bulunmayan ürünün son fiyatı kalır.
 - Sitede Emre'nin kendi WhatsApp numarası kalır; üretim tesisi 9.000 m² olarak yazılır.
+- Huskron bir Batı Teknoloji markasıdır ve Kadıoğlu Makine bayisidir (Emre, 2026-12-24); şirket bilgileri tek yerde: `pages/firma.py`. Metinlerde "kendi fabrikamız" yazılmaz.
+- Tasarım: "Dökümhane" (Emre’nin seçimi, 2026-12-24). Metin ve görsel ayarları `i18n/dk.py`, stil `index.html` ve `products/pcss.css`.
 - Ürün açıklamaları özgündür; Kadıoğlu metniyle ortaklık `tools/ozgunluk.py` ile ölçülür.
 - Temiz, SEO dostu kod; hreflang ve sitemap tutarlı kalır.
 

@@ -6,6 +6,7 @@ import html, importlib, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pages")); sys.path.insert(0, os.path.join(ROOT, "i18n")); sys.path.insert(0, os.path.join(ROOT, "products"))
+import firma   # company behind the brand
 import money   # ES/FR/IT prices in EUR at the daily ECB rate; same RATE_EUR everywhere
 SITE = os.path.join(ROOT, "site")
 BASE = "https://huskron.com"
@@ -37,6 +38,10 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.info h1{line-heig
 .cbox{background:#1E1B18;padding:clamp(24px,2.6vw,40px);display:flex;flex-direction:column;gap:14px}
 .cbox h2{font-size:clamp(38px,3.6vw,56px)}.cbox p{color:#CFCAC0}.cbox .big{font:600 22px/1.3 var(--b);color:var(--acc);text-underline-offset:5px;overflow-wrap:anywhere;padding:7px 0}
 .cbox .btn{align-self:flex-start;margin-top:auto}.cbox#whatsapp{background:var(--acc);color:#0D0C0B}.cbox#whatsapp p{color:#2B1D03}.cbox#whatsapp .btn{background:#0D0C0B;color:#F4F1EA}
+.firm{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px clamp(32px,5vw,96px);margin-top:clamp(48px,6vw,88px)}
+.firm h2{font-size:clamp(38px,4.4vw,72px)}.firm p{color:#DAD5CB;margin-top:16px;max-width:30em}
+.firm dl{border-bottom:2px solid var(--line)}.firm dl div{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:4px 24px;border-top:2px solid var(--line);padding:16px 0}.firm dt{color:var(--mute)}.firm dd{font-weight:600;overflow-wrap:anywhere}.firm a{color:var(--acc);text-underline-offset:5px;display:inline-block;padding:4px 0}
+@media(max-width:900px){.firm,.firm dl div{grid-template-columns:minmax(0,1fr)}}
 .ctab{width:100%;border-collapse:collapse}
 .ctab th,.ctab td{padding:18px 12px 18px 0;text-align:start;border-bottom:2px solid var(--line);vertical-align:middle}
 .ctab thead th{font:600 16px var(--b);color:var(--mute)}
@@ -138,7 +143,7 @@ def block(s, start, end_tag):
 
 def build(lang):
     home = open(os.path.join(SITE, "" if lang == "en" else lang, "index.html"), encoding="utf-8").read()
-    C = importlib.import_module("c_" + lang); U = dict(C.UI); U.update(importlib.import_module("cart_ship").X[lang]); importlib.import_module("ship_pages").apply(C.PAGES, lang)
+    C = importlib.import_module("c_" + lang); U = dict(C.UI); U.update(importlib.import_module("cart_ship").X[lang]); importlib.import_module("ship_pages").apply(C.PAGES, lang); firma.apply(C.PAGES, lang)
     if money.is_eur(lang):   # currency paragraphs describe the euro prices (terms "Prices", shipping "Payment")
         t = C.PAGES["terms"]["sections"]; t[1] = (t[1][0], [money.TERMS_PRICE[lang]], t[1][2])
         pay = C.PAGES["shipping"]["sections"][1]
@@ -166,7 +171,7 @@ def build(lang):
             {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(lang)},
                                                            {"@type": "ListItem", "position": 2, "name": P["h1"], "item": canon}]}]}
         if slug == "contact":
-            ld["@graph"].append({"@type": "Organization", "@id": BASE + "/#org", "name": "Huskron", "url": BASE + "/",
+            ld["@graph"].append({"@type": "Organization", "@id": BASE + "/#org", "name": "Huskron", "url": BASE + "/", "parentOrganization": firma.LD,
                 "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "sales@huskron.com", "availableLanguage": LANGS}})
         meta = (f"<title>{E(P['title'])}</title>\n<meta name=\"description\" content=\"{E(P['desc'])}\">\n{robots}<link rel=\"canonical\" href=\"{canon}\">\n{alts}"
                 f'<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(P["title"])}">'
@@ -194,7 +199,7 @@ def build(lang):
             wa = f'<a class="btn btn-acc" href="https://wa.me/{WA_NUMBER}" rel="noopener">{E(U["wa_btn"])}</a>'
             body = top + (f'<div class="cgrid"><div class="cbox"><h2>{E(U["email_h"])}</h2><a class="big" href="mailto:sales@huskron.com">sales@huskron.com</a><p>{E(U["email_p"])}</p></div>'
                           f'<div class="cbox" id="whatsapp"><h2>{E(U["wa_h"])}</h2><p>{E(U["wa_p"])}</p>{wa}</div>'
-                          f'<div class="cbox"><h2>{E(U["langs_h"])}</h2><p>{E(U["langs_p"])}</p></div></div></section>') + re.sub(r'<h2 id="h-quote" data-alt="([^"]*)">[^<]*</h2>', r'<h2 id="h-quote">\1</h2>', quote)
+                          f'<div class="cbox"><h2>{E(U["langs_h"])}</h2><p>{E(U["langs_p"])}</p></div></div>{firma.block(lang, E)}</section>') + re.sub(r'<h2 id="h-quote" data-alt="([^"]*)">[^<]*</h2>', r'<h2 id="h-quote">\1</h2>', quote)
         elif slug == "cart":
             T = dict(empty=U["cart_empty"], browse=U["cart_browse"], item=U["cart_item"], qty=U["cart_qty"], price=U["cart_price"], total=U["cart_total"],
                      remove=U["cart_remove"], ship=U["cart_ship"], order=U["c_order"], quote=U["c_quote"], qnote=U["c_qnote"], ship_h=U["c_ship"], shipp=U["c_shipp"], sub=U["c_sub"], csel=U["c_csel"], sent=U["cart_sent"], preview=U["cart_preview"], home=pre(lang) + "#shop")
