@@ -16,31 +16,36 @@ def tl(v):
     return s.replace(",", "_").replace(".", ",").replace("_", ".") + " TL"
 SLUG = re.compile(r"/tr/products/([a-z0-9-]+)/")
 PV = re.compile(r'<span class="((?:pr )?pv)" data-usd="\d+">[^<]*</span>')
+PV_NOTE = re.compile(PV.pattern + r"(<small>KDV dahil, kargo hariç</small>)?")
 FMT = ("const TLF=n=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n)+' TL',"
        "TLS=u=>HKTL[(String(u||'').match(/products\\/([^/]+)/)||[])[1]]||0;")
 
-# Turkish pages: shipping inside Türkiye is included in the price (Emre's rule, 2026-12-24); abroad it is still quoted after the order.
+# Turkish pages, shipping inside Türkiye (Emre's rule, 2026-12-24, same as pesinkaca.com): included in the price from ESIK TL;
+# cheaper products pay KARGO_TL once per product line, whatever the quantity. Abroad it is quoted after the order.
+ESIK, KARGO_TL = 1500, 300
+GENEL = "1.500 TL ve üzeri ürünlerde Türkiye içi kargo fiyata dahildir; daha düşük fiyatlı her ürün çeşidi için 300 TL kargo eklenir."
+UCUZ = "KDV dahil, kargo 300 TL"
 KARGO = [
- ("Fiyatlar kargo hariç; nakliye teklifini siparişten sonra gönderiyoruz.", "Fiyatlara KDV ve kargo dahildir."),
- ("Sepete ekleyin; siparişten sonra ambalaj dahil nakliye teklifi gönderiyoruz.", "Sepete ekleyin; fiyatlara KDV ve kargo dahildir."),
- ("Tüm makineler sepete eklenebilir. Fiyatlar kargo hariç: siparişinizden sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Tüm makineler sepete eklenebilir. Fiyatlara KDV ve Türkiye içi kargo dahildir."),
+ ("Fiyatlar kargo hariç; nakliye teklifini siparişten sonra gönderiyoruz.", "Fiyatlara KDV dahildir. " + GENEL),
+ ("Sepete ekleyin; siparişten sonra ambalaj dahil nakliye teklifi gönderiyoruz.", "Sepete ekleyin; fiyatlara KDV dahildir. " + GENEL),
+ ("Tüm makineler sepete eklenebilir. Fiyatlar kargo hariç: siparişinizden sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Tüm ürünler sepete eklenebilir, fiyatlara KDV dahildir. " + GENEL),
  ("Kargo ücreti dahil değildir. Siparişinizi oluşturduktan sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Türkiye içi kargo fiyata dahildir. Yurt dışına teslimat için nakliye teklifini siparişinizden sonra gönderiyoruz."),
- ("Havale fiyatları KDV dahil, kargo hariç.", "KDV ve kargo dahil."), ("KDV dahil, kargo hariçtir. Nakliye teklifi siparişten sonra ayrıca gönderilir.", "KDV ve Türkiye içi kargo dahildir. Yurt dışına teslimatta nakliye teklifi siparişten sonra ayrıca gönderilir."),
- ("KDV dahil, kargo hariçtir.", "KDV ve Türkiye içi kargo dahildir."), ("KDV dahil, kargo hariç", "KDV ve kargo dahil"),
- ("Online sipariş; kargo ülkenize göre ayrıca fiyatlanır.", "Online sipariş, KDV ve kargo dahil."),
- ("Tüm makineler online sipariş edilir. Nakliye siparişten sonra fiyatlanır.", "Tüm makineler online sipariş edilir. Fiyatlara KDV ve kargo dahildir."),
- ("Nakliye ülkenize göre fiyatlanır", "Türkiye içi kargo dahil"), ("Fiyatlar kargo hariçtir.", "Fiyatlara KDV ve kargo dahildir."),
+ ("Havale fiyatları KDV dahil, kargo hariç.", "KDV ve kargo dahil."), ("KDV dahil, kargo hariçtir. Nakliye teklifi siparişten sonra ayrıca gönderilir.", "KDV dahildir. " + GENEL + " Yurt dışına teslimatta nakliye teklifi siparişten sonra ayrıca gönderilir."),
+ ("KDV dahil, kargo hariçtir.", "KDV dahildir. " + GENEL), 
+ ("Online sipariş; kargo ülkenize göre ayrıca fiyatlanır.", "Online sipariş, KDV dahil; 1.500 TL ve üzeri ürünlerde kargo dahil."),
+ ("Tüm makineler online sipariş edilir. Nakliye siparişten sonra fiyatlanır.", "Tüm makineler online sipariş edilir. 1.500 TL ve üzeri ürünlerde kargo dahildir."),
+ ("Nakliye ülkenize göre fiyatlanır", "1.500 TL ve üzeri kargo dahil"), ("Fiyatlar kargo hariçtir.", "Fiyatlara KDV dahildir; 1.500 TL ve üzeri ürünlerde kargo da dahildir."),
  ("Siparişten sonra nakliye teklifi gönderiyoruz; komple hatlar için lütfen", "Komple hatlar için lütfen"),
  ("ambalaj ve limanınıza kadar navlunu birlikte", "ambalaj ve teslimat ayrıntılarını birlikte"), ("Limanınıza kadar navlunlu fiyat", "Adresinize teslim fiyat"),
- ("Fiyatlar kargo hariçtir: siparişinizi oluşturduktan sonra ülkenize göre ambalaj dahil nakliye teklifini ayrıca gönderiyoruz.", "Fiyatlara KDV ve Türkiye içi kargo dahildir. Yurt dışına teslimat için ambalaj dahil nakliye teklifini siparişinizden sonra ayrıca gönderiyoruz."),
- ("Fiyatlar fabrika teslimdir, kargo dahil değildir.", "Fiyatlara Türkiye içi kargo dahildir."),
+ ("Fiyatlar kargo hariçtir: siparişinizi oluşturduktan sonra ülkenize göre ambalaj dahil nakliye teklifini ayrıca gönderiyoruz.", "Fiyatlara KDV dahildir. " + GENEL + " Yurt dışına teslimat için ambalaj dahil nakliye teklifini siparişinizden sonra ayrıca gönderiyoruz."),
+ ("Fiyatlar fabrika teslimdir, kargo dahil değildir.", GENEL),
  ("Siparişinizi aldıktan sonra stoku onaylıyor ve ülkenize göre ambalaj dahil nakliye teklifini e-postayla ayrıca gönderiyoruz. Toplamı onayladıktan sonra ödeme yaparsınız.", "Siparişinizi aldıktan sonra stoku e-postayla onaylıyoruz; ödemeyi onaydan sonra yaparsınız. Yurt dışına teslimatta ambalaj dahil nakliye teklifini ayrıca gönderiyoruz."),
  ("Ülkenizde ithalat vergisi veya gümrük ücreti çıkabilir. Bildiğimiz tutarları ödeme öncesinde size bildiriyoruz.", "Türkiye içi siparişlerde gümrük ücreti yoktur. Yurt dışına teslimatta ithalat vergisi veya gümrük ücreti çıkabilir; bildiğimiz tutarları ödeme öncesinde size bildiriyoruz."),
- ("Fiyatlara kargo dahil değildir. Siparişinizden sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Fiyatlara KDV ve Türkiye içi kargo dahildir."),
+ ("Fiyatlara kargo dahil değildir. Siparişinizden sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Fiyatlara KDV dahildir. " + GENEL),
  ("Siparişi ülkeniz ve teslimat adresinizle gönderin.", "Siparişi teslimat adresinizle gönderin."),
  ("Stoku onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Stoku onaylıyor, ödeme bilgilerini gönderiyoruz."),
  ("Onaylarsınız, kartla veya havaleyle ödersiniz, fabrikamızdan sevk ederiz.", "Kartla veya havaleyle ödersiniz, adresinize kargolarız."),
- ("Stok durumunu onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz. Toplamı onaylamadan hiçbir ücret alınmaz.", "Stok durumunu onaylayıp ödeme bilgilerini gönderiyoruz. Türkiye içi kargo dahildir. Siz onaylamadan hiçbir ücret alınmaz."),
+ ("Stok durumunu onaylıyor, ülkenize göre nakliye teklifini ayrıca gönderiyoruz. Toplamı onaylamadan hiçbir ücret alınmaz.", "Stok durumunu onaylayıp ödeme bilgilerini gönderiyoruz. Türkiye içi kargo sepette hesaplanır. Siz onaylamadan hiçbir ücret alınmaz."),
  ("Kargo ücreti dahil değildir; nakliye teklifini siparişinizden sonra gönderiyoruz.", "Türkiye içi kargo fiyata dahildir."),
  ("Kargo hariç. Ambalaj ve ülkenize nakliye dahil kesin fiyat gönderiyoruz.", "Kesin fiyatı ambalaj ve teslimat dahil gönderiyoruz."),
  ("Bir makine, ülkenize nakliye veya komple işleme hattı", "Bir makine, teslimat veya komple işleme hattı"),
@@ -68,7 +73,8 @@ def offers(o, url, rel):
 def turkish(t, rel):
     page = re.fullmatch(r"tr/products/([a-z0-9-]+)/index\.html", rel); home = rel == "tr/index.html"
     def block(b, slug):
-        v = tl(S2[slug]); return PV.sub(lambda m: f'<span class="{m.group(1)}" data-tl="{S2[slug]}">{v}</span>', b)
+        v = tl(S2[slug]); note = "</span><small>" + (UCUZ if S2[slug] < ESIK else "KDV ve kargo dahil") + "</small>"
+        return PV_NOTE.sub(lambda m: f'<span class="{m.group(1)}" data-tl="{S2[slug]}">{v}' + (note if m.group(2) else "</span>"), b)
     def by_link(m):
         s = SLUG.search(m.group(0)); return block(m.group(0), s.group(1)) if s and PV.search(m.group(0)) else m.group(0)
     if home:
@@ -87,6 +93,12 @@ def turkish(t, rel):
     cat = [S2[s] for s in re.findall(r'<li class="card".*?/tr/products/([a-z0-9-]+)/', t, re.S) if s in S2]
     t = re.sub(r"\$[\d,]+ başlayan fiyatlarla", lambda m: f"{tl(min(cat))}’den başlayan havale fiyatlarıyla", t)
     if home: t = re.sub(r"177 \$(?:'|&#x27;)dan başlayan fiyatlarla", f"{tl(S2['nut-cracker-ckk45'])}’den başlayan havale fiyatlarıyla", t)
+    if page and S2.get(page.group(1), ESIK) < ESIK:
+        t = t.replace("Kargo ücreti dahil değildir. Siparişinizi oluşturduktan sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.",
+                      "Türkiye içi kargo ücreti 300 TL’dir; aynı üründen kaç adet alırsanız alın değişmez. Yurt dışına teslimat için nakliye teklifini siparişinizden sonra gönderiyoruz.", 1)
+    if page and page.group(1) not in S2:   # no price yet: the quote states the delivery terms
+        t = t.replace("Kargo ücreti dahil değildir. Siparişinizi oluşturduktan sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.", "Fiyatı ve teslimat koşullarını teklifinizde birlikte bildiriyoruz.", 1)
+    if cat and min(cat) < ESIK: t = t.replace("Havale fiyatları KDV dahil, kargo hariç.", "KDV dahil; 1.500 TL ve üzeri ürünlerde kargo dahil.")
     for a, b in KARGO:
         if a in t: KULLANILAN.add(a); t = t.replace(a, b)
     def ld(m):
@@ -113,8 +125,9 @@ def turkish(t, rel):
     elif rel == "tr/cart/index.html":
         t = swap(t, [("(i.usd>0?fmt(i.usd*i.qty):'—')", "(TLS(i.url)?TLF(TLS(i.url)*i.qty):'—')", 1), ("(i.usd>0?fmt(i.usd*i.qty):'')", "(TLS(i.url)?TLF(TLS(i.url)*i.qty)+' havale':'')", 1),
                      ("ot+=i.usd*i.qty", "ot+=TLS(i.url)*i.qty", 1), ("+fmt(ot)+", "+TLF(ot)+", 2),
-                     ("'<span>'+esc(T.shipp)+'</span>'", "'<span>'+esc(!c||c==='TR'?'Türkiye içi kargo dahil':T.shipp)+'</span>'", 1),
-                     ("(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')", "'\\n'+(!c||c==='TR'?'Türkiye içi kargo dahil':'Yurt dışı: nakliye teklifi ayrıca')", 1),
+                     ("const shipCost=(c,o)=>{", f"const shipCost=(c,o)=>{{return c&&c!=='TR'?null:{KARGO_TL}*o.filter(i=>TLS(i.url)>0&&TLS(i.url)<{ESIK}).length;", 1),
+                     ("(sh!=null?fmt(sh):'<span>'+esc(T.shipp)+'</span>')", "(sh?TLF(sh):'<span>'+esc(sh===0?'Dahil':T.shipp)+'</span>')", 1), ("fmt(ot+sh)", "TLF(ot+sh)", 1),
+                     ("(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')", "'\\n'+(sh===null?'Yurt dışı: nakliye teklifi ayrıca':'Türkiye içi kargo: '+(sh?TLF(sh):'dahil')+'\\nToplam: '+TLF(ot+sh)+' havale')", 1),
                      (".includes(g))sel.value=g;", ".includes('TR'))sel.value='TR';", 1)], rel)
         need = S2
     else: need = None

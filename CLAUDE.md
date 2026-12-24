@@ -9,7 +9,7 @@
 ## Site kuralları (Emre'nin kararları)
 - Diller: İngilizce (açılış dili), İspanyolca, Fransızca, Arapça, Rusça, İtalyanca, Türkçe. Bir metin değişirse tüm dillerde güncellenir.
 - Yalnız adı Kadıoğlu, Kadmec veya Nutmec ile başlayan kadmec.com ürünleri listelenir; başka marka yok.
-- Türkçe sayfalarda fiyatlara KDV ve Türkiye içi kargo dahildir (Emre'nin kararı, 2026-12-24; metinler `tools/tl_pass.py` KARGO). Yurt dışına teslimatta nakliye teklifi ayrıca gönderilir.
+- Türkçe sayfalarda fiyatlara KDV dahildir. Türkiye içi kargo 1.500 TL ve üzeri ürünlerde dahil, altındakilerde ürün satırı başına 300 TL'dir (Emre'nin kararı, 2026-12-24; Peşinkaça ile aynı; metinler `tools/tl_pass.py` KARGO). Yurt dışına teslimatta nakliye teklifi ayrıca gönderilir.
 - Diğer dillerde hiçbir üründe ücretsiz kargo yoktur; her ürün sepete eklenebilir, sipariş sonrası navlun teklifi ayrıca gönderilir.
 - Listelenen tüm ürünler stokta ve satışa açık görünür.
 - Para birimi: İspanyolca/İtalyanca/Fransızca EUR, Rusça/Arapça USD.

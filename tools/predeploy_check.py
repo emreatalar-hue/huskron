@@ -120,6 +120,8 @@ for f in pages:
         bad = re.search(r"\$\s?\d|\d\s?\$|ABD dolar|data-usd=\"\d+\">|class=\"curnote\"", vis)
         if bad: err(f"{rel}: dollar price or text '{bad.group(0)}' on a Turkish page")
         if len(re.findall(r'<p class="price"><small[^>]*>Havale fiyatı</small>', h)) != len(re.findall(r'<p class="price">', h)): err(f"{rel}: price without the 'Havale fiyatı' label")
+        for tl_, lab in re.findall(r'data-tl="([\d.]+)">[^<]*</span><small>([^<]*)</small>', h):   # shipping label follows the 1,500 TL rule
+            if lab != ("KDV dahil, kargo 300 TL" if float(tl_) < 1500 else "KDV ve kargo dahil"): err(f"{rel}: {tl_} TL is labelled '{lab}'"); break
         ks = re.search(r"(?i)kargo hariç|kargo[^.<]{0,20}dahil değil|ülkenize göre[^.<]{0,30}(?:nakliye|kargo|fiyat)|navlun|liman[ıi]", h)
         if ks: err(f"{rel}: '{ks.group(0)}' on a Turkish page (shipping inside Türkiye is included)")
         hk = re.search(r"const HKTL=(\{.*?\});", h)
