@@ -1,8 +1,8 @@
 {
- "usd_per_eur": 1.069,
- "eur_per_usd": 0.93545,
- "date": "2026-12-22",
+ "usd_per_eur": 1.0678,
+ "eur_per_usd": 0.9365,
+ "date": "2026-12-23",
  "source": "ECB euro foreign exchange reference rates (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)",
  "note": "usd_per_eur = ECB reference rate (USD for 1 EUR); eur_per_usd = 1 / usd_per_eur, used for all EUR prices (price_eur = round(price_usd * eur_per_usd))",
- "fetched": "2026-12-23T04:05:07Z"
+ "fetched": "2026-12-24T04:05:20Z"
 }
