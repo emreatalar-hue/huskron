@@ -8,7 +8,7 @@ nav.crumbs{padding:16px var(--px) 0}
 /* category opening */
 .hx.cat{min-height:clamp(420px,62svh,600px)}
 .hx.cat h1{font-size:min(var(--ts,14vw),190px);line-height:.94;margin-top:8px;text-wrap:balance;hyphens:manual}
-html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.cat h1{line-height:1.12;margin-top:14px}[dir=rtl] .hx.cat h1{line-height:1.3}
+html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.cat h1{line-height:1.17;margin-top:14px}[dir=rtl] .hx.cat h1{line-height:1.36}
 .hx.cat .kicker{margin:14px 0 0}
 .hx.cat .hp{max-width:44em;margin-top:20px;font-size:19px;color:#E4DFD5}.count{font:800 30px/1.1 var(--d);color:var(--acc);margin-top:16px}
 .hx.cat .cov{object-position:50% 45%}
@@ -33,7 +33,7 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.cat h1{line-height:1.12;mar
 .thumbs button[aria-current=true]{box-shadow:0 0 0 3px var(--acc)}
 .thumbs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--paper)}
 .bb{background:#0D0C0BE6;padding:clamp(20px,2.4vw,36px);border-top:6px solid var(--acc)}
-.bb h1{font-size:clamp(30px,2.8vw,46px);line-height:1.02;hyphens:manual}html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) :is(.bb h1,.endt b){line-height:1.13}[dir=rtl] .bb h1{line-height:1.3}
+.bb h1{font-size:clamp(30px,2.8vw,46px);line-height:1.02;hyphens:manual}html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) :is(.bb h1,.endt b){line-height:1.22}[dir=rtl] .bb h1{line-height:1.42}
 .model{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;font:600 16px/1.3 var(--b);color:var(--mute)}
 .model .stock{color:#8FD19E}.model .stock::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#8FD19E;margin-inline-end:7px}
 .bb .sd{margin-top:16px;color:#DAD5CB}
@@ -71,8 +71,8 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.cat h1{line-height:1.12;mar
 .prow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.prow img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
 .prow.p2{grid-template-columns:repeat(2,minmax(0,1fr))}.prow.p2 img{aspect-ratio:4/3}
 .rel h2{font-size:clamp(42px,5vw,80px)}
-@media(max-width:1000px){.ghost{font-size:min(var(--gm,30vw),260px)}.pd,.ov{grid-template-columns:minmax(0,1fr)}.pd{margin-top:-3.5vw}.flat .pd{margin-top:16px}.bb{margin-inline:calc(-1*var(--px));padding-inline:var(--px)}}
-@media(max-width:700px){.sheet th{width:42%;font-size:16px;padding-inline-end:16px}.crumbs li{min-height:40px}.crumbs a{padding:9px 0}.sheet td{font-size:17px}.sheet th,.sheet td{padding:13px 0}.sheet .nt{display:block;margin:4px 0 0;font-size:16px}.prow,.prow.p2{display:flex;overflow-x:auto}.prow img,.prow.p2 img{flex:0 0 78vw;width:78vw;height:78vw;aspect-ratio:auto}.inside figure{aspect-ratio:1}.inside figure .cov{object-position:60% 50%}.cap{padding-block:24px}.cap p{font-size:18px}.gal .ph{aspect-ratio:1/.76}.hx.cat{min-height:0}.hx.cat .in{padding-bottom:28px}.hx.cat .hp{font-size:18px}.thumbs button{width:68px;height:56px}
+@media(max-width:1000px){.ghost{font-size:min(var(--gm,30vw),260px)}.pd,.ov{grid-template-columns:minmax(0,1fr)}.pd{margin-top:-3.5vw}.flat .pd{margin-top:22px}.bb{margin-inline:calc(-1*var(--px));padding-inline:var(--px)}}
+@media(max-width:700px){.sheet th{width:42%;font-size:16px;padding-inline-end:16px}.crumbs ol{display:block}.crumbs li{display:inline;line-height:2}.crumbs li:not(:last-child)::after{margin-inline-end:8px}.crumbs a{padding:9px 0}.sheet td{font-size:17px}.sheet th,.sheet td{padding:13px 0}.sheet .nt{display:block;margin:4px 0 0;font-size:16px}.prow,.prow.p2{display:flex;overflow-x:auto}.prow img,.prow.p2 img{flex:0 0 78vw;width:78vw;height:78vw;aspect-ratio:auto}.inside figure{aspect-ratio:1}.inside figure .cov{object-position:60% 50%}.cap{padding-block:24px}.cap p{font-size:18px}.gal .ph{aspect-ratio:1/.76}.hx.cat{min-height:0}.hx.cat .in{padding-bottom:28px}.hx.cat .hp{font-size:18px}.thumbs button{width:68px;height:56px}
 .catgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.catgrid .card{padding:14px 12px}.catgrid .card .ph{margin:10px -12px;aspect-ratio:1}.catgrid .card .ph[data-cut]{height:auto;margin:10px 0}.catgrid .code{font-size:min(calc(var(--cs,50px)*.56),28px)}.catgrid .card h3{font-size:15px}.catgrid .spec{font-size:14px}.catgrid .buy{flex-direction:column;align-items:stretch;gap:8px;flex-wrap:nowrap}.catgrid .buy .price{flex:none;font-size:29px}.catgrid .buy .price small{font-size:13px}.catgrid .buy .price.pq{font-size:16px}.catgrid .buy .btn{flex:none;width:100%;padding:6px;font-size:15px}}
 /* closing tile fills the row that machines leave open */

@@ -40,7 +40,7 @@ P2 = {
   ship_q="La spedizione non è inclusa. Dopo l’ordine vi inviamo un preventivo di trasporto separato per il vostro paese.",
   cdesc="{intro} {n} modelli{frm}. Prezzi in euro, spedizione esclusa.",
   shop_t="Ordina online", shop_d="Macchine compatte, attrezzi e ricambi. Prezzi senza spedizione; vi inviamo il preventivo di trasporto dopo l’ordine.",
-  pro_t="Macchine professionali e linee", pro_d="Macchine grandi, set e linee complete. Aggiungetele al carrello; dopo l’ordine vi inviamo il trasporto con imballo.",
+  pro_t="Macchine professionali e linee", pro_d="Macchine grandi, set e linee complete. Aggiungetele al carrello; dopo l’ordine vi inviamo il preventivo di trasporto con imballo.",
   cat_note="Tutte le macchine si possono aggiungere al carrello. Prezzi senza spedizione: dopo l’ordine vi inviamo un preventivo di trasporto separato."),
 "tr": dict(incl="KDV dahil, kargo hariç", exw="KDV dahil, kargo hariç", onquote="KDV dahil, kargo hariç",
   ship_on="Kargo ücreti dahil değildir. Siparişinizi oluşturduktan sonra ülkenize göre nakliye teklifini ayrıca gönderiyoruz.",

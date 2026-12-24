@@ -223,17 +223,17 @@ def _faces(lang):
 # hero headline size: vw that lets the longest line of each language fill the screen
 HS = {"en": (18.5, 21.4), "es": (18.5, 22.3), "fr": (18.5, 24.3), "it": (18.5, 21.5), "tr": (18, 28), "ru": (21, 26.5), "ar": (21, 30)}   # desktop, phone
 NAV = {"en": 1240, "es": 1370, "fr": 1330, "ar": 1200, "ru": 1300, "it": 1385, "tr": 1200}   # below this width the menu folds (measured)
-_ACC = "/* room between the lines for accents, commas and the opening ¿ */\nh1,h2{line-height:1.14}"
+_ACC = "/* room between the lines for accents, commas and the opening ¿ */\nh1,h2{line-height:1.17}"
 EXTRA_CSS = {
     "ru": """/* Cyrillic: Sofia Sans Extra Condensed stands in for Big Shoulders, which has no Cyrillic */
 :root{--d:'Sofia Sans Extra Condensed',Impact,sans-serif;--b:'Sofia Sans',system-ui,sans-serif}
-.code{font-size:calc(var(--cs,50px)*1.12)}.price{font-size:42px}""",
+h1,h2{line-height:1.12}.code{font-size:calc(var(--cs,50px)*1.12)}.price{font-size:42px}""",
     "tr": """/* room between the lines for Ş, Ç and İ */
-h1,h2{line-height:1.12}.hero h1 .big{line-height:1.06}""",
+h1,h2{line-height:1.2}.hero h1 .big{line-height:1.06}""",
     "es": _ACC, "fr": _ACC, "it": _ACC,
     "ar": """/* Arabic, right to left: Changa for headings, Plex Arabic for text; no letter-spacing, more line height */
 :root{--d:'Big Shoulders Display',Changa,sans-serif;--b:Barlow,'IBM Plex Sans Arabic',system-ui,sans-serif}
-h1,h2{line-height:1.28;letter-spacing:0!important}.hero h1 .big{line-height:1.12;letter-spacing:0}h2{font-size:clamp(38px,4.8vw,78px)}
+h1,h2{line-height:1.36;letter-spacing:0!important}.hero h1 .big{line-height:1.12;letter-spacing:0}h2{font-size:clamp(38px,4.8vw,78px)}
 .stage .n{line-height:1.3}.sz .pr,.res .p,.price,.stage em .pv,.count .pv{direction:ltr}.stage em .pv,.count .pv{display:inline-block}.price{text-align:right}.hx .cov{transform-origin:70% 50%}""",
 }
 

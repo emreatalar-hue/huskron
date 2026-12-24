@@ -11,7 +11,7 @@ const hkLive=/^https?:$/.test(location.protocol)&&!/claude|anthropic|artifact/.t
 const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');if(b)b.disabled=true;
  const d=Object.fromEntries(new FormData(fm));d._kind=kind;d._page=location.href;d._lang=document.documentElement.lang;
  fetch('/api/form',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>{if(!r.ok)throw 0;ok.hidden=false;ok.textContent=sent||HKM[0];fm.reset();if(done)done()})
- .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
+ .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false;ok.scrollIntoView({block:'nearest'})})};
 
  const RATE_EUR=0.91,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  let CUR='';try{CUR=document.documentElement.lang==='en'&&localStorage.getItem('hk-cur')||''}catch(e){}

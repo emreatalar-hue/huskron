@@ -28,7 +28,7 @@ CSS = r"""
 .hx.info .kicker{margin:16px 0 0}.hx.info .lead{max-width:42em;margin-top:22px;font-size:21px;color:#E4DFD5}
 .hx.info.pic{min-height:clamp(420px,66svh,640px)}
 .hx.info.pic::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BCC 45%,#0D0C0B80 80%,#0D0C0BB3 100%)}
-html:is([lang=tr],[lang=es],[lang=fr],[lang=it]) .hx.info h1{line-height:1.13}[dir=rtl] .hx.info h1{line-height:1.25}@media(max-width:700px){.crumbs li{min-height:40px}.crumbs a{padding:9px 0}}
+html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.info h1{line-height:1.17}[dir=rtl] .hx.info h1{line-height:1.36}@media(max-width:700px){.crumbs ol{display:block}.crumbs li{display:inline;line-height:2}.crumbs li:not(:last-child)::after{margin-inline-end:8px}.crumbs a{padding:9px 0}}
 .pg{padding:clamp(32px,4vw,64px) var(--px) clamp(56px,7vw,104px)}
 .doc>section{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px clamp(32px,5vw,96px);border-top:2px solid var(--line);padding:clamp(28px,3vw,48px) 0}
 .doc h2{font-size:clamp(34px,3.6vw,58px)}.doc p{color:#DAD5CB;max-width:42em}.doc p+p,.doc p+ul,.doc ul+p{margin-top:14px}
@@ -75,7 +75,7 @@ const hkLive=/^https?:$/.test(location.protocol)&&!/claude|anthropic|artifact/.t
 const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');if(b)b.disabled=true;
  const d=Object.fromEntries(new FormData(fm));d._kind=kind;d._page=location.href;d._lang=document.documentElement.lang;
  fetch('/api/form',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>{if(!r.ok)throw 0;ok.hidden=false;ok.textContent=sent||HKM[0];fm.reset();if(done)done()})
- .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
+ .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false;ok.scrollIntoView({block:'nearest'})})};
  const RATE_EUR=0.91,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  const LOC=(document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':'');
  let CUR='';try{CUR=document.documentElement.lang==='en'&&localStorage.getItem('hk-cur')||''}catch(e){}

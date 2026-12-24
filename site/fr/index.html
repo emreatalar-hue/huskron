@@ -107,6 +107,7 @@ body:has(.hx) header{margin-bottom:calc(-1*var(--hh))}
 .strip{background:var(--panel);border-block:1px solid var(--line)}
 .strip ul{list-style:none;margin:0;padding:0 var(--px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 32px;font:600 16px/1.3 var(--b)}
 .strip li{display:flex;align-items:center;gap:10px;padding:14px 0;min-height:60px}.strip svg{flex:none;width:22px;height:22px;stroke:var(--acc)}
+.strip bdi{margin-inline-start:-5px}
 .strip .seg{display:inline-flex;border:1px solid #6B665E}
 .strip .seg button{border:0;background:transparent;color:var(--ink);font:600 14px var(--b);min-height:42px;min-width:50px;padding:0 10px;cursor:pointer}
 .strip .seg button[aria-pressed=true]{background:var(--acc);color:#0D0C0B}
@@ -189,7 +190,7 @@ fieldset{border:0;margin:0;padding:0}
 .sz .nm{font:900 40px/.95 var(--d);text-transform:uppercase}.sz .nm small{display:block;font:500 16px/1.35 var(--b);text-transform:none;color:var(--mute);margin-top:4px}
 .bar{height:46px;background:#1E1B18;position:relative;overflow:hidden}
 .bar i{position:absolute;inset-block:0;inset-inline-start:0;background:var(--paper);display:flex;align-items:center;justify-content:flex-end;padding-inline-end:12px;color:#0D0C0B;font:800 26px/1 var(--d);font-style:normal;white-space:nowrap}
-.bar i{min-width:64px}.sz.pro .bar i{background:var(--acc)}
+.bar i{min-width:max-content;padding-inline-start:12px}.sz.pro .bar i{background:var(--acc)}
 .sz .pr{font:800 34px/1 var(--d);text-align:end;white-space:nowrap}.sz .how{font:600 16px/1.25 var(--b);color:var(--mute);text-align:end}
 .sz:hover .nm,.sz:hover .how{color:var(--acc)}
 .legend{display:flex;gap:10px 28px;flex-wrap:wrap;font-size:16px;color:var(--mute);margin-top:18px}.legend a{color:var(--acc)}
@@ -224,7 +225,7 @@ form{background:var(--dark);color:var(--ink);padding:clamp(20px,3vw,44px);displa
 label{display:flex;flex-direction:column;gap:7px;font:600 16px/1.3 var(--b)}.full{grid-column:1/-1}
 input,select,textarea{font:500 17px var(--b);color:var(--ink);background:#1E1B18;border:1px solid #6B665E;border-radius:0;min-height:52px;padding:10px 14px;width:100%}
 input{text-overflow:ellipsis}input::placeholder,textarea::placeholder{text-overflow:ellipsis;color:#A39D92;opacity:1}
-textarea{min-height:120px;resize:vertical}.ok{grid-column:1/-1;background:#2A2622;border-inline-start:4px solid var(--acc);padding:14px 16px}
+textarea{min-height:120px;resize:vertical}.ok{scroll-margin:120px 0 110px;grid-column:1/-1;background:#2A2622;border-inline-start:4px solid var(--acc);padding:14px 16px}
 @media(max-width:960px){.qf{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
 /* questions */
 details.q,.faq details{border-top:2px solid var(--line)}.faq details:last-child{border-bottom:2px solid var(--line)}
@@ -246,7 +247,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
 @media(max-width:700px){.ck{bottom:80px;inset-inline:10px}.ckb{width:100%}.ckb .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 /* room between the lines for accents, commas and the opening ¿ */
-h1,h2{line-height:1.14}
+h1,h2{line-height:1.17}
 :root{--hs:18.5vw;--hsm:24.3vw}
 @media(max-width:1330px){.hd nav{display:none}.mm{display:block}.tools{margin-inline-start:auto!important}}
 </style>
@@ -319,14 +320,14 @@ h1,h2{line-height:1.14}
     <label class="chip"><input type="radio" name="scale" value="3"><span>Usine</span></label></div></fieldset>
    </div><div class="fr"><ul class="res" id="res" aria-live="polite"></ul>
    <p class="fn">Toutes les machines se commandent en ligne. Le fret est chiffré après la commande.</p>
-   <p class="curnote" hidden>Prix en euros calculés au taux de référence quotidien de la BCE : 1 USD = 0,93650 EUR (23/12/2026). Le montant de votre confirmation de commande est celui que vous payez.</p></div>
+   <p class="curnote" hidden>Prix en euros calculés au taux de référence quotidien de la BCE : 1 USD = 0,93650 EUR (23/12/2026). Le montant de votre confirmation de commande est celui que vous payez.</p></div>
   </div>
  </div>
 </section>
 
 <section class="split" aria-labelledby="h-mag">
  <figure><img class="cov" src="/images/dk/barrel.webp" srcset="/images/dk/barrel-s.webp 760w, /images/dk/barrel.webp 1203w" sizes="(max-width:700px) 60vw, (max-width:1000px) 100vw, 56vw" alt="Magnum 3 capot ouvert : le long tambour d’écalage horizontal" width="1203" height="903" loading="lazy"></figure>
- <div class="tx"><h2 id="h-mag">1 350 litres, sans arrêt</h2><p>La Magnum 3 écale en continu avec deux tambours horizontaux : le tambour extérieur arrache le brou pendant qu’un second tambour tourne à l’intérieur. Pleine, elle contient environ 600 à 700 kg de noix.</p>
+ <div class="tx"><h2 id="h-mag">1 350 litres, sans arrêt</h2><p>La Magnum 3 écale en continu avec deux tambours horizontaux : le tambour extérieur arrache le brou pendant qu’un second tambour tourne à l’intérieur. Pleine, elle contient environ 600 à 700 kg de noix.</p>
  <div class="mag"><p class="price"><span class="pv" data-usd="10562">9 891 €</span></p><a class="btn btn-line" href="/fr/products/horizontal-walnut-huller-magnum-3/">Voir la Magnum 3</a></div></div>
 </section>
 
@@ -335,7 +336,7 @@ h1,h2{line-height:1.14}
   <div class="stages">
     <a class="stage" href="/fr/tree-shakers/"><img class="cov" src="/images/dk/olive.webp" srcset="/images/dk/olive-s.webp 760w, /images/dk/olive.webp 1203w" sizes="(max-width:700px) 60vw, (max-width:1100px) 100vw, 40vw" alt="" width="1203" height="903" loading="lazy"><span class="sh"></span><span class="n"><i>1</i> <span>Récolte</span></span><h3>Secoueurs et récolteuses</h3><p>Secoueurs à corde et hydrauliques pour noyer, amandier et olivier.</p><em>Dès <span class="pv" data-usd="438">410 €</span></em></a>
     <a class="stage" href="/fr/walnut-hullers/"><img class="cov" src="/images/dk/mixer.webp" srcset="/images/dk/mixer-s.webp 760w, /images/dk/mixer.webp 1203w" sizes="(max-width:700px) 60vw, (max-width:1100px) 100vw, 40vw" alt="" width="1203" height="903" loading="lazy"><span class="sh"></span><span class="n"><i>2</i> <span>Écaler</span></span><h3>Écaleuses à noix</h3><p>Écaleuses à râpe, à lames et horizontales, de 40 à 350 L.</p><em>Dès <span class="pv" data-usd="445">417 €</span></em></a>
-    <a class="stage" href="/fr/nut-dryers/"><img class="cov" src="/images/dk/hall2.webp" srcset="/images/dk/hall2-s.webp 760w, /images/dk/hall2.webp 1203w" sizes="(max-width:700px) 60vw, (max-width:1100px) 100vw, 40vw" alt="" width="1203" height="903" loading="lazy"><span class="sh"></span><span class="n"><i>3</i> <span>Sécher</span></span><h3>Séchoirs à noix et fruits à coque</h3><p>Électriques, fioul, gaz et granulés ; de 500 à 25 000 L.</p><em>Dès <span class="pv" data-usd="707">662 €</span></em></a>
+    <a class="stage" href="/fr/nut-dryers/"><img class="cov" src="/images/dk/hall2.webp" srcset="/images/dk/hall2-s.webp 760w, /images/dk/hall2.webp 1203w" sizes="(max-width:700px) 60vw, (max-width:1100px) 100vw, 40vw" alt="" width="1203" height="903" loading="lazy"><span class="sh"></span><span class="n"><i>3</i> <span>Sécher</span></span><h3>Séchoirs à noix et fruits à coque</h3><p>Électriques, fioul, gaz et granulés ; de 500 à 25 000 L.</p><em>Dès <span class="pv" data-usd="707">662 €</span></em></a>
     <a class="stage" href="/fr/sorting-grading/"><img class="mc" src="/images/dk/c-c200.webp" alt="" width="698" height="643" loading="lazy"><span class="n"><i>4</i> <span>Trier et calibrer</span></span><h3>Trieuses et calibreuses</h3><p>Élimination des noix vides et pourries, calibreuses à tambour.</p><em>Dès <span class="pv" data-usd="455">426 €</span></em></a>
     <a class="stage am" href="/fr/nut-crackers/"><img class="mc" src="/images/dk/c-ckk50.webp" alt="" width="302" height="555" loading="lazy"><span class="n"><i>5</i> <span>Casser</span></span><h3>Casse-noix, amandes et noisettes</h3><p>Noix, amandes et noisettes, avec séparation des coques.</p><em>Dès <span class="pv" data-usd="177">166 €</span></em></a>
   </div>
@@ -343,7 +344,7 @@ h1,h2{line-height:1.14}
 
 <section class="band" aria-labelledby="h-size">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">Guide des tailles d'écaleuses</p><h2 id="h-size">Quelle écaleuse à noix pour votre récolte ?</h2><p>Le volume du tambour détermine le nombre d'arbres qu'une écaleuse peut suivre. Modèles électriques pour le verger, modèles sur tracteur pour les grandes récoltes.</p></div></div>
+  <div class="head"><div><p class="kicker">Guide des tailles d'écaleuses</p><h2 id="h-size">Quelle écaleuse à noix pour votre récolte ?</h2><p>Le volume du tambour détermine le nombre d'arbres qu'une écaleuse peut suivre. Modèles électriques pour le verger, modèles sur tracteur pour les grandes récoltes.</p></div></div>
   <div class="sizes">
    <a class="sz" href="/fr/products/walnut-huller-cks40/"><span class="nm">CKS40<small>Râpe, amateur</small></span><span class="bar"><i style="width:11.4%">40 L</i></span><span class="pr pv" data-usd="445">417 €</span><span class="how">Achat en ligne</span></a>
    <a class="sz" href="/fr/products/walnut-huller-cks80/"><span class="nm">CKS80<small>Râpe</small></span><span class="bar"><i style="width:22.9%">80 L</i></span><span class="pr pv" data-usd="595">557 €</span><span class="how">Achat en ligne</span></a>
@@ -354,13 +355,13 @@ h1,h2{line-height:1.14}
    <a class="sz pro" href="/fr/products/walnut-huller-nutmec280/"><span class="nm">Nutmec280<small>Prise de force, malaxeur</small></span><span class="bar"><i style="width:80%">280 L</i></span><span class="pr pv" data-usd="3079">2 883 €</span><span class="how">Achat en ligne</span></a>
    <a class="sz" href="/fr/products/walnut-huller-master350/"><span class="nm">Master350<small>Râpe, malaxeur, 380 V</small></span><span class="bar"><i style="width:100%">350 L</i></span><span class="pr pv" data-usd="1882">1 762 €</span><span class="how">Achat en ligne</span></a>
   </div>
-  <p class="legend"><span><b style="background:var(--paper)"></b>Électrique</span><span><b style="background:var(--acc)"></b>Sur tracteur</span><span>Écaleuses horizontales continues (Magnum 2, Magnum 3) pour les usines : <a href="/fr/products/horizontal-walnut-huller-magnum-2/">voir Magnum</a></span></p>
+  <p class="legend"><span><b style="background:var(--paper)"></b>Électrique</span><span><b style="background:var(--acc)"></b>Sur tracteur</span><span>Écaleuses horizontales continues (Magnum 2, Magnum 3) pour les usines : <a href="/fr/products/horizontal-walnut-huller-magnum-2/">voir Magnum</a></span></p>
  </div>
 </section>
 
 <section class="band full" aria-labelledby="h-shop" style="padding-bottom:0">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">Achat en ligne</p><h2 id="h-shop">Achetez vos machines pour fruits à coque en ligne</h2><p><strong>Prix hors livraison.</strong> Après votre commande nous chiffrons le fret ; pour les lignes complètes, <a href="/fr/contact/" style="white-space:nowrap">nous contacter</a>.</p><p class="curnote" hidden>Prix en euros calculés au taux de référence quotidien de la BCE : 1 USD = 0,93650 EUR (23/12/2026). Le montant de votre confirmation de commande est celui que vous payez.</p></div><a class="btn btn-line" href="/fr/shop/">Toutes les machines en ligne</a></div>
+  <div class="head"><div><p class="kicker">Achat en ligne</p><h2 id="h-shop">Achetez vos machines pour fruits à coque en ligne</h2><p><strong>Prix hors livraison.</strong> Après votre commande nous chiffrons le fret ; pour les lignes complètes, <a href="/fr/contact/" style="white-space:nowrap">nous contacter</a>.</p><p class="curnote" hidden>Prix en euros calculés au taux de référence quotidien de la BCE : 1 USD = 0,93650 EUR (23/12/2026). Le montant de votre confirmation de commande est celui que vous payez.</p></div><a class="btn btn-line" href="/fr/shop/">Toutes les machines en ligne</a></div>
  </div>
   <ul class="grid" id="grid" style="margin-top:44px">
    <li class="card" data-tone="a"><figure class="ph" data-sku="CKK50" data-cut><img src="/images/dk/c-ckk50.webp" alt="Casse-noix CKK50" width="302" height="555" loading="lazy"></figure><div class="cb"><h3><a href="/fr/products/nut-cracker-ckk50/"><span class="code" lang="en" style="--cs:54px">CKK50</span> <span class="nm">Casse-noix</span></a></h3><p class="spec">Électrique, noix et noisettes</p><div class="buy"><p class="price"><span class="pv" data-usd="564">528 €</span><small>Livraison non comprise</small></p><button class="btn btn-acc btn-sm add" type="button" data-name="Casse-noix CKK50" data-sku="CKK50" data-mode="order" data-desi="48">Ajouter au panier</button></div></div></li>
@@ -435,9 +436,9 @@ h1,h2{line-height:1.14}
  <div class="wrap">
   <h2 id="h-faq">Questions fréquentes</h2>
   <div class="faq">
-   <details open><summary>Quelles machines pour fruits à coque puis-je acheter en ligne ?</summary><p>Toutes les machines et pièces peuvent être ajoutées au panier et commandées en ligne. Les prix sont hors livraison : après votre commande, nous envoyons un devis de fret séparé pour votre pays, emballage compris.</p></details>
-   <details><summary>Pouvez-vous construire une usine complète de transformation de noix ou d'amandes ?</summary><p>Oui. Nous concevons des lignes clés en main de lavage, écalage, séchage, tri des noix vides, calibrage et cassage, et préparons un avant-projet gratuit selon votre capacité journalière et votre site.</p></details>
-   <details><summary>Les machines existent-elles en monophasé et en triphasé ?</summary><p>De nombreux modèles existent en 220 V monophasé et en 380 V triphasé ; les modèles sur prise de force n'ont pas besoin du réseau électrique. Indiquez votre alimentation dans le formulaire.</p></details>
+   <details open><summary>Quelles machines pour fruits à coque puis-je acheter en ligne ?</summary><p>Toutes les machines et pièces peuvent être ajoutées au panier et commandées en ligne. Les prix sont hors livraison : après votre commande, nous envoyons un devis de fret séparé pour votre pays, emballage compris.</p></details>
+   <details><summary>Pouvez-vous construire une usine complète de transformation de noix ou d'amandes ?</summary><p>Oui. Nous concevons des lignes clés en main de lavage, écalage, séchage, tri des noix vides, calibrage et cassage, et préparons un avant-projet gratuit selon votre capacité journalière et votre site.</p></details>
+   <details><summary>Les machines existent-elles en monophasé et en triphasé ?</summary><p>De nombreux modèles existent en 220 V monophasé et en 380 V triphasé ; les modèles sur prise de force n'ont pas besoin du réseau électrique. Indiquez votre alimentation dans le formulaire.</p></details>
   </div>
  </div>
 </section>
@@ -476,7 +477,7 @@ const hkLive=/^https?:$/.test(location.protocol)&&!/claude|anthropic|artifact/.t
 const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');if(b)b.disabled=true;
  const d=Object.fromEntries(new FormData(fm));d._kind=kind;d._page=location.href;d._lang=document.documentElement.lang;
  fetch('/api/form',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>{if(!r.ok)throw 0;ok.hidden=false;ok.textContent=sent||HKM[0];fm.reset();if(done)done()})
- .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false})};
+ .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false;ok.scrollIntoView({block:'nearest'})})};
  /* finder data: [name, note, usd, step, crops, scale, url] scale 1 hobby, 2 orchard, 3 plant */
  const M=[
  ['Vibrope EKO','Secoueur à corde',438,'harvest','wa',1,'tree-shaker-vibrope-eko'],['Vibrope Master','Secoueur à corde, modèle lourd',668,'harvest','wa',2,'tree-shaker-vibrope-master'],['Vega','Secoueur à quatre pieds pour noyer',834,'harvest','w',2,'walnut-harvester-vega'],['Vibrope X','Secoueur à corde avec boîte de vitesses',593,'harvest','wa',2,'tree-shaker-vibrope-x'],['PRO8000','Remorque de récolte avec séparation des feuilles',22423,'harvest','wa',3,'harvest-trailer-pro8000'],

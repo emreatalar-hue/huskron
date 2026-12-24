@@ -155,7 +155,7 @@ def addattrs(p, l):
     return f' data-sku="{E(p["sku"])}" data-name="{E(c["name"])}" data-usd="{usd}" data-url="{purl(p, l)}" data-mode="{p["ship"]["mode"]}" data-desi="{desi}"'
 
 DKSIZE = dk.SIZE
-PARTS = {"YC301AUC2", "YC301AUC4", "NANO1", "APT1", "NANO2", "NANOKB2", "NANO3", "XN1", "cikcik", "HMA100K", "HMA100", "X75S", "X75L", "KDM300EKO", "KDM505T", "KDM300", "ROCKET1", "ROCKET1B", "MGF1", "GMG1x"}
+PARTS = {"KCP80F", "YC301AUC2", "YC301AUC4", "NANO1", "APT1", "NANO2", "NANOKB2", "NANO3", "XN1", "cikcik", "HMA100K", "HMA100", "X75S", "X75L", "KDM300EKO", "KDM505T", "KDM300", "ROCKET1", "ROCKET1B", "MGF1", "GMG1x"}
 PART_CATS = {"Spare Parts & Accessories", "Trimmer Heads & Accessories", "Harvest Spare Parts"}
 LEAD = {"Weed Sprayers": ["SPD2", "NANO600", "SPD1", "NANOM2"]}   # shown first; then price order, attachments and parts last
 def part(p): return p["sku"] in PARTS or p["leaf"] in PART_CATS or (p["leaf"] == "Inter-row Cultivators" and "Compatible" in p["name"])
@@ -186,9 +186,10 @@ def pack_block(p, l):
     if not d.get("show"): return ""
     U = UI[l]
     num = (lambda x: f"{x:,.2f}".replace(",", "\x00").replace(".", ",").replace("\x00", ".")) if l in ("es", "it", "tr", "fr", "ru") else (lambda x: f"{x:,.2f}")
+    cm, kg, m3 = {"ru": ("см", "кг", "м³"), "ar": ("سم", "كغ", "م³")}.get(l, ("cm", "kg", "m³"))
     vol = d["L"] * d["W"] * d["H"] / 1e6
-    rows = [(U["pack_t"], U["pkg"].get(d["pkg"], d["pkg"])), (U["pack_s"], f'{d["L"]} × {d["W"]} × {d["H"]} cm'),
-            (U["pack_w"], f'{d["kg"]} kg'), (U["pack_v"], f'{num(vol)} m³')]
+    rows = [(U["pack_t"], U["pkg"].get(d["pkg"], d["pkg"])), (U["pack_s"], f'{d["L"]} × {d["W"]} × {d["H"]} {cm}'),
+            (U["pack_w"], f'{d["kg"]} {kg}'), (U["pack_v"], f'{num(vol)} {m3}')]
     return ('<div class="sheet" id="packaging"><table><caption>' + E(U["pack_h"]) + f' <span>{E(p["sku"])}</span></caption><tbody>'
             + "".join(f'<tr><th scope="row">{E(a)}</th><td>{ltr_(b, l)}</td></tr>' for a, b in rows) + "</tbody></table></div>")
 
