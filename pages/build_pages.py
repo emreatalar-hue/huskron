@@ -180,12 +180,13 @@ def build(lang):
         hd = re.sub(r'<option value="(/(?:[a-z]{2}/)?)"', lambda m: f'<option value="{m.group(1)}{slug}/"', hd)
         ft = re.sub(r'href="(/(?:[a-z]{2}/)?)" hreflang=', lambda m: f'href="{m.group(1)}{slug}/" hreflang=', footer)
         crumbs = f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(lang)}">{E(U["home"])}</a></li><li aria-current="page">{E(P["h1"])}</li></ol></nav>'
-        photo = {"about": "mixer", "processing-plants": "hall2", "contact": "barrel", "shipping": "magyard"}.get(slug)
+        photo = {"about": "hall", "processing-plants": "hall2", "contact": "drum", "shipping": "magyard"}.get(slug)
         w = max(len(x) for x in re.split(r"[\s-]", P["h1"])); cap = 11 if len(P["h1"]) <= 20 else (8 if len(P["h1"]) <= 40 else 6)
         ts = f"--ts:max({min(cap, 88 / (w * .47)):.1f}vw,{min(40, int(3.4 * 88 / (w * .5)))}px)"
         top = (f'<section class="hx info{" pic" if photo else ""}" aria-labelledby="h1" style="{ts}">'
                + (f'<img class="cov" src="/images/dk/{photo}.webp" srcset="/images/dk/{photo}-s.webp 760w, /images/dk/{photo}.webp 1203w" sizes="100vw" alt="" width="1203" height="903" fetchpriority="high">' if photo else "")
                + f'<div class="in">{crumbs}<p class="kicker">{E(P["kicker"])}</p><h1 id="h1">{E(P["h1"])}</h1>' + (f'<p class="lead">{E(P["lead"])}</p>' if P["lead"] else "") + '</div></section>\n<section class="pg">')
+        if slug == "cart": mb = ""   # one action on the cart page: send the order
         body = ""
         if slug == "contact":
             assert re.fullmatch(r"\d{10,15}", WA_NUMBER), "WA_NUMBER must be set (digits only)"

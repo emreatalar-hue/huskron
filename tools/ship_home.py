@@ -26,7 +26,7 @@ def fix_card(m, U):
     if not a or a.group(1) not in HKS or 'class="pv"' not in c: return c
     mode, desi, sku = HKS[a.group(1)]
     # the model code stands above the name: keep the full name for the cart, do not print the code twice
-    nm = re.search(r'<span class="code"[^>]*>([^<]*)</span><span class="nm">([^<]*)</span>', c)
+    nm = re.search(r'<span class="code"[^>]*>([^<]*)</span> <span class="nm">([^<]*)</span>', c)
     name = nm.group(2) if nm else ""
     if nm: c = c.replace(f'<span class="nm">{name}</span>', f'<span class="nm">{bare(name, html.unescape(nm.group(1)))}</span>', 1)
     # every product can be added to the cart (rule of 9 Dec 2026): quote-only links become cart buttons

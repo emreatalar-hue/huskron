@@ -22,6 +22,7 @@ for r in rows:
     sl=slug(name)
     if sl in used: sl=sl[:60].rstrip('-')+'-'+slug(s)
     used.add(sl)
+    name=name.replace('(2500kg/Saat)','(2,500 kg/h)')   # shown name; the slug keeps the photo file names
     n=max(1,sp.get(s,{}).get('imgs',1) if isinstance(sp.get(s,{}).get('imgs',1),int) else 1)
     imgs=[]
     for i in range(1,n+1):
@@ -39,7 +40,7 @@ for r in rows:
     body=''.join(f"<p>{html.escape(p)}</p>" for p in d['body'] if p.strip())
     ship="<p>Shipping is not included. After you place your order we send you a separate freight quote for your country.</p>"
     desc=f"{body}<h3>Key features</h3><ul>{feat}</ul><h3>Specifications</h3><table>{tab}</table>{ship}"
-    r['Short description']=d['short'];r['Description']=desc
+    r['Name']=name;r['Short description']=d['short'];r['Description']=desc
     r['Images']=', '.join('https://huskron.com'+x['file'] for x in imgs)
     r['Meta: _yoast_wpseo_title']=mt;r['Meta: _yoast_wpseo_metadesc']=md;r['Meta: huskron_slug']=sl
     prods.append({"sku":s,"slug":sl,"name":name,"category":r['Categories'],"price_usd":float(r['Regular price']) if r['Regular price'] else None,

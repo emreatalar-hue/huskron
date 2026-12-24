@@ -91,7 +91,8 @@ def turkish(t, rel):
     t = re.sub(r'(<p class="price">)(<small>Havale fiyatı</small>)?(<span class="pv")', r'\1<small class="hv">Havale fiyatı</small>\3', t)
     t = re.sub(r'<p class="curnote" hidden>.*?</p>\s*', "", t, flags=re.S)
     # "from" price of a category (count line and meta texts)
-    cat = [S2[s] for s in re.findall(r'<li class="card".*?/tr/products/([a-z0-9-]+)/', t, re.S) if s in S2]
+    crd = re.findall(r'<li class="card"[^>]*?( data-part)?>.*?/tr/products/([a-z0-9-]+)/', t, re.S)   # machines first; parts only if the page has nothing else
+    cat = [S2[s] for d, s in crd if s in S2 and not d] or [S2[s] for d, s in crd if s in S2]
     t = re.sub(r"\$[\d,]+ başlayan fiyatlarla", lambda m: f"{tl(min(cat))}’den başlayan havale fiyatlarıyla", t)
     if home: t = re.sub(r"177 \$(?:'|&#x27;)dan başlayan fiyatlarla", f"{tl(S2['nut-cracker-ckk45'])}’den başlayan havale fiyatlarıyla", t)
     if page and S2.get(page.group(1), ESIK) < ESIK:
