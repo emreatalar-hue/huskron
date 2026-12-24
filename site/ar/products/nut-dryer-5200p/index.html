@@ -374,7 +374,7 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.cat h1{line-heigh
   <div class="model"><span>الطراز 5200P</span><span class="stock">متوفر</span><span>صنع في تركيا</span></div>
   <p class="sd">مجفف مكسرات بالتسخين بالبيليت وصومعة سعة 5,200 لتر، يحرق البيليت أو قشور الجوز أو البندق ويجفف نحو 2⁠–⁠3 طن في الحمولة مع تحكم قابل للبرمجة.</p>
   <div class="pbox"><p class="price"><span class="pv" data-usd="8882">$8,882</span><small>لا يشمل الشحن</small></p></div>
-  <p class="curnote" hidden>أسعار اليورو تقريبية (1 USD = 0.93650 EUR). تُصدر الفواتير بالدولار الأمريكي.</p>
+  <p class="curnote" hidden>أسعار اليورو تقريبية (1 USD = 0.93502 EUR). تُصدر الفواتير بالدولار الأمريكي.</p>
   <div class="acts"><button class="btn btn-acc add" type="button" data-sku="5200P" data-name="5200P مجفف الجوز والبندق واللوز القابل للبرمجة بالتسخين بالبيليت سعة 5200 لتر" data-usd="8882" data-url="/ar/products/nut-dryer-5200p/" data-mode="order" data-desi="4085.6">أضف إلى السلة</button><a class="btn btn-line" href="#quote">اطلب عرض سعر</a></div>
   <p class="ship"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span>الشحن غير مشمول. بعد إتمام طلبكم نرسل لكم عرض شحن منفصلًا لبلدكم.</span></p>
   <dl class="facts"><div><dt>سعة الصومعة</dt><dd>5,200 لتر (نحو 2⁠–⁠3 طن حسب المحصول والرطوبة)</dd></div><div><dt>التسخين</dt><dd>موقد بيليت (بيليت، قشور الجوز أو البندق)</dd></div><div><dt>الوقود</dt><dd>بيليت، قشور الجوز، قشور البندق</dd></div><div><dt>مصدر الكهرباء</dt><dd>380 فولت ثلاثي الطور</dd></div></dl>
@@ -441,7 +441,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  fetch('/api/form',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>{if(!r.ok)throw 0;ok.hidden=false;ok.textContent=sent||HKM[0];fm.reset();if(done)done()})
  .catch(()=>{ok.hidden=false;ok.textContent=HKM[1]}).finally(()=>{if(b)b.disabled=false;ok.scrollIntoView({block:'nearest'})})};
 
- const RATE_EUR=0.9365,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
+ const RATE_EUR=0.93502,EU=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE'];
  let CUR='';try{CUR=document.documentElement.lang==='en'&&localStorage.getItem('hk-cur')||''}catch(e){}
  if(CUR!=='USD'&&CUR!=='EUR'){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();CUR=(({es:'EUR',it:'EUR',fr:'EUR',ru:'USD',ar:'USD'})[document.documentElement.lang]||(EU.includes(r)?'EUR':'USD'))}
  const fmt=n=>{const v=CUR==='EUR'?n*RATE_EUR:n;try{return (s=>document.documentElement.lang==='ar'?'\u2066'+s.replace(/\u200f/g,'')+'\u2069':s)(new Intl.NumberFormat((document.documentElement.lang||'en')+(document.documentElement.lang==='ar'?'-u-nu-latn':''),{style:'currency',currency:CUR,maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(v)))}catch(e){return (CUR==='EUR'?'€':'$')+Math.round(v).toLocaleString('en-US')}};
