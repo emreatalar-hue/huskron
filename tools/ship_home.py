@@ -12,15 +12,27 @@ slug2sku = {v: k for k, v in UM.items()}; slug2sku.update(OLD)
 HKS = {sl: [SHIP[s]["mode"][0], SHIP[s]["desi"] or 0, s] for sl, s in slug2sku.items() if s in SHIP}
 CARD = re.compile(r'(<li class="card"[^>]*>.*?</li>)', re.S)
 
+def bare(name, code):
+    """'CKS40 Walnut Huller' under the code CKS40 -> 'Walnut Huller' (any language, any position)."""
+    n = html.unescape(name)
+    for k in (code, code.replace(" ", "")):
+        r = re.sub(r"\s{2,}", " ", re.sub(r"(?<!\w)" + re.escape(k) + r"(?!\w)", "", n, count=1, flags=re.I)).strip(" –-,:")
+        if r and r != n: return html.escape(r[:1].upper() + r[1:], quote=False)
+    return name
+
 def fix_card(m, U):
     c = m.group(1)
     a = re.search(r'href="(?:/[a-z]{2})?/products/([^/"]+)/"', c)
     if not a or a.group(1) not in HKS or 'class="pv"' not in c: return c
     mode, desi, sku = HKS[a.group(1)]
+    # the model code stands above the name: keep the full name for the cart, do not print the code twice
+    nm = re.search(r'<span class="code"[^>]*>([^<]*)</span><span class="nm">([^<]*)</span>', c)
+    name = nm.group(2) if nm else ""
+    if nm: c = c.replace(f'<span class="nm">{name}</span>', f'<span class="nm">{bare(name, html.unescape(nm.group(1)))}</span>', 1)
     # every product can be added to the cart (rule of 9 Dec 2026): quote-only links become cart buttons
     c = re.sub(r'<a class="btn btn-line btn-sm q" href="#quote"[^>]*>[^<]*</a>',
                lambda _: f'<button class="btn btn-acc btn-sm add" type="button">{html.escape(U["add"], quote=False)}</button>', c, count=1)
-    attrs = f' data-sku="{sku}" data-mode="{"quote" if mode == "q" else "order"}" data-desi="{desi}"'
+    attrs = f' data-name="{html.escape(html.unescape(name))}" data-sku="{sku}" data-mode="{"quote" if mode == "q" else "order"}" data-desi="{desi}"'
     if mode == "q":
         c = re.sub(r'(<span class="pv"[^>]*>[^<]*</span>)', r'\1<small>' + U["onquote"] + '</small>', c, count=1)
         c = re.sub(r'<button class="btn btn-acc btn-sm add" type="button">[^<]*</button>',

@@ -8,6 +8,7 @@ import html, importlib, json, os, re, sys
 from pathlib import Path
 from babel import Locale
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../products"))
+import dk
 import money   # one rate and one formatter for all generators (ES/FR/IT in EUR, ECB daily rate)
 
 ROOT = Path(__file__).resolve().parent
@@ -30,7 +31,7 @@ PRODUCTS = [("CKS40",106,"walnut-huller-cks40",445,1),("CKS80D",109,"walnut-hull
             ("C200E",121,"walnut-grader-c200e",1938,1),("B130F",123,"hazelnut-grader-b130f",1021,1),("CKK50",125,"nut-cracker-ckk50",564,1),
             ("CFSET",127,"cracking-set-cfset",925,1),("HM600M",129,"tree-shaker-vibrope-master",668,1),("VEGA",131,"walnut-harvester-vega",834,1),
             ("BOOST1900Z",137,"walnut-separator-boost1900z",3080,0),("Nutmec280ED2",140,"walnut-huller-nutmec280ed2",3423,0),("BKS3000",142,"almond-huller-bks3000",3482,0),
-            ("BOOST3200Z",144,"walnut-separator-boost3200z",6386,0),("5200E",146,"nut-dryer-5200e",7563,0),("MAGNUM 2",148,"horizontal-walnut-huller-magnum-2",8402,0),
+            ("BOOST3200Z",144,"walnut-separator-boost3200z",6386,0),("5200E",146,"nut-dryer-5200e",7562,0),("MAGNUM 2",148,"horizontal-walnut-huller-magnum-2",8402,0),
             ("CKAPRO1",150,"walnut-cracking-line-ckapro1",13264,0),("MX20E",152,"nut-dryer-mx20e",15727,0)]
 COUNTRIES = "AF DZ AR AM AU AZ BA BG BF CL EG FR GE GR IN IQ IT JO KZ KG LB MX MD MA PE PT RO RU SA RS ES SY TJ TN TR TM UA US UZ".split()
 
@@ -83,11 +84,16 @@ def build(lang, mode):
 
     # ---- body text nodes and attributes
     if lang != "en":
+        for en, tr in dk.HOME[lang].items():   # new texts of the foundry design
+            en_ = html.escape(en, quote=False)
+            body, c1 = re.subn(r">(\s*)" + re.escape(en_) + r"(\s*)<", lambda m: ">" + m.group(1) + html.escape(tr, quote=False) + m.group(2) + "<", body)
+            body, c2 = re.subn(r'(alt=")' + re.escape(html.escape(en)) + '"', lambda m: m.group(1) + html.escape(tr) + '"', body)
+            assert c1 + c2, (lang, en)
         for n in sorted(d["T"], key=lambda k: -len(STR[k - 1])):
             en = STR[n - 1]
             tr = d["T"][n]
             body = re.sub(r">(\s*)" + re.escape(en) + r"(\s*)<", lambda m: ">" + m.group(1) + html.escape(tr, quote=False) + m.group(2) + "<", body)
-            body = re.sub(r'((?:alt|placeholder|aria-label|data-p)=")' + re.escape(en) + '"', lambda m: m.group(1) + html.escape(tr) + '"', body)
+            body = re.sub(r'((?:alt|data-alt|placeholder|aria-label|data-p)=")' + re.escape(en) + '"', lambda m: m.group(1) + html.escape(tr) + '"', body)
         for a, c in ALT.items():
             body = body.replace(f'alt="{STR[a - 1]}"', f'alt="{html.escape(text(lang, c, d))}"')
         body = re.sub(r">From (\$[\d,]+)<", lambda m: f">{d['FROM']} {m.group(1)}<", body)
@@ -154,17 +160,11 @@ def build(lang, mode):
                   f'<meta property="og:locale" content="{meta["locale"]}">{alts}', head)
     head = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n?)+',
                   "".join(f'<link rel="alternate" hreflang="{l}" href="{page_url(l)}">\n' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}/">\n', head, count=1)
-    # fonts per script
-    fonts = "family=Archivo:wght@600;800;900&family=Inter:wght@400;500;600;700;800;900"
-    if lang == "ar":
-        fonts += "&family=Noto+Kufi+Arabic:wght@400;500;600;700;800"
-    head = re.sub(r"family=Archivo:wght@[^\"]+&display=swap", fonts + "&display=swap", head)
-    bp = json.loads((ROOT / "header_bp.json").read_text())[lang] if (ROOT / "header_bp.json").exists() else None
-    hdr = ""
-    if bp:
-        hdr = (f"\n/* header fit for this language (measured) */\n@media(max-width:{bp['bp_btn']}px){{.tools .btn{{display:none}}}}"
-               f"\n@media(max-width:{bp['bp_wrap']}px){{.hd{{flex-wrap:wrap}}nav{{order:3;width:100%}}nav ul{{overflow-x:auto}}}}")
-    head = head.replace("</style>", EXTRA_CSS.get(lang, "") + hdr + "\n</style>", 1)
+    # fonts per script (self-hosted)
+    pre_, faces = _faces(lang)
+    assert "<!--fonts-->" in head
+    head = head.replace("<!--fonts-->", pre_).replace("<style>\n", "<style>\n" + faces, 1)
+    head = head.replace("</style>", EXTRA_CSS.get(lang, "") + f"\n:root{{--hs:{HS[lang][0]}vw;--hsm:{HS[lang][1]}vw}}\n@media(max-width:{NAV[lang]}px){{.hd nav{{display:none}}.mm{{display:block}}.tools{{margin-inline-start:auto!important}}}}\n</style>", 1)
 
     if mode == "preview":
         up = "" if lang == "en" else "../"
@@ -193,18 +193,41 @@ def build(lang, mode):
     return head + body
 
 
+# self-hosted fonts (i18n/static/fonts): the files each language needs, the two preloaded first
+_LAT = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2012-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215"
+_EXT = "U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2113"
+_CYR = "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116"
+_ARA = "U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC"
+def _faces(lang):
+    D, B = "Big Shoulders Display", "Barlow"
+    if lang == "ru":
+        L = [("Sofia Sans Extra Condensed", w, f"sofiaxc-{s}-{w}", r) for w in (900, 800) for s, r in (("cyrillic", _CYR), ("latin", _LAT))]
+        L += [("Sofia Sans", w, f"sofia-{s}-{w}", r) for w in (500, 600) for s, r in (("cyrillic", _CYR), ("latin", _LAT))]
+        pre = ["sofiaxc-cyrillic-900", "sofia-cyrillic-500"]
+    else:
+        L = [(D, w, f"bsd-{s}-{w}", r) for w in (900, 800) for s, r in (("latin", _LAT), ("latin-ext", _EXT))]
+        L += [(B, w, f"barlow-{s}-{w}", r) for w in (500, 600) for s, r in (("latin", _LAT), ("latin-ext", _EXT))]
+        pre = ["bsd-latin-900", "barlow-latin-500"]
+        if lang == "ar":
+            L += [("Changa", "800 900", "changa-800", _ARA)] + [("IBM Plex Sans Arabic", w, f"plexar-{w}", _ARA) for w in (500, 600)]
+            pre = ["changa-800", "plexar-500"]
+    L.append(("Archivo", 900, "archivo-900", "U+0041-005A"))
+    css = "".join(f"@font-face{{font-family:'{f}';font-weight:{w};font-display:swap;src:url(/fonts/{n}.woff2) format('woff2');unicode-range:{r}}}\n" for f, w, n, r in L)
+    return "".join(f'<link rel="preload" href="/fonts/{n}.woff2" as="font" type="font/woff2" crossorigin>' for n in pre), css
+
+# hero headline size: vw that lets the longest line of each language fill the screen
+HS = {"en": (18.5, 21.4), "es": (18.5, 22.3), "fr": (18.5, 24.3), "it": (18.5, 21.5), "tr": (18, 28), "ru": (21, 26.5), "ar": (21, 30)}   # desktop, phone
+NAV = {"en": 1240, "es": 1370, "fr": 1330, "ar": 1200, "ru": 1300, "it": 1385, "tr": 1200}   # below this width the menu folds (measured)
 EXTRA_CSS = {
-    "ru": """/* Cyrillic: Archivo has no Cyrillic glyphs, so headings use Inter */
-:root[lang=ru] :is(h1,h2,h3,summary,.price,.kicker,.stage .n,.sz .nm,.sz .pr,.res .m,.res .p,.flow b,footer h2){font-family:Inter,system-ui,sans-serif;letter-spacing:-.01em}""",
-    "ar": """/* Arabic, right to left */
-:root[lang=ar] body,:root[lang=ar] :is(h1,h2,h3,summary,.price,.kicker,.stage .n,.sz .nm,.res .m,.flow b,footer h2,button,input,select,textarea,.btn){font-family:"Noto Kufi Arabic",Inter,system-ui,sans-serif;letter-spacing:0}
-:root[lang=ar] h1{line-height:1.3}:root[lang=ar] h2{line-height:1.3}
-:root[lang=ar] .wm,:root[lang=ar] .logo small,:root[lang=ar] .price,:root[lang=ar] .sz .pr,:root[lang=ar] .res .p{direction:ltr;font-family:Archivo,Inter,sans-serif}
-:root[lang=ar] .logo{align-items:flex-start}
-:root[lang=ar] .res .p,:root[lang=ar] .sz .pr,:root[lang=ar] .sz .how{text-align:left}
-:root[lang=ar] .bar i{inset:0 0 0 auto;padding-inline-end:8px}
-:root[lang=ar] .flow li:not(:last-child)::after{right:auto;left:-6px;transform:rotate(-135deg)}
-:root[lang=ar] .linefig svg{direction:ltr}""",
+    "ru": """/* Cyrillic: Sofia Sans Extra Condensed stands in for Big Shoulders, which has no Cyrillic */
+:root{--d:'Sofia Sans Extra Condensed',Impact,sans-serif;--b:'Sofia Sans',system-ui,sans-serif}
+.code{font-size:calc(var(--cs,50px)*1.12)}.price{font-size:42px}""",
+    "tr": """/* room between the lines for Ş, Ç and İ */
+h1,h2{line-height:1.12}.hero h1 .big{line-height:1.06}""",
+    "ar": """/* Arabic, right to left: Changa for headings, Plex Arabic for text; no letter-spacing, more line height */
+:root{--d:'Big Shoulders Display',Changa,sans-serif;--b:Barlow,'IBM Plex Sans Arabic',system-ui,sans-serif}
+h1,h2{line-height:1.28;letter-spacing:0!important}.hero h1 .big{line-height:1.12;letter-spacing:0}h2{font-size:clamp(38px,4.8vw,78px)}
+.stage .n{line-height:1.3}.sz .pr,.res .p,.price,.stage em .pv,.count .pv,.bar i{direction:ltr}.stage em .pv,.count .pv{display:inline-block}.price{text-align:right}.hx .cov{transform-origin:70% 50%}""",
 }
 
 if __name__ == "__main__":
@@ -214,7 +237,7 @@ if __name__ == "__main__":
     import shutil
     out.mkdir(parents=True, exist_ok=True)
     for f in (ROOT / "static").iterdir():
-        shutil.copy(f, out / f.name) if out.exists() else None
+        shutil.copytree(f, out / f.name, dirs_exist_ok=True) if f.is_dir() else shutil.copy(f, out / f.name)
     for lang in langs:
         p = out / ("index.html" if lang == "en" else f"{lang}/index.html")
         p.parent.mkdir(parents=True, exist_ok=True)

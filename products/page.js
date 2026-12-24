@@ -23,7 +23,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  document.querySelectorAll('.thumbs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-current',x===b));
   const i=gm.querySelector('img'),t=b.querySelector('img');
-  if(t){if(i){i.src=t.src;i.alt=t.alt}else{const n=t.cloneNode();n.removeAttribute('loading');n.width=800;n.height=600;gm.prepend(n)}}}));
+  if(t){if(i){i.classList.remove('cut');i.src=t.src;i.alt=t.alt}else{const n=t.cloneNode();n.removeAttribute('loading');n.width=800;n.height=600;gm.prepend(n)}}}));
  const ck=document.getElementById('ck');let cs='';try{cs=localStorage.getItem('hk-consent')||''}catch(e){}
  const setC=v=>{try{localStorage.setItem('hk-consent',v)}catch(e){}gtag('consent','update',{analytics_storage:v==='grant'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});ck.hidden=true};
  if(cs)setC(cs);else ck.hidden=false;

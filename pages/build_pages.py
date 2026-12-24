@@ -19,36 +19,46 @@ def pre(l): return "/" if l == "en" else f"/{l}/"
 def url(l, slug): return f"{pre(l)}{slug}/"
 
 CSS = r"""
-nav.crumbs{grid-area:auto;border-top:0;margin-top:0}
-.crumbs{font-size:14px;color:var(--mute);padding:18px max(5vw,16px) 0;max-width:calc(1240px + 2*max(5vw,16px));margin:0 auto}
-.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.crumbs li+li::before{content:"/";margin-inline-end:6px;color:var(--line)}
-.crumbs a{display:inline;padding:0;font-size:inherit;font-weight:inherit;border-radius:0;text-decoration:none}.crumbs a:hover{background:none;color:var(--acc-ink);text-decoration:underline}
-.ph1 h1{max-width:20em}.ph1 .lead{font-size:19px;color:var(--mute);max-width:40em;margin-top:16px}
-.doc{max-width:46em}.doc h2{font-size:clamp(22px,2.4vw,28px);margin:40px 0 12px}.doc p{margin-top:12px;font-size:17px}
-.doc ul{margin:12px 0 0;padding-inline-start:20px;font-size:17px}.doc li{margin-top:6px}
-.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
-.cbox{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.cbox h2{font-size:20px}.cbox p{color:var(--mute)}.cbox .big{font:800 20px Archivo,sans-serif;color:var(--ink);text-decoration:none;word-break:break-all}
-.cbox .btn{align-self:flex-start;margin-top:auto}
-.ctab{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.ctab th,.ctab td{padding:14px 16px;text-align:start;border-top:1px solid var(--line);vertical-align:middle}
-.ctab thead th{border-top:0;background:var(--dark);color:#fff;font-size:14px}
-.ctab td a{font-weight:700;text-decoration:none}.ctab td a:hover{text-decoration:underline}
-.ctab .num{text-align:end;white-space:nowrap;font:800 17px Archivo,sans-serif}
-.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.qty button{width:40px;height:40px;border:0;background:var(--soft);color:var(--ink);font-size:18px;cursor:pointer}
-.qty span{min-width:36px;text-align:center;font-weight:700}
-.rm{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;font-size:14px;min-height:40px}
-.ctot{display:flex;justify-content:flex-end;gap:24px;align-items:baseline;margin-top:16px;font:900 28px Archivo,sans-serif}
-.ch{font:800 22px Archivo,sans-serif;margin:28px 0 10px}.ch:first-child{margin-top:0}.cship span{font:600 15px Inter,sans-serif;color:var(--mute)}
-.howto{list-style:none;counter-reset:h;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0 28px;padding:0}.howto li{counter-increment:h;border:1px solid var(--line,#d9dde2);padding:14px 16px 14px 52px;position:relative;font-size:15px}.howto li::before{content:counter(h);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--acc,#f2a900);font:800 14px/26px Archivo,sans-serif;text-align:center}
-.ctot small{font:600 15px Inter,sans-serif;color:var(--mute)}
-.cart-wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,48px);align-items:start;margin-top:28px}
-.cart-wrap form{grid-template-columns:minmax(0,1fr)}
-.cart-wrap form h2{font-size:22px}.cart-wrap form>p{color:var(--mute);font-size:15px}
-@media(max-width:1000px){.cgrid{grid-template-columns:minmax(0,1fr)}.cart-wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.ctab thead{display:none}.ctab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px;border-top:1px solid var(--line)}.ctab td{border:0;padding:0}.ctab td:first-child{grid-column:1/-1}}
+/* information pages + cart (foundry design) */
+.crumbs{font:500 16px/1.4 var(--b);color:#DAD5CB}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 8px}
+.crumbs li{display:flex;align-items:center;min-height:32px}.crumbs li+li::before{content:"/";margin-inline-end:8px;color:#A39D92}
+.crumbs a{text-decoration:none;padding:4px 0}.crumbs a:hover{color:var(--acc);text-decoration:underline}
+.hx.info h1{font-size:min(var(--ts,11vw),150px);line-height:.98;margin-top:8px;max-width:11em;text-wrap:balance}
+.hx.info .kicker{margin:16px 0 0}.hx.info .lead{max-width:42em;margin-top:22px;font-size:21px;color:#E4DFD5}
+.hx.info.pic{min-height:clamp(420px,66svh,640px)}
+.hx.info.pic::after{background:linear-gradient(0deg,#0D0C0B 2%,#0D0C0BCC 45%,#0D0C0B80 80%,#0D0C0BB3 100%)}
+[dir=rtl] .hx.info h1{line-height:1.25}
+.pg{padding:clamp(32px,4vw,64px) var(--px) clamp(56px,7vw,104px)}
+.doc>section{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px clamp(32px,5vw,96px);border-top:2px solid var(--line);padding:clamp(28px,3vw,48px) 0}
+.doc h2{font-size:clamp(34px,3.6vw,58px)}.doc p{color:#DAD5CB;max-width:42em}.doc p+p,.doc p+ul,.doc ul+p{margin-top:14px}
+.doc ul{list-style:none;padding:0;max-width:42em}.doc li{display:flex;gap:12px;padding:5px 0;color:#DAD5CB}.doc li::before{content:"";flex:none;width:9px;height:9px;margin-top:10px;background:var(--acc)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.cbox{background:#1E1B18;padding:clamp(24px,2.6vw,40px);display:flex;flex-direction:column;gap:14px}
+.cbox h2{font-size:clamp(38px,3.6vw,56px)}.cbox p{color:#CFCAC0}.cbox .big{font:600 22px/1.3 var(--b);color:var(--acc);text-underline-offset:5px;overflow-wrap:anywhere}
+.cbox .btn{align-self:flex-start;margin-top:auto}.cbox#whatsapp{background:var(--acc);color:#0D0C0B}.cbox#whatsapp p{color:#2B1D03}.cbox#whatsapp .btn{background:#0D0C0B;color:#F4F1EA}
+.ctab{width:100%;border-collapse:collapse}
+.ctab th,.ctab td{padding:18px 12px 18px 0;text-align:start;border-bottom:2px solid var(--line);vertical-align:middle}
+.ctab thead th{font:600 16px var(--b);color:var(--mute)}
+.ctab td a{font:600 20px/1.3 var(--b);text-decoration:none}.ctab td a:hover{color:var(--acc)}.ctab small{color:var(--mute);font-size:15px}
+.ctab .num{text-align:end;white-space:nowrap;font:800 32px/1 var(--d);padding-inline-end:0}.ctab thead .num{font:600 16px var(--b)}
+.qty{display:inline-flex;align-items:center;border:1px solid #6B665E}
+.qty button{width:46px;height:46px;border:0;background:#2A2622;color:var(--ink);font-size:22px;cursor:pointer}.qty button:hover{background:var(--acc);color:#0D0C0B}
+.qty span{min-width:42px;text-align:center;font-weight:600}
+.rm{border:0;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-size:16px;min-height:46px;padding:0 10px}.rm:hover{color:var(--acc)}
+.ctot{display:flex;justify-content:space-between;gap:24px;align-items:baseline;padding:14px 0;border-bottom:2px solid var(--line);font:800 36px/1.05 var(--d);color:var(--acc)}
+.ctot small{font:600 18px/1.35 var(--b);color:var(--ink)}.ctot span{font:600 17px/1.35 var(--b);color:var(--mute);text-align:end}
+.ch{font-size:clamp(34px,3.4vw,54px);margin:0 0 6px}
+.howto{list-style:none;counter-reset:h;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:0 0 clamp(36px,4vw,64px);padding:0}
+@media(max-width:1000px){.howto{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.howto{grid-template-columns:minmax(0,1fr)}}
+.howto li{counter-increment:h;background:#1E1B18;padding:20px 22px;font-size:17px;line-height:1.4}.howto li::before{content:counter(h);display:block;font:900 54px/1 var(--d);color:var(--acc);margin-bottom:6px}
+.cart-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,4vw,72px);align-items:start}
+#cart>.lead{font-size:22px}
+#oform{grid-template-columns:minmax(0,1fr);background:#191613;border-top:6px solid var(--acc)}
+#oform h2{font-size:clamp(34px,3.2vw,50px)}#oform>p{color:#CFCAC0}
+.cta2{padding:0 var(--px) clamp(56px,7vw,104px)}
+@media(max-width:1000px){.cgrid,.cart-wrap,.doc>section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ctab thead{display:none}.ctab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:16px 0;border-bottom:2px solid var(--line)}.ctab td{border:0;padding:0}.ctab td:first-child{grid-column:1/-1}.ctab .num{align-self:center}.ctot{font-size:32px}.hx.info .lead{font-size:19px}}
 """
 
 JS = r"""<script>
@@ -87,7 +97,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  if(cart){
   const T=JSON.parse(cart.dataset.t);
   const draw=()=>{const it=items();
-   if(!it.length){cart.innerHTML='<p class="lead">'+esc(T.empty)+'</p><p style="margin-top:20px"><a class="btn btn-acc" href="'+esc(T.home)+'">'+esc(T.browse)+'</a></p>';document.getElementById('oform').hidden=true;count();return}
+   if(!it.length){cart.innerHTML='<p class="lead">'+esc(T.empty)+'</p><p style="margin-top:24px"><a class="btn btn-acc" href="'+esc(T.home)+'">'+esc(T.browse)+'</a></p>';document.getElementById('oform').hidden=true;count();return}
    document.getElementById('oform').hidden=false;
    const row=(i,k,q)=>'<tr><td><a href="'+esc(i.url)+'">'+esc(i.name)+'</a><br><small>'+esc(i.sku)+'</small></td><td><span class="qty"><button type="button" data-d="-1" data-k="'+k+'" aria-label="-">−</button><span>'+i.qty+'</span><button type="button" data-d="1" data-k="'+k+'" aria-label="+">+</button></span> <button type="button" class="rm" data-r="'+k+'">'+esc(T.remove)+'</button></td><td class="num">'+(i.usd>0?fmt(i.usd*i.qty):'—')+'</td></tr>';
    const head='<thead><tr><th>'+esc(T.item)+'</th><th>'+esc(T.qty)+'</th><th class="num">'+esc(T.price)+'</th></tr></thead>';
@@ -95,7 +105,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
    const c=(document.querySelector('#oform select[name=country]')||{}).value||'';const sh=shipCost(c,it.filter(i=>true));
    let h='';
    if(orows)h+='<h2 class="ch">'+esc(T.order)+'</h2><table class="ctab">'+head+'<tbody>'+orows+'</tbody></table><p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(ot)+'</p><p class="ctot cship"><small>'+esc(T.ship_h)+'</small>'+(sh!=null?fmt(sh):'<span>'+esc(T.shipp)+'</span>')+'</p>'+(sh!=null?'<p class="ctot"><small>'+esc(T.total)+'</small>'+fmt(ot+sh)+'</p>':'');
-   if(qrows)h+='<h2 class="ch">'+esc(T.quote)+'</h2><table class="ctab">'+head+'<tbody>'+qrows+'</tbody></table>'+(qt?'<p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(qt)+'</p>':'')+'<p class="shipnote">'+esc(T.qnote)+'</p>';
+   if(qrows)h+='<h2 class="ch">'+esc(T.quote)+'</h2><table class="ctab">'+head+'<tbody>'+qrows+'</tbody></table>'+(qt?'<p class="ctot"><small>'+esc(T.sub)+'</small>'+fmt(qt)+'</p>':'')+'<p class="curnote">'+esc(T.qnote)+'</p>';
    cart.innerHTML=h;
    const ln=i=>i.qty+' × '+i.sku+' ('+i.name+') '+(i.usd>0?fmt(i.usd*i.qty):'');
    document.getElementById('oitems').value=(orows?'['+T.order+']\n'+it.filter(i=>true).map(ln).join('\n')+'\n= '+fmt(ot)+(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')+'\n':'')+(qrows?'['+T.quote+']\n'+it.filter(i=>false).map(ln).join('\n'):'');count()};
@@ -170,15 +180,19 @@ def build(lang):
         hd = re.sub(r'<option value="(/(?:[a-z]{2}/)?)"', lambda m: f'<option value="{m.group(1)}{slug}/"', hd)
         ft = re.sub(r'href="(/(?:[a-z]{2}/)?)" hreflang=', lambda m: f'href="{m.group(1)}{slug}/" hreflang=', footer)
         crumbs = f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(lang)}">{E(U["home"])}</a></li><li aria-current="page">{E(P["h1"])}</li></ol></nav>'
-        top = (f'<section class="band ph1" style="padding-top:24px;padding-bottom:0" aria-labelledby="h1"><div class="wrap"><p class="kicker">{E(P["kicker"])}</p>'
-               f'<h1 id="h1">{E(P["h1"])}</h1>' + (f'<p class="lead">{E(P["lead"])}</p>' if P["lead"] else ""))
+        photo = {"about": "mixer", "processing-plants": "hall2", "contact": "barrel", "shipping": "magyard"}.get(slug)
+        w = max(len(x) for x in re.split(r"[\s-]", P["h1"])); cap = 11 if len(P["h1"]) <= 20 else (8 if len(P["h1"]) <= 40 else 6)
+        ts = f"--ts:max({min(cap, 88 / (w * .47)):.1f}vw,{min(40, int(3.4 * 88 / (w * .5)))}px)"
+        top = (f'<section class="hx info{" pic" if photo else ""}" aria-labelledby="h1" style="{ts}">'
+               + (f'<img class="cov" src="/images/dk/{photo}.webp" srcset="/images/dk/{photo}-s.webp 760w, /images/dk/{photo}.webp 1203w" sizes="100vw" alt="" width="1203" height="903" fetchpriority="high">' if photo else "")
+               + f'<div class="in">{crumbs}<p class="kicker">{E(P["kicker"])}</p><h1 id="h1">{E(P["h1"])}</h1>' + (f'<p class="lead">{E(P["lead"])}</p>' if P["lead"] else "") + '</div></section>\n<section class="pg">')
         body = ""
         if slug == "contact":
             assert re.fullmatch(r"\d{10,15}", WA_NUMBER), "WA_NUMBER must be set (digits only)"
             wa = f'<a class="btn btn-acc" href="https://wa.me/{WA_NUMBER}" rel="noopener">{E(U["wa_btn"])}</a>'
             body = top + (f'<div class="cgrid"><div class="cbox"><h2>{E(U["email_h"])}</h2><a class="big" href="mailto:sales@huskron.com">sales@huskron.com</a><p>{E(U["email_p"])}</p></div>'
                           f'<div class="cbox" id="whatsapp"><h2>{E(U["wa_h"])}</h2><p>{E(U["wa_p"])}</p>{wa}</div>'
-                          f'<div class="cbox"><h2>{E(U["langs_h"])}</h2><p>{E(U["langs_p"])}</p></div></div></div></section>') + quote
+                          f'<div class="cbox"><h2>{E(U["langs_h"])}</h2><p>{E(U["langs_p"])}</p></div></div></section>') + re.sub(r'<h2 id="h-quote" data-alt="([^"]*)">[^<]*</h2>', r'<h2 id="h-quote">\1</h2>', quote)
         elif slug == "cart":
             T = dict(empty=U["cart_empty"], browse=U["cart_browse"], item=U["cart_item"], qty=U["cart_qty"], price=U["cart_price"], total=U["cart_total"],
                      remove=U["cart_remove"], ship=U["cart_ship"], order=U["c_order"], quote=U["c_quote"], qnote=U["c_qnote"], ship_h=U["c_ship"], shipp=U["c_shipp"], sub=U["c_sub"], csel=U["c_csel"], sent=U["cart_sent"], preview=U["cart_preview"], home=pre(lang) + "#shop")
@@ -193,22 +207,20 @@ def build(lang):
                           f'<label>{E(U["cart_addr"])}<textarea name="address" autocomplete="street-address" required></textarea></label>'
                           f'<label>{E(U["cart_note"])}<textarea name="note"></textarea></label>'
                           f'<input type="hidden" name="items" id="oitems">'
-                          f'<button class="btn btn-acc" type="submit">{E(U["cart_send"])}</button><p class="ok" id="ook" role="status" hidden></p></form></div></div></section>')
+                          f'<button class="btn btn-acc" type="submit">{E(U["cart_send"])}</button><p class="ok" id="ook" role="status" hidden></p></form></div></section>')
         else:
             secs = ""
             for h2, paras, bullets in P.get("sections", []):
-                secs += f"<h2>{E(h2)}</h2>" + "".join(f"<p>{E(x)}</p>" for x in paras) + ("<ul>" + "".join(f"<li>{E(x)}</li>" for x in bullets) + "</ul>" if bullets else "")
-            body = top + f'<div class="doc">{secs}</div></div></section>'
+                secs += f"<section><h2>{E(h2)}</h2><div>" + "".join(f"<p>{E(x)}</p>" for x in paras) + ("<ul>" + "".join(f"<li><span>{E(x)}</span></li>" for x in bullets) + "</ul>" if bullets else "") + "</div></section>"
+            body = top + f'<div class="doc">{secs}</div></section>'
             if slug == "processing-plants":
                 body += plant + quote
             elif slug == "about":
-                body += f'<section class="band" style="padding-top:24px"><div class="wrap"><a class="btn btn-acc" href="{url(lang, "contact")}">{E(C.PAGES["contact"]["h1"])}</a></div></section>'
-        if slug in ("shipping", "privacy", "terms", "cart"):
-            body = body.replace("padding-top:24px;padding-bottom:0", "padding-top:24px", 1)
+                body += f'<div class="cta2"><a class="btn btn-acc" href="{url(lang, "contact")}">{E(C.PAGES["contact"]["h1"])}</a></div>'
         html_open = re.search(r"<html[^>]*>", home).group(0)
         js = money.set_js_rate(JS).replace("__RATES__", open(os.path.join(ROOT, "data/shipping_rates.json")).read().strip() or "{}").replace("__ISO__", json.dumps(ISO)).replace("__SENT__", json.dumps(sent, ensure_ascii=False)).replace("__PREVIEW__", json.dumps(js_s["preview"], ensure_ascii=False))
         out = (h.replace(re.search(r"<html[^>]*>", h).group(0), html_open) + "</head>\n<body>\n" + home[home.index('<a class="skip"'):home.index("</a>", home.index('<a class="skip"')) + 4] + "\n"
-               + hd + "\n" + crumbs + '\n<main id="main">\n' + body + "\n</main>\n" + ft + "\n" + ck + mb + "\n" + js + "\n</body>\n</html>\n")
+               + hd + '\n<main id="main">\n' + body + "\n</main>\n" + ft + "\n" + ck + mb + "\n" + js + "\n</body>\n</html>\n")
         d = os.path.join(SITE, "" if lang == "en" else lang, slug); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(out)
 

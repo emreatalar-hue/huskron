@@ -78,11 +78,12 @@ def turkish(t, rel):
     def by_link(m):
         s = SLUG.search(m.group(0)); return block(m.group(0), s.group(1)) if s and PV.search(m.group(0)) else m.group(0)
     if home:
-        for m in re.finditer(r'<a class="stage".*?</a>', t, re.S):
-            usd = re.search(r'data-usd="(\d+)"', m.group(0)).group(1); step = re.search(r'<span class="n">(\d)', m.group(0)).group(1)
+        for m in re.finditer(r'<a class="stage[^"]*".*?</a>', t, re.S):
+            usd = re.search(r'data-usd="(\d+)"', m.group(0)).group(1); step = re.search(r'<span class="n"><i>(\d)', m.group(0)).group(1)
             STAGE[m.group(0)] = re.search(r"\['[^\]]*?'," + usd + r",'(?:harvest|hull|dry|sort|crack)'[^\]]*?'([a-z0-9-]+)'\]", t).group(1)
         for a, s in STAGE.items(): t = t.replace(a, block(a, s))
         t = re.sub(r'<a class="sz.*?</a>', by_link, t, flags=re.S)
+        t = re.sub(r'<div class="mag">.*?</div>', by_link, t, flags=re.S)
     t = re.sub(r'<li class="card".*?</li>', by_link, t, flags=re.S)
     if page: t = block(t, page.group(1)) if page.group(1) in S2 else t
     left = PV.search(t); assert not left, f"{rel}: price without a product: {t[left.start() - 200:left.end()]}"
@@ -112,7 +113,7 @@ def turkish(t, rel):
         t, n = re.subn(r'(<li class="cur"><svg[^>]*>)<path[^>]*/>(</svg>)<span>[^<]*</span><span class="seg" role="group".*?</span></li>',
                          r'\1<path d="M8 4v16c5 0 9-3 9-8M5 11l8-4M5 15l8-4"/>\2<span>Havale fiyatları, TL</span></li>', t, flags=re.S); assert n == 1, rel
         # TL amounts are longer than dollar amounts: wider price column in the size table
-        t = t.replace("</head>", "<style>.sz{grid-template-columns:150px minmax(0,1fr) 112px 118px}@media(max-width:1000px){.sz{grid-template-columns:140px minmax(0,1fr) 112px}}@media(max-width:600px){.sz{grid-template-columns:minmax(0,1fr) auto}}</style>\n</head>", 1)
+        t = t.replace("</head>", "<style>.sz{grid-template-columns:minmax(200px,270px) minmax(0,1fr) 170px 130px}@media(max-width:1000px){.sz{grid-template-columns:200px minmax(0,1fr) auto}}@media(max-width:700px){.sz{grid-template-columns:minmax(0,1fr) auto}}</style>\n</head>", 1)
         finder = re.findall(r"\['[^'\]]+','[^'\]]*',\d+,'(?:harvest|hull|dry|sort|crack)','[a-z]+',\d,'([a-z0-9-]+)'\]", t)
         assert len(finder) >= 45 and all(s in S2 for s in finder), (rel, len(finder), [s for s in finder if s not in S2])
         need = {s: S2[s] for s in finder}
