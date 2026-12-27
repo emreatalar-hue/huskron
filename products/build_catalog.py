@@ -321,6 +321,12 @@ json.dump({(f"{l}/" if l != "en" else "") + f"products/{p['url_slug']}/index.htm
            for l in LANGS for p in P if has(p, l)},
           open(os.path.join(ROOT, "dist/title-manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
+# "1 modelli" -> "1 modello": singular form for a category with a single model (Russian and Turkish texts need none)
+ONE = {"en": ("1 models", "1 model"), "es": ("1 modelos", "1 modelo"), "fr": ("1 modèles", "1 modèle"),
+       "it": ("1 modelli", "1 modello"), "ar": ("1 طرازًا", "طراز واحد")}
+def counted(s, n, l):
+    return s.replace(*ONE[l], 1) if n == 1 and l in ONE else s
+
 def opening(l, h1, text, count, photo, kicker=""):
     """Photo opening of a category or list page: breadcrumb, giant title, intro, number of models."""
     ts = fit(h1, 88, l, {True: 14, False: 10.5}[len(h1) <= 18] if len(h1) <= 34 else 8)
@@ -341,14 +347,14 @@ def cat_page(leaf, l):
     prices = [q["price_usd"] for q in items if q["price_usd"] and (not part(q) or leaf in PART_CATS)]
     it = catintro(leaf, l) or U["cgeneric"].format(cat=catname(leaf, l))
     frm = U["cfrm"].format(p=price_txt(min(prices), l)) if prices else ""
-    title = U["ctitle"].format(cat=catname(leaf, l)); desc = U["cdesc"].format(intro=it, n=len(items), frm=frm)
+    title = U["ctitle"].format(cat=catname(leaf, l)); desc = counted(U["cdesc"].format(intro=it, n=len(items), frm=frm), len(items), l)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": catname(leaf, l), "url": canon, "description": it, "inLanguage": l,
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "url": BASE + purl(q, l), "name": content(q, l)["name"]} for i, q in enumerate(items)]}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)},
                                                        {"@type": "ListItem", "position": 2, "name": catname(leaf, l), "item": canon}]}]}
-    count = E(U["models"].format(n=len(items)) + (" · " + U["frm"].format(p=price_txt(min(prices), l)) if prices else ""))
+    count = E(counted(U["models"].format(n=len(items)), len(items), l) + (" · " + U["frm"].format(p=price_txt(min(prices), l)) if prices else ""))
     if prices and l != "tr":   # same amount format as the cards (the page script rewrites .pv); Turkish: tools/tl_pass.py
         count = count.replace(E(price_txt(min(prices), l)), f'<span class="pv" data-usd="{min(prices):.0f}">{price_txt(min(prices), l)}</span>', 1)
     body = opening(l, catname(leaf, l), it, count, HERO.get(leaf), catname(top, l) if top != leaf else "") + (
