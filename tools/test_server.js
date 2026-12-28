@@ -30,14 +30,14 @@ async function withServer(env, fn) {
   let out = ""; child.stdout.on("data", c => out += c); child.stderr.on("data", c => out += c);
   let exited = null; child.on("exit", c => exited = c);
   for (let i = 0; i < 50 && !out.includes("huskron on"); i++) await new Promise(r => setTimeout(r, 100));
-  try { return await fn(port, () => exited); } finally { child.kill(); }
+  try { return await fn(port, () => exited, () => out); } finally { child.kill(); }
 }
 
 let fails = 0;
 const check = (ok, msg) => { console.log((ok ? "ok   " : "FAIL ") + msg); if (!ok) fails++; };
 
 (async () => {
-  await withServer({}, async (port, exited) => {
+  await withServer({}, async (port, exited, log) => {
     const hostile = ["/x%0A%2F..%2Fes", "/%2F%2Fevil.example%2F..%2Fes", "//evil.example/es", "/%2F%2Fevil.example",
       "/x%0D%0ASet-Cookie:a=b", "/%C3%A9s", "/a%2F..%2Fes", "/es%5C..%5Cfr", "/%00", "/es/..%2F..%2F..%2Fetc%2Fpasswd"];
     for (const p of hostile) {
@@ -65,6 +65,23 @@ const check = (ok, msg) => { console.log((ok ? "ok   " : "FAIL ") + msg); if (!o
     const hz = await raw(port, "GET /healthz HTTP/1.1");
     check(hz.status === 200, `GET /healthz after hostile requests -> ${hz.status}`);
     check(exited() === null, "server process still running");
+
+    // Turkish orders need the approval of the pre-information form and the distance sales contract (pages/yasal_tr.py);
+    // without SMTP an accepted form answers 503 (logged), a refused one 400. Each case from its own client address.
+    const post = (n, o) => raw(port, "POST /api/form HTTP/1.1", { "Content-Type": "application/json", "X-Forwarded-For": `198.18.0.${n}` },
+      JSON.stringify({ name: "Deneme", email: "a@example.com", country: "TR", address: "x", items: "1 × CKK45", _page: "https://huskron.com/tr/cart/", ...o }));
+    for (const [n, o, want, msg] of [
+      [1, { _kind: "order", _lang: "tr" }, 400, "TR order without approval"],
+      [2, { _kind: "order", _lang: "tr", onay: "evet" }, 400, "TR order without document version"],
+      [3, { _kind: "order", _lang: "tr", onay: "hayir", belge_surum: "2026-12-28" }, 400, "TR order with a wrong approval value"],
+      [4, { _kind: "order", _lang: "tr", onay: "evet", belge_surum: "2026-12-28" }, 503, "TR order with approval (accepted, no SMTP)"],
+      [5, { _kind: "order", _lang: "en" }, 503, "EN order without approval (accepted, no SMTP)"],
+      [6, { _kind: "contact", _lang: "tr" }, 503, "TR contact form without approval (accepted, no SMTP)"]]) {
+      const r = await post(n, o); check(r.status === want, `${msg} -> ${r.status}`);
+    }
+    await new Promise(r => setTimeout(r, 200));
+    check(/onayı: \d{4}-\d{2}-\d{2}T[\d:.]+Z \(belge sürümü 2026-12-28\)/.test(log()), "TR order e-mail text carries the approval time and document version");
+    check((log().match(/belge sürümü/g) || []).length === 1, "approval line only in the Turkish order");
 
     // rate limit: same client behind the proxy, different spoofed X-Forwarded-For prefixes; 9th post must be 429
     const codes = [];

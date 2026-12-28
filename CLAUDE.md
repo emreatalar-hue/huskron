@@ -21,6 +21,8 @@
 - Tasarım: "Dökümhane" (Emre’nin seçimi, 2026-12-24). Metin ve görsel ayarları `i18n/dk.py`, stil `index.html` ve `products/pcss.css`.
 - Ürün açıklamaları özgündür; Kadıoğlu metniyle ortaklık `tools/ozgunluk.py` ile ölçülür.
 - Temiz, SEO dostu kod; hreflang ve sitemap tutarlı kalır.
+- Türkçe yasal sayfalar (ön bilgilendirme, mesafeli satış sözleşmesi, iade ve cayma, KVKK, çerez politikası; `pages/yasal_tr.py`) yalnız TR'dedir (Türkiye'deki tüketiciye satış; Emre'nin kararı, 2026-12-28); "bir metin değişirse tüm dillerde" kuralının istisnasıdır. Ön bilgilendirme ya da sözleşme değişirse `SURUM` güncellenir. TR siparişi sepetteki onay olmadan sunucuda reddedilir (400). Kargo kuralının tek kaynağı `products/kargo_tr.py`.
+- MERSİS, KEP ve meslek odası Emre'den bekleniyor (`pages/firma.py`; boşken sitede görünmez). Teslim süresi `firma.TESLIM_GUN` (30 gün).
 
 <!-- EKIP-MODU:BASLANGIC -->
 ## Ekip modu (Emre'nin kalıcı kuralı)

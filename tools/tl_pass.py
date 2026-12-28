@@ -22,8 +22,13 @@ FMT = ("const TLF=n=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:n%1?2:
 
 # Turkish pages, shipping inside Türkiye (Emre's rule, 2026-12-24, same as pesinkaca.com): included in the price from ESIK TL;
 # cheaper products pay KARGO_TL once per product line, whatever the quantity. Abroad it is quoted after the order.
-ESIK, KARGO_TL = 1500, 300
-GENEL = "1.500 TL ve üzeri ürünlerde Türkiye içi kargo fiyata dahildir; daha düşük fiyatlı her ürün çeşidi için 300 TL kargo eklenir."
+# The rule itself lives in products/kargo_tr.py (also used by the legal documents, pages/yasal_tr.py).
+sys.path.insert(0, os.path.join(ROOT, "products"))
+from kargo_tr import ESIK, KARGO_TL, GENEL
+sys.path.insert(0, os.path.join(ROOT, "pages"))
+import yasal_tr   # Turkish legal documents: footer links on every Turkish page
+ALT_HTML = "".join(f' <a href="{u}">{html.escape(a)}</a>' for a, u in yasal_tr.ALT)
+assert GENEL == "1.500 TL ve üzeri ürünlerde Türkiye içi kargo fiyata dahildir; daha düşük fiyatlı her ürün çeşidi için 300 TL kargo eklenir.", "kargo rule changed: update the texts below"
 UCUZ = "KDV dahil, kargo 300 TL"
 KARGO = [
  ("Fiyatlar kargo hariç; nakliye teklifini siparişten sonra gönderiyoruz.", "Fiyatlara KDV dahildir. " + GENEL),
@@ -103,6 +108,9 @@ def turkish(t, rel):
     if cat and min(cat) < ESIK: t = t.replace("Havale fiyatları KDV dahil, kargo hariç.", "KDV dahil; 1.500 TL ve üzeri ürünlerde kargo dahil.")
     for a, b in KARGO:
         if a in t: KULLANILAN.add(a); t = t.replace(a, b)
+    if 'class="legal"' in t:   # footer: links to the legal documents next to the terms of sale
+        t, n_ = re.subn(r'(<div class="legal">.*?<a href="/tr/terms/">[^<]*</a>)', lambda m: m.group(1) + ALT_HTML, t, count=1, flags=re.S); assert n_ == 1, rel
+        t = t.replace("</head>", "<style>.legal a{padding:10px 0}</style>\n</head>", 1)   # more links: 44 px touch rows
     def ld(m):
         o = json.loads(m.group(2))
         if "priceCurrency" not in m.group(2): return m.group(0)

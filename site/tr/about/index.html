@@ -294,7 +294,13 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.info h1{line-heig
 .cta2{padding:0 var(--px) clamp(56px,7vw,104px)}
 @media(max-width:1000px){.cgrid,.cart-wrap,.doc>section{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.ctab thead{display:none}.ctab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:16px 0;border-bottom:2px solid var(--line)}.ctab td{border:0;padding:0}.ctab td:first-child{grid-column:1/-1}.ctab .num{align-self:center}.ctot{font-size:32px}.hx.info .lead{font-size:19px}}
+
+.doc a{color:var(--acc);text-underline-offset:4px;overflow-wrap:anywhere}.doc li a{display:inline-block;padding:10px 0}.doc p a{padding:11px 0}
+.okbox{flex-direction:row;align-items:flex-start;gap:14px;min-height:44px;font:500 17px/1.45 var(--b);color:#DAD5CB;cursor:pointer}
+.okbox input{flex:none;width:28px;height:28px;min-height:0;margin:8px 0 0;padding:0;accent-color:var(--acc);cursor:pointer}
+.okbox span{padding:10px 0}.okbox a{color:var(--acc);text-underline-offset:4px;padding:11px 0}
 </style>
+<style>.legal a{padding:10px 0}</style>
 <script>(function(d){var s=function(l){d.cookie='hk_lang='+l+';path=/;max-age=31536000;samesite=lax'},g=function(u){var m=/^\/(es|fr|ar|ru|it|tr)(\/|$)/.exec(u);return m?m[1]:'en'};d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[hreflang]');if(a)s(a.getAttribute('hreflang'))});d.addEventListener('change',function(e){if(e.target.id==='lang')s(g(e.target.value))},true);})(document)</script>
 </head>
 <body>
@@ -329,7 +335,7 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.info h1{line-heig
    <div><h2>Firma</h2><ul><li><a href="/tr/processing-plants/">İşleme tesisleri</a></li><li><a href="/tr/about/">Hakkımızda</a></li><li><a href="/tr/shipping/">Kargo ve ödeme</a></li><li><a href="/tr/contact/">İletişim</a></li></ul></div>
    <div><h2>Dil</h2><ul><li><a href="/about/" hreflang="en" lang="en">English</a></li><li><a href="/es/about/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/about/" hreflang="fr" lang="fr">Français</a></li><li><a href="/ar/about/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="/ru/about/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/it/about/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/about/" hreflang="tr" lang="tr">Türkçe</a></li></ul></div>
   </div>
-  <div class="legal"><span>© 2026 Huskron</span><span><a href="/tr/privacy/">Gizlilik</a> <a href="/tr/terms/">Satış koşulları</a> <a href="#" id="ck-open">Çerez ayarları</a></span></div>
+  <div class="legal"><span>© 2026 Huskron</span><span><a href="/tr/privacy/">Gizlilik</a> <a href="/tr/terms/">Satış koşulları</a> <a href="/tr/on-bilgilendirme/">Ön bilgilendirme</a> <a href="/tr/mesafeli-satis-sozlesmesi/">Mesafeli satış sözleşmesi</a> <a href="/tr/iade-ve-cayma/">İade ve cayma</a> <a href="/tr/kvkk/">KVKK</a> <a href="/tr/cerez-politikasi/">Çerez politikası</a> <a href="#" id="ck-open">Çerez ayarları</a></span></div>
  </div>
 </footer>
 <div class="ck" id="ck" role="dialog" aria-label="Çerez onayı" hidden>

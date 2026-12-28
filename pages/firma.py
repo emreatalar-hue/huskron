@@ -5,6 +5,14 @@ ADRES = "Mansuroğlu Mah. 288 Sokak No: 31A, Bayraklı, İzmir"
 TEL, TEL_HREF = "+90 850 303 1 456", "+908503031456"
 EPOSTA = "destek@batiteknoloji.com"
 VERGI_NO = "1500913157"
+# Legal notice (6563 m.3): to be supplied by Emre. Empty values are never printed; fill one in and it appears in the company
+# block of the contact pages and in the Turkish legal documents (pages/yasal_tr.py). Never guess these.
+MERSIS = ""      # MERSİS number, 16 digits
+KEP = ""         # registered e-mail (KEP) address
+ODA = ""         # chamber of commerce the company is registered with, e.g. "İzmir Ticaret Odası"
+ODA_URL = ""     # https:// address of the chamber (optional)
+ETBIS_URL = ""   # https:// ETBİS verification address of the site (optional, Turkish pages only)
+TESLIM_GUN = 30  # latest delivery inside Türkiye, days after the order reaches us (MSY m.16 maximum; shorten if Emre gives a shorter time)
 COUNTRY = {"en": "Turkey", "es": "Turquía", "fr": "Turquie", "ar": "تركيا", "ru": "Турция", "it": "Turchia", "tr": "Türkiye"}
 LD = {"@type": "Organization", "name": UNVAN, "alternateName": "Batı Teknoloji", "url": "https://www.batiteknoloji.com/", "taxID": VERGI_NO, "telephone": TEL_HREF, "email": EPOSTA,
       "address": {"@type": "PostalAddress", "streetAddress": "Mansuroğlu Mah. 288 Sokak No: 31A", "addressLocality": "Bayraklı", "addressRegion": "İzmir", "addressCountry": "TR"}}
@@ -16,7 +24,7 @@ X = {
 "ar": ("بيانات الشركة", "Huskron علامة تجارية تابعة لشركة Batı Teknoloji وموزّع لشركة Kadıoğlu Makine.", "اسم الشركة", "العنوان", "الهاتف", "البريد الإلكتروني", "مكتب الضرائب / الرقم", "ساعات العمل", "من الاثنين إلى السبت، من 09:00 إلى 17:00 بتوقيت تركيا"),
 "ru": ("Данные компании", "Huskron — бренд компании Batı Teknoloji и дилер Kadıoğlu Makine.", "Название компании", "Адрес", "Телефон", "Эл. почта", "Налоговая инспекция / номер", "Часы работы", "С понедельника по субботу, 09:00–17:00 (время Турции)"),
 "it": ("Dati aziendali", "Huskron è un marchio di Batı Teknoloji e rivenditore di Kadıoğlu Makine.", "Ragione sociale", "Indirizzo", "Telefono", "E-mail", "Ufficio imposte / numero", "Orari", "Dal lunedì al sabato, 09:00–17:00 (ora della Turchia)"),
-"tr": ("Şirket bilgileri", "Huskron, bir Batı Teknoloji markasıdır ve Kadıoğlu Makine bayisidir.", "Ünvan", "Adres", "Telefon", "E-posta", "Vergi dairesi / no", "Çalışma saatleri", "Hafta içi ve cumartesi 09:00–17:00"),
+"tr": ("Şirket bilgileri", "Huskron, bir Batı Teknoloji markasıdır ve Kadıoğlu Makine bayisidir.", "Unvan", "Adres", "Telefon", "E-posta", "Vergi dairesi / no", "Çalışma saatleri", "Hafta içi ve cumartesi 09:00–17:00"),
 }
 # about page: lead (after the sentence above), heading and closing line of the first section
 ABOUT = {
@@ -28,6 +36,19 @@ ABOUT = {
 "it": ("Portiamo macchine per la raccolta e la lavorazione ai produttori di noci, mandorle, nocciole, pistacchi e olive di tutto il mondo.", "Cosa offriamo", "Le macchine sono progettate e costruite in Turchia, in uno stabilimento di 9.000 m²."),
 "tr": ("Ceviz, badem, fındık, antep fıstığı ve zeytin üreticilerine hasat ve işleme makineleri ulaştırıyoruz.", "Neler sunuyoruz", "Makineler Türkiye’de, 9.000 m²’lik bir üretim tesisinde tasarlanır ve üretilir."),
 }
+# extra legal-notice rows, shown only when the value above is filled in: MERSİS, KEP, chamber
+EK = {"en": ("MERSIS number", "Registered e-mail (KEP)", "Chamber of commerce"), "es": ("Número MERSIS", "Correo electrónico registrado (KEP)", "Cámara de comercio"),
+      "fr": ("Numéro MERSIS", "E-mail recommandé (KEP)", "Chambre de commerce"), "ar": ("رقم MERSIS", "البريد الإلكتروني المسجَّل (KEP)", "غرفة التجارة"),
+      "ru": ("Номер MERSIS", "Зарегистрированная эл. почта (KEP)", "Торговая палата"), "it": ("Numero MERSIS", "E-mail certificata (KEP)", "Camera di commercio"),
+      "tr": ("MERSİS no", "KEP adresi", "Kayıtlı olduğu meslek odası")}
+def extra_rows(l, E, ltr=lambda s: s):
+    """(label, html) rows for the values that are filled in; nothing when they are empty."""
+    a, b, c = EK[l]; rows = []
+    if MERSIS: rows.append((a, ltr(E(MERSIS))))
+    if KEP: rows.append((b, ltr(E(KEP))))
+    if ODA: rows.append((c, f'<a href="{E(ODA_URL)}" rel="noopener">{E(ODA)}</a>' if ODA_URL.startswith("https://") else E(ODA)))
+    if ETBIS_URL.startswith("https://") and l == "tr": rows.append(("ETBİS", f'<a href="{E(ETBIS_URL)}" rel="noopener">ETBİS kaydını görüntüleyin</a>'))
+    return rows
 # privacy ("who we are") and terms ("contact"): the company behind the brand
 CTRL = {
 "en": ("The data controller for this website is {u}, the owner of the Huskron brand. You can reach us at sales@huskron.com.", "The seller is {u}. Questions about these terms: sales@huskron.com."),
@@ -49,6 +70,6 @@ def apply(P, l):
 def block(l, E):
     x = X[l]; ltr = lambda s: f'<bdi dir="ltr">{s}</bdi>'
     rows = [(x[2], ltr(E(UNVAN))), (x[3], ltr(E(ADRES)) + (", " if l != "ar" else "، ") + E(COUNTRY[l])), (x[4], f'<a href="tel:{TEL_HREF}">{ltr(TEL)}</a>'),
-            (x[5], f'<a href="mailto:{EPOSTA}">{ltr(EPOSTA)}</a>'), (x[6], ltr("Bornova / " + VERGI_NO)), (x[7], E(x[8]))]
+            (x[5], f'<a href="mailto:{EPOSTA}">{ltr(EPOSTA)}</a>'), (x[6], ltr("Bornova / " + VERGI_NO))] + extra_rows(l, E, ltr) + [(x[7], E(x[8]))]
     return (f'<div class="firm" id="company"><div><h2>{E(x[0])}</h2><p>{E(x[1])}</p></div><dl>'
             + "".join(f"<div><dt>{E(a)}</dt><dd>{b}</dd></div>" for a, b in rows) + "</dl></div>")

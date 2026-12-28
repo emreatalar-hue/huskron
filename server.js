@@ -53,10 +53,16 @@ async function form(req, res) {
   if (limited(ip)) return send(res, 429, '{"ok":false}');
   const email = clean(d.email);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return send(res, 400, '{"ok":false}');
+  // Turkish orders (sales to consumers in Türkiye): the buyer must approve the pre-information form and the distance sales
+  // contract (pages/yasal_tr.py, checkbox in /tr/cart/). The approval time and the document version go into the e-mail.
+  const trOrder = d._kind === "order" && d._lang === "tr";
+  const version = oneLine(d.belge_surum).slice(0, 20);
+  if (trOrder && (d.onay !== "evet" && d.onay !== true || !/^\d{4}-\d{2}-\d{2}$/.test(version))) return send(res, 400, '{"ok":false,"error":"onay"}');
   const kind = LABEL[d._kind] || "Website form";
-  const skip = new Set(["_kind", "_page", "_lang"]);
+  const skip = new Set(["_kind", "_page", "_lang", "onay", "belge_surum"]);
   const lines = Object.entries(d).filter(([k]) => !skip.has(k)).map(([k, v]) => `${k}: ${clean(v)}`);
-  const text = `${kind} from huskron.com\nLanguage: ${clean(d._lang)}\nPage: ${clean(d._page)}\nIP: ${ip}\n\n${lines.join("\n")}\n`;
+  const consent = trOrder ? `Ön bilgilendirme formu ve mesafeli satış sözleşmesi onayı: ${new Date().toISOString()} (belge sürümü ${version})\n` : "";
+  const text = `${kind} from huskron.com\nLanguage: ${clean(d._lang)}\nPage: ${clean(d._page)}\nIP: ${ip}\n${consent}\n${lines.join("\n")}\n`;
   const m = getMailer();
   if (!m) { console.log("[form] SMTP not configured\n" + text); return send(res, 503, '{"ok":false}'); }
   try {

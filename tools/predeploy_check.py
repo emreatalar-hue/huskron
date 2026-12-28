@@ -224,6 +224,27 @@ sm = open(os.path.join(SITE, "sitemap.xml"), encoding="utf-8").read()
 locs = re.findall(r"<loc>https://huskron\.com(/[^<]*)</loc>", sm)
 missing = [u for u in locs if not exists(u)]
 if missing: err(f"sitemap: {len(missing)} URLs without a page, e.g. {missing[:3]}")
+# Turkish legal documents (pages/yasal_tr.py; Emre's decision, 2026-12-28): only on the Turkish site, in the sitemap, hreflang tr only;
+# the Turkish cart asks for the approval; the Turkish terms speak about Turkish consumers; empty MERSİS / KEP / chamber never printed.
+sys.path.insert(0, os.path.join(ROOT, "pages"))
+import firma, yasal_tr
+_tr = lambda p: open(os.path.join(SITE, p), encoding="utf-8").read() if os.path.exists(os.path.join(SITE, p)) else ""
+for _s in yasal_tr.DOCS:
+    _h = _tr(f"tr/{_s}/index.html")
+    if not _h: err(f"missing Turkish legal page site/tr/{_s}/index.html"); continue
+    if f"/tr/{_s}/" not in locs: err(f"sitemap: /tr/{_s}/ missing")
+    if re.findall(r'hreflang="([^"]+)" href="https://huskron', _h) != ["tr"]: err(f"tr/{_s}: hreflang must be tr only")
+    for _l in ("", "es/", "fr/", "ar/", "ru/", "it/"):
+        if os.path.exists(os.path.join(SITE, _l + _s)): err(f"{_l}{_s}: Turkish legal page in another language")
+    if 'class="legal"' in _h and not all(f'href="{u}"' in _h for _, u in yasal_tr.ALT): err(f"tr/{_s}: footer legal links missing")
+_c = _tr("tr/cart/index.html")
+if not re.search(r'<input type="checkbox" name="onay" value="evet" required', _c) or not all(f'href="{yasal_tr.URL[k]}"' in _c for k in ("on", "mss")) or f'name="belge_surum" value="{yasal_tr.SURUM}"' not in _c:
+    err("tr/cart: required approval box with links to the pre-information form and the contract missing")
+for _p in ("tr/terms/index.html", "tr/shipping/index.html"):
+    _b = re.search(r"(?i)AB[’']deki|sipariş onayında bildiri", _tr(_p))
+    if _b: err(f"{_p}: '{_b.group(0)}' (Turkish consumers: withdrawal and total before the order)")
+for _v, _lab in ((firma.MERSIS, "MERSİS no"), (firma.KEP, "KEP adresi"), (firma.ODA, "Kayıtlı olduğu meslek odası")):
+    if not _v and any(_lab in _tr(p) for p in ["tr/contact/index.html"] + [f"tr/{s}/index.html" for s in yasal_tr.DOCS]): err(f"'{_lab}' printed without a value")
 size = sum(os.path.getsize(p) for p in glob.glob(os.path.join(SITE, "**"), recursive=True) if os.path.isfile(p)) / 1e6
 print(f"pages {len(pages)} · sitemap {len(locs)} · script checks {len(js_done)} · site {size:.0f} MB · node {'yes' if node else 'no'}")
 for w in warns: print("WARN", w)

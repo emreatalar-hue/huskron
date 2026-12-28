@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pages")); sys.path.insert(0, os.path.join(ROOT, "i18n")); sys.path.insert(0, os.path.join(ROOT, "products"))
 import firma   # company behind the brand
 import money   # ES/FR/IT prices in EUR at the daily ECB rate; same RATE_EUR everywhere
+import yasal_tr   # Turkish legal documents (only on the Turkish site; Emre's decision, 2026-12-28)
 SITE = os.path.join(ROOT, "site")
 BASE = "https://huskron.com"
 LANGS = ["en", "es", "fr", "ar", "ru", "it", "tr"]
@@ -15,6 +16,10 @@ ISO = ['AD', 'AE', 'AF', 'AG', 'AL', 'AM', 'AO', 'AR', 'AT', 'AU', 'AZ', 'BA', '
 SLUGS = ["contact", "about", "processing-plants", "shipping", "cart", "privacy", "terms"]
 WA_NUMBER = "905321714864"   # +90 532 171 48 64, international format without + or spaces; must not be empty
 E = html.escape
+
+def rich(x):
+    """Turkish pages: escaped text where "[text](/path/)" becomes a link (legal documents, terms, shipping)."""
+    return re.sub(r"\[([^\]]+)\]\(((?:/|#|https://|mailto:)[^)\s\"]*)\)", r'<a href="\2">\1</a>', E(x))
 
 def pre(l): return "/" if l == "en" else f"/{l}/"
 def url(l, slug): return f"{pre(l)}{slug}/"
@@ -65,6 +70,14 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.info h1{line-heig
 .cta2{padding:0 var(--px) clamp(56px,7vw,104px)}
 @media(max-width:1000px){.cgrid,.cart-wrap,.doc>section{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.ctab thead{display:none}.ctab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:16px 0;border-bottom:2px solid var(--line)}.ctab td{border:0;padding:0}.ctab td:first-child{grid-column:1/-1}.ctab .num{align-self:center}.ctot{font-size:32px}.hx.info .lead{font-size:19px}}
+"""
+
+# Turkish pages only: links inside the documents and the approval box in the cart
+CSS_TR = r"""
+.doc a{color:var(--acc);text-underline-offset:4px;overflow-wrap:anywhere}.doc li a{display:inline-block;padding:10px 0}.doc p a{padding:11px 0}
+.okbox{flex-direction:row;align-items:flex-start;gap:14px;min-height:44px;font:500 17px/1.45 var(--b);color:#DAD5CB;cursor:pointer}
+.okbox input{flex:none;width:28px;height:28px;min-height:0;margin:8px 0 0;padding:0;accent-color:var(--acc);cursor:pointer}
+.okbox span{padding:10px 0}.okbox a{color:var(--acc);text-underline-offset:4px;padding:11px 0}
 """
 
 JS = r"""<script>
@@ -144,6 +157,8 @@ def block(s, start, end_tag):
 def build(lang):
     home = open(os.path.join(SITE, "" if lang == "en" else lang, "index.html"), encoding="utf-8").read()
     C = importlib.import_module("c_" + lang); U = dict(C.UI); U.update(importlib.import_module("cart_ship").X[lang]); importlib.import_module("ship_pages").apply(C.PAGES, lang); firma.apply(C.PAGES, lang)
+    if lang == "tr": yasal_tr.apply_terms(C.PAGES)
+    T_ = rich if lang == "tr" else E
     if money.is_eur(lang):   # currency paragraphs describe the euro prices (terms "Prices", shipping "Payment")
         t = C.PAGES["terms"]["sections"]; t[1] = (t[1][0], [money.TERMS_PRICE[lang]], t[1][2])
         pay = C.PAGES["shipping"]["sections"][1]
@@ -153,7 +168,7 @@ def build(lang):
     js_s = trm.JS if trm else {"preview": "Preview only: on huskron.com this form will send your request to the sales team."}
     sent = U["cart_sent"]
     head = strip_head(home[:home.index("</head>")])
-    head = head.replace("</style>", CSS + "</style>", 1)
+    head = head.replace("</style>", CSS + (CSS_TR if lang == "tr" else "") + "</style>", 1)
     header = block(home, "<header>", "</header>")
     footer = block(home, '<footer class="band">', "</footer>")
     ck = home[home.index('<div class="ck"'): home.index('<div class="mbar">')]
@@ -161,10 +176,12 @@ def build(lang):
     quote = block(home, '<section class="band" id="quote"', "</section>")
     plant = block(home, '<section class="band plant drafting" id="plant"', "</section>")
     loc = trm.META["locale"] if trm else "en_US"
-    for slug in SLUGS:
-        P = C.PAGES[slug]
+    for slug in SLUGS + (list(yasal_tr.DOCS) if lang == "tr" else []):
+        legal = slug in yasal_tr.DOCS   # Turkish only: no other language versions
+        P = yasal_tr.DOCS[slug] if legal else C.PAGES[slug]
         canon = BASE + url(lang, slug)
-        alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{url(l, slug)}">\n' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{url("en", slug)}">\n'
+        alts = (f'<link rel="alternate" hreflang="tr" href="{canon}">\n' if legal else
+                "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{url(l, slug)}">\n' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{url("en", slug)}">\n')
         robots = '<meta name="robots" content="noindex, follow">\n' if slug == "cart" else ""
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "ContactPage" if slug == "contact" else ("AboutPage" if slug == "about" else "WebPage"), "name": P["h1"], "url": canon, "inLanguage": lang, "isPartOf": {"@id": BASE + "/#site"}},
@@ -183,8 +200,9 @@ def build(lang):
         hd = header if has_form else header.replace('href="#quote"', f'href="{url(lang, "contact")}#quote"')
         mb = mbar if has_form else mbar.replace('href="#quote"', f'href="{url(lang, "contact")}#quote"')
         # language switch and footer language links point to this page in each language
-        hd = re.sub(r'<option value="(/(?:[a-z]{2}/)?)"', lambda m: f'<option value="{m.group(1)}{slug}/"', hd)
-        ft = re.sub(r'href="(/(?:[a-z]{2}/)?)" hreflang=', lambda m: f'href="{m.group(1)}{slug}/" hreflang=', footer)
+        # (legal documents exist only in Turkish: their language links stay on the home pages)
+        if not legal: hd = re.sub(r'<option value="(/(?:[a-z]{2}/)?)"', lambda m: f'<option value="{m.group(1)}{slug}/"', hd)
+        ft = footer if legal else re.sub(r'href="(/(?:[a-z]{2}/)?)" hreflang=', lambda m: f'href="{m.group(1)}{slug}/" hreflang=', footer)
         crumbs = f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(lang)}">{E(U["home"])}</a></li><li aria-current="page">{E(P["h1"])}</li></ol></nav>'
         photo = {"about": "hall", "processing-plants": "hall2", "contact": "drum", "shipping": "magyard"}.get(slug)
         w = max(len(x) for x in re.split(r"[\s-]", P["h1"])); cap = 11 if len(P["h1"]) <= 20 else (8 if len(P["h1"]) <= 40 else 6)
@@ -214,11 +232,14 @@ def build(lang):
                           f'<label>{E(U["cart_addr"])}<textarea name="address" autocomplete="street-address" required></textarea></label>'
                           f'<label>{E(U["cart_note"])}<textarea name="note"></textarea></label>'
                           f'<input type="hidden" name="items" id="oitems">'
-                          f'<button class="btn btn-acc" type="submit">{E(U["cart_send"])}</button></form></div></section>')
+                          + (f'<label class="okbox"><input type="checkbox" name="onay" value="evet" required oninvalid="this.setCustomValidity({E(json.dumps(yasal_tr.ONAY_UYARI, ensure_ascii=False))})" onchange="this.setCustomValidity(\'\')">'
+                             f'<span>{rich(yasal_tr.ONAY)}</span></label><input type="hidden" name="belge_surum" value="{yasal_tr.SURUM}">' if lang == "tr" else "")
+                          + f'<button class="btn btn-acc" type="submit">{E(U["cart_send"])}</button></form></div></section>')
         else:
             secs = ""
             for h2, paras, bullets in P.get("sections", []):
-                secs += f"<section><h2>{E(h2)}</h2><div>" + "".join(f"<p>{E(x)}</p>" for x in paras) + ("<ul>" + "".join(f"<li><span>{E(x)}</span></li>" for x in bullets) + "</ul>" if bullets else "") + "</div></section>"
+                sid = yasal_tr.ANCHOR.get(h2) if legal else None
+                secs += (f'<section id="{sid}">' if sid else "<section>") + f"<h2>{E(h2)}</h2><div>" + "".join(f"<p>{T_(x)}</p>" for x in paras) + ("<ul>" + "".join(f"<li><span>{T_(x)}</span></li>" for x in bullets) + "</ul>" if bullets else "") + "</div></section>"
             body = top + f'<div class="doc">{secs}</div></section>'
             if slug == "processing-plants":
                 body += plant + quote
