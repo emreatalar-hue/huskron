@@ -3,7 +3,7 @@ UI = dict(
  wa_h="WhatsApp", wa_p="Ürününüzün veya tesisinizin fotoğraflarını gönderin, satış ekibimizden hızlı yanıt alın.", wa_btn="WhatsApp’tan yazın",
  langs_h="Diller", langs_p="İngilizce, İspanyolca, Fransızca, Arapça, Rusça, İtalyanca ve Türkçe.",
  cart_empty="Sepetiniz boş.", cart_browse="Makinelere göz atın", cart_item="Makine", cart_qty="Adet", cart_price="Havale fiyatı",
- cart_total="Toplam", cart_remove="Kaldır",
+ cart_total="Genel toplam (KDV\u00a0dahil)", cart_remove="Kaldır",
  cart_order_h="Siparişinizi gönderin", cart_order_p="Stok durumunu teyit edip size havale/EFT bilgilerimizi gönderiyoruz. Siz onaylamadan hiçbir ücret alınmaz.",
  cart_name="Ad soyad", cart_email="E-posta", cart_phone="Telefon", cart_country="Ülke", cart_addr="Teslimat adresi",
  cart_note="Notlar", cart_send="Sipariş talebini gönder", cart_sent="Teşekkürler. Sipariş talebiniz gönderildi; bir iş günü içinde e-postayla onaylayacağız.",

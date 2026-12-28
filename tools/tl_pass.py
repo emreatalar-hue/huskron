@@ -110,7 +110,7 @@ def turkish(t, rel):
         if a in t: KULLANILAN.add(a); t = t.replace(a, b)
     if 'class="legal"' in t:   # footer: links to the legal documents next to the terms of sale
         t, n_ = re.subn(r'(<div class="legal">.*?<a href="/tr/terms/">[^<]*</a>)', lambda m: m.group(1) + ALT_HTML, t, count=1, flags=re.S); assert n_ == 1, rel
-        t = t.replace("</head>", "<style>.legal a{padding:10px 0}</style>\n</head>", 1)   # more links: 44 px touch rows
+        t = t.replace("</head>", "<style>.legal a{padding:10px 0;min-width:44px}</style>\n</head>", 1)   # more links: 44 px touch rows
     def ld(m):
         o = json.loads(m.group(2))
         if "priceCurrency" not in m.group(2): return m.group(0)
@@ -137,7 +137,7 @@ def turkish(t, rel):
                      ("ot+=i.usd*i.qty", "ot+=TLS(i.url)*i.qty", 1), ("+fmt(ot)+", "+TLF(ot)+", 2),
                      ("const shipCost=(c,o)=>{", f"const shipCost=(c,o)=>{{return c&&c!=='TR'?null:{KARGO_TL}*o.filter(i=>TLS(i.url)>0&&TLS(i.url)<{ESIK}).length;", 1),
                      ("(sh!=null?fmt(sh):'<span>'+esc(T.shipp)+'</span>')", "(sh?TLF(sh):'<span>'+esc(sh===0?'Dahil':T.shipp)+'</span>')", 1), ("fmt(ot+sh)", "TLF(ot+sh)", 1),
-                     ("(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')", "'\\n'+(sh===null?'Yurt dışı: nakliye teklifi ayrıca':'Türkiye içi kargo: '+(sh?TLF(sh):'dahil')+'\\nToplam: '+TLF(ot+sh)+' havale')", 1),
+                     ("(sh!=null?' + '+T.ship_h+' '+fmt(sh):'')", "'\\n'+(sh===null?'Yurt dışı: nakliye teklifi ayrıca':'Türkiye içi kargo: '+(sh?TLF(sh):'dahil')+'\\nGenel toplam (KDV dahil): '+TLF(ot+sh)+' havale')", 1),
                      (".includes(g))sel.value=g;", ".includes('TR'))sel.value='TR';", 1)], rel)
         need = S2
     else: need = None

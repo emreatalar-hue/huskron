@@ -10,8 +10,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import firma
 from kargo_tr import ESIK, KARGO_TL, tl
 
-SURUM = "2026-12-28.2"   # date, then .N for a second version on the same day
-SURUM_TR = "28 Aralık 2026 (2. sürüm)"
+SURUM = "2026-12-28.3"   # date, then .N for a second version on the same day
+SURUM_TR = "28 Aralık 2026 (3. sürüm)"
 G = firma.TESLIM_GUN
 URL = {"on": "/tr/on-bilgilendirme/", "mss": "/tr/mesafeli-satis-sozlesmesi/", "iade": "/tr/iade-ve-cayma/", "kvkk": "/tr/kvkk/", "cerez": "/tr/cerez-politikasi/"}
 SATIS = "sales@huskron.com"
@@ -110,7 +110,7 @@ DOCS = {
    ("Cayma bildirim formu", [f"Formu doldurup {SATIS} adresine e-postayla gönderebilir ya da yazdırıp aşağıdaki adrese postalayabilirsiniz.",
                             f"Kime: {firma.UNVAN}, {firma.ADRES}, Türkiye · {SATIS}",
                             "Bu formla, aşağıdaki ürünlerin satışına ilişkin sözleşmeden cayma hakkımı kullandığımı bildiririm."],
-    ["Sipariş tarihi:", "Teslim tarihi:", "Ürün(ler) ve model kodu:", "Alıcının adı soyadı:", "Alıcının adresi:", "Geri ödemenin yapılacağı IBAN (havaleyle ödediyseniz):", "İmza (yalnız kâğıtla bildirimde):", "Tarih:"]),
+    ["Sipariş tarihi:", "Teslim tarihi:", "Ürün(ler) ve model kodu:", "Alıcının adı soyadı:", "Alıcının adresi:", "Geri ödemenin yapılacağı IBAN:", "İmza (yalnız kâğıtla bildirimde):", "Tarih:"]),
   ]),
 "kvkk": dict(
   title="KVKK Aydınlatma Metni | Huskron", desc="Huskron’un sahibi Batı Teknoloji’nin, 6698 sayılı Kanun uyarınca huskron.com’da işlediği kişisel veriler hakkında aydınlatma metni.",
