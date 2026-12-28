@@ -58,7 +58,7 @@ PATCH = {
   ship_on="Kargo ücreti ödeme öncesinde ülkenize göre hesaplanır.",
   ship_q="Büyük makine: talep listenize ekleyin, ambalaj ve ülkenize nakliye dahil fiyatı gönderelim.",
   cdesc="{intro} {n} model{frm}. Fiyatlar ABD doları; kargo ülkenize göre fiyatlanır.",
-  trust=["Kartla veya havaleyle ödeme", "Her makineyle CE uygunluk beyanı", "7 dilde satış desteği"],
+  trust=["Havale/EFT ile ödeme", "Her makineyle CE uygunluk beyanı", "7 dilde satış desteği"],
   shop_t="Online sipariş", shop_d="Hemen sipariş verebileceğiniz kompakt makineler, aletler ve yedek parçalar. Kargo ülkenize göre hesaplanır.",
   pro_t="Talep listesine eklenen makineler", pro_d="Büyük makineler, setler ve komple hatlar. Listenize ekleyin, ambalaj ve nakliye dahil kesin teklif gönderelim.",
   onquote="Kargo hariç", pack_h="Ambalaj ölçüleri", pack_t="Ambalaj", pack_s="Ölçü (U × G × Y)", pack_w="Brüt ağırlık", pack_v="Hacim",

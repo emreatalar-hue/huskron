@@ -74,13 +74,14 @@ const check = (ok, msg) => { console.log((ok ? "ok   " : "FAIL ") + msg); if (!o
       [1, { _kind: "order", _lang: "tr" }, 400, "TR order without approval"],
       [2, { _kind: "order", _lang: "tr", onay: "evet" }, 400, "TR order without document version"],
       [3, { _kind: "order", _lang: "tr", onay: "hayir", belge_surum: "2026-12-28" }, 400, "TR order with a wrong approval value"],
-      [4, { _kind: "order", _lang: "tr", onay: "evet", belge_surum: "2026-12-28" }, 503, "TR order with approval (accepted, no SMTP)"],
+      [4, { _kind: "order", _lang: "tr", onay: "evet", belge_surum: "2026-12-28.2" }, 503, "TR order with approval (accepted, no SMTP)"],
+      [7, { _kind: "order", _lang: "tr", onay: "evet", belge_surum: "2026-12-28x" }, 400, "TR order with a malformed document version"],
       [5, { _kind: "order", _lang: "en" }, 503, "EN order without approval (accepted, no SMTP)"],
       [6, { _kind: "contact", _lang: "tr" }, 503, "TR contact form without approval (accepted, no SMTP)"]]) {
       const r = await post(n, o); check(r.status === want, `${msg} -> ${r.status}`);
     }
     await new Promise(r => setTimeout(r, 200));
-    check(/onayı: \d{4}-\d{2}-\d{2}T[\d:.]+Z \(belge sürümü 2026-12-28\)/.test(log()), "TR order e-mail text carries the approval time and document version");
+    check(/onayı: \d{4}-\d{2}-\d{2}T[\d:.]+Z \(belge sürümü 2026-12-28\.2\)/.test(log()), "TR order e-mail text carries the approval time and document version");
     check((log().match(/belge sürümü/g) || []).length === 1, "approval line only in the Turkish order");
 
     // rate limit: same client behind the proxy, different spoofed X-Forwarded-For prefixes; 9th post must be 429

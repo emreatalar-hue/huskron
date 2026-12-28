@@ -57,7 +57,7 @@ async function form(req, res) {
   // contract (pages/yasal_tr.py, checkbox in /tr/cart/). The approval time and the document version go into the e-mail.
   const trOrder = d._kind === "order" && d._lang === "tr";
   const version = oneLine(d.belge_surum).slice(0, 20);
-  if (trOrder && (d.onay !== "evet" && d.onay !== true || !/^\d{4}-\d{2}-\d{2}$/.test(version))) return send(res, 400, '{"ok":false,"error":"onay"}');
+  if (trOrder && (d.onay !== "evet" && d.onay !== true || !/^\d{4}-\d{2}-\d{2}(\.\d{1,2})?$/.test(version))) return send(res, 400, '{"ok":false,"error":"onay"}');
   const kind = LABEL[d._kind] || "Website form";
   const skip = new Set(["_kind", "_page", "_lang", "onay", "belge_surum"]);
   const lines = Object.entries(d).filter(([k]) => !skip.has(k)).map(([k, v]) => `${k}: ${clean(v)}`);

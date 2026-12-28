@@ -59,7 +59,7 @@ UI = {
   exw="Fabrika teslim, nakliye ayrıca fiyatlanır", onreq="Fiyat için sorunuz", onreq_card="Sorunuz", onquote="Fiyat teklifle",
   add="Sepete ekle", rq="Teklif iste", wa="WhatsApp’tan sorun", gq="Fiyat al",
   ship_q="Deniz veya kara yoluyla dünyanın her yerine gönderiyoruz. Kapınıza kadar nakliye makineyle birlikte fiyatlandırılır.",
-  trust=["Kartla veya havaleyle ödeme", "7 dilde satış desteği", "Yedek parçalar kataloğumuzda"],
+  trust=["Havale/EFT ile ödeme", "7 dilde satış desteği", "Yedek parçalar kataloğumuzda"],
   ov="Genel bakış", ovh="{sku} size ne sağlar", kf="Öne çıkan özellikler", sheet="Teknik özellikler",
   more="Diğer {cat}", all="Tümünü gör ({n})", models="{n} model", frm="{p} başlayan fiyatlarla",
   ctitle="{cat}: Fiyatlar ve Teknik Özellikler | Huskron",

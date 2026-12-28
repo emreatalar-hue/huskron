@@ -10,8 +10,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import firma
 from kargo_tr import ESIK, KARGO_TL, tl
 
-SURUM = "2026-12-28"
-SURUM_TR = "28 Aralık 2026"
+SURUM = "2026-12-28.2"   # date, then .N for a second version on the same day
+SURUM_TR = "28 Aralık 2026 (2. sürüm)"
 G = firma.TESLIM_GUN
 URL = {"on": "/tr/on-bilgilendirme/", "mss": "/tr/mesafeli-satis-sozlesmesi/", "iade": "/tr/iade-ve-cayma/", "kvkk": "/tr/kvkk/", "cerez": "/tr/cerez-politikasi/"}
 SATIS = "sales@huskron.com"
@@ -30,8 +30,8 @@ KARGO = (f"Türkiye içindeki teslimatlarda fiyatı {tl(ESIK)} ve üzerinde olan
          f"Fiyatı {tl(ESIK)}’nin altında olan her ürün çeşidi için {tl(KARGO_TL)} kargo ücreti eklenir; aynı üründen birden çok adet "
          "alındığında bu ücret artmaz.")
 TOPLAM = ("Sepet sayfasında, siparişi göndermeden önce ürün bedellerini, Türkiye içi kargo ücretini ve KDV dahil genel toplamı görürsünüz. "
-          "Ödeyeceğiniz tutar bu genel toplamdır; ödeme yöntemine göre ek ücret alınmaz.")
-ODEME = ("Ödeme banka havalesi/EFT ile ya da size e-postayla gönderdiğimiz güvenli kartla ödeme bağlantısıyla yapılır. "
+          "Ödeme yalnız havale/EFT ile yapılır; sepette gördüğünüz genel toplam ödeyeceğiniz tutardır.")
+ODEME = ("Ödeme yalnız banka havalesi/EFT ile yapılır; kartla ödeme seçeneği yoktur. "
          "Siparişinizi ve stok durumunu e-postayla onayladıktan sonra ödeme bilgilerini iletiriz; onayımızdan önce sizden hiçbir ödeme istenmez.")
 TESLIM = (f"Ürün, sipariş formuna yazdığınız Türkiye’deki teslimat adresine kargo veya nakliye firmasıyla gönderilir. Teslim süresi, "
           f"siparişinizin bize ulaştığı tarihten itibaren en geç {G} gündür. Ödeme alınmadan sevkiyat yapılmaz.")
@@ -51,8 +51,8 @@ PARA = ("Cayma bildiriminiz bize ulaştıktan sonra en geç 14 gün içinde, öd
         "iade ettiğiniz ürünlerin bedeli ve bu ürünler için ödenen kargo ücreti geri ödenir.")
 KULLANIM = ("Cayma süresinde ürünü işleyişine, teknik özelliklerine ve kullanım talimatına uygun kullanmanızdan kaynaklanan değişiklik ve "
             "bozulmalardan sorumlu değilsiniz.")
-ISTISNA = ["Sizin istekleriniz veya kişisel ihtiyaçlarınız doğrultusunda özel olarak üretilen, ölçüye göre hazırlanan ya da üzerinde değişiklik yapılan ürünler (örneğin size özel tasarlanan işleme hatları)",
-           "Mesafeli Sözleşmeler Yönetmeliği’nin 15. maddesinde sayılan diğer durumlar"]
+ISTISNA = ["Sizin istekleriniz veya kişisel ihtiyaçlarınız doğrultusunda hazırlanan ya da kişiselleştirilen ürünler: siparişinize göre ölçülendirilen, istediğiniz donanım, motor veya voltajla üretilen makineler ve size özel tasarlanan işleme hatları",
+           "Teslimden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılamayan ürünler: örneğin bir makineye ya da hatta monte edilerek onun parçası hâline gelen ve sökülerek ilk hâline getirilemeyen yedek parçalar"]
 GARANTI = ("Makineler, makineyle birlikte verilen belgelerde belirtilen üretici garantisi kapsamındadır. Rende, bıçak, kayış ve kauçuk parçalar "
            "gibi aşınan parçalar garanti dışıdır. Bu, 6502 sayılı Kanun’dan doğan haklarınızı sınırlamaz: ayıplı bir ürün teslim edilirse "
            "sözleşmeden dönme, ayıp oranında bedel indirimi, ücretsiz onarım veya ayıpsız bir ürünle değişim haklarından birini seçebilirsiniz.")
@@ -122,7 +122,7 @@ DOCS = {
      "Teklif ve iletişim formları: ad soyad, firma, e-posta, telefon, ülke, ilgilendiğiniz ürün ve mahsul, mesajınız",
      "E-posta, WhatsApp ve telefonla bize ilettikleriniz",
      "Satış gerçekleşirse fatura ve ödeme kayıtları",
-     "İşlem güvenliği: form gönderdiğinizde IP adresiniz ve formu gönderdiğiniz sayfa. IP adresi talebinizle birlikte bize gelen e-postaya yazılır ve formların kötüye kullanılmasını önlemek için en çok bir saat sunucu belleğinde tutulur.",
+     "İşlem güvenliği: form gönderdiğinizde IP adresiniz ve formu gönderdiğiniz sayfa. IP adresi talebinizle birlikte bize gelen e-postaya yazılır ve formların kötüye kullanılmasını önlemek için yaklaşık bir saat sunucu belleğinde tutulur.",
      "Sayfa dili: sizi Türkçe sayfaya yönlendirmek için IP adresinizin Türkiye’ye ait olup olmadığı, dış bir hizmete sorulmadan kendi sunucumuzda kontrol edilir"]),
    ("Hangi amaçlarla", [], [
      "Sipariş, teklif ve sorularınızı yanıtlamak, siparişi onaylamak, ödemeyi almak ve ürünü teslim etmek",
@@ -138,7 +138,7 @@ DOCS = {
    ("Kimlere aktarıyoruz", ["Verilerinizi satmayız. Yalnız amaç için gerekli olduğu kadarını şu taraflarla paylaşırız:"], [
      "Formların bize ulaşmasını sağlayan e-posta hizmeti sağlayıcısı ve sitenin barındırıldığı sunucu hizmeti sağlayıcısı",
      "Ürünü teslim eden kargo veya nakliye firması: ad soyad, telefon ve teslimat adresi",
-     "Kartla ödemede ödemeyi işleyen banka veya ödeme kuruluşu; havalede bankalar",
+     "Havale/EFT ödemesinde bankalar",
      "Kanunen yetkili kamu kurum ve kuruluşları ile yargı mercileri, talep ettiklerinde"]),
    ("Yurt dışına aktarım", ["Ana sayfadaki videoların önizleme görselleri ve oynattığınız videolar YouTube’dan (Google) yüklenir; bu sırada IP adresiniz ve tarayıcı bilgileriniz yurt dışındaki Google sunucularına ulaşır. Videolar yalnız oynat düğmesine bastığınızda, YouTube’un gizlilik geliştirilmiş modunda (youtube-nocookie.com) açılır.",
                              "Bize WhatsApp’tan yazarsanız mesajlarınız WhatsApp’ın (Meta) altyapısından geçer."], []),
@@ -186,17 +186,14 @@ def apply_terms(P):
     i = next(k for k, s in enumerate(t) if s[0].startswith("AB’deki"))
     t[i] = ("Cayma hakkı", ["Türkiye’de tüketici olarak satın aldığınız ürünlerde, ürünü teslim aldığınız günden itibaren 14 gün içinde gerekçe göstermeden cayabilirsiniz. İade kargo ücreti sizden alınmaz; geri ödemeyi cayma bildiriminiz bize ulaştıktan sonra en geç 14 gün içinde yaparız.",
                             f"Bildirim yolu, istisnalar ve cayma formu: [iade ve cayma]({URL['iade']})."], [])
-    pr = t[1]; sent = " Kartla ödemede tutar sipariş onayında bildirilir."
-    assert len(pr[1]) == 1 and pr[1][0].endswith(sent), pr
-    t[1] = (pr[0], [pr[1][0][:-len(sent)], TOPLAM], pr[2])
+    pr = t[1]
+    assert len(pr[1]) == 1 and "kart" not in pr[1][0].lower(), pr
+    t[1] = (pr[0], [pr[1][0], TOPLAM], pr[2])
     od = next(k for k, s in enumerate(t) if s[0] == "Teslimat")
     t[od] = (t[od][0], t[od][1] + [f"Türkiye içi siparişlerde teslim süresi, siparişinizin bize ulaştığı tarihten itibaren en geç {G} gündür."], t[od][2])
     t.insert(len(t) - 1, ("Sözleşme belgeleri", ["Türkiye’ye verilen siparişlerde aşağıdaki belgeler geçerlidir; siparişi göndermeden önce sepette onaylarsınız."],
                           [f"[{a}]({u})" for a, u in ALT]))
     s = P["shipping"]["sections"]
-    k = next(k for k, x in enumerate(s) if x[0] == "Ödeme"); old = "Kartla ödemek isterseniz tutarı sipariş onayında bildiririz."
-    assert any(old in p for p in s[k][1]), s[k]
-    s[k] = (s[k][0], [p.replace(old, "Sepette gördüğünüz genel toplam, ödeme yönteminden bağımsız olarak ödeyeceğiniz tutardır.") for p in s[k][1]], s[k][2])
     s[0] = (s[0][0], s[0][1] + [f"Türkiye içi siparişlerde teslim süresi, siparişinizin bize ulaştığı tarihten itibaren en geç {G} gündür. Cayma ve iade koşulları: [iade ve cayma]({URL['iade']})."], s[0][2])
     pv = P["privacy"]["sections"]
     pv.append(("Ayrıntılı bilgilendirme", [f"Türkiye’deki ziyaretçi ve müşterilerimiz için: [KVKK aydınlatma metni]({URL['kvkk']}) ve [çerez politikası]({URL['cerez']})."], []))
