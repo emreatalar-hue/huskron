@@ -134,7 +134,7 @@ def page(l, title, desc, canon, alts, ld, body, og_img=None, target=None, mbar=N
             f'<meta property="og:type" content="{"product" if og_img else "website"}"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(title)}">'
             f'<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">' + (f'<meta property="og:image" content="{og_img}">' if og_img else "")
             + f'<meta property="og:locale" content="{LOC[l]}">\n<meta name="twitter:card" content="summary_large_image">\n'
-            f'<script>function hkImg(i){{var f=i.getAttribute("data-fb");if(f&&i.src!==f){{i.removeAttribute("data-fb");i.src=f}}else{{i.remove()}}}}</script>\n'
+            f'<script>function hkImg(i){{var f=i.getAttribute("data-fb");if(f&&i.src!==f){{i.removeAttribute("data-fb");i.src=f}}else{{i.remove()}}}}function hkTh(i){{var l=i.closest("li"),u=l.parentNode;l.remove();if(u.children.length<2)u.remove()}}</script>\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n')
     head = sh["head"].replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + meta, 1)
     js = money.set_js_rate(JS).replace("__ADDED__", json.dumps(sh["added"], ensure_ascii=False)).replace("__PREVIEW__", json.dumps(sh["preview"], ensure_ascii=False))
@@ -232,7 +232,7 @@ def product_page(p, l):
     thumbs = ""
     if len(imgs) > 1:
         thumbs = '<ul class="thumbs">' + "".join(
-            f'<li><button type="button" aria-current="{str(i == 0).lower()}" aria-label="{i + 1}">{i + 1}<img src="{E(im["file"])}" alt="{E(alt(i))}" width="152" height="116" loading="lazy" onerror="this.remove()"></button></li>'
+            f'<li><button type="button" aria-current="{str(i == 0).lower()}" aria-label="{i + 1}">{i + 1}<img src="{E(im["file"])}" alt="{E(alt(i))}" width="152" height="116" loading="lazy" onerror="hkTh(this)"></button></li>'
             for i, im in enumerate(imgs[:8])) + "</ul>"
     facts = "".join(f"<div><dt>{E(a)}</dt><dd>{ltr_(b, l)}</dd></div>" for a, b in c["specs"][:4])
     if p["price_usd"] is None:   # no list price: quote form and WhatsApp instead of the cart
