@@ -25,6 +25,7 @@ FMT = ("const TLF=n=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:n%1?2:
 # The rule itself lives in products/kargo_tr.py (also used by the legal documents, pages/yasal_tr.py).
 sys.path.insert(0, os.path.join(ROOT, "products"))
 from kargo_tr import ESIK, KARGO_TL, GENEL
+import meta as head_meta   # description limit
 sys.path.insert(0, os.path.join(ROOT, "pages"))
 import yasal_tr   # Turkish legal documents: footer links on every Turkish page
 ALT_HTML = "".join(f' <a href="{u}">{html.escape(a)}</a>' for a, u in yasal_tr.ALT)
@@ -108,6 +109,9 @@ def turkish(t, rel):
     if cat and min(cat) < ESIK: t = t.replace("Havale fiyatları KDV dahil, kargo hariç.", "KDV dahil; 1.500 TL ve üzeri ürünlerde kargo dahil.")
     for a, b in KARGO:
         if a in t: KULLANILAN.add(a); t = t.replace(a, b)
+    cheap = not page and any(S2.get(s, ESIK) < ESIK for _, s in crd)   # a listed product pays shipping
+    t = re.sub(r'(<meta (?:name="description"|property="og:description") content=")([^"]*)"',
+               lambda m: m.group(1) + html.escape(head_meta.tr_desc(html.unescape(m.group(2)), cheap)) + '"', t)
     if 'class="legal"' in t:   # footer: links to the legal documents next to the terms of sale
         t, n_ = re.subn(r'(<div class="legal">.*?<a href="/tr/terms/">[^<]*</a>)', lambda m: m.group(1) + ALT_HTML, t, count=1, flags=re.S); assert n_ == 1, rel
         t = t.replace("</head>", "<style>.legal a{padding:10px 0;min-width:44px}</style>\n</head>", 1)   # more links: 44 px touch rows

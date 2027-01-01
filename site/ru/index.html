@@ -24,7 +24,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Huskron">
 <meta property="og:title" content="Машины для очистки, сушки и колки орехов | Huskron">
 <meta property="og:description" content="От дерева до ядра: очистка, сушка, сортировка, колка и линии под ключ.">
-<meta property="og:url" content="https://huskron.com/ru/"><meta property="og:image" content="https://huskron.com/og-image.jpg">
+<meta property="og:url" content="https://huskron.com/ru/"><meta property="og:image" content="https://huskron.com/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Huskron – Внутри барабана">
 <meta property="og:locale" content="ru_RU"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ar_AR"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/sofiaxc-cyrillic-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/sofia-cyrillic-500.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,10 +40,11 @@
 @font-face{font-family:'Sofia Sans';font-weight:500;font-display:swap;src:url(/fonts/sofia-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2012-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
 @font-face{font-family:'Sofia Sans';font-weight:600;font-display:swap;src:url(/fonts/sofia-cyrillic-600.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:'Sofia Sans';font-weight:600;font-display:swap;src:url(/fonts/sofia-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2012-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:HkD;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Roboto Bold'),local('Roboto');size-adjust:65%}
 /* DÖKÜMHANE (foundry). Charcoal and hot-metal amber, huge condensed capitals, the real machines as the picture.
    Fonts are self-hosted in /fonts; the family stacks per language are set at the end of this block by i18n/build.py. */
 :root{color-scheme:dark;--bg:#0D0C0B;--panel:#191613;--soft:#1E1B18;--ink:#F4F1EA;--mute:#B9B3A8;--line:#3A352F;--acc:#F5A10C;--acc-ink:#F5A10C;--dark:#0D0C0B;--on:#F4F1EA;--dmute:#B9B3A8;--paper:#F4F1EA;
---d:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;--b:Barlow,system-ui,sans-serif;--px:max(4vw,16px);--hh:84px}
+--d:'Big Shoulders Display',HkD,Impact,'Arial Narrow',sans-serif;--b:Barlow,system-ui,sans-serif;--px:max(4vw,16px);--hh:84px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-padding-top:96px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.55 var(--b);overflow-x:clip}
@@ -122,9 +123,9 @@ body:has(.hx) header{margin-bottom:calc(-1*var(--hh))}
 .card[data-tone=a]{--cbg:#F5A10C;--cfg:#0D0C0B;--cmu:#2B1D03;--cpr:#0D0C0B;--bbg:#0D0C0B;--bfg:#F4F1EA}
 .card[hidden]{display:none}
 .card .cb{display:contents}
-.card h3{order:0;font:500 17px/1.35 var(--b);text-transform:none;text-wrap:wrap;color:var(--cmu)}
-.card h3 a{text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
-.card h3 a:focus-visible{outline:0}.card:has(h3 a:focus-visible){outline:3px solid var(--acc);outline-offset:-6px}.card[data-tone=a]:has(h3 a:focus-visible){outline-color:#0D0C0B}
+.card :is(h2,h3){order:0;font:500 17px/1.35 var(--b);text-transform:none;text-wrap:wrap;color:var(--cmu)}
+.card :is(h2,h3) a{text-decoration:none}.card :is(h2,h3) a::after{content:"";position:absolute;inset:0;z-index:1}
+.card :is(h2,h3) a:focus-visible{outline:0}.card:has(:is(h2,h3) a:focus-visible){outline:3px solid var(--acc);outline-offset:-6px}.card[data-tone=a]:has(:is(h2,h3) a:focus-visible){outline-color:#0D0C0B}
 .code{display:block;font:900 var(--cs,50px)/.95 var(--d);text-transform:uppercase;color:var(--cfg);margin-bottom:8px;overflow-wrap:anywhere;direction:ltr;text-align:start}
 [dir=rtl] .code{text-align:right}
 .card .ph{order:1;position:relative;aspect-ratio:1/.94;margin:18px -26px;background:var(--paper);display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;overflow:hidden}
@@ -246,7 +247,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li a{display:inline-flex;ali
 @media(max-width:700px){.ck{bottom:80px;inset-inline:10px}.ckb{width:100%}.ckb .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 /* Cyrillic: Sofia Sans Extra Condensed stands in for Big Shoulders, which has no Cyrillic */
-:root{--d:'Sofia Sans Extra Condensed',Impact,sans-serif;--b:'Sofia Sans',system-ui,sans-serif}
+:root{--d:'Sofia Sans Extra Condensed',HkD,Impact,sans-serif;--b:'Sofia Sans',system-ui,sans-serif}
 h1,h2{line-height:1.12}.code{font-size:calc(var(--cs,50px)*1.12)}.price{font-size:42px}
 :root{--hs:21vw;--hsm:26.5vw}
 @media(max-width:1300px){.hd nav{display:none}.mm{display:block}.tools{margin-inline-start:auto!important}}
@@ -435,9 +436,9 @@ h1,h2{line-height:1.12}.code{font-size:calc(var(--cs,50px)*1.12)}.price{font-siz
  <div class="wrap">
   <h2 id="h-faq">Частые вопросы</h2>
   <div class="faq">
-   <details open><summary>Какое оборудование для орехов можно купить онлайн?</summary><p>Все машины и запчасти можно добавить в корзину и заказать онлайн. Цены без доставки: после оформления заказа мы отдельно пришлём расчёт доставки в вашу страну с упаковкой.</p></details>
-   <details><summary>Вы можете построить завод по переработке грецкого ореха или миндаля под ключ?</summary><p>Да. Мы проектируем линии под ключ: мойка, очистка, сушка, отделение пустых орехов, калибровка и колка, и бесплатно готовим эскизный проект по вашей суточной производительности и площадке.</p></details>
-   <details><summary>Есть ли машины на 220 В и 380 В?</summary><p>Многие модели выпускаются в однофазном исполнении 220 В и трёхфазном 380 В; моделям от ВОМ трактора электросеть не нужна. Укажите параметры сети в форме.</p></details>
+   <details open><summary><span>Какое оборудование для орехов можно купить онлайн?</span></summary><p>Все машины и запчасти можно добавить в корзину и заказать онлайн. Цены без доставки: после оформления заказа мы отдельно пришлём расчёт доставки в вашу страну с упаковкой.</p></details>
+   <details><summary><span>Вы можете построить завод по переработке грецкого ореха или миндаля под ключ?</span></summary><p>Да. Мы проектируем линии под ключ: мойка, очистка, сушка, отделение пустых орехов, калибровка и колка, и бесплатно готовим эскизный проект по вашей суточной производительности и площадке.</p></details>
+   <details><summary><span>Есть ли машины на 220 В и 380 В?</span></summary><p>Многие модели выпускаются в однофазном исполнении 220 В и трёхфазном 380 В; моделям от ВОМ трактора электросеть не нужна. Укажите параметры сети в форме.</p></details>
   </div>
  </div>
 </section>
@@ -525,7 +526,7 @@ const hkSend=(fm,kind,ok,done,sent)=>{const b=fm.querySelector('[type=submit]');
  const hkCount=()=>hkItems().reduce((a,i)=>a+(+i.qty||0),0);
  const hkAdd=b=>{const c=b.closest('.card,.bb,li')||document;const pv=c.querySelector('.pv');
   const h=c.querySelector('.nm')||c.querySelector('h1,h3 a,h3,.m');const nm=b.dataset.name||(h?(h.firstChild&&h.firstChild.nodeType===3?h.firstChild.textContent:h.textContent):'').trim();
-  const usd=+(b.dataset.usd||(pv&&pv.dataset.usd)||0);const a=c.querySelector('h3 a');const url=b.dataset.url||(a?a.getAttribute('href'):location.pathname);
+  const usd=+(b.dataset.usd||(pv&&pv.dataset.usd)||0);const a=c.querySelector('h2 a,h3 a');const url=b.dataset.url||(a?a.getAttribute('href'):location.pathname);
   const f=c.querySelector('[data-sku]');const sku=b.dataset.sku||(f&&f.dataset.sku)||nm;
   const it=hkItems();const x=it.find(i=>i.sku===sku);if(x)x.qty++;else {const k=(url.match(/products\/([^/]+)/)||[])[1];const z=HKS[k];it.push({sku,name:nm,usd,url,qty:1,mode:b.dataset.mode||(z?(z[0]==='q'?'quote':'order'):'order'),desi:+(b.dataset.desi||(z?z[1]:0))||null})};
   try{localStorage.setItem('hk-cart-items',JSON.stringify(it));localStorage.setItem('hk-cart',hkCount())}catch(e){}};

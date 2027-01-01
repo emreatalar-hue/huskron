@@ -13,7 +13,8 @@
 <link rel="alternate" hreflang="it" href="https://huskron.com/it/about/">
 <link rel="alternate" hreflang="tr" href="https://huskron.com/tr/about/">
 <link rel="alternate" hreflang="x-default" href="https://huskron.com/about/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="من نحن | Huskron، آلات المكسرات من تركيا"><meta property="og:description" content="تقدم Huskron للمزارعين والمصنّعين حول العالم آلات تقشير الجوز والمجففات وآلات الفرز والتكسير وهزازات الأشجار المصنوعة في تركيا."><meta property="og:url" content="https://huskron.com/ar/about/"><meta property="og:locale" content="ar_AR">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="من نحن | Huskron، آلات المكسرات من تركيا"><meta property="og:description" content="تقدم Huskron للمزارعين والمصنّعين حول العالم آلات تقشير الجوز والمجففات وآلات الفرز والتكسير وهزازات الأشجار المصنوعة في تركيا."><meta property="og:url" content="https://huskron.com/ar/about/"><meta property="og:image" content="https://huskron.com/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Huskron – داخل الأسطوانة"><meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AboutPage","name":"آلات المكسرات من تركيا إلى العالم","url":"https://huskron.com/ar/about/","inLanguage":"ar","isPartOf":{"@id":"https://huskron.com/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://huskron.com/ar/"},{"@type":"ListItem","position":2,"name":"آلات المكسرات من تركيا إلى العالم","item":"https://huskron.com/ar/about/"}]}]}</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -45,7 +46,7 @@
 /* DÖKÜMHANE (foundry). Charcoal and hot-metal amber, huge condensed capitals, the real machines as the picture.
    Fonts are self-hosted in /fonts; the family stacks per language are set at the end of this block by i18n/build.py. */
 :root{color-scheme:dark;--bg:#0D0C0B;--panel:#191613;--soft:#1E1B18;--ink:#F4F1EA;--mute:#B9B3A8;--line:#3A352F;--acc:#F5A10C;--acc-ink:#F5A10C;--dark:#0D0C0B;--on:#F4F1EA;--dmute:#B9B3A8;--paper:#F4F1EA;
---d:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;--b:Barlow,system-ui,sans-serif;--px:max(4vw,16px);--hh:84px}
+--d:'Big Shoulders Display',HkD,Impact,'Arial Narrow',sans-serif;--b:Barlow,system-ui,sans-serif;--px:max(4vw,16px);--hh:84px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-padding-top:96px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.55 var(--b);overflow-x:clip}
@@ -124,9 +125,9 @@ body:has(.hx) header{margin-bottom:calc(-1*var(--hh))}
 .card[data-tone=a]{--cbg:#F5A10C;--cfg:#0D0C0B;--cmu:#2B1D03;--cpr:#0D0C0B;--bbg:#0D0C0B;--bfg:#F4F1EA}
 .card[hidden]{display:none}
 .card .cb{display:contents}
-.card h3{order:0;font:500 17px/1.35 var(--b);text-transform:none;text-wrap:wrap;color:var(--cmu)}
-.card h3 a{text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
-.card h3 a:focus-visible{outline:0}.card:has(h3 a:focus-visible){outline:3px solid var(--acc);outline-offset:-6px}.card[data-tone=a]:has(h3 a:focus-visible){outline-color:#0D0C0B}
+.card :is(h2,h3){order:0;font:500 17px/1.35 var(--b);text-transform:none;text-wrap:wrap;color:var(--cmu)}
+.card :is(h2,h3) a{text-decoration:none}.card :is(h2,h3) a::after{content:"";position:absolute;inset:0;z-index:1}
+.card :is(h2,h3) a:focus-visible{outline:0}.card:has(:is(h2,h3) a:focus-visible){outline:3px solid var(--acc);outline-offset:-6px}.card[data-tone=a]:has(:is(h2,h3) a:focus-visible){outline-color:#0D0C0B}
 .code{display:block;font:900 var(--cs,50px)/.95 var(--d);text-transform:uppercase;color:var(--cfg);margin-bottom:8px;overflow-wrap:anywhere;direction:ltr;text-align:start}
 [dir=rtl] .code{text-align:right}
 .card .ph{order:1;position:relative;aspect-ratio:1/.94;margin:18px -26px;background:var(--paper);display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;overflow:hidden}
@@ -323,7 +324,7 @@ html:is([lang=tr],[lang=es],[lang=fr],[lang=it],[lang=ru]) .hx.info h1{line-heig
 </header>
 <main id="main">
 <section class="hx info pic" aria-labelledby="h1" style="--ts:max(8.0vw,40px)"><img class="cov" src="/images/dk/hall.webp" srcset="/images/dk/hall-s.webp 760w, /images/dk/hall.webp 1203w" sizes="(max-width:700px) 60vw, 100vw" alt="" width="1203" height="903" fetchpriority="high"><div class="in"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li aria-current="page">آلات المكسرات من تركيا إلى العالم</li></ol></nav><p class="kicker">من نحن</p><h1 id="h1">آلات المكسرات من تركيا إلى العالم</h1><p class="lead">Huskron علامة تجارية تابعة لشركة Batı Teknoloji وموزّع لشركة Kadıoğlu Makine. نقدّم آلات الحصاد والمعالجة لمزارعي الجوز واللوز والبندق والفستق والزيتون حول العالم.</p></div></section>
-<section class="pg"><div class="doc"><section><h2>ما نقدّمه</h2><div><p>تتبع منتجاتنا المحصول من الشجرة حتى اللب: هزازات الأشجار بالحبل، وآلات تقشير الجوز واللوز، والمجففات، وفواصل الجوز الفارغ، وآلات الفرز والتكسير، وصولًا إلى خطوط المعالجة الكاملة.</p><p>تُصمَّم الآلات وتُصنَّع في تركيا، في مصنع بمساحة 9,000 م².</p></div></section><section><h2>لماذا يختارنا المزارعون</h2><div><ul><li><span>آلات لكل حجم إنتاج، من مقشرات 40 لترًا إلى الخطوط الصناعية</span></li><li><span>أكثر من 10,000 هزاز أشجار Vibrope قيد الاستخدام</span></li><li><span>أسعار معلنة في كل صفحة منتج</span></li><li><span>إعلان المطابقة CE مرفق مع كل آلة</span></li><li><span>دعم المبيعات بسبع لغات</span></li></ul></div></section><section><h2>اعملوا معنا</h2><div><p>نرحب بالوكلاء والموزعين. أخبرونا عن سوقكم وسنرسل لكم شروط الوكالة.</p></div></section></div></section><div class="cta2"><a class="btn btn-acc" href="/ar/contact/">تحدثوا مع فريق مبيعات Huskron</a></div>
+<section class="pg"><div class="doc"><section><h2>ما نقدّمه</h2><div><p>تتبع منتجاتنا المحصول من الشجرة حتى اللب: هزازات الأشجار بالحبل، وآلات تقشير الجوز واللوز، والمجففات، وفواصل الجوز الفارغ، وآلات الفرز والتكسير، وصولًا إلى خطوط المعالجة الكاملة.</p><p>تُصمَّم الآلات وتُصنَّع في تركيا، في مصنع بمساحة 9,000 م².</p></div></section><section><h2>لماذا يختارنا المزارعون</h2><div><ul><li><span>آلات لكل حجم إنتاج، من مقشرات 40 لترًا إلى الخطوط الصناعية</span></li><li><span>أكثر من 10,000 هزاز أشجار Vibrope قيد الاستخدام</span></li><li><span>أسعار معلنة في كل صفحة منتج</span></li><li><span>إعلان المطابقة CE مرفق مع كل آلة</span></li><li><span>دعم المبيعات بسبع لغات</span></li></ul></div></section><section><h2>اعملوا معنا</h2><div><p>نرحب بالوكلاء والموزعين. أخبرونا عن سوقكم وسنرسل لكم شروط الوكالة.</p></div></section></div><div class="firm" id="company"><div><h2>بيانات الشركة</h2></div><dl><div><dt>اسم الشركة</dt><dd><bdi dir="ltr">Batı Teknoloji Elektronik Ticaret Limited Şirketi</bdi></dd></div><div><dt>العنوان</dt><dd><bdi dir="ltr">Mansuroğlu Mah. 288 Sokak No: 31A, Bayraklı, İzmir</bdi>، تركيا</dd></div><div><dt>الهاتف</dt><dd><a href="tel:+908503031456"><bdi dir="ltr">+90 850 303 1 456</bdi></a></dd></div><div><dt>البريد الإلكتروني</dt><dd><a href="mailto:destek@batiteknoloji.com"><bdi dir="ltr">destek@batiteknoloji.com</bdi></a></dd></div><div><dt>مكتب الضرائب / الرقم</dt><dd><bdi dir="ltr">Bornova / 1500913157</bdi></dd></div><div><dt>ساعات العمل</dt><dd>من الاثنين إلى السبت، من 09:00 إلى 17:00 بتوقيت تركيا</dd></div></dl></div></section><div class="cta2"><a class="btn btn-acc" href="/ar/contact/">تحدثوا مع فريق مبيعات Huskron</a></div>
 </main>
 <footer class="band">
  <div class="wrap">

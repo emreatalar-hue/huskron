@@ -9,9 +9,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "products")); sys.path.insert(0, os.path.join(ROOT, "i18n"))
 from ui import UI
 from cats_i18n import cat as catname, intro as catintro
+from guides import GUIDE
 from avail import LANGS, load_tr, slugify
 import money
 import dk
+import meta as head_meta   # title and description limits, share image
 import importlib
 
 SITE = os.path.join(ROOT, "site"); BASE = "https://huskron.com"; E = html.escape
@@ -44,12 +46,6 @@ def content(p, l):
     c = dict(TR[l][p["sku"]]); c["specs"] = [[a, b[:1].upper() + b[1:]] for a, b in c["specs"]]
     return c
 
-_WEAK = set("""a an and or of for with to the in on by from at as de del la el los las y e o con para por en a al du des le les et ou avec pour sur dans di da per il lo gli e ed o con su nel del della и или для с со в на по от к из ve ile veya için ve bir için و أو مع من في على إلى ل""".split())
-def cut(t, n):
-    if len(t) <= n: return t
-    w = t[:n].rsplit(" ", 1)[0].rstrip(" ,;:–-(").split(" ")
-    while len(w) > 2 and (w[-1].lower().strip(",;:") in _WEAK or w[-1] in ("–", "-", "/")): w.pop()
-    return " ".join(w).rstrip(" ,;:–-(")
 # Product page titles are never cut inside the name (word cuts left titles ending in a preposition or a half noun
 # phrase; text after a middle bracket often carries the product type). A long name may only lose bracket groups at
 # its very END, e.g. "… Cracker Tool (Wooden Base Included)"; otherwise the full name is kept.
@@ -61,10 +57,6 @@ def tcut(t, n=TITLE_MAX):
         if not m or m.start() < 18: break
         t = t[:m.start()].rstrip()
     return t
-def meta_desc(s):
-    if len(s) <= 156: return s
-    a = s[:156].rsplit(". ", 1)[0] + "."
-    return a if len(a) >= 90 else cut(s, 150) + "…"
 
 PCSS = open(os.path.join(ROOT, "products/pcss.css")).read()
 SC = json.load(open(os.path.join(ROOT, "data/scenes.json"), encoding="utf-8")); SCENES = set(SC["scenes"]); HERO = SC["hero"]
@@ -78,7 +70,7 @@ def fit(text, wide, lang, cap=99):
     w = max(len(x) for x in re.split(r"[\s-]", text)); k = {"ar": .47, "ru": .47}.get(lang, .46)
     return min(cap, wide / (w * k))
 UNIT = re.compile(r"(?<=\d)([\s\u00a0]?)(mm|cm³|см³|cc|cm|kg/h|kg|kW|m³|m²|m|ml|V|W|A|L|l|t|g|HP|hp|ch|CV|pcs|rpm|Вт|т|кг/ч|кг|мм|см|кВт|м|л|В|kg/sa|kg/saat)(?![\w])")
-LATRUN = re.compile(r"[A-Za-z][A-Za-z0-9 .+/&;-]*[A-Za-z0-9]")
+LATRUN = re.compile(r"(?:(?<![\w.,])\d+)?[A-Za-z][A-Za-z0-9 .+/&;-]*[A-Za-z0-9]|(?<![\w.,])\d+[A-Za-z](?![A-Za-z])")   # codes may start with a figure: 2600EMF, 1900Z
 def iso(h, l):
     """Arabic pages: Latin model names keep their own direction inside right-to-left text (h: escaped text)."""
     return LATRUN.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', h) if l == "ar" else h
@@ -113,6 +105,7 @@ for l in LANGS:
         ck=home[home.index('<div class="ck"'): home.index('<div class="mbar">')], mbar=block(home, '<div class="mbar">', "</div>"),
         quote=re.sub(r'<h2 id="h-quote" data-alt="([^"]*)">[^<]*</h2>', r'<h2 id="h-quote">\1</h2>', block(home, '<section class="band" id="quote"', "</section>")),
         need=re.search(r'id="h-quote" data-alt="([^"]*)"', home).group(1),
+        faq_h=re.search(r'<h2 id="h-faq">([^<]*)</h2>', home).group(1),
         curnote=re.search(r'<p class="curnote" hidden>.*?</p>', home).group(0),
         added=(trm.JS["added"] if trm else "Added"), preview=(trm.JS["preview"] if trm else "Preview only: on huskron.com this form will send your request to the sales team."))
 
@@ -124,15 +117,15 @@ def lang_links(sh, l, target):
 
 JS = open(os.path.join(ROOT, "products/page.js")).read()
 
-def page(l, title, desc, canon, alts, ld, body, og_img=None, target=None, mbar=None):
+def page(l, title, desc, canon, alts, ld, body, og_img=None, target=None, mbar=None, og_alt=None, og_type="website"):
     sh = SHELL[l]
     hd, ft = lang_links(sh, l, target)
     al = "".join(f'<link rel="alternate" hreflang="{x}" href="{BASE}{u}">\n' for x, u in alts.items())
     if "en" in alts: al += f'<link rel="alternate" hreflang="x-default" href="{BASE}{alts["en"]}">\n'
     meta = (f"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(desc)}\">\n<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n"
             f"<link rel=\"canonical\" href=\"{canon}\">\n{al}"
-            f'<meta property="og:type" content="{"product" if og_img else "website"}"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(title)}">'
-            f'<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">' + (f'<meta property="og:image" content="{og_img}">' if og_img else "")
+            f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(title)}">'
+            f'<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">' + head_meta.share(og_img or head_meta.BRAND_IMG, og_alt or head_meta.brand_alt(l))
             + f'<meta property="og:locale" content="{LOC[l]}">\n<meta name="twitter:card" content="summary_large_image">\n'
             f'<script>function hkImg(i){{var f=i.getAttribute("data-fb");if(f&&i.src!==f){{i.removeAttribute("data-fb");i.src=f}}else{{i.remove()}}}}function hkTh(i){{var l=i.closest("li"),u=l.parentNode;l.remove();if(u.children.length<2)u.remove()}}</script>\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n')
@@ -157,13 +150,15 @@ def addattrs(p, l):
 DKSIZE = dk.SIZE
 PARTS = {"KCP80F", "YC301AUC2", "YC301AUC4", "NANO1", "APT1", "NANO2", "NANOKB2", "NANO3", "XN1", "cikcik", "HMA100K", "HMA100", "X75S", "X75L", "KDM300EKO", "KDM505T", "KDM300", "ROCKET1", "ROCKET1B", "MGF1", "GMG1x"}
 PART_CATS = {"Spare Parts & Accessories", "Trimmer Heads & Accessories", "Harvest Spare Parts"}
+SHARE = {"Trimmer Heads & Accessories": "TOB201"}   # share image of a category whose first product does not represent it
 LEAD = {"Weed Sprayers": ["SPD2", "NANO600", "SPD1", "NANOM2"]}   # shown first; then price order, attachments and parts last
 def part(p): return p["sku"] in PARTS or p["leaf"] in PART_CATS or (p["leaf"] == "Inter-row Cultivators" and "Compatible" in p["name"])
 def order(items, leaf=None):
     ld = LEAD.get(leaf, [])
     return sorted(items, key=lambda q: (ld.index(q["sku"]) if q["sku"] in ld else 99, part(q), q["price_usd"] is None, q["price_usd"] or 0))
 def endtile(l): return f'<li class="endt"><a href="#quote"><b>{SHELL[l]["need"]}</b><span class="btn btn-line">{E(UI[l]["rq"])}</span></a></li>'
-def card(p, l, idx=0):
+def card(p, l, idx=0, hl="h3"):
+    """hl: heading level, h2 on category pages where the cards follow the h1 directly (same style, .card :is(h2,h3))."""
     U = UI[l]; c = content(p, l); u = purl(p, l)
     spec = next((b for _, b in c["specs"] if re.search(r"[^\W\d]", b)), "") if c["specs"] else ""   # a bare number says nothing without its label
     if p["price_usd"] is None:   # no list price: request a quote on the product page, never the cart
@@ -178,7 +173,7 @@ def card(p, l, idx=0):
         w, h = DKSIZE[cut[0]]
         fig = f'<figure class="ph" data-sku="{E(sku)}" data-cut><img src="/images/dk/c-{cut[0]}.webp" alt="{E(c["name"])}" width="{w}" height="{h}" loading="lazy">'
     else: fig = f'<figure class="ph" data-sku="{E(sku)}">' + imgtag(p["images"][0]["file"], SRC.get(sku), c["name"], 400, 300, True)
-    return (f'<li class="card" data-tone="{tone}"{" data-part" if part(p) else ""}>{fig}</figure><div class="cb"><h3><a href="{u}"><span class="code" lang="en" style="--cs:{cs}px">{E(sku)}</span> <span class="nm">{iso(E(nm), l)}</span></a></h3>'
+    return (f'<li class="card" data-tone="{tone}"{" data-part" if part(p) else ""}>{fig}</figure><div class="cb"><{hl}><a href="{u}"><span class="code" lang="en" style="--cs:{cs}px">{E(sku)}</span> <span class="nm">{iso(E(nm), l)}</span></a></{hl}>'
             f'<p class="spec">{ltr_(spec, l)}</p><div class="buy">{buy}</div></div></li>')
 
 def pack_block(p, l):
@@ -297,13 +292,13 @@ def product_page(p, l):
 {related}
 {quote}"""
     title = TITLE[l][p["sku"]]
-    desc = p["meta_description"] if l == "en" else meta_desc(c["short"])
+    desc = p["meta_description"].rstrip(" .") + "." if l == "en" else head_meta.product_desc(c["short"], l, p["sku"])
     target = lambda x: purl(p, x) if has(p, x) else pre(x)
     mbar = None
     if p["price_usd"] is not None:   # phones: the bar at the bottom sells this machine
         mbar = (f'<div class="mbar"><p class="price"><span class="pv" data-usd="{p["price_usd"]:.0f}">{price_txt(p["price_usd"], l)}</span></p>'
                 f'<button class="btn btn-acc add" type="button"{addattrs(p, l)}>{E(U["add"])}</button></div>')
-    return page(l, title, desc, canon, alts, ld, body, BASE + imgs[0]["file"], target, mbar)
+    return page(l, title, desc, canon, alts, ld, body, BASE + imgs[0]["file"], target, mbar, c["name"], "product")
 
 # Product page titles: full name (or name without a trailing qualifier); variants that would share a title get the model code.
 SUFFIX = " | Huskron"
@@ -313,7 +308,8 @@ def _titles(l):
     b = {s: tcut(n) for s, n in name.items()}
     count = {}
     for t in b.values(): count[t.lower()] = count.get(t.lower(), 0) + 1
-    return {p["sku"]: (b[p["sku"]] + (" – " + p["sku"] if count[b[p["sku"]].lower()] > 1 else "")) + SUFFIX for p in items}
+    full = {p["sku"]: (b[p["sku"]] + (" – " + p["sku"] if count[b[p["sku"]].lower()] > 1 else "")) + SUFFIX for p in items}
+    return {s: head_meta.fit_title(t) for s, t in full.items()}
 TITLE = {l: _titles(l) for l in LANGS}
 # name -> title manifest, checked by tools/predeploy_check.py (a title may only drop trailing bracket groups)
 json.dump({(f"{l}/" if l != "en" else "") + f"products/{p['url_slug']}/index.html":
@@ -325,6 +321,8 @@ json.dump({(f"{l}/" if l != "en" else "") + f"products/{p['url_slug']}/index.htm
 ONE = {"en": ("1 models", "1 model"), "es": ("1 modelos", "1 modelo"), "fr": ("1 modèles", "1 modèle"),
        "it": ("1 modelli", "1 modello"), "ar": ("1 طرازًا", "طراز واحد")}
 def counted(s, n, l):
+    if l == "ar" and n == 2: return s.replace("2 طرازًا", "طرازان", 1)
+    if l == "ar" and 3 <= n % 100 <= 10: return s.replace(f"{n} طرازًا", f"{n} طرازات", 1)   # 3–10 take the plural
     return s.replace(*ONE[l], 1) if n == 1 and l in ONE else s
 
 def opening(l, h1, text, count, photo, kicker=""):
@@ -334,6 +332,16 @@ def opening(l, h1, text, count, photo, kicker=""):
     return (f'<main id="main"><section class="hx cat" aria-labelledby="h1" style="--ts:clamp({min(44, small * 3.6):.0f}px,{ts:.1f}vw,{170 if len(h1) <= 34 else 120}px)">{cover(photo, hi=True) if photo else ""}<div class="in">'
             f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{pre(l)}">{E(UI[l]["home"])}</a></li><li aria-current="page">{E(h1)}</li></ol></nav>'
             + (f'<p class="kicker">{E(kicker)}</p>' if kicker else "") + f'<h1 id="h1">{E(h1)}</h1><p class="hp">{E(text)}</p><p class="count">{count}</p></div></section>\n')
+
+def guide(leaf, l):
+    """"How to choose" and questions of a category (products/guides.py): page block and the FAQPage data with the same text."""
+    if leaf not in GUIDE: return "", []
+    h, points, qa = GUIDE[leaf][l]; t = lambda x: iso(E(x), l)
+    block = (f'<section class="band guide" aria-labelledby="hg"><div class="wrap"><h2 id="hg">{t(h)}</h2><div class="gp">'
+             + "".join(f"<div><h3>{t(a)}</h3><p>{t(b)}</p></div>" for a, b in points)
+             + f'</div><h2 id="hq">{SHELL[l]["faq_h"]}</h2><div class="faq">'
+             + "".join(f'<details{" open" if i == 0 else ""}><summary><span>{t(q)}</span></summary><p>{t(a)}</p></details>' for i, (q, a) in enumerate(qa)) + "</div></div></section>")
+    return block, [{"@type": "FAQPage", "inLanguage": l, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}]
 
 def cat_page(leaf, l):
     U = UI[l]; items = order(BYCAT[leaf], leaf)
@@ -347,20 +355,23 @@ def cat_page(leaf, l):
     prices = [q["price_usd"] for q in items if q["price_usd"] and (not part(q) or leaf in PART_CATS)]
     it = catintro(leaf, l) or U["cgeneric"].format(cat=catname(leaf, l))
     frm = U["cfrm"].format(p=price_txt(min(prices), l)) if prices else ""
-    title = U["ctitle"].format(cat=catname(leaf, l)); desc = counted(U["cdesc"].format(intro=it, n=len(items), frm=frm), len(items), l)
+    title = head_meta.fit_title(U["ctitle"].format(cat=catname(leaf, l)))
+    desc = head_meta.category_desc(counted(U["cdesc"].format(intro=it, n=len(items), frm=frm), len(items), l), it, frm, l, leaf)
+    how, faq = guide(leaf, l)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": catname(leaf, l), "url": canon, "description": it, "inLanguage": l,
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "url": BASE + purl(q, l), "name": content(q, l)["name"]} for i, q in enumerate(items)]}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)},
-                                                       {"@type": "ListItem", "position": 2, "name": catname(leaf, l), "item": canon}]}]}
+                                                       {"@type": "ListItem", "position": 2, "name": catname(leaf, l), "item": canon}]}] + faq}
     count = E(counted(U["models"].format(n=len(items)), len(items), l) + (" · " + U["frm"].format(p=price_txt(min(prices), l)) if prices else ""))
     if prices and l != "tr":   # same amount format as the cards (the page script rewrites .pv); Turkish: tools/tl_pass.py
         count = count.replace(E(price_txt(min(prices), l)), f'<span class="pv" data-usd="{min(prices):.0f}">{price_txt(min(prices), l)}</span>', 1)
     body = opening(l, catname(leaf, l), it, count, HERO.get(leaf), catname(top, l) if top != leaf else "") + (
-            f'{sub}<section class="full" aria-label="{E(catname(leaf, l))}"' + ('' if sub else ' style="padding-top:28px"') + f'><ul class="grid catgrid" style="margin:0">{"".join(card(q, l, i) for i, q in enumerate(items))}{endtile(l)}</ul></section><p class="shipnote" style="padding-top:26px">{E(U["cat_note"])}</p>{SHELL[l]["quote"]}')
+            f'{sub}<section class="full" aria-label="{E(catname(leaf, l))}"' + ('' if sub else ' style="padding-top:28px"') + f'><ul class="grid catgrid" style="margin:0">{"".join(card(q, l, i, "h2") for i, q in enumerate(items))}{endtile(l)}</ul></section><p class="shipnote" style="padding-top:26px">{E(U["cat_note"])}</p>{how}{SHELL[l]["quote"]}')
     target = lambda x: curl(leaf, x) if cat_has(leaf, x) else pre(x)
-    return page(l, title, desc, canon, alts, ld, body, None, target)
+    first = next(q for q in items if q["sku"] == SHARE.get(leaf, q["sku"]))   # share image: the first machine of the list
+    return page(l, title, desc, canon, alts, ld, body, BASE + first["images"][0]["file"], target, og_alt=f'{catname(leaf, l)} – {content(first, l)["name"]}')
 
 TOPS = ["Nut Processing", "Harvest", "Orchard & Vineyard", "Fruit & Grape Processing", "Grain & Feed", "Garden & Outdoor", "Poultry Equipment", "Spare Parts & Accessories", "Trimmer Heads & Accessories"]
 def list_page(kind, l):
@@ -374,14 +385,16 @@ def list_page(kind, l):
     t, d = (U["shop_t"], U["shop_d"]) if kind == "shop" else (U["pro_t"], U["pro_d"])
     canon = f"{BASE}{pre(l)}{kind}/"
     alts = {x: f"{pre(x)}{kind}/" for x in LANGS}
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t, "url": canon, "inLanguage": l,
-          "mainEntity": {"@type": "ItemList", "numberOfItems": len(items)}}
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": t, "url": canon, "inLanguage": l, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items)}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": U["home"], "item": BASE + pre(l)},
+                                                       {"@type": "ListItem", "position": 2, "name": t, "item": canon}]}]}
     body = opening(l, t, d, U["models"].format(n=len(items)), "dk:magyard" if kind == "shop" else "dk:hall") + (
             '<nav class="subnav" aria-label="' + E(t) + '">' + "".join(f'<a href="#s{i}">{E(catname(g, l))}</a>' for i, g in enumerate(groups)) + "</nav>"
             + "".join(f'<section class="full gsec" id="s{i}" aria-labelledby="g{i}"><h2 id="g{i}">{E(catname(g, l))}</h2><ul class="grid catgrid" style="margin:0">'
                       + "".join(card(q, l, k) for k, q in enumerate(qs)) + endtile(l) + "</ul></section>" for i, (g, qs) in enumerate(groups.items()))
             + f'<p class="shipnote" style="padding-top:26px">{E(U["cat_note"])}</p>{SHELL[l]["quote"]}')
-    return page(l, t + " | Huskron", d, canon, alts, ld, body, None, lambda x: f"{pre(x)}{kind}/")
+    return page(l, head_meta.fit_title(t + SUFFIX), d, canon, alts, ld, body, None, lambda x: f"{pre(x)}{kind}/")
 
 def write(path, s):
     os.makedirs(os.path.dirname(path), exist_ok=True); open(path, "w", encoding="utf-8").write(s)

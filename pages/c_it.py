@@ -20,7 +20,7 @@ PAGES = {
    ("Perché i produttori ci scelgono", [], ["Macchine per ogni dimensione, dalle smallatrici da 40 L alle linee industriali", "Oltre 10.000 scuotitori a fune Vibrope in uso", "Prezzi pubblicati su ogni pagina prodotto", "Dichiarazione di conformità CE fornita con ogni macchina", "Assistenza commerciale in sette lingue"]),
    ("Lavorate con noi", ["Cerchiamo rivenditori e distributori. Raccontateci il vostro mercato e vi invieremo le condizioni per i rivenditori."], []),
   ]),
-"processing-plants": dict(title="Impianti chiavi in mano per noci e mandorle | Huskron", desc="Linee chiavi in mano per noci, mandorle e nocciole: ricevimento, lavaggio, smallatura, separazione delle vuote, essiccazione, calibratura e sgusciatura. Progetto preliminare gratuito.",
+"processing-plants": dict(title="Impianti chiavi in mano per noci e mandorle | Huskron", desc="Linee chiavi in mano per noci, mandorle e nocciole: lavaggio, smallatura, selezione, essiccazione, calibratura e sgusciatura. Progetto preliminare gratuito.",
   kicker="Impianti di lavorazione", h1="Linee di lavorazione chiavi in mano", lead="Dal rimorchio alla tramoggia di ricevimento fino alla frutta secca calibrata e insaccata: progettiamo la linea in base alla capacità giornaliera, allo stabilimento e all’alimentazione elettrica.",
   sections=[
    ("Cosa ricevete", [], ["Un progetto preliminare gratuito con elenco macchine e layout", "Macchine dimensionate sulle vostre tonnellate giornaliere", "Nastri, cassoni e tramogge che collegano ogni stazione", "Essiccazione elettrica, a gasolio, a gas o con i gusci", "Assistenza dei nostri ingegneri all’avviamento"]),

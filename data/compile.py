@@ -32,9 +32,15 @@ for r in rows:
         man.append({"sku":s,"index":i,"file":fn,"alt":alt})
     quote=r['Meta: huskron_quote_only']=='yes' or not r['Regular price']
     mt=cut(name,52)+" | Huskron"
-    md=d['short'] if len(d['short'])<=156 else (d['short'][:156].rsplit('. ',1)[0]+'.' if len(d['short'][:156].rsplit('. ',1)[0])>=90 else cut(d['short'],150))
+    md=d['short']
+    if len(md)>160:   # whole sentences only, never cut inside one (limit: DESC_MAX in products/meta.py)
+        ends=[m.end() for m in re.finditer(r'[.!?](?=\s+[A-Z0-9]|$)',md) if 45<=m.end()<=160]
+        assert ends,f"{s}: no whole sentence within 160 characters: {md}"
+        md=md[:ends[-1]]
     if not md.endswith('.'):md+='.'
-    if len(md)<100: md=cut(md+' '+r['Categories'].split(' > ')[-1]+' by Huskron, made in Turkey and shipped worldwide.',155)
+    if len(md)<100:   # short text: add the longest whole sentence that fits
+        c=' '+r['Categories'].split(' > ')[-1]+' by Huskron'
+        md=next(x for x in (md+c+', made in Turkey and shipped worldwide.',md+c+', made in Turkey.',md+c+'.',md) if len(x)<=155)
     feat=''.join(f"<li>{html.escape(x)}</li>" for x in d['features'])
     tab=''.join(f"<tr><th>{html.escape(a)}</th><td>{html.escape(b)}</td></tr>" for a,b in d['specs'])
     body=''.join(f"<p>{html.escape(p)}</p>" for p in d['body'] if p.strip())

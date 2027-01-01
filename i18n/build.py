@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../
 import dk
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../pages"))
 import firma
+import meta as head_meta   # title and description limits, share image
 import money   # one rate and one formatter for all generators (ES/FR/IT in EUR, ECB daily rate)
 
 ROOT = Path(__file__).resolve().parent
@@ -157,7 +158,7 @@ def build(lang, mode):
         meta = {k: (usd_re.sub(lambda m: money.price_txt(int((m.group(1) or m.group(2)).replace(",", "")), lang), v) if isinstance(v, str) else v) for k, v in meta.items()}
     if lang != "en":
         head = head.replace('<html lang="en" dir="ltr">', f'<html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">')
-        head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(meta['title'])}</title>", head)
+        head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(head_meta.fit_title(meta['title']))}</title>", head)
         head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(meta["desc"])}">', head)
         head = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(meta["og_title"])}">', head)
         head = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{html.escape(meta["og_desc"])}">', head)
@@ -168,6 +169,8 @@ def build(lang, mode):
                   f'<meta property="og:locale" content="{meta["locale"]}">{alts}', head)
     head = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n?)+',
                   "".join(f'<link rel="alternate" hreflang="{l}" href="{page_url(l)}">\n' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}/">\n', head, count=1)
+    assert "<!--share-->" in head
+    head = head.replace("<!--share-->", head_meta.share(head_meta.BRAND_IMG, head_meta.brand_alt(lang)))
     # fonts per script (self-hosted)
     pre_, faces = _faces(lang)
     assert "<!--fonts-->" in head
@@ -220,6 +223,8 @@ def _faces(lang):
             L += [("Changa", "800 900", "changa-800", _ARA)] + [("IBM Plex Sans Arabic", w, f"plexar-{w}", _ARA) for w in (500, 600)]
             pre = ["changa-800", "plexar-500"]
     css = "".join(f"@font-face{{font-family:'{f}';font-weight:{w};font-display:swap;src:url(/fonts/{n}.woff2) format('woff2');unicode-range:{r}}}\n" for f, w, n, r in L)
+    # until the narrow heading font arrives: Arial/Roboto at its width, so headings keep their line count (no layout shift)
+    if lang != "ar": css += f"@font-face{{font-family:HkD;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Roboto Bold'),local('Roboto');size-adjust:{65 if lang == 'ru' else 73}%}}\n"
     return "".join(f'<link rel="preload" href="/fonts/{n}.woff2" as="font" type="font/woff2" crossorigin>' for n in pre), css
 
 # hero headline size: vw that lets the longest line of each language fill the screen
@@ -228,7 +233,7 @@ NAV = {"en": 1240, "es": 1370, "fr": 1330, "ar": 1200, "ru": 1300, "it": 1385, "
 _ACC = "/* room between the lines for accents, commas and the opening ¿ */\nh1,h2{line-height:1.17}"
 EXTRA_CSS = {
     "ru": """/* Cyrillic: Sofia Sans Extra Condensed stands in for Big Shoulders, which has no Cyrillic */
-:root{--d:'Sofia Sans Extra Condensed',Impact,sans-serif;--b:'Sofia Sans',system-ui,sans-serif}
+:root{--d:'Sofia Sans Extra Condensed',HkD,Impact,sans-serif;--b:'Sofia Sans',system-ui,sans-serif}
 h1,h2{line-height:1.12}.code{font-size:calc(var(--cs,50px)*1.12)}.price{font-size:42px}""",
     "tr": """/* room between the lines for Ş, Ç and İ */
 h1,h2{line-height:1.2}.hero h1 .big{line-height:1.06}""",

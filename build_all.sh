@@ -12,7 +12,7 @@ python3 products/shipping.py --xlsx >/dev/null
 python3 tools/ship_home.py site
 python3 products/build_catalog.py
 python3 pages/build_pages.py
-python3 tools/sitemap.py
 cp site_404.html site/404.html
 python3 tools/tl_pass.py
+python3 tools/sitemap.py
 python3 tools/predeploy_check.py

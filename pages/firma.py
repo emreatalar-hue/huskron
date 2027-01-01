@@ -67,9 +67,10 @@ def apply(P, l):
     c, t = CTRL[l]; ps = P["privacy"]["sections"]; ts = P["terms"]["sections"]
     assert len(ps[0][1]) == 1 and "sales@huskron.com" in ps[0][1][0] and len(ts[-1][1]) == 1 and "sales@huskron.com" in ts[-1][1][0], l
     ps[0] = (ps[0][0], [c.format(u=UNVAN)], ps[0][2]); ts[-1] = (ts[-1][0], [t.format(u=UNVAN)], ts[-1][2])
-def block(l, E):
+def block(l, E, note=True):
+    """note=False: without the sentence about the brand (the about page says it in its opening)."""
     x = X[l]; ltr = lambda s: f'<bdi dir="ltr">{s}</bdi>'
     rows = [(x[2], ltr(E(UNVAN))), (x[3], ltr(E(ADRES)) + (", " if l != "ar" else "، ") + E(COUNTRY[l])), (x[4], f'<a href="tel:{TEL_HREF}">{ltr(TEL)}</a>'),
             (x[5], f'<a href="mailto:{EPOSTA}">{ltr(EPOSTA)}</a>'), (x[6], ltr("Bornova / " + VERGI_NO))] + extra_rows(l, E, ltr) + [(x[7], E(x[8]))]
-    return (f'<div class="firm" id="company"><div><h2>{E(x[0])}</h2><p>{E(x[1])}</p></div><dl>'
+    return (f'<div class="firm" id="company"><div><h2>{E(x[0])}</h2>' + (f"<p>{E(x[1])}</p>" if note else "") + '</div><dl>'
             + "".join(f"<div><dt>{E(a)}</dt><dd>{b}</dd></div>" for a, b in rows) + "</dl></div>")

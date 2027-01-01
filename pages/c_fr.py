@@ -10,9 +10,9 @@ UI = dict(
  cart_preview="Aperçu : sur huskron.com, ceci envoie votre demande de commande à l’équipe commerciale.",
 )
 PAGES = {
-"contact": dict(title="Contact | Huskron, machines pour fruits à coque", desc="Contactez l’équipe commerciale Huskron par e-mail ou WhatsApp pour les prix, le fret et des conseils techniques sur les machines pour noix, amandes et noisettes.",
+"contact": dict(title="Contact | Huskron, machines pour fruits à coque", desc="Contactez l’équipe commerciale Huskron par e-mail ou WhatsApp pour prix, fret et conseils techniques sur les machines pour noix, amandes et noisettes.",
   kicker="Contact", h1="Parlez à l’équipe commerciale Huskron", lead="Une question sur une machine, le fret vers votre pays ou une ligne de traitement complète ? Écrivez-nous, un spécialiste vous répondra."),
-"about": dict(title="À propos de Huskron | Machines pour fruits à coque fabriquées en Turquie", desc="Huskron propose aux producteurs du monde entier des écaleuses à noix, séchoirs, calibreuses, casse-noix et secoueurs fabriqués en Turquie.",
+"about": dict(title="À propos de Huskron | Machines pour fruits à coque de Turquie", desc="Huskron propose aux producteurs du monde entier des écaleuses à noix, séchoirs, calibreuses, casse-noix et secoueurs fabriqués en Turquie.",
   kicker="À propos", h1="Des machines pour fruits à coque, de la Turquie au monde", lead="Huskron est la marque export d’un fabricant turc de machines de récolte et de transformation pour les producteurs de noix, d’amandes, de noisettes, de pistaches et d’olives.",
   sections=[
    ("Ce que nous fabriquons", ["Notre gamme suit la récolte de l’arbre au cerneau : secoueurs à câble, écaleuses à noix et à amandes, séchoirs, séparateurs de noix vides, calibreuses et casse-noix, jusqu’aux lignes de transformation complètes.",

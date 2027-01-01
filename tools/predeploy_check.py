@@ -6,7 +6,7 @@ hreflang targets, sitemap URLs, Docker files, image names vs the photo manifest.
 Site rules (CLAUDE.md): no free-shipping wording in any of the 7 languages, no zero shipping rate and only
 InStock availability in JSON-LD, every product card with a price has an add-to-cart button (cards without a price:
 request-a-quote button, no cart button), no data-usd="0", footer "English" link points to the English version of the
-same page, at most one robots meta per page, no duplicate or cut-off <title>.
+same page, at most one robots meta per page, no duplicate or cut-off <title>, heading order, FAQPage text = visible text, sitemap lastmod.
 Currency (products/money.py, data/eur_rate.json): the rate file must exist and be valid; ES/FR/IT pages show EUR
 (no static "$" price, JSON-LD priceCurrency EUR), EN/RU/AR JSON-LD priceCurrency USD; TR pages show the TL havale price
 from data/tl_fiyat.json (tools/tl_pass.py): no dollar or euro price, label on every price, product page price = list; every static price equals
@@ -89,6 +89,10 @@ SLUG2SKU = {v: k for k, v in json.load(open(os.path.join(ROOT, "products/url_map
 TLP = json.load(open(os.path.join(ROOT, "data/tl_fiyat.json"), encoding="utf-8"))["prices"]
 CARD = re.compile(r'<li class="card"[^>]*>.*?</li>', re.S)
 titles = {}
+# words that never close a sentence ("built in", "in su", "traktörler için", "80 л. с." may)
+DESC_WEAK = set("""a an and or of the with y e o u con de del para et ou avec du des pour ed di da per il un una un' и или для от ve veya و أو مع من في على إلى""".split())
+DPRICE = re.compile(r"[$€]\s?\d|\d\s?[$€]|\d TL\b")
+DCOND = {k: re.compile(v, re.I) for k, v in dict(en="shipping", es="env[ií]o", fr="livraison", ar="الشحن", ru="доставк", it="spedizion", tr="kargo").items()}
 
 pages = sorted(glob.glob(os.path.join(SITE, "**", "index.html"), recursive=True))
 exists = lambda p: os.path.isfile(os.path.join(SITE, p.lstrip("/"))) or os.path.isfile(os.path.join(SITE, p.lstrip("/"), "index.html"))
@@ -114,6 +118,19 @@ for f in pages:
                 err(f"{rel}: static price '{txt}' for data-usd={usd} should be '{money.price_txt(int(usd), plang)}'"); break
         for r_ in set(re.findall(r"RATE_EUR=([0-9.]+)", h)):
             if r_ != money.js_rate(): err(f"{rel}: RATE_EUR={r_} differs from data/eur_rate.json ({money.js_rate()})")
+    # FAQPage data = visible questions and answers
+    if '"FAQPage"' in h:
+        flat = lambda s: re.sub(r"[\s\u00a0\u2060]+", "", html.unescape(re.sub(r"<[^>]+>", "", s)))
+        vis_ = flat(re.sub(r"<script\b.*?</script>", "", h, flags=re.S))
+        for m in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
+            o = json.loads(m)
+            for g in (o.get("@graph", [o]) if isinstance(o, dict) else o):
+                if g.get("@type") == "FAQPage":
+                    for q in g["mainEntity"]:
+                        if flat(q["name"]) + flat(q["acceptedAnswer"]["text"]) not in vis_: err(f"{rel}: FAQPage text differs from the page: {q['name']}")
+    # heading order: one h1 before every other heading of <main>, no skipped level
+    lv = [int(x) for x in re.findall(r"<h([1-6])\b", re.sub(r"<script\b.*?</script>", "", h, flags=re.S))]
+    if lv.count(1) != 1 or lv[0] != 1 or any(b - a > 1 for a, b in zip(lv, lv[1:])): err(f"{rel}: heading order {lv[:12]}")
     if "hk_lang=" not in h: err(f"{rel}: language-choice script missing (tools/tl_pass.py)")
     if plang == "tr":
         vis = re.sub(r"<script\b.*?</script>", "", h, flags=re.S)
@@ -152,7 +169,8 @@ for f in pages:
     is_home = rel in ("index.html",) or re.fullmatch(r"(es|fr|ar|ru|it|tr)/index\.html", rel)
     for c in CARD.findall(h):
         if not re.search(r'href="(?:/[a-z]{2})?/products/[^"]+"', c): continue
-        name = (re.search(r"<h3>(?:<a[^>]*>)?([^<]*)", c) or [None, "?"])[1]
+        name = (re.search(r"<h[23]>(?:<a[^>]*>)?([^<]*)", c) or [None, "?"])[1]
+        if name == "?": err(f"{rel}: product card without a heading")
         b = re.search(r'<button class="btn [^"]*\badd\b[^"]*"[^>]*>', c)
         if 'class="pv"' not in c and 'class="pr pv"' not in c:   # no list price: quote button only
             if b: err(f"{rel}: product card '{name}' has no price but an add-to-cart button")
@@ -174,6 +192,24 @@ for f in pages:
         want = ae.group(1) if ae else "/"
         if not fe: err(f"{rel}: footer English link missing")
         elif fe.group(1) != want: err(f"{rel}: footer English link {fe.group(1)} should be {want}")
+    # head texts (products/meta.py): description length and share image on every page
+    dm = re.search(r'<meta name="description" content="([^"]*)"', h)
+    if dm and not 0 < len(html.unescape(dm.group(1))) <= 160: err(f"{rel}: meta description has {len(html.unescape(dm.group(1)))} characters (1-160)")
+    for d_ in re.findall(r'<meta (?:name="description"|property="og:description") content="([^"]*)"', h):   # a price never stands without its shipping / VAT condition
+        d_ = html.unescape(d_)
+        if not re.search(r"[.!?؟]$", d_): err(f"{rel}: description does not end with a full stop: …{d_[-40:]}")
+        lw = re.split(r"[\s’']", d_.rstrip(".!?؟"))[-1]
+        if lw.lower() in DESC_WEAK and not lw.isupper(): err(f"{rel}: description ends with '{lw}': …{d_[-40:]}")
+        if "KDV ve kargo dahil" in d_ and any(float(x) < 1500 for x in re.findall(r'data-tl="([\d.]+)"', "".join(CARD.findall(h)))): err(f"{rel}: 'KDV ve kargo dahil' but the page lists a product under 1,500 TL")
+        if not DPRICE.search(d_): continue
+        if not DCOND[plang].search(d_): err(f"{rel}: description states a price without the shipping condition: {d_}")
+        elif plang == "tr":
+            lo = min(float(x.replace(".", "").replace(",", ".")) for x in re.findall(r"([\d.]+(?:,\d+)?) TL", d_))
+            if "KDV" not in d_ or (lo < 1500 and "1.500 TL" not in d_): err(f"{rel}: description without the VAT / 1,500 TL shipping rule: {d_}")
+    if tm and len(html.unescape(tm.group(1).strip())) > 65 and tm.group(1).strip().endswith(" | Huskron"): err(f"{rel}: long title must drop ' | Huskron'")
+    og_ = re.findall(r'<meta property="og:image" content="https://huskron\.com(/[^"]+)"', h)
+    if len(og_) != 1 or not re.search(r'<meta property="og:image:alt" content="[^"]+"', h) or h.count('content="summary_large_image"') != 1: err(f"{rel}: og:image, og:image:alt or twitter:card missing or repeated")
+    elif not (os.path.basename(og_[0]) in manifest if og_[0].startswith("/images/products/") else exists(og_[0])): err(f"{rel}: og:image file missing {og_[0]}")
     if "<title>" not in h or 'name="description"' not in h: err(f"{rel}: missing title or meta description")
     for u in re.findall(r'(?:href|src)="(/[^"#?]*)', h):
         if u.startswith("/images/products/"):
@@ -224,6 +260,23 @@ sm = open(os.path.join(SITE, "sitemap.xml"), encoding="utf-8").read()
 locs = re.findall(r"<loc>https://huskron\.com(/[^<]*)</loc>", sm)
 missing = [u for u in locs if not exists(u)]
 if missing: err(f"sitemap: {len(missing)} URLs without a page, e.g. {missing[:3]}")
+# lastmod: every URL has the date kept in data/sayfa_tarihleri.json (tools/sitemap.py), never in the future
+import datetime
+_days = json.load(open(os.path.join(ROOT, "data/sayfa_tarihleri.json"), encoding="utf-8")); _mods = dict(re.findall(r"<loc>https://huskron\.com(/[^<]*)</loc><lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", sm))
+_now = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=3)).date().isoformat()
+_bad = [u for u in locs if u not in _mods or _mods[u] != _days.get(u, [0, 0])[1] or _mods[u] > _now]
+if _bad: err(f"sitemap: {len(_bad)} URLs without a valid lastmod, e.g. {_bad[:3]}")
+# category guides (products/guides.py): same number of entries and the same figures and model codes in every language; every model is in the catalogue
+from guides import GUIDE
+_all = " ".join(x["name"] + " " + x["sku"] + " " + x["short"] for x in json.load(open(os.path.join(ROOT, "dist/huskron-products-en.json"), encoding="utf-8"))); _all = re.sub(r"[\s-]", "", _all).lower()
+_num = lambda s: sorted(re.sub(r"[.,\s\u00a0](?=\d{3}(?!\d))", "", n).replace(",", ".") for n in re.findall(r"\d+(?:[.,\u00a0 ]\d{3})*(?:[.,]\d+)?", s))
+for _leaf, _g in GUIDE.items():
+    for _c in set(re.findall(r"\b[A-Z][A-Za-z]*-?\d+[A-Za-z0-9]*\b", str(_g["en"]))):
+        if _c.replace("-", "").lower() not in _all: err(f"guides {_leaf}: {_c} is not in the catalogue")
+    for _l, (_h, _p, _q) in _g.items():
+        if len(_p) != len(_g["en"][1]) or len(_q) != len(_g["en"][2]): err(f"guides {_leaf} {_l}: number of entries differs from English")
+        for _k, (_a, _b) in enumerate(zip(_p + _q, _g["en"][1] + _g["en"][2])):
+            if _num(_a[1]) != _num(_b[1]): err(f"guides {_leaf} {_l} {_k + 1}: figures differ from English {_num(_a[1])} / {_num(_b[1])}")
 # Turkish legal documents (pages/yasal_tr.py; Emre's decision, 2026-12-28): only on the Turkish site, in the sitemap, hreflang tr only;
 # the Turkish cart asks for the approval; the Turkish terms speak about Turkish consumers; empty MERSİS / KEP / chamber never printed.
 sys.path.insert(0, os.path.join(ROOT, "pages"))

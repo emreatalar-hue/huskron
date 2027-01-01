@@ -7,6 +7,7 @@ import html, importlib, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pages")); sys.path.insert(0, os.path.join(ROOT, "i18n")); sys.path.insert(0, os.path.join(ROOT, "products"))
 import firma   # company behind the brand
+import meta as head_meta   # title and description limits, share image
 import money   # ES/FR/IT prices in EUR at the daily ECB rate; same RATE_EUR everywhere
 import yasal_tr   # Turkish legal documents (only on the Turkish site; Emre's decision, 2026-12-28)
 SITE = os.path.join(ROOT, "site")
@@ -179,6 +180,7 @@ def build(lang):
     for slug in SLUGS + (list(yasal_tr.DOCS) if lang == "tr" else []):
         legal = slug in yasal_tr.DOCS   # Turkish only: no other language versions
         P = yasal_tr.DOCS[slug] if legal else C.PAGES[slug]
+        title, desc = head_meta.fit_title(P["title"]), P["desc"]
         canon = BASE + url(lang, slug)
         alts = (f'<link rel="alternate" hreflang="tr" href="{canon}">\n' if legal else
                 "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{url(l, slug)}">\n' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{url("en", slug)}">\n')
@@ -190,9 +192,9 @@ def build(lang):
         if slug == "contact":
             ld["@graph"].append({"@type": "Organization", "@id": BASE + "/#org", "name": "Huskron", "url": BASE + "/", "parentOrganization": firma.LD,
                 "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "sales@huskron.com", "availableLanguage": LANGS}})
-        meta = (f"<title>{E(P['title'])}</title>\n<meta name=\"description\" content=\"{E(P['desc'])}\">\n{robots}<link rel=\"canonical\" href=\"{canon}\">\n{alts}"
-                f'<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(P["title"])}">'
-                f'<meta property="og:description" content="{E(P["desc"])}"><meta property="og:url" content="{canon}"><meta property="og:locale" content="{loc}">\n'
+        meta = (f"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(desc)}\">\n{robots}<link rel=\"canonical\" href=\"{canon}\">\n{alts}"
+                f'<meta property="og:type" content="website"><meta property="og:site_name" content="Huskron"><meta property="og:title" content="{E(title)}">'
+                f'<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">{head_meta.share(head_meta.BRAND_IMG, head_meta.brand_alt(lang))}<meta property="og:locale" content="{loc}">\n<meta name="twitter:card" content="summary_large_image">\n'
                 f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n')
         h = head.replace("<meta charset=\"utf-8\">", "<meta charset=\"utf-8\">\n" + meta, 1)
         if slug == "cart": h = re.sub(r'<meta name="robots" content="index[^"]*">\n?', "", h)   # one robots tag: noindex
@@ -240,7 +242,7 @@ def build(lang):
             for h2, paras, bullets in P.get("sections", []):
                 sid = yasal_tr.ANCHOR.get(h2) if legal else None
                 secs += (f'<section id="{sid}">' if sid else "<section>") + f"<h2>{E(h2)}</h2><div>" + "".join(f"<p>{T_(x)}</p>" for x in paras) + ("<ul>" + "".join(f"<li><span>{T_(x)}</span></li>" for x in bullets) + "</ul>" if bullets else "") + "</div></section>"
-            body = top + f'<div class="doc">{secs}</div></section>'
+            body = top + f'<div class="doc">{secs}</div>' + (firma.block(lang, E, False) if slug == "about" else "") + "</section>"
             if slug == "processing-plants":
                 body += plant + quote
             elif slug == "about":
